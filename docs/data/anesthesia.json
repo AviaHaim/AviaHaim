@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T22:27:48.547Z",
+ "at": "2026-12-05T22:28:10.584Z",
  "field": "הרדמה",
  "items": [
   {
@@ -8,14 +8,14 @@
    "date": "Dec 2026",
    "title_en": "",
    "title_he": "Perioperative analgesia and recovery-related outcomes associated with ultrasound-guided regional blocks in robot-assisted nephrectomy: a systematic review and meta-analysis.",
-   "summary_he": "Postoperative pain remains a concern after robot-assisted nephrectomy. Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026. Compared with controls, regional blocks were associated with lower pain scores at 24&#xa0;h during movement (SMD&#x2009;=&#x2009;-&#x2009;0.63; 95% CI: -0.96, -&#x2009;0.30; P&#x2009;<&#x2009;0.001), shorter hospital stay (WMD&#x2009;=&#x2009;-&#x2009;1.05 days; 95% CI: -1.86, -&#x2009;0.23; P&#x2009;=&#x2009;0.012), and lower PONV incidence (OR&#x2009;=&#x2009;0.26; 95% CI: 0.14, 0.47; P&#x2009;<&#x2009;0.001).",
+   "summary_he": "Postoperative pain remains a concern after robot-assisted nephrectomy. Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026. Compared with controls, regional blocks were associated with lower pain scores at 24 h during movement (SMD = - 0.63; 95% CI: -0.96, - 0.30; P < 0.001), shorter hospital stay (WMD = - 1.05 days; 95% CI: -1.86, - 0.23; P = 0.012), and…",
    "bottom_line_he": "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43120204/",
    "video": [
     "Meta-analysis · Journal of robotic surgery",
     "The analgesic efficacy of ultrasound-guided regional blocks in this setting remains uncertain.",
     "Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception…",
-    "Compared with controls, regional blocks were associated with lower pain scores at 24&#xa0;h during movement (SMD&#x2009;=&#x2009;-&#x2009;0.63; 95% CI: -0.96, -&#x2009;0.30; P&#x2009;<&#x2009;0.001), shorter…",
+    "Compared with controls, regional blocks were associated with lower pain scores at 24 h during movement (SMD = - 0.63; 95% CI:…",
     "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity."
    ],
    "slides": [
@@ -33,7 +33,7 @@
     },
     {
      "label": "Results",
-     "text": "Compared with controls, regional blocks were associated with lower pain scores at 24&#xa0;h during movement (SMD&#x2009;=&#x2009;-&#x2009;0.63; 95% CI: -0.96, -&#x2009;0.30; P&#x2009;<&#x2009;0.001), shorter hospital stay (WMD&#x2009;=&#x2009;-&#x2009;1.05 days; 95% CI: -1.86, -&#x2009;0.23; P&#x2009;=&#x2009;0.012), and lower PONV incidence (OR&#x2009;=&#x2009;0.26; 95% CI: 0.14, 0.47; P&#x2009;<&#x2009;0.001). No significant differences were observed in intraoperative opioid consumption…"
+     "text": "Compared with controls, regional blocks were associated with lower pain scores at 24 h during movement (SMD = - 0.63; 95% CI: -0.96, - 0.30; P < 0.001), shorter hospital stay (WMD = - 1.05 days; 95% CI: -1.86, - 0.23; P = 0.012), and lower PONV incidence (OR =…"
     },
     {
      "label": "Conclusion",
@@ -94,7 +94,7 @@
    "date": "Nov 2026",
    "title_en": "",
    "title_he": "The efficacy of nerve block on headache intensity, frequency, and duration in patients with headache: a systematic review and meta-analysis.",
-   "summary_he": "Nerve block holds significant predictive and guiding value for subsequent minimally invasive procedures. We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (&#x2265;18 years) with cervicogenic headache who underwent nerve block. A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies further subjected to quantitative synthesis.",
+   "summary_he": "Nerve block holds significant predictive and guiding value for subsequent minimally invasive procedures. We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (≥18 years) with cervicogenic headache who underwent nerve block. A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies further subjected to quantitative synthesis.",
    "bottom_line_he": "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2 weeks.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43133808/",
    "video": [
@@ -115,7 +115,7 @@
     },
     {
      "label": "Methods",
-     "text": "We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (&#x2265;18 years) with cervicogenic headache who underwent nerve block. The major outcomes were pain intensity scores, weekly headache frequency, and headache duration before and after nerve block."
+     "text": "We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (≥18 years) with cervicogenic headache who underwent nerve block. The major outcomes were pain intensity scores, weekly headache frequency, and headache duration before and after nerve block."
     },
     {
      "label": "Results",
@@ -176,6 +176,49 @@
   },
   {
    "type": "Randomized trial",
+   "journal": "The Journal of the Association of Physicians of India",
+   "date": "Nov 2026",
+   "title_en": "",
+   "title_he": "Comparison of Hemodynamic Effects of Orotracheal Intubation using MacIntosh Blade C-MAC vs D-Blade C-MAC Video-laryngoscope in Hypertensive Patients with Normal Airway.",
+   "summary_he": "Orotracheal intubation triggers pronounced hemodynamic responses, particularly in hypertensive patients who exhibit exaggerated cardiovascular changes during laryngoscopy. This prospective randomized controlled trial was approved by the ethics committee and registered with the clinical trial registry. A total of 62 patients completed the study after 4 patients requiring multiple intubation attempts were excluded.",
+   "bottom_line_he": "The D-Blade C-MAC video laryngoscope provides superior hemodynamic stability compared with the MacIntosh blade C-MAC in hypertensive patients with normal airways.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43121186/",
+   "video": [
+    "Randomized trial · The Journal of the Association of Physicians of India",
+    "We hypothesized that the D-Blade C-MAC would demonstrate superior hemodynamic stability compared with the MacIntosh blade C-MAC during…",
+    "This prospective randomized controlled trial was approved by the ethics committee and registered with the clinical trial registry.",
+    "A total of 62 patients completed the study after 4 patients requiring multiple intubation attempts were excluded.",
+    "The D-Blade C-MAC video laryngoscope provides superior hemodynamic stability compared with the MacIntosh blade C-MAC in hypertensive patients with normal airways."
+   ],
+   "slides": [
+    {
+     "label": "Randomized trial",
+     "text": "Comparison of Hemodynamic Effects of Orotracheal Intubation using MacIntosh Blade C-MAC vs D-Blade C-MAC Video-laryngoscope in Hypertensive Patients with Normal Airway."
+    },
+    {
+     "label": "Aim",
+     "text": "We hypothesized that the D-Blade C-MAC would demonstrate superior hemodynamic stability compared with the MacIntosh blade C-MAC during intubation in hypertensive patients, potentially improving perioperative outcomes in this high-risk subset requiring careful cardiovascular management."
+    },
+    {
+     "label": "Methods",
+     "text": "This prospective randomized controlled trial was approved by the ethics committee and registered with the clinical trial registry. A total of 66 hypertensive patients [American Society of Anesthesiologists (ASA) physical status II, aged 18-65 years] requiring general anesthesia with endotracheal intubation were enrolled after informed…"
+    },
+    {
+     "label": "Results",
+     "text": "A total of 62 patients completed the study after 4 patients requiring multiple intubation attempts were excluded. Demographics were comparable between groups."
+    },
+    {
+     "label": "Conclusion",
+     "text": "The D-Blade C-MAC video laryngoscope provides superior hemodynamic stability compared with the MacIntosh blade C-MAC in hypertensive patients with normal airways."
+    },
+    {
+     "label": "Source",
+     "text": "The Journal of the Association of Physicians of India · Nov 2026\npubmed.ncbi.nlm.nih.gov/43121186"
+    }
+   ]
+  },
+  {
+   "type": "Randomized trial",
    "journal": "Pain physician",
    "date": "Nov 2026",
    "title_en": "",
@@ -223,13 +266,13 @@
    "date": "11 2026",
    "title_en": "",
    "title_he": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
-   "summary_he": "Rapid symptom relief remains an important unmet need in treatment-resistant depression (TRD) and in depressive episodes accompanied by acute suicidal ideation or behavior. N-methyl-D-aspartate (NMDA)-receptor blockade, increased &#x3b1;-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) throughput, and brain-derived neurotrophic factor (BDNF)-tropomyosin receptor kinase B (TrkB)-mechanistic target of rapamycin complex 1 (mTORC1) signaling provide a predominantly preclinical account of rapid synaptic plasticity, and randomized trials show improvement in depressive symptoms within hours to days. Nitrous oxide has encouraging phase 2 evidence, though the primary-outcome point estimate was modest with wide confidence intervals and narrowly missed conventional statistical significance.",
+   "summary_he": "Rapid symptom relief remains an important unmet need in treatment-resistant depression (TRD) and in depressive episodes accompanied by acute suicidal ideation or behavior. N-methyl-D-aspartate (NMDA)-receptor blockade, increased α-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) throughput, and brain-derived neurotrophic factor (BDNF)-tropomyosin receptor kinase B (TrkB)-mechanistic target of rapamycin complex 1 (mTORC1) signaling provide a predominantly preclinical account of rapid synaptic plasticity, and randomized trials show improvement in depressive symptoms within hours to days. Nitrous oxide has encouraging phase 2 evidence, though the primary-outcome point estimate was modest with wide confidence intervals and narrowly missed conventional statistical significance.",
    "bottom_line_he": "This is a narrative review without formal meta-analysis; findings should be interpreted considering heterogeneous trial designs and variable sample sizes.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43121772/",
    "video": [
     "Review · Frontiers in psychiatry",
     "This narrative review examines anesthetic and perioperative drugs that have been proposed as rapid-acting antidepressants.",
-    "N-methyl-D-aspartate (NMDA)-receptor blockade, increased &#x3b1;-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) throughput, and brain-derived neurotrophic factor (BDNF)-tropomyosin receptor kinase B (TrkB)-mechanistic target…",
+    "N-methyl-D-aspartate (NMDA)-receptor blockade, increased α-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) throughput, and brain-derived neurotrophic factor (BDNF)-tropomyosin receptor kinase B (TrkB)-mechanistic target…",
     "Nitrous oxide has encouraging phase 2 evidence, though the primary-outcome point estimate was modest with wide confidence intervals and narrowly missed conventional…",
     "This is a narrative review without formal meta-analysis; findings should be interpreted considering heterogeneous trial designs and variable sample sizes."
    ],
@@ -244,7 +287,7 @@
     },
     {
      "label": "Methods",
-     "text": "N-methyl-D-aspartate (NMDA)-receptor blockade, increased &#x3b1;-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) throughput, and brain-derived neurotrophic factor (BDNF)-tropomyosin receptor kinase B (TrkB)-mechanistic target of rapamycin complex 1 (mTORC1) signaling provide a predominantly preclinical account of rapid synaptic plasticity, and randomized trials show improvement in depressive symptoms within hours to days."
+     "text": "N-methyl-D-aspartate (NMDA)-receptor blockade, increased α-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) throughput, and brain-derived neurotrophic factor (BDNF)-tropomyosin receptor kinase B (TrkB)-mechanistic target of rapamycin complex 1 (mTORC1) signaling provide a predominantly preclinical account of rapid synaptic plasticity, and randomized trials show improvement in depressive symptoms within hours to days."
     },
     {
      "label": "Results",
@@ -257,44 +300,6 @@
     {
      "label": "Source",
      "text": "Frontiers in psychiatry · 11 2026\npubmed.ncbi.nlm.nih.gov/43121772"
-    }
-   ]
-  },
-  {
-   "type": "Original study",
-   "journal": "Journal of drugs in dermatology : JDD",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Occipital Nerve Block-Associated Cutaneous Atrophy and Alopecia Presenting With Neuropathic Scalp Pain.",
-   "summary_he": "Steroid-induced cutaneous atrophy and alopecia are rare cutaneous complications of corticosteroid-containing occipital nerve blocks. We report a case of a 37-year-old woman with occipital neuralgia who developed atypical neuropathic symptoms following an occipital nerve block containing triamcinolone.",
-   "bottom_line_he": "Recognition of this neuropathic presentation may facilitate earlier recognition and improved counseling in affected patients. &nbsp.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43123796/",
-   "video": [
-    "Original study · Journal of drugs in dermatology : JDD",
-    "Steroid-induced cutaneous atrophy and alopecia are rare cutaneous complications of corticosteroid-containing occipital nerve blocks.",
-    "We report a case of a 37-year-old woman with occipital neuralgia who developed atypical neuropathic symptoms following an occipital nerve block containing…",
-    "Recognition of this neuropathic presentation may facilitate earlier recognition and improved counseling in affected patients. &nbsp."
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Occipital Nerve Block-Associated Cutaneous Atrophy and Alopecia Presenting With Neuropathic Scalp Pain."
-    },
-    {
-     "label": "Aim",
-     "text": "Steroid-induced cutaneous atrophy and alopecia are rare cutaneous complications of corticosteroid-containing occipital nerve blocks."
-    },
-    {
-     "label": "Results",
-     "text": "We report a case of a 37-year-old woman with occipital neuralgia who developed atypical neuropathic symptoms following an occipital nerve block containing triamcinolone."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Recognition of this neuropathic presentation may facilitate earlier recognition and improved counseling in affected patients. &nbsp."
-    },
-    {
-     "label": "Source",
-     "text": "Journal of drugs in dermatology : JDD · Dec 2026\npubmed.ncbi.nlm.nih.gov/43123796"
     }
    ]
   },
