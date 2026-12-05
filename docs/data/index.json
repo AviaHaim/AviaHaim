@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T22:25:53.128Z",
+ "at": "2026-12-05T22:26:32.413Z",
  "fields": [
   {
    "id": "anesthesia",
@@ -11,13 +11,14 @@
     "date": "Dec 2026",
     "title_en": "",
     "title_he": "Perioperative analgesia and recovery-related outcomes associated with ultrasound-guided regional blocks in robot-assisted nephrectomy: a systematic review and meta-analysis.",
-    "summary_he": "Postoperative pain remains a concern after robot-assisted nephrectomy. Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026.",
+    "summary_he": "Postoperative pain remains a concern after robot-assisted nephrectomy. Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026. Using Stata version 18.0, pooled analyses were conducted for both continuous and dichotomous outcomes.",
     "bottom_line_he": "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43120204/",
     "video": [
      "Meta-analysis · Journal of robotic surgery",
-     "Postoperative pain remains a concern after robot-assisted nephrectomy.",
-     "Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026.",
+     "The analgesic efficacy of ultrasound-guided regional blocks in this setting remains uncertain.",
+     "Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception…",
+     "Using Stata version 18.0, pooled analyses were conducted for both continuous and dichotomous outcomes.",
      "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity."
     ],
     "slides": [
@@ -27,11 +28,15 @@
      },
      {
       "label": "Aim",
-      "text": "Postoperative pain remains a concern after robot-assisted nephrectomy."
+      "text": "The analgesic efficacy of ultrasound-guided regional blocks in this setting remains uncertain."
+     },
+     {
+      "label": "Methods",
+      "text": "Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026. The certainty of evidence was assessed using the GRADE approach, and clinical trial registries were also searched."
      },
      {
       "label": "Results",
-      "text": "The analgesic efficacy of ultrasound-guided regional blocks in this setting remains uncertain. Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026."
+      "text": "Using Stata version 18.0, pooled analyses were conducted for both continuous and dichotomous outcomes. Continuous measures were reported as WMDs or SMDs with 95% CIs, whereas binary measures were expressed as ORs with 95% CIs."
      },
      {
       "label": "Conclusion",

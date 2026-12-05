@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T22:25:53.128Z",
+ "at": "2026-12-05T22:26:32.413Z",
  "field": "הרדמה",
  "items": [
   {
@@ -8,13 +8,14 @@
    "date": "Dec 2026",
    "title_en": "",
    "title_he": "Perioperative analgesia and recovery-related outcomes associated with ultrasound-guided regional blocks in robot-assisted nephrectomy: a systematic review and meta-analysis.",
-   "summary_he": "Postoperative pain remains a concern after robot-assisted nephrectomy. Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026.",
+   "summary_he": "Postoperative pain remains a concern after robot-assisted nephrectomy. Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026. Using Stata version 18.0, pooled analyses were conducted for both continuous and dichotomous outcomes.",
    "bottom_line_he": "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43120204/",
    "video": [
     "Meta-analysis · Journal of robotic surgery",
-    "Postoperative pain remains a concern after robot-assisted nephrectomy.",
-    "Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026.",
+    "The analgesic efficacy of ultrasound-guided regional blocks in this setting remains uncertain.",
+    "Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception…",
+    "Using Stata version 18.0, pooled analyses were conducted for both continuous and dichotomous outcomes.",
     "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity."
    ],
    "slides": [
@@ -24,11 +25,15 @@
     },
     {
      "label": "Aim",
-     "text": "Postoperative pain remains a concern after robot-assisted nephrectomy."
+     "text": "The analgesic efficacy of ultrasound-guided regional blocks in this setting remains uncertain."
+    },
+    {
+     "label": "Methods",
+     "text": "Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026. The certainty of evidence was assessed using the GRADE approach, and clinical trial registries were also searched."
     },
     {
      "label": "Results",
-     "text": "The analgesic efficacy of ultrasound-guided regional blocks in this setting remains uncertain. Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026."
+     "text": "Using Stata version 18.0, pooled analyses were conducted for both continuous and dichotomous outcomes. Continuous measures were reported as WMDs or SMDs with 95% CIs, whereas binary measures were expressed as ORs with 95% CIs."
     },
     {
      "label": "Conclusion",
@@ -46,14 +51,15 @@
    "date": "11 2026",
    "title_en": "",
    "title_he": "Electroacupuncture for diabetic peripheral neuropathy: evidence on efficacy and safety from a systematic review and meta-analysis.",
-   "summary_he": "Diabetic peripheral neuropathy (DPN) is a chronic complication encountered in people with diabetes worldwide, and electroacupuncture has been incorporated into some treatment regimens. Searches of nine Chinese- and English-language databases through the end of 2025 yielded 2,732 records.",
-   "bottom_line_he": "Confirmation requires rigorously designed, high-quality RCTs conducted with standardized protocols.",
+   "summary_he": "Diabetic peripheral neuropathy (DPN) is a chronic complication encountered in people with diabetes worldwide, and electroacupuncture has been incorporated into some treatment regimens. Searches of nine Chinese- and English-language databases through the end of 2025 yielded 2,732 records. Methods conformed to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA 2020), and the protocol was entered in PROSPERO as CRD42023491269.",
+   "bottom_line_he": "The results do not establish definitive clinical efficacy and should be read cautiously.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43121278/",
    "video": [
     "Meta-analysis · Frontiers in neurology",
-    "Diabetic peripheral neuropathy (DPN) is a chronic complication encountered in people with diabetes worldwide, and electroacupuncture has been…",
+    "We therefore examined the efficacy and safety of EA in DPN.",
     "Searches of nine Chinese- and English-language databases through the end of 2025 yielded 2,732 records.",
-    "Confirmation requires rigorously designed, high-quality RCTs conducted with standardized protocols."
+    "Methods conformed to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA 2020), and the protocol was entered in PROSPERO as…",
+    "The results do not establish definitive clinical efficacy and should be read cautiously."
    ],
    "slides": [
     {
@@ -62,15 +68,19 @@
     },
     {
      "label": "Aim",
-     "text": "Diabetic peripheral neuropathy (DPN) is a chronic complication encountered in people with diabetes worldwide, and electroacupuncture has been incorporated into some treatment regimens."
+     "text": "We therefore examined the efficacy and safety of EA in DPN."
+    },
+    {
+     "label": "Methods",
+     "text": "Searches of nine Chinese- and English-language databases through the end of 2025 yielded 2,732 records. The RStudio meta-analysis ultimately included 23 randomized controlled trials n = 1565 ."
     },
     {
      "label": "Results",
-     "text": "We therefore examined the efficacy and safety of EA in DPN. Searches of nine Chinese- and English-language databases through the end of 2025 yielded 2,732 records."
+     "text": "Methods conformed to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA 2020), and the protocol was entered in PROSPERO as CRD42023491269. Methodological bias was evaluated with Cochrane RoB 2.0."
     },
     {
      "label": "Conclusion",
-     "text": "Confirmation requires rigorously designed, high-quality RCTs conducted with standardized protocols."
+     "text": "The results do not establish definitive clinical efficacy and should be read cautiously. Confirmation requires rigorously designed, high-quality RCTs conducted with standardized protocols."
     },
     {
      "label": "Source",
@@ -169,49 +179,6 @@
    "journal": "Pain physician",
    "date": "Nov 2026",
    "title_en": "",
-   "title_he": "Dose Response and Safety of Dexmedetomidine as Adjuvant to Epidural Local Anesthetic/Steroid Injectate to Improve Pain and Quality of Walking in Patients with Chronic Low Back Pain: A Randomized Controlled Trial.",
-   "summary_he": "Chronic low back pain (CLBP) is a disabling condition that impacts patients' quality of work (QOW) and activities. A prospective randomized, multicenter controlled trial. The percentages of decrease in pain scores depended on the dose of DXM, and the frequency of patients who had a &#x2265; 50% decrease in their pain scores was highest at 24 hours PP.",
-   "bottom_line_he": "Epidural injectate of LA/triamcinolone and DXM significantly improved the QOW and pain scores of CLBP patients in a fashion dependent on the DXM dose.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43123775/",
-   "video": [
-    "Randomized trial · Pain physician",
-    "The unique analgesic properties of dexmedetomidine (DXM) and minimal side effects due to its high selectivity have allowed…",
-    "A prospective randomized, multicenter controlled trial.",
-    "The percentages of decrease in pain scores depended on the dose of DXM, and the frequency of patients who had a &#x2265;…",
-    "Epidural injectate of LA/triamcinolone and DXM significantly improved the QOW and pain scores of CLBP patients in a fashion dependent on the…"
-   ],
-   "slides": [
-    {
-     "label": "Randomized trial",
-     "text": "Dose Response and Safety of Dexmedetomidine as Adjuvant to Epidural Local Anesthetic/Steroid Injectate to Improve Pain and Quality of Walking in Patients with Chronic Low Back Pain: A Randomized Controlled Trial."
-    },
-    {
-     "label": "Aim",
-     "text": "The unique analgesic properties of dexmedetomidine (DXM) and minimal side effects due to its high selectivity have allowed the use of the medication for multiple indications."
-    },
-    {
-     "label": "Methods",
-     "text": "A prospective randomized, multicenter controlled trial."
-    },
-    {
-     "label": "Results",
-     "text": "The percentages of decrease in pain scores depended on the dose of DXM, and the frequency of patients who had a &#x2265; 50% decrease in their pain scores was highest at 24 hours PP. Significant intergroup differences appeared at and after 2 weeks, and at 3 months, 17 patients (14.2%)…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "Epidural injectate of LA/triamcinolone and DXM significantly improved the QOW and pain scores of CLBP patients in a fashion dependent on the DXM dose. DXM at a dose of 0.5 &#xb5;g/kg is the optimal dose for reducing patients' pain and improving their QOW safely and…"
-    },
-    {
-     "label": "Source",
-     "text": "Pain physician · Nov 2026\npubmed.ncbi.nlm.nih.gov/43123775"
-    }
-   ]
-  },
-  {
-   "type": "Randomized trial",
-   "journal": "Pain physician",
-   "date": "Nov 2026",
-   "title_en": "",
    "title_he": "The Efficacy of Stellate Ganglion Block versus Combined Oral Anticholinergic and Antidepressant Drugs on Treatment of Idiopathic Palmar Hyperhidrosis: A Randomized Controlled Trial.",
    "summary_he": "Primary palmar hyperhidrosis causes functional and psychosocial complications. Open-label, prospective, randomized comparative clinical trial. Forty-six patients completed follow-up (23 per group).",
    "bottom_line_he": "In primary palmar hyperhidrosis refractory to topical therapy a symptom-guided stellate ganglion block retreatment program provided superior early symptom control and higher patient satisfaction compared with combined oral anticholinergic and antidepressant therapy, albeit with a higher risk of compensatory sweating.",
@@ -252,44 +219,44 @@
   },
   {
    "type": "Randomized trial",
-   "journal": "Complementary medicine research",
-   "date": "Dec 2026",
+   "journal": "Pain physician",
+   "date": "Nov 2026",
    "title_en": "",
-   "title_he": "Effect of Electroacupuncture Combined with Dexmedetomidine on Postoperative Cognitive Dysfunction in Hip and Knee Arthroplasty Patients.",
-   "summary_he": "Postoperative cognitive dysfunction (POCD) is a prevalent and burdensome complication in elderly surgical patients, yet effective preventive interventions remain insufficiently established. In this single-center, prospective, randomized controlled trial, 120 elderly patients were randomly assigned to three groups: the EA group, the Dex (D) group, and the combination (ED) group. Of the 120 randomized participants (mean [SD] age, 72.9 &#xb1; 5.9 years), 113 completed the study.",
-   "bottom_line_he": "The findings suggest that the ED group appears superior to the EA group in reducing the incidence of POCD at 1 month after hip or knee arthroplasty in elderly patients, without implying the generalizable efficacy of this combined therapy.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43122942/",
+   "title_he": "Dose Response and Safety of Dexmedetomidine as Adjuvant to Epidural Local Anesthetic/Steroid Injectate to Improve Pain and Quality of Walking in Patients with Chronic Low Back Pain: A Randomized Controlled Trial.",
+   "summary_he": "Chronic low back pain (CLBP) is a disabling condition that impacts patients' quality of work (QOW) and activities. A prospective randomized, multicenter controlled trial. The percentages of decrease in pain scores depended on the dose of DXM, and the frequency of patients who had a &#x2265; 50% decrease in their pain scores was highest at 24 hours PP.",
+   "bottom_line_he": "Epidural injectate of LA/triamcinolone and DXM significantly improved the QOW and pain scores of CLBP patients in a fashion dependent on the DXM dose.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43123775/",
    "video": [
-    "Randomized trial · Complementary medicine research",
-    "The potential synergistic effect of combining electroacupuncture (EA) with dexmedetomidine (Dex) on POCD has not been well characterized.",
-    "In this single-center, prospective, randomized controlled trial, 120 elderly patients were randomly assigned to three groups: the EA…",
-    "Of the 120 randomized participants (mean [SD] age, 72.9 &#xb1; 5.9 years), 113 completed the study.",
-    "The findings suggest that the ED group appears superior to the EA group in reducing the incidence of POCD at 1 month…"
+    "Randomized trial · Pain physician",
+    "The unique analgesic properties of dexmedetomidine (DXM) and minimal side effects due to its high selectivity have allowed…",
+    "A prospective randomized, multicenter controlled trial.",
+    "The percentages of decrease in pain scores depended on the dose of DXM, and the frequency of patients who had a &#x2265;…",
+    "Epidural injectate of LA/triamcinolone and DXM significantly improved the QOW and pain scores of CLBP patients in a fashion dependent on the…"
    ],
    "slides": [
     {
      "label": "Randomized trial",
-     "text": "Effect of Electroacupuncture Combined with Dexmedetomidine on Postoperative Cognitive Dysfunction in Hip and Knee Arthroplasty Patients."
+     "text": "Dose Response and Safety of Dexmedetomidine as Adjuvant to Epidural Local Anesthetic/Steroid Injectate to Improve Pain and Quality of Walking in Patients with Chronic Low Back Pain: A Randomized Controlled Trial."
     },
     {
      "label": "Aim",
-     "text": "The potential synergistic effect of combining electroacupuncture (EA) with dexmedetomidine (Dex) on POCD has not been well characterized."
+     "text": "The unique analgesic properties of dexmedetomidine (DXM) and minimal side effects due to its high selectivity have allowed the use of the medication for multiple indications."
     },
     {
      "label": "Methods",
-     "text": "In this single-center, prospective, randomized controlled trial, 120 elderly patients were randomly assigned to three groups: the EA group, the Dex (D) group, and the combination (ED) group. All participants underwent elective hip or knee arthroplasty."
+     "text": "A prospective randomized, multicenter controlled trial."
     },
     {
      "label": "Results",
-     "text": "Of the 120 randomized participants (mean [SD] age, 72.9 &#xb1; 5.9 years), 113 completed the study. The incidence of POCD was significantly lower in the EA+Dex group (10%) compared with the EA group (30%) and the Dex group (32.5%) (p < 0.05)."
+     "text": "The percentages of decrease in pain scores depended on the dose of DXM, and the frequency of patients who had a &#x2265; 50% decrease in their pain scores was highest at 24 hours PP. Significant intergroup differences appeared at and after 2 weeks, and at 3 months, 17 patients (14.2%)…"
     },
     {
      "label": "Conclusion",
-     "text": "The findings suggest that the ED group appears superior to the EA group in reducing the incidence of POCD at 1 month after hip or knee arthroplasty in elderly patients, without implying the generalizable efficacy of this combined therapy. The observed reduction in serum biomarkers…"
+     "text": "Epidural injectate of LA/triamcinolone and DXM significantly improved the QOW and pain scores of CLBP patients in a fashion dependent on the DXM dose. DXM at a dose of 0.5 &#xb5;g/kg is the optimal dose for reducing patients' pain and improving their QOW safely and…"
     },
     {
      "label": "Source",
-     "text": "Complementary medicine research · Dec 2026\npubmed.ncbi.nlm.nih.gov/43122942"
+     "text": "Pain physician · Nov 2026\npubmed.ncbi.nlm.nih.gov/43123775"
     }
    ]
   },
@@ -299,13 +266,14 @@
    "date": "11 2026",
    "title_en": "",
    "title_he": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
-   "summary_he": "Rapid symptom relief remains an important unmet need in treatment-resistant depression (TRD) and in depressive episodes accompanied by acute suicidal ideation or behavior. N-methyl-D-aspartate (NMDA)-receptor blockade, increased &#x3b1;-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) throughput, and brain-derived neurotrophic factor (BDNF)-tropomyosin receptor kinase B (TrkB)-mechanistic target of rapamycin complex 1 (mTORC1) signaling provide a predominantly preclinical account of rapid synaptic plasticity, and randomized trials show improvement in depressive symptoms within hours to days.",
+   "summary_he": "Rapid symptom relief remains an important unmet need in treatment-resistant depression (TRD) and in depressive episodes accompanied by acute suicidal ideation or behavior. N-methyl-D-aspartate (NMDA)-receptor blockade, increased &#x3b1;-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) throughput, and brain-derived neurotrophic factor (BDNF)-tropomyosin receptor kinase B (TrkB)-mechanistic target of rapamycin complex 1 (mTORC1) signaling provide a predominantly preclinical account of rapid synaptic plasticity, and randomized trials show improvement in depressive symptoms within hours to days. Nitrous oxide has encouraging phase 2 evidence, though the primary-outcome point estimate was modest with wide confidence intervals and narrowly missed conventional statistical significance.",
    "bottom_line_he": "This is a narrative review without formal meta-analysis; findings should be interpreted considering heterogeneous trial designs and variable sample sizes.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43121772/",
    "video": [
     "Review · Frontiers in psychiatry",
-    "Rapid symptom relief remains an important unmet need in treatment-resistant depression (TRD) and in depressive episodes accompanied by…",
-    "N-methyl-D-aspartate (NMDA)-receptor blockade, increased &#x3b1;-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) throughput, and brain-derived neurotrophic factor (BDNF)-tropomyosin receptor kinase B (TrkB)-mechanistic target of rapamycin complex 1…",
+    "This narrative review examines anesthetic and perioperative drugs that have been proposed as rapid-acting antidepressants.",
+    "N-methyl-D-aspartate (NMDA)-receptor blockade, increased &#x3b1;-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) throughput, and brain-derived neurotrophic factor (BDNF)-tropomyosin receptor kinase B (TrkB)-mechanistic target…",
+    "Nitrous oxide has encouraging phase 2 evidence, though the primary-outcome point estimate was modest with wide confidence intervals and narrowly missed conventional…",
     "This is a narrative review without formal meta-analysis; findings should be interpreted considering heterogeneous trial designs and variable sample sizes."
    ],
    "slides": [
@@ -315,11 +283,15 @@
     },
     {
      "label": "Aim",
-     "text": "Rapid symptom relief remains an important unmet need in treatment-resistant depression (TRD) and in depressive episodes accompanied by acute suicidal ideation or behavior."
+     "text": "This narrative review examines anesthetic and perioperative drugs that have been proposed as rapid-acting antidepressants."
+    },
+    {
+     "label": "Methods",
+     "text": "N-methyl-D-aspartate (NMDA)-receptor blockade, increased &#x3b1;-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) throughput, and brain-derived neurotrophic factor (BDNF)-tropomyosin receptor kinase B (TrkB)-mechanistic target of rapamycin complex 1 (mTORC1) signaling provide a predominantly preclinical account of rapid synaptic plasticity, and randomized trials show improvement in depressive symptoms within hours to days."
     },
     {
      "label": "Results",
-     "text": "This narrative review examines anesthetic and perioperative drugs that have been proposed as rapid-acting antidepressants. N-methyl-D-aspartate (NMDA)-receptor blockade, increased &#x3b1;-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) throughput, and brain-derived neurotrophic factor (BDNF)-tropomyosin receptor kinase B (TrkB)-mechanistic target of rapamycin complex 1 (mTORC1) signaling provide a predominantly preclinical account of rapid synaptic plasticity, and randomized…"
+     "text": "Nitrous oxide has encouraging phase 2 evidence, though the primary-outcome point estimate was modest with wide confidence intervals and narrowly missed conventional statistical significance."
     },
     {
      "label": "Conclusion",
@@ -328,6 +300,49 @@
     {
      "label": "Source",
      "text": "Frontiers in psychiatry · 11 2026\npubmed.ncbi.nlm.nih.gov/43121772"
+    }
+   ]
+  },
+  {
+   "type": "Original study",
+   "journal": "European journal of anaesthesiology",
+   "date": "Jan 2027",
+   "title_en": "",
+   "title_he": "Advances in obstetric anaesthesia 2024-2025: a narrative review of influential publications.",
+   "summary_he": "Obstetric anaesthesia is a core component of anaesthetic practice in many healthcare systems, with a substantial proportion of anaesthetists providing labour ward cover as part of their on-call duties, although access to such services varies globally. Key developments were identified across five domains: maternal morbidity and mortality, including postpartum mental health and neonatal outcomes; labour epidural and neuraxial techniques; anaesthesia for caesarean section, including peri-operative pain management; and the management of complications such as postpartum haemorrhage, accidental dural puncture, and epidural… A structured literature search was undertaken covering publications in obstetric anaesthesia from January 2024 to early May 2025.",
+   "bottom_line_he": "The recent literature suggests a shift towards safer, more patient-centred obstetric anaesthesia, with growing emphasis on equity and the development of structured, evidence-based pathways to support clinical practice.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43138619/",
+   "video": [
+    "Original study · European journal of anaesthesiology",
+    "Although the initial search was systematic, study selection for detailed discussion was interpretative; this review should therefore be…",
+    "Key developments were identified across five domains: maternal morbidity and mortality, including postpartum mental health and neonatal outcomes;…",
+    "A structured literature search was undertaken covering publications in obstetric anaesthesia from January 2024 to early May 2025.",
+    "The recent literature suggests a shift towards safer, more patient-centred obstetric anaesthesia, with growing emphasis on equity and the development of structured,…"
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Advances in obstetric anaesthesia 2024-2025: a narrative review of influential publications."
+    },
+    {
+     "label": "Aim",
+     "text": "Although the initial search was systematic, study selection for detailed discussion was interpretative; this review should therefore be regarded as an expert synthesis rather than a formal systematic review."
+    },
+    {
+     "label": "Methods",
+     "text": "Key developments were identified across five domains: maternal morbidity and mortality, including postpartum mental health and neonatal outcomes; labour epidural and neuraxial techniques; anaesthesia for caesarean section, including peri-operative pain management; and the management of complications such as postpartum haemorrhage, accidental dural puncture, and epidural…"
+    },
+    {
+     "label": "Results",
+     "text": "For this reason, maintaining up-to-date knowledge in obstetric anaesthesia is essential for all anaesthetists, not only subspecialists. This review highlights some of the most clinically relevant developments that may influence practice and guideline-directed care in obstetric anaesthesia."
+    },
+    {
+     "label": "Conclusion",
+     "text": "The recent literature suggests a shift towards safer, more patient-centred obstetric anaesthesia, with growing emphasis on equity and the development of structured, evidence-based pathways to support clinical practice."
+    },
+    {
+     "label": "Source",
+     "text": "European journal of anaesthesiology · Jan 2027\npubmed.ncbi.nlm.nih.gov/43138619"
     }
    ]
   }
