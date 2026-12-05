@@ -49,7 +49,7 @@ const typeHe = (types) => TYPE_HE[PRIORITY.concat(["Review"]).find((p) => types.
 const TYPE_EN = { "Practice Guideline": "Clinical guideline", Guideline: "Clinical guideline", "Consensus Development Conference": "Consensus statement", "Meta-Analysis": "Meta-analysis", "Systematic Review": "Systematic review", "Randomized Controlled Trial": "Randomized trial", Review: "Review" };
 const typeEn = (types) => TYPE_EN[PRIORITY.concat(["Review"]).find((p) => types.includes(p))] || "Original study";
 const words = (t, n) => { const w = t.split(/\s+/); return w.length > n ? w.slice(0, n).join(" ") + "…" : t; };
-const sentences = (t) => (t || "").split(/(?<=[.!?])\s+(?=[A-Z(\[])/).map((x) => x.trim()).filter(Boolean);
+const sentences = (t) => (t || "").replace(/https?:\/\/\S+/g, "").replace(/\s+/g, " ").split(/(?<=[.!?])\s+(?=[A-Z(\[])/).map((x) => x.trim()).filter(Boolean);
 function englishDigest(a) {
   const sec = {};
   for (const line of a.abstract.split("\n")) {
