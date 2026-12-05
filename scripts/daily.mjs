@@ -83,9 +83,11 @@ for (const f of cfg.fields) {
 fs.writeFileSync("docs/data/index.json", JSON.stringify(out, null, 1));
 
 // Push notifications
-const subs = JSON.parse(process.env.PUSH_SUBSCRIPTIONS || "[]");
-if (subs.length && process.env.VAPID_PRIVATE_KEY) {
-  webpush.setVapidDetails("https://github.com", process.env.VAPID_PUBLIC_KEY, process.env.VAPID_PRIVATE_KEY);
+let push = { subscriptions: [] };
+try { push = JSON.parse(process.env.PUSH_CONFIG || "{\"subscriptions\":[]}"); } catch (e) { console.error("PUSH_CONFIG is not valid JSON"); }
+const subs = push.subscriptions || [];
+if (subs.length && push.privateKey) {
+  webpush.setVapidDetails("https://github.com", push.publicKey, push.privateKey);
   const top = out.fields.find((f) => f.top)?.top;
   const total = out.fields.reduce((s, f) => s + f.count, 0);
   const payload = JSON.stringify(top

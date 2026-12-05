@@ -7,4 +7,4 @@
 - `scripts/config.json` – רשימת התחומים.
 - `.github/workflows/daily.yml` – תזמון הריצה.
 
-Secrets: `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `PUSH_SUBSCRIPTIONS` (מערך JSON של מנויים), `ANTHROPIC_API_KEY` (רשות).
+Secrets: `PUSH_CONFIG` (הקוד שהאפליקציה מציגה אחרי "הפעל התראות"), `ANTHROPIC_API_KEY` (רשות).
