@@ -45,6 +45,34 @@ const TYPE_HE = { "Practice Guideline": "הנחיה קלינית", Guideline: "�
 const typeHe = (types) => TYPE_HE[PRIORITY.concat(["Review"]).find((p) => types.includes(p))] || "מחקר מקורי";
 
 
+// Data for the pictures on each slide, pulled from the abstract text.
+function level(types) {
+  if (types.some((t) => /Guideline|Consensus/.test(t))) return 0;
+  if (types.includes("Meta-Analysis") || types.includes("Systematic Review")) return 1;
+  if (types.includes("Randomized Controlled Trial")) return 2;
+  if (types.some((t) => /Clinical Trial|Observational|Cohort|Comparative/.test(t))) return 3;
+  return 4;
+}
+const num = (x) => +String(x).replace(/,/g, "").replace("−", "-");
+function extractViz(a, design, results, concl) {
+  const txt = a.abstract.replace(/ | /g, " ");
+  const studies = txt.match(/(\d[\d,]*)\s+(?:randomi[sz]ed controlled |randomi[sz]ed |clinical |eligible |observational )?(studies|trials|RCTs|articles)\b/i);
+  const people = txt.match(/(?:n\s*=\s*(\d[\d,]*))|(\d[\d,]*)\s+(?:adult |pediatric |paediatric |older |elderly |surgical |consecutive |eligible )?(patients|participants|subjects|adults|children|women|men|parturients|infants|individuals)\b/i);
+  const n = people ? num(people[1] || people[2]) : null;
+  const methods = { studies: studies ? num(studies[1]) : null, n: n && n < 10_000_000 ? n : null, rct: a.types.includes("Randomized Controlled Trial") };
+  const vs = a.title.match(/(.{3,60}?)\s+(?:versus|vs\.?|compared with|or)\s+(.{3,60}?)(?:\s+(?:for|in|on|during|after|among|:)|[:.]|$)/i);
+  if (vs) methods.arms = [vs[1].replace(/^.*\b(of|effect of|efficacy of|comparison of)\s+/i, "").trim(), vs[2].trim()].map((x) => x.slice(0, 40));
+  const res = {};
+  const pair = (results || txt).match(/(\d+(?:\.\d+)?)\s?%\s*(?:\([^)]*\)\s*)?(?:vs\.?|versus|compared with|and)\s*(\d+(?:\.\d+)?)\s?%/i);
+  if (pair) res.bars = [num(pair[1]), num(pair[2])];
+  const eff = (results || txt).match(/\b(RR|OR|HR|MD|SMD|WMD|RD|aOR|aHR|IRR)\b\s*[=:,]?\s*(-?\d+(?:\.\d+)?)[\s\S]{0,40}?95\s?%\s*CI[:,]?\s*\[?\(?(-?\d+(?:\.\d+)?)\s*(?:to|–|—|,|-)\s*(-?\d+(?:\.\d+)?)/i);
+  if (eff) res.effect = { kind: eff[1].toUpperCase(), est: num(eff[2]), lo: num(eff[3]), hi: num(eff[4]) };
+  if (!res.bars && !res.effect) { const big = (results || "").replace(/95\s?%\s*(CI|confidence)/gi, "").match(/(\d+(?:\.\d+)?)\s?%/); if (big) res.big = big[1] + "%"; }
+  const c = (concl || "").toLowerCase();
+  const verdict = /cautious|uncertain|limited|insufficient|not establish|further (research|studies)|low[- ]certainty|warrant/.test(c) ? "caution" : /no (significant )?difference|did not (improve|reduce|differ)|not associated|no benefit|similar/.test(c) ? "neutral" : "positive";
+  return { level: level(a.types), methods, res, verdict };
+}
+
 // English digest built straight from the abstract (no API key needed).
 const TYPE_EN = { "Practice Guideline": "Clinical guideline", Guideline: "Clinical guideline", "Consensus Development Conference": "Consensus statement", "Meta-Analysis": "Meta-analysis", "Systematic Review": "Systematic review", "Randomized Controlled Trial": "Randomized trial", Review: "Review" };
 const typeEn = (types) => TYPE_EN[PRIORITY.concat(["Review"]).find((p) => types.includes(p))] || "Original study";
@@ -94,7 +122,8 @@ function englishDigest(a) {
     { label: "Conclusion", text: words(sentences(concl).slice(0, 2).join(" "), 45) },
     { label: "Source", text: `${a.journal} · ${a.date}\npubmed.ncbi.nlm.nih.gov/${a.pmid}` },
   ].filter((x) => x.text && x.text.trim());
-  return { type: typeEn(a.types), journal: a.journal, date: a.date, title_en: "", title_he: a.title, summary_he: summary, bottom_line_he: bottom, url: `https://pubmed.ncbi.nlm.nih.gov/${a.pmid}/`, video, slides };
+  const viz = extractViz(a, design, results, concl);
+  return { type: typeEn(a.types), journal: a.journal, date: a.date, title_en: "", title_he: a.title, summary_he: summary, bottom_line_he: bottom, url: `https://pubmed.ncbi.nlm.nih.gov/${a.pmid}/`, video, slides, viz };
 }
 
 async function summarize(field, arts) {
