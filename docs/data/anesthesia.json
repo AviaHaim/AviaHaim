@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T22:27:14.479Z",
+ "at": "2026-12-05T22:27:48.547Z",
  "field": "הרדמה",
  "items": [
   {
@@ -8,14 +8,14 @@
    "date": "Dec 2026",
    "title_en": "",
    "title_he": "Perioperative analgesia and recovery-related outcomes associated with ultrasound-guided regional blocks in robot-assisted nephrectomy: a systematic review and meta-analysis.",
-   "summary_he": "Postoperative pain remains a concern after robot-assisted nephrectomy. Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026. Continuous measures were reported as WMDs or SMDs with 95% CIs, whereas binary measures were expressed as ORs with 95% CIs.",
+   "summary_he": "Postoperative pain remains a concern after robot-assisted nephrectomy. Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026. Compared with controls, regional blocks were associated with lower pain scores at 24&#xa0;h during movement (SMD&#x2009;=&#x2009;-&#x2009;0.63; 95% CI: -0.96, -&#x2009;0.30; P&#x2009;<&#x2009;0.001), shorter hospital stay (WMD&#x2009;=&#x2009;-&#x2009;1.05 days; 95% CI: -1.86, -&#x2009;0.23; P&#x2009;=&#x2009;0.012), and lower PONV incidence (OR&#x2009;=&#x2009;0.26; 95% CI: 0.14, 0.47; P&#x2009;<&#x2009;0.001).",
    "bottom_line_he": "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43120204/",
    "video": [
     "Meta-analysis · Journal of robotic surgery",
     "The analgesic efficacy of ultrasound-guided regional blocks in this setting remains uncertain.",
     "Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception…",
-    "Continuous measures were reported as WMDs or SMDs with 95% CIs, whereas binary measures were expressed as ORs with 95% CIs.",
+    "Compared with controls, regional blocks were associated with lower pain scores at 24&#xa0;h during movement (SMD&#x2009;=&#x2009;-&#x2009;0.63; 95% CI: -0.96, -&#x2009;0.30; P&#x2009;<&#x2009;0.001), shorter…",
     "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity."
    ],
    "slides": [
@@ -33,7 +33,7 @@
     },
     {
      "label": "Results",
-     "text": "Continuous measures were reported as WMDs or SMDs with 95% CIs, whereas binary measures were expressed as ORs with 95% CIs. Compared with controls, regional blocks were associated with lower pain scores at 24&#xa0;h during movement (SMD&#x2009;=&#x2009;-&#x2009;0.63; 95% CI: -0.96, -&#x2009;0.30; P&#x2009;<&#x2009;0.001), shorter hospital stay (WMD&#x2009;=&#x2009;-&#x2009;1.05 days; 95% CI: -1.86,…"
+     "text": "Compared with controls, regional blocks were associated with lower pain scores at 24&#xa0;h during movement (SMD&#x2009;=&#x2009;-&#x2009;0.63; 95% CI: -0.96, -&#x2009;0.30; P&#x2009;<&#x2009;0.001), shorter hospital stay (WMD&#x2009;=&#x2009;-&#x2009;1.05 days; 95% CI: -1.86, -&#x2009;0.23; P&#x2009;=&#x2009;0.012), and lower PONV incidence (OR&#x2009;=&#x2009;0.26; 95% CI: 0.14, 0.47; P&#x2009;<&#x2009;0.001). No significant differences were observed in intraoperative opioid consumption…"
     },
     {
      "label": "Conclusion",
@@ -42,92 +42,6 @@
     {
      "label": "Source",
      "text": "Journal of robotic surgery · Dec 2026\npubmed.ncbi.nlm.nih.gov/43120204"
-    }
-   ]
-  },
-  {
-   "type": "Meta-analysis",
-   "journal": "Frontiers in neurology",
-   "date": "11 2026",
-   "title_en": "",
-   "title_he": "Electroacupuncture for diabetic peripheral neuropathy: evidence on efficacy and safety from a systematic review and meta-analysis.",
-   "summary_he": "Diabetic peripheral neuropathy (DPN) is a chronic complication encountered in people with diabetes worldwide, and electroacupuncture has been incorporated into some treatment regimens. Searches of nine Chinese- and English-language databases through the end of 2025 yielded 2,732 records. Methodological bias was evaluated with Cochrane RoB 2.0.",
-   "bottom_line_he": "The results do not establish definitive clinical efficacy and should be read cautiously.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43121278/",
-   "video": [
-    "Meta-analysis · Frontiers in neurology",
-    "We therefore examined the efficacy and safety of EA in DPN.",
-    "Searches of nine Chinese- and English-language databases through the end of 2025 yielded 2,732 records.",
-    "Methodological bias was evaluated with Cochrane RoB 2.0.",
-    "The results do not establish definitive clinical efficacy and should be read cautiously."
-   ],
-   "slides": [
-    {
-     "label": "Meta-analysis",
-     "text": "Electroacupuncture for diabetic peripheral neuropathy: evidence on efficacy and safety from a systematic review and meta-analysis."
-    },
-    {
-     "label": "Aim",
-     "text": "We therefore examined the efficacy and safety of EA in DPN."
-    },
-    {
-     "label": "Methods",
-     "text": "Searches of nine Chinese- and English-language databases through the end of 2025 yielded 2,732 records. The RStudio meta-analysis ultimately included 23 randomized controlled trials n = 1565 ."
-    },
-    {
-     "label": "Results",
-     "text": "Methodological bias was evaluated with Cochrane RoB 2.0. Pooled estimates favored electroacupuncture for both motor nerve conduction velocity (MNCV; MD&#x202f;=&#x202f;4.34, 95% CI [3.07, 5.62], p&#x202f;&#x202f;90%)."
-    },
-    {
-     "label": "Conclusion",
-     "text": "The results do not establish definitive clinical efficacy and should be read cautiously. Confirmation requires rigorously designed, high-quality RCTs conducted with standardized protocols."
-    },
-    {
-     "label": "Source",
-     "text": "Frontiers in neurology · 11 2026\npubmed.ncbi.nlm.nih.gov/43121278"
-    }
-   ]
-  },
-  {
-   "type": "Systematic review",
-   "journal": "Journal of oral & facial pain and headache",
-   "date": "Nov 2026",
-   "title_en": "",
-   "title_he": "The efficacy of nerve block on headache intensity, frequency, and duration in patients with headache: a systematic review and meta-analysis.",
-   "summary_he": "Nerve block holds significant predictive and guiding value for subsequent minimally invasive procedures. We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (&#x2265;18 years) with cervicogenic headache who underwent nerve block. A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies further subjected to quantitative synthesis.",
-   "bottom_line_he": "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2 weeks.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43133808/",
-   "video": [
-    "Systematic review · Journal of oral & facial pain and headache",
-    "This systematic review aimed to determine the effects of nerve block on cervicogenic headache.",
-    "We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults…",
-    "A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies…",
-    "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2…"
-   ],
-   "slides": [
-    {
-     "label": "Systematic review",
-     "text": "The efficacy of nerve block on headache intensity, frequency, and duration in patients with headache: a systematic review and meta-analysis."
-    },
-    {
-     "label": "Aim",
-     "text": "This systematic review aimed to determine the effects of nerve block on cervicogenic headache."
-    },
-    {
-     "label": "Methods",
-     "text": "We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (&#x2265;18 years) with cervicogenic headache who underwent nerve block. The major outcomes were pain intensity scores, weekly headache frequency, and headache duration before and after nerve block."
-    },
-    {
-     "label": "Results",
-     "text": "A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies further subjected to quantitative synthesis. The results demonstrated that nerve block significantly alleviated pain, with a mean reduction of 1.62 points, and the effect was notable at 2…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2 weeks. Different target nerves, corticosteroid combinations, and guidance methods had no significant impact on efficacy."
-    },
-    {
-     "label": "Source",
-     "text": "Journal of oral & facial pain and headache · Nov 2026\npubmed.ncbi.nlm.nih.gov/43133808"
     }
    ]
   },
@@ -175,88 +89,88 @@
    ]
   },
   {
-   "type": "Randomized trial",
-   "journal": "Pain physician",
+   "type": "Systematic review",
+   "journal": "Journal of oral & facial pain and headache",
    "date": "Nov 2026",
    "title_en": "",
-   "title_he": "Dose Response and Safety of Dexmedetomidine as Adjuvant to Epidural Local Anesthetic/Steroid Injectate to Improve Pain and Quality of Walking in Patients with Chronic Low Back Pain: A Randomized Controlled Trial.",
-   "summary_he": "Chronic low back pain (CLBP) is a disabling condition that impacts patients' quality of work (QOW) and activities. A prospective randomized, multicenter controlled trial. The percentages of decrease in pain scores depended on the dose of DXM, and the frequency of patients who had a &#x2265; 50% decrease in their pain scores was highest at 24 hours PP.",
-   "bottom_line_he": "Epidural injectate of LA/triamcinolone and DXM significantly improved the QOW and pain scores of CLBP patients in a fashion dependent on the DXM dose.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43123775/",
+   "title_he": "The efficacy of nerve block on headache intensity, frequency, and duration in patients with headache: a systematic review and meta-analysis.",
+   "summary_he": "Nerve block holds significant predictive and guiding value for subsequent minimally invasive procedures. We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (&#x2265;18 years) with cervicogenic headache who underwent nerve block. A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies further subjected to quantitative synthesis.",
+   "bottom_line_he": "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2 weeks.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43133808/",
    "video": [
-    "Randomized trial · Pain physician",
-    "The unique analgesic properties of dexmedetomidine (DXM) and minimal side effects due to its high selectivity have allowed…",
-    "A prospective randomized, multicenter controlled trial.",
-    "The percentages of decrease in pain scores depended on the dose of DXM, and the frequency of patients who had a &#x2265;…",
-    "Epidural injectate of LA/triamcinolone and DXM significantly improved the QOW and pain scores of CLBP patients in a fashion dependent on the…"
+    "Systematic review · Journal of oral & facial pain and headache",
+    "This systematic review aimed to determine the effects of nerve block on cervicogenic headache.",
+    "We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults…",
+    "A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies…",
+    "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2…"
    ],
    "slides": [
     {
-     "label": "Randomized trial",
-     "text": "Dose Response and Safety of Dexmedetomidine as Adjuvant to Epidural Local Anesthetic/Steroid Injectate to Improve Pain and Quality of Walking in Patients with Chronic Low Back Pain: A Randomized Controlled Trial."
+     "label": "Systematic review",
+     "text": "The efficacy of nerve block on headache intensity, frequency, and duration in patients with headache: a systematic review and meta-analysis."
     },
     {
      "label": "Aim",
-     "text": "The unique analgesic properties of dexmedetomidine (DXM) and minimal side effects due to its high selectivity have allowed the use of the medication for multiple indications."
+     "text": "This systematic review aimed to determine the effects of nerve block on cervicogenic headache."
     },
     {
      "label": "Methods",
-     "text": "A prospective randomized, multicenter controlled trial."
+     "text": "We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (&#x2265;18 years) with cervicogenic headache who underwent nerve block. The major outcomes were pain intensity scores, weekly headache frequency, and headache duration before and after nerve block."
     },
     {
      "label": "Results",
-     "text": "The percentages of decrease in pain scores depended on the dose of DXM, and the frequency of patients who had a &#x2265; 50% decrease in their pain scores was highest at 24 hours PP. Significant intergroup differences appeared at and after 2 weeks, and at 3 months, 17 patients (14.2%)…"
+     "text": "A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies further subjected to quantitative synthesis. The results demonstrated that nerve block significantly alleviated pain, with a mean reduction of 1.62 points, and the effect was notable at 2…"
     },
     {
      "label": "Conclusion",
-     "text": "Epidural injectate of LA/triamcinolone and DXM significantly improved the QOW and pain scores of CLBP patients in a fashion dependent on the DXM dose. DXM at a dose of 0.5 &#xb5;g/kg is the optimal dose for reducing patients' pain and improving their QOW safely and…"
+     "text": "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2 weeks. Different target nerves, corticosteroid combinations, and guidance methods had no significant impact on efficacy."
     },
     {
      "label": "Source",
-     "text": "Pain physician · Nov 2026\npubmed.ncbi.nlm.nih.gov/43123775"
+     "text": "Journal of oral & facial pain and headache · Nov 2026\npubmed.ncbi.nlm.nih.gov/43133808"
     }
    ]
   },
   {
    "type": "Randomized trial",
-   "journal": "The Journal of the Association of Physicians of India",
-   "date": "Nov 2026",
+   "journal": "International journal of medical sciences",
+   "date": "11 2026",
    "title_en": "",
-   "title_he": "Comparison of Hemodynamic Effects of Orotracheal Intubation using MacIntosh Blade C-MAC vs D-Blade C-MAC Video-laryngoscope in Hypertensive Patients with Normal Airway.",
-   "summary_he": "Orotracheal intubation triggers pronounced hemodynamic responses, particularly in hypertensive patients who exhibit exaggerated cardiovascular changes during laryngoscopy. This prospective randomized controlled trial was approved by the ethics committee and registered with the clinical trial registry. A total of 62 patients completed the study after 4 patients requiring multiple intubation attempts were excluded.",
-   "bottom_line_he": "The D-Blade C-MAC video laryngoscope provides superior hemodynamic stability compared with the MacIntosh blade C-MAC in hypertensive patients with normal airways.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43121186/",
+   "title_he": "Effect of Manual Skin Traction on Pain During Local Anesthetic Infiltration before Lumbar Transforaminal Epidural Injection: A Randomized Within-Patient Study.",
+   "summary_he": "To evaluate whether manual skin traction reduces local anesthetic injection pain before lumbar transforaminal epidural steroid injection. Prospective randomized within-patient clinical trial. A total of 104 participants were included in the primary analysis, and 98 completed the 4-week follow-up.",
+   "bottom_line_he": "Manual skin traction during local anesthetic infiltration reduces immediate injection pain without increasing delayed soreness, suggesting a simple, practical technique to improve patient comfort during spinal interventional procedures.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43129195/",
    "video": [
-    "Randomized trial · The Journal of the Association of Physicians of India",
-    "We hypothesized that the D-Blade C-MAC would demonstrate superior hemodynamic stability compared with the MacIntosh blade C-MAC during…",
-    "This prospective randomized controlled trial was approved by the ethics committee and registered with the clinical trial registry.",
-    "A total of 62 patients completed the study after 4 patients requiring multiple intubation attempts were excluded.",
-    "The D-Blade C-MAC video laryngoscope provides superior hemodynamic stability compared with the MacIntosh blade C-MAC in hypertensive patients with normal airways."
+    "Randomized trial · International journal of medical sciences",
+    "To evaluate whether manual skin traction reduces local anesthetic injection pain before lumbar transforaminal epidural steroid injection.",
+    "Prospective randomized within-patient clinical trial.",
+    "A total of 104 participants were included in the primary analysis, and 98 completed the 4-week follow-up.",
+    "Manual skin traction during local anesthetic infiltration reduces immediate injection pain without increasing delayed soreness, suggesting a simple, practical technique to improve…"
    ],
    "slides": [
     {
      "label": "Randomized trial",
-     "text": "Comparison of Hemodynamic Effects of Orotracheal Intubation using MacIntosh Blade C-MAC vs D-Blade C-MAC Video-laryngoscope in Hypertensive Patients with Normal Airway."
+     "text": "Effect of Manual Skin Traction on Pain During Local Anesthetic Infiltration before Lumbar Transforaminal Epidural Injection: A Randomized Within-Patient Study."
     },
     {
      "label": "Aim",
-     "text": "We hypothesized that the D-Blade C-MAC would demonstrate superior hemodynamic stability compared with the MacIntosh blade C-MAC during intubation in hypertensive patients, potentially improving perioperative outcomes in this high-risk subset requiring careful cardiovascular management."
+     "text": "To evaluate whether manual skin traction reduces local anesthetic injection pain before lumbar transforaminal epidural steroid injection."
     },
     {
      "label": "Methods",
-     "text": "This prospective randomized controlled trial was approved by the ethics committee and registered with the clinical trial registry. A total of 66 hypertensive patients [American Society of Anesthesiologists (ASA) physical status II, aged 18-65 years] requiring general anesthesia with endotracheal intubation were enrolled after informed…"
+     "text": "Prospective randomized within-patient clinical trial. Adults undergoing bilateral fluoroscopy-guided transforaminal epidural steroid injection (TFESI) received bilateral local anesthetic infiltration during a single procedure."
     },
     {
      "label": "Results",
-     "text": "A total of 62 patients completed the study after 4 patients requiring multiple intubation attempts were excluded. Demographics were comparable between groups."
+     "text": "A total of 104 participants were included in the primary analysis, and 98 completed the 4-week follow-up. Immediate injection pain was lower with skin traction than without (median [interquartile range], 3 [2-4] vs. 4 [3-5]; P < 0.001)."
     },
     {
      "label": "Conclusion",
-     "text": "The D-Blade C-MAC video laryngoscope provides superior hemodynamic stability compared with the MacIntosh blade C-MAC in hypertensive patients with normal airways."
+     "text": "Manual skin traction during local anesthetic infiltration reduces immediate injection pain without increasing delayed soreness, suggesting a simple, practical technique to improve patient comfort during spinal interventional procedures."
     },
     {
      "label": "Source",
-     "text": "The Journal of the Association of Physicians of India · Nov 2026\npubmed.ncbi.nlm.nih.gov/43121186"
+     "text": "International journal of medical sciences · 11 2026\npubmed.ncbi.nlm.nih.gov/43129195"
     }
    ]
   },
@@ -343,6 +257,87 @@
     {
      "label": "Source",
      "text": "Frontiers in psychiatry · 11 2026\npubmed.ncbi.nlm.nih.gov/43121772"
+    }
+   ]
+  },
+  {
+   "type": "Original study",
+   "journal": "Journal of drugs in dermatology : JDD",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Occipital Nerve Block-Associated Cutaneous Atrophy and Alopecia Presenting With Neuropathic Scalp Pain.",
+   "summary_he": "Steroid-induced cutaneous atrophy and alopecia are rare cutaneous complications of corticosteroid-containing occipital nerve blocks. We report a case of a 37-year-old woman with occipital neuralgia who developed atypical neuropathic symptoms following an occipital nerve block containing triamcinolone.",
+   "bottom_line_he": "Recognition of this neuropathic presentation may facilitate earlier recognition and improved counseling in affected patients. &nbsp.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43123796/",
+   "video": [
+    "Original study · Journal of drugs in dermatology : JDD",
+    "Steroid-induced cutaneous atrophy and alopecia are rare cutaneous complications of corticosteroid-containing occipital nerve blocks.",
+    "We report a case of a 37-year-old woman with occipital neuralgia who developed atypical neuropathic symptoms following an occipital nerve block containing…",
+    "Recognition of this neuropathic presentation may facilitate earlier recognition and improved counseling in affected patients. &nbsp."
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Occipital Nerve Block-Associated Cutaneous Atrophy and Alopecia Presenting With Neuropathic Scalp Pain."
+    },
+    {
+     "label": "Aim",
+     "text": "Steroid-induced cutaneous atrophy and alopecia are rare cutaneous complications of corticosteroid-containing occipital nerve blocks."
+    },
+    {
+     "label": "Results",
+     "text": "We report a case of a 37-year-old woman with occipital neuralgia who developed atypical neuropathic symptoms following an occipital nerve block containing triamcinolone."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Recognition of this neuropathic presentation may facilitate earlier recognition and improved counseling in affected patients. &nbsp."
+    },
+    {
+     "label": "Source",
+     "text": "Journal of drugs in dermatology : JDD · Dec 2026\npubmed.ncbi.nlm.nih.gov/43123796"
+    }
+   ]
+  },
+  {
+   "type": "Original study",
+   "journal": "European journal of anaesthesiology",
+   "date": "Jan 2027",
+   "title_en": "",
+   "title_he": "Advances in obstetric anaesthesia 2024-2025: a narrative review of influential publications.",
+   "summary_he": "Obstetric anaesthesia is a core component of anaesthetic practice in many healthcare systems, with a substantial proportion of anaesthetists providing labour ward cover as part of their on-call duties, although access to such services varies globally. Key developments were identified across five domains: maternal morbidity and mortality, including postpartum mental health and neonatal outcomes; labour epidural and neuraxial techniques; anaesthesia for caesarean section, including peri-operative pain management; and the management of complications such as postpartum haemorrhage, accidental dural puncture, and epidural… A structured literature search was undertaken covering publications in obstetric anaesthesia from January 2024 to early May 2025.",
+   "bottom_line_he": "The recent literature suggests a shift towards safer, more patient-centred obstetric anaesthesia, with growing emphasis on equity and the development of structured, evidence-based pathways to support clinical practice.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43138619/",
+   "video": [
+    "Original study · European journal of anaesthesiology",
+    "Although the initial search was systematic, study selection for detailed discussion was interpretative; this review should therefore be…",
+    "Key developments were identified across five domains: maternal morbidity and mortality, including postpartum mental health and neonatal outcomes;…",
+    "A structured literature search was undertaken covering publications in obstetric anaesthesia from January 2024 to early May 2025.",
+    "The recent literature suggests a shift towards safer, more patient-centred obstetric anaesthesia, with growing emphasis on equity and the development of structured,…"
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Advances in obstetric anaesthesia 2024-2025: a narrative review of influential publications."
+    },
+    {
+     "label": "Aim",
+     "text": "Although the initial search was systematic, study selection for detailed discussion was interpretative; this review should therefore be regarded as an expert synthesis rather than a formal systematic review."
+    },
+    {
+     "label": "Methods",
+     "text": "Key developments were identified across five domains: maternal morbidity and mortality, including postpartum mental health and neonatal outcomes; labour epidural and neuraxial techniques; anaesthesia for caesarean section, including peri-operative pain management; and the management of complications such as postpartum haemorrhage, accidental dural puncture, and epidural…"
+    },
+    {
+     "label": "Results",
+     "text": "For this reason, maintaining up-to-date knowledge in obstetric anaesthesia is essential for all anaesthetists, not only subspecialists. This review highlights some of the most clinically relevant developments that may influence practice and guideline-directed care in obstetric anaesthesia."
+    },
+    {
+     "label": "Conclusion",
+     "text": "The recent literature suggests a shift towards safer, more patient-centred obstetric anaesthesia, with growing emphasis on equity and the development of structured, evidence-based pathways to support clinical practice."
+    },
+    {
+     "label": "Source",
+     "text": "European journal of anaesthesiology · Jan 2027\npubmed.ncbi.nlm.nih.gov/43138619"
     }
    ]
   }
