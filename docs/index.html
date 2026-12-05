@@ -93,8 +93,9 @@ header input::placeholder{color:#cfe8ea}
   <div class="screen">
    <canvas id="cv" width="720" height="1280" aria-label="סרטון העדכון"></canvas>
    <div class="ctl">
-    <button class="btn" id="play">▶ נגן סרטון</button>
-    <button class="btn alt" id="stop">עצור</button>
+    <button class="btn alt" id="stop">→ הקודם</button>
+    <button class="btn" id="play">▶ הצג</button>
+    <button class="btn alt" id="next">הבא ←</button>
     <button class="btn alt" id="rec">שמור סרטון</button>
     <a id="dl" hidden></a>
    </div>
@@ -154,36 +155,46 @@ function render(){
  if(!it.length){$('leadText').innerHTML=`<h2>אין עדיין עדכונים בתחום ${esc(active)}</h2><p>העדכון הבא יגיע בעשר בבוקר.</p>`;$('list').innerHTML='';cur=null;drawSlide(null,0);return}
  const a=it[0];
  $('leadText').innerHTML=`<span class="tag hot">העדכון המוביל</span><span class="tag">${esc(a.type)}</span><h2 dir="auto">${esc(a.title_he)}</h2><div class="en">${esc(a.title_en)}</div><div class="meta">${esc(a.journal)} · ${esc(a.date)}</div><p dir="auto">${esc(a.summary_he)}</p><div class="bl" dir="auto">${esc(a.bottom_line_he)}</div><a class="btn" href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener">למסמך המקורי ↗</a>`;
- $('list').innerHTML=it.map((x,i)=>`<article class="item"><div><span class="tag">${esc(x.type)}</span><span class="meta">${esc(x.journal)} · ${esc(x.date)}</span><h3 dir="auto">${esc(x.title_he)}</h3><div class="en">${esc(x.title_en)}</div><p dir="auto">${esc(x.summary_he)}</p>${x.bottom_line_he?`<p dir="auto"><b>Bottom line:</b> ${esc(x.bottom_line_he)}</p>`:''}</div><div class="acts"><a class="btn" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">מסמך מקורי ↗</a><button class="btn alt" data-v="${i}">▶ סרטון</button></div></article>`).join('');
+ $('list').innerHTML=it.map((x,i)=>`<article class="item"><div><span class="tag">${esc(x.type)}</span><span class="meta">${esc(x.journal)} · ${esc(x.date)}</span><h3 dir="auto">${esc(x.title_he)}</h3><div class="en">${esc(x.title_en)}</div><p dir="auto">${esc(x.summary_he)}</p>${x.bottom_line_he?`<p dir="auto"><b>Bottom line:</b> ${esc(x.bottom_line_he)}</p>`:''}</div><div class="acts"><a class="btn" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">מסמך מקורי ↗</a><button class="btn alt" data-v="${i}">▶ שקופיות</button></div></article>`).join('');
  cur=a;drawSlide(a,0);
 }
 
 /* ---------- video ---------- */
 const cv=$('cv'),cx=cv.getContext('2d');let cur=null,timer=null,tts=null;
-function slidesOf(a){if(!a)return[];const v=(a.video||[]).slice(0,5);const en=!/[\u0590-\u05FF]/.test(a.title_he||'');return[a.title_he,...v,v.length?'':a.bottom_line_he,(en?'Source: ':'המקור: ')+a.journal].filter(Boolean)}
-function wrap(t,maxW){const w=String(t).split(/\s+/),L=[];let l='';for(const x of w){const tt=l?l+' '+x:x;if(cx.measureText(tt).width>maxW&&l){L.push(l);l=x}else l=tt}if(l)L.push(l);return L}
+function slidesOf(a){
+ if(!a)return[];
+ if(a.slides&&a.slides.length)return a.slides;
+ const he=/[֐-׿]/.test(a.title_he||'');
+ return[{label:a.type||'',text:a.title_he},a.summary_he&&{label:he?'תקציר':'Summary',text:a.summary_he},a.bottom_line_he&&{label:he?'בשורה התחתונה':'Bottom line',text:a.bottom_line_he},{label:he?'מקור':'Source',text:(a.journal||'')+' · '+(a.date||'')}].filter(x=>x&&x.text);
+}
+function wrap(t,maxW){const L=[];for(const para of String(t).split('\n')){const w=para.split(/\s+/);let l='';for(const x of w){const tt=l?l+' '+x:x;if(cx.measureText(tt).width>maxW&&l){L.push(l);l=x}else l=tt}if(l)L.push(l)}return L}
+let slideI=0;
 function drawSlide(a,i){
- const W=720,H=1280,s=slidesOf(a);
+ const W=720,H=1280,s=slidesOf(a);slideI=i;
  const g=cx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0e5a63');g.addColorStop(1,'#06262b');cx.fillStyle=g;cx.fillRect(0,0,W,H);
- cx.strokeStyle='rgba(127,224,208,.5)';cx.lineWidth=3;cx.beginPath();const y=1040;cx.moveTo(0,y);for(let x=0;x<=W;x+=180){cx.lineTo(x+60,y);cx.lineTo(x+75,y-60);cx.lineTo(x+90,y+40);cx.lineTo(x+105,y);}cx.stroke();
- cx.direction='rtl';cx.textAlign='right';cx.fillStyle='#7fe0d0';cx.font='600 34px Assistant, sans-serif';cx.fillText('העדכון היומי · '+active,W-50,90);
+ cx.direction='rtl';cx.textAlign='right';cx.fillStyle='#7fe0d0';cx.font='600 30px Assistant, sans-serif';cx.fillText('העדכון היומי · '+active,W-50,80);
  if(!a){cx.fillStyle='#fff';cx.font='700 52px Rubik, sans-serif';cx.fillText('אין עדכון עדיין',W-50,600);return}
- const t=s[i]||'';const he=/[\u0590-\u05FF]/.test(t);cx.direction=he?'rtl':'ltr';cx.textAlign=he?'right':'left';const X=he?W-50:50;cx.fillStyle='#fff';const fs=t.length>140?42:t.length>90?50:(i===0?54:60);cx.font=(i===0?'700 ':'500 ')+fs+'px Rubik, sans-serif';
- const L=wrap(t,W-100);const lh=Math.round(fs*1.3);let yy=Math.max(260,620-L.length*lh/2);for(const l of L){cx.fillText(l,X,yy);yy+=lh}cx.direction='rtl';cx.textAlign='right';
- cx.fillStyle='rgba(255,255,255,.2)';cx.fillRect(50,1180,W-100,8);cx.fillStyle='#e4572e';cx.fillRect(W-50-(W-100)*(i+1)/s.length,1180,(W-100)*(i+1)/s.length,8);
- cx.fillStyle='rgba(255,255,255,.7)';cx.font='400 26px Assistant, sans-serif';cx.fillText((a.journal||'')+' · '+(a.date||''),W-50,1150);
+ const sl=s[i]||{label:'',text:''};const he=/[֐-׿]/.test(sl.text);
+ cx.direction=he?'rtl':'ltr';cx.textAlign=he?'right':'left';const X=he?W-60:60;
+ cx.fillStyle='#e4572e';cx.font='700 34px Rubik, sans-serif';cx.fillText(sl.label,X,200);
+ cx.fillStyle='rgba(255,255,255,.25)';cx.fillRect(60,225,W-120,3);
+ const n=sl.text.length,fs=i===0?(n>140?46:56):(n>260?36:n>180?40:n>110?46:54);
+ cx.fillStyle='#fff';cx.font=(i===0?'700 ':'400 ')+fs+'px Rubik, sans-serif';
+ const L=wrap(sl.text,W-120);const lh=Math.round(fs*1.35);let yy=300+fs;for(const l of L){if(yy>1100)break;cx.fillText(l,X,yy);yy+=lh}
+ cx.direction='rtl';cx.textAlign='right';
+ cx.fillStyle='rgba(255,255,255,.7)';cx.font='400 28px Assistant, sans-serif';cx.fillText((i+1)+' / '+s.length,W-60,1170);
+ cx.fillStyle='rgba(255,255,255,.2)';cx.fillRect(60,1200,W-120,8);cx.fillStyle='#e4572e';cx.fillRect(W-60-(W-120)*(i+1)/s.length,1200,(W-120)*(i+1)/s.length,8);
 }
-function stop(){clearTimeout(timer);timer=null;try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}}
-async function play(a,{silent=false,onEnd}={}){
+const SLIDE_MS=6000;
+function stop(){clearTimeout(timer);timer=null}
+function play(a){
  stop();if(!a)return;cur=a;const s=slidesOf(a);let i=0;drawSlide(a,0);
- const ss=window.speechSynthesis;
- if(ss&&!silent){
-  let k=0;const next=()=>{if(k>=s.length){onEnd&&onEnd();return}drawSlide(a,k);const u=new SpeechSynthesisUtterance(s[k]);u.lang=/[\u0590-\u05FF]/.test(s[k])?'he-IL':'en-US';u.rate=1;u.onend=()=>{k++;timer=setTimeout(next,350)};ss.speak(u)};next();return;
- }
- const step=()=>{i++;if(i>=s.length){onEnd&&onEnd();timer=null;return}drawSlide(a,i);timer=setTimeout(step,3200)};timer=setTimeout(step,3200);
+ const step=()=>{i++;if(i>=s.length){timer=null;return}drawSlide(a,i);timer=setTimeout(step,SLIDE_MS)};timer=setTimeout(step,SLIDE_MS);
 }
-$('play').onclick=()=>play(cur);$('stop').onclick=stop;
-$('list').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;const d=data||SEED;play(d.items[+b.dataset.v]);$('cv').scrollIntoView({behavior:'smooth',block:'center'})});
+$('play').onclick=()=>play(cur);
+$('stop').onclick=()=>{stop();if(cur)drawSlide(cur,Math.max(0,slideI-1))};
+$('next').onclick=()=>{stop();if(cur)drawSlide(cur,Math.min(slidesOf(cur).length-1,slideI+1))};
+$('list').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;const d=data||SEED;stop();cur=d.items[+b.dataset.v];drawSlide(cur,0);$('cv').scrollIntoView({behavior:'smooth',block:'center'})});
 $('rec').onclick=async()=>{
  if(!cur)return;
  if(!window.MediaRecorder||!cv.captureStream){$('status').textContent='הדפדפן הזה לא תומך בשמירת סרטון.';return}
@@ -191,9 +202,9 @@ $('rec').onclick=async()=>{
  const ch=[],mr=new MediaRecorder(cv.captureStream(30),mt?{mimeType:mt}:{});
  mr.ondataavailable=e=>e.data.size&&ch.push(e.data);
  mr.onstop=()=>{const blob=new Blob(ch,{type:mt||'video/webm'}),a=$('dl');a.href=URL.createObjectURL(blob);a.download='update-'+dkey+'.'+ext;a.click();$('status').textContent='הסרטון נשמר.'};
- $('status').textContent='מקליט סרטון (ללא קול)…';mr.start();
+ $('status').textContent='מכין סרטון מהשקופיות…';mr.start();
  let idx=0;
- const s=slidesOf(cur);const tick=()=>{if(idx>=s.length-1){setTimeout(()=>mr.stop(),1500);return}idx++;drawSlide(cur,idx);setTimeout(tick,3200)};drawSlide(cur,0);setTimeout(tick,3200);
+ const s=slidesOf(cur);const tick=()=>{if(idx>=s.length-1){setTimeout(()=>mr.stop(),1500);return}idx++;drawSlide(cur,idx);setTimeout(tick,SLIDE_MS)};drawSlide(cur,0);setTimeout(tick,SLIDE_MS);
 };
 
 /* ---------- data ---------- */

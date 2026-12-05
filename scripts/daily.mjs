@@ -68,7 +68,15 @@ function englishDigest(a) {
   const summary = [sentences(aim)[0], sentences(design)[0], keyResult].filter(Boolean).map((x) => words(x, 45)).join(" ");
   const bottom = words(sentences(concl)[0] || "", 40);
   const video = [typeEn(a.types) + " · " + a.journal, words(sentences(aim).slice(-1)[0] || "", 18), design ? words(sentences(design)[0], 18) : "", words(keyResult, 22), bottom ? words(bottom, 22) : ""].filter(Boolean);
-  return { type: typeEn(a.types), journal: a.journal, date: a.date, title_en: "", title_he: a.title, summary_he: summary, bottom_line_he: bottom, url: `https://pubmed.ncbi.nlm.nih.gov/${a.pmid}/`, video };
+  const slides = [
+    { label: typeEn(a.types), text: a.title },
+    { label: "Aim", text: words(sentences(aim).slice(-1)[0] || "", 40) },
+    { label: "Methods", text: words(sentences(design).slice(0, 2).join(" "), 45) },
+    { label: "Results", text: words(resultS.slice(0, 2).join(" "), 50) },
+    { label: "Conclusion", text: words(sentences(concl).slice(0, 2).join(" "), 45) },
+    { label: "Source", text: `${a.journal} · ${a.date}\npubmed.ncbi.nlm.nih.gov/${a.pmid}` },
+  ].filter((x) => x.text && x.text.trim());
+  return { type: typeEn(a.types), journal: a.journal, date: a.date, title_en: "", title_he: a.title, summary_he: summary, bottom_line_he: bottom, url: `https://pubmed.ncbi.nlm.nih.gov/${a.pmid}/`, video, slides };
 }
 
 async function summarize(field, arts) {
@@ -114,7 +122,8 @@ let push = { subscriptions: [] };
 try { push = JSON.parse(process.env.PUSH_CONFIG || "{\"subscriptions\":[]}"); } catch (e) { console.error("PUSH_CONFIG is not valid JSON"); }
 const subs = push.subscriptions || [];
 const status = { at: out.at, hasConfig: !!process.env.PUSH_CONFIG, subscriptions: subs.length, hasKeys: !!(push.privateKey && push.publicKey), results: [] };
-if (subs.length && push.privateKey) {
+if (process.env.SKIP_PUSH) console.log("Refresh only: no notification");
+else if (subs.length && push.privateKey) {
   webpush.setVapidDetails("https://github.com", push.publicKey, push.privateKey);
   const top = out.fields.find((f) => f.top)?.top;
   const total = out.fields.reduce((s, f) => s + f.count, 0);
