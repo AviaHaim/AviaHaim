@@ -44,9 +44,36 @@ async function search(field) {
 const TYPE_HE = { "Practice Guideline": "הנחיה קלינית", Guideline: "הנחיה קלינית", "Consensus Development Conference": "קונצנזוס", "Meta-Analysis": "מטא־אנליזה", "Systematic Review": "סקירה שיטתית", "Randomized Controlled Trial": "ניסוי מבוקר", Review: "סקירה" };
 const typeHe = (types) => TYPE_HE[PRIORITY.concat(["Review"]).find((p) => types.includes(p))] || "מחקר מקורי";
 
+
+// English digest built straight from the abstract (no API key needed).
+const TYPE_EN = { "Practice Guideline": "Clinical guideline", Guideline: "Clinical guideline", "Consensus Development Conference": "Consensus statement", "Meta-Analysis": "Meta-analysis", "Systematic Review": "Systematic review", "Randomized Controlled Trial": "Randomized trial", Review: "Review" };
+const typeEn = (types) => TYPE_EN[PRIORITY.concat(["Review"]).find((p) => types.includes(p))] || "Original study";
+const words = (t, n) => { const w = t.split(/\s+/); return w.length > n ? w.slice(0, n).join(" ") + "…" : t; };
+const sentences = (t) => (t || "").split(/(?<=[.!?])\s+(?=[A-Z(\[])/).map((x) => x.trim()).filter(Boolean);
+function englishDigest(a) {
+  const sec = {};
+  for (const line of a.abstract.split("\n")) {
+    const m = line.match(/^([A-Z][A-Za-z ,&/]+?):\s*(.*)$/);
+    const key = m ? m[1].toLowerCase() : "text";
+    sec[key] = ((sec[key] || "") + " " + (m ? m[2] : line)).trim();
+  }
+  const find = (...ks) => { for (const k of Object.keys(sec)) if (ks.some((x) => k.includes(x))) return sec[k]; return ""; };
+  const all = sentences(a.abstract.replace(/^[A-Z][A-Za-z ,&/]+?:\s*/gm, ""));
+  const aim = find("objective", "aim", "purpose", "background", "introduction") || all[0] || "";
+  const design = find("method", "design", "setting", "participant", "patient");
+  const results = find("result", "finding", "measurement");
+  const concl = find("conclusion", "interpretation", "implication") || all[all.length - 1] || "";
+  const resultS = sentences(results || all.slice(1, -1).join(" "));
+  const keyResult = resultS.find((x) => /\d/.test(x)) || resultS[0] || "";
+  const summary = [sentences(aim)[0], sentences(design)[0], keyResult].filter(Boolean).map((x) => words(x, 45)).join(" ");
+  const bottom = words(sentences(concl)[0] || "", 40);
+  const video = [typeEn(a.types) + " · " + a.journal, words(sentences(aim).slice(-1)[0] || "", 18), design ? words(sentences(design)[0], 18) : "", words(keyResult, 22), bottom ? words(bottom, 22) : ""].filter(Boolean);
+  return { type: typeEn(a.types), journal: a.journal, date: a.date, title_en: "", title_he: a.title, summary_he: summary, bottom_line_he: bottom, url: `https://pubmed.ncbi.nlm.nih.gov/${a.pmid}/`, video };
+}
+
 async function summarize(field, arts) {
   const base = arts.map((a) => ({ type: typeHe(a.types), journal: a.journal, date: a.date, title_en: a.title, title_he: a.title, summary_he: "", bottom_line_he: "", url: `https://pubmed.ncbi.nlm.nih.gov/${a.pmid}/`, video: [] }));
-  if (!process.env.ANTHROPIC_API_KEY || !arts.length) return base.slice(0, 8);
+  if (!process.env.ANTHROPIC_API_KEY || !arts.length) return arts.slice(0, 8).map(englishDigest);
   const client = new Anthropic();
   const prompt = `You prepare a daily digest for a Hebrew-speaking physician in the field "${field.he}".
 Below are new PubMed records with abstracts. Choose the 6-8 most clinically important (guidelines, meta-analyses and randomized trials first) and order them by importance.
@@ -92,8 +119,8 @@ if (subs.length && push.privateKey) {
   const top = out.fields.find((f) => f.top)?.top;
   const total = out.fields.reduce((s, f) => s + f.count, 0);
   const payload = JSON.stringify(top
-    ? { title: `העדכון היומי: ${total} פרסומים חדשים`, body: `${top.title_he}${top.bottom_line_he ? " · " + top.bottom_line_he : ""}`, url: "./" }
-    : { title: "העדכון היומי", body: "אין פרסומים חדשים היום בתחומים שלך.", url: "./" });
+    ? { title: `Daily update: ${total} new papers`, body: `${top.title_he}${top.bottom_line_he ? " · " + top.bottom_line_he : ""}`.slice(0, 300), url: "./" }
+    : { title: "Daily update", body: "No new papers today in your fields.", url: "./" });
   for (const s of subs) {
     const host = (() => { try { return new URL(s.endpoint).host; } catch { return "?"; } })();
     try { const r = await webpush.sendNotification(s, payload, { TTL: 6 * 3600, urgency: "high" }); status.results.push({ host, ok: true, status: r.statusCode }); console.log("push sent", host, r.statusCode); }
