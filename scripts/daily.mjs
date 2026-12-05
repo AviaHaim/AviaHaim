@@ -59,10 +59,27 @@ function englishDigest(a) {
   }
   const find = (...ks) => { for (const k of Object.keys(sec)) if (ks.some((x) => k.includes(x))) return sec[k]; return ""; };
   const all = sentences(a.abstract.replace(/^[A-Z][A-Za-z ,&/]+?:\s*/gm, ""));
-  const aim = find("objective", "aim", "purpose", "background", "introduction") || all[0] || "";
-  const design = find("method", "design", "setting", "participant", "patient");
-  const results = find("result", "finding", "measurement");
-  const concl = find("conclusion", "interpretation", "implication") || all[all.length - 1] || "";
+  let aim = find("objective", "aim", "purpose", "background", "introduction");
+  let design = find("method", "design", "setting", "participant", "patient");
+  let results = find("result", "finding", "measurement");
+  let concl = find("conclusion", "interpretation", "implication");
+  if (!design && !results && all.length > 2) {
+    // Unstructured abstract: sort sentences by what they say.
+    const M = /\b(randomi[sz]ed|enrolled|included|searched|identified|retrospective|prospective|cohort|we (analy[sz]ed|reviewed|conducted|performed)|databases?|participants|were assigned|were allocated)\b/i;
+    const R = /(\d|significant|reduced|increased|improved|associated with|no difference|did not differ|higher|lower)/i;
+    const C = /\b(in conclusion|we conclude|these (findings|results|data) (suggest|indicate|support)|suggests? that|should be|may be|support the use)\b/i;
+    const last = all.length - 1;
+    const cI = all.findIndex((x, i) => i > 0 && C.test(x));
+    const cStart = cI > 0 ? cI : last;
+    concl = all.slice(cStart).join(" ");
+    const body = all.slice(0, cStart);
+    const mI = body.findIndex((x) => M.test(x));
+    aim = (mI > 0 ? body.slice(0, mI) : body.slice(0, 1)).join(" ");
+    design = mI >= 0 ? body.slice(mI).filter((x) => M.test(x) && !/\d+(\.\d+)?\s?%/.test(x)).join(" ") : "";
+    results = body.slice(Math.max(mI, 1)).filter((x) => R.test(x) && !design.includes(x)).join(" ");
+  }
+  aim = aim || all[0] || "";
+  concl = concl || all[all.length - 1] || "";
   const resultS = sentences(results || all.slice(1, -1).join(" "));
   const keyResult = resultS.find((x) => /\d/.test(x)) || resultS[0] || "";
   const summary = [sentences(aim)[0], sentences(design)[0], keyResult].filter(Boolean).map((x) => words(x, 45)).join(" ");
