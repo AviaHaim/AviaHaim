@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T22:11:02.571Z",
+ "at": "2026-12-05T22:11:33.471Z",
  "field": "הרדמה",
  "items": [
   {
@@ -48,6 +48,17 @@
   },
   {
    "type": "ניסוי מבוקר",
+   "journal": "The Journal of the Association of Physicians of India",
+   "date": "Nov 2026",
+   "title_en": "Comparison of Hemodynamic Effects of Orotracheal Intubation using MacIntosh Blade C-MAC vs D-Blade C-MAC Video-laryngoscope in Hypertensive Patients with Normal Airway.",
+   "title_he": "Comparison of Hemodynamic Effects of Orotracheal Intubation using MacIntosh Blade C-MAC vs D-Blade C-MAC Video-laryngoscope in Hypertensive Patients with Normal Airway.",
+   "summary_he": "",
+   "bottom_line_he": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43121186/",
+   "video": []
+  },
+  {
+   "type": "ניסוי מבוקר",
    "journal": "Pain physician",
    "date": "Nov 2026",
    "title_en": "The Efficacy of Stellate Ganglion Block versus Combined Oral Anticholinergic and Antidepressant Drugs on Treatment of Idiopathic Palmar Hyperhidrosis: A Randomized Controlled Trial.",
@@ -77,17 +88,6 @@
    "summary_he": "",
    "bottom_line_he": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43121772/",
-   "video": []
-  },
-  {
-   "type": "מחקר מקורי",
-   "journal": "Journal of drugs in dermatology : JDD",
-   "date": "Dec 2026",
-   "title_en": "Occipital Nerve Block-Associated Cutaneous Atrophy and Alopecia Presenting With Neuropathic Scalp Pain.",
-   "title_he": "Occipital Nerve Block-Associated Cutaneous Atrophy and Alopecia Presenting With Neuropathic Scalp Pain.",
-   "summary_he": "",
-   "bottom_line_he": "",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43123796/",
    "video": []
   }
  ]
