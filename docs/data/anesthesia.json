@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T22:26:32.413Z",
+ "at": "2026-12-05T22:27:14.479Z",
  "field": "הרדמה",
  "items": [
   {
@@ -8,14 +8,14 @@
    "date": "Dec 2026",
    "title_en": "",
    "title_he": "Perioperative analgesia and recovery-related outcomes associated with ultrasound-guided regional blocks in robot-assisted nephrectomy: a systematic review and meta-analysis.",
-   "summary_he": "Postoperative pain remains a concern after robot-assisted nephrectomy. Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026. Using Stata version 18.0, pooled analyses were conducted for both continuous and dichotomous outcomes.",
+   "summary_he": "Postoperative pain remains a concern after robot-assisted nephrectomy. Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026. Continuous measures were reported as WMDs or SMDs with 95% CIs, whereas binary measures were expressed as ORs with 95% CIs.",
    "bottom_line_he": "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43120204/",
    "video": [
     "Meta-analysis · Journal of robotic surgery",
     "The analgesic efficacy of ultrasound-guided regional blocks in this setting remains uncertain.",
     "Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception…",
-    "Using Stata version 18.0, pooled analyses were conducted for both continuous and dichotomous outcomes.",
+    "Continuous measures were reported as WMDs or SMDs with 95% CIs, whereas binary measures were expressed as ORs with 95% CIs.",
     "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity."
    ],
    "slides": [
@@ -33,7 +33,7 @@
     },
     {
      "label": "Results",
-     "text": "Using Stata version 18.0, pooled analyses were conducted for both continuous and dichotomous outcomes. Continuous measures were reported as WMDs or SMDs with 95% CIs, whereas binary measures were expressed as ORs with 95% CIs."
+     "text": "Continuous measures were reported as WMDs or SMDs with 95% CIs, whereas binary measures were expressed as ORs with 95% CIs. Compared with controls, regional blocks were associated with lower pain scores at 24&#xa0;h during movement (SMD&#x2009;=&#x2009;-&#x2009;0.63; 95% CI: -0.96, -&#x2009;0.30; P&#x2009;<&#x2009;0.001), shorter hospital stay (WMD&#x2009;=&#x2009;-&#x2009;1.05 days; 95% CI: -1.86,…"
     },
     {
      "label": "Conclusion",
@@ -51,14 +51,14 @@
    "date": "11 2026",
    "title_en": "",
    "title_he": "Electroacupuncture for diabetic peripheral neuropathy: evidence on efficacy and safety from a systematic review and meta-analysis.",
-   "summary_he": "Diabetic peripheral neuropathy (DPN) is a chronic complication encountered in people with diabetes worldwide, and electroacupuncture has been incorporated into some treatment regimens. Searches of nine Chinese- and English-language databases through the end of 2025 yielded 2,732 records. Methods conformed to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA 2020), and the protocol was entered in PROSPERO as CRD42023491269.",
+   "summary_he": "Diabetic peripheral neuropathy (DPN) is a chronic complication encountered in people with diabetes worldwide, and electroacupuncture has been incorporated into some treatment regimens. Searches of nine Chinese- and English-language databases through the end of 2025 yielded 2,732 records. Methodological bias was evaluated with Cochrane RoB 2.0.",
    "bottom_line_he": "The results do not establish definitive clinical efficacy and should be read cautiously.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43121278/",
    "video": [
     "Meta-analysis · Frontiers in neurology",
     "We therefore examined the efficacy and safety of EA in DPN.",
     "Searches of nine Chinese- and English-language databases through the end of 2025 yielded 2,732 records.",
-    "Methods conformed to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA 2020), and the protocol was entered in PROSPERO as…",
+    "Methodological bias was evaluated with Cochrane RoB 2.0.",
     "The results do not establish definitive clinical efficacy and should be read cautiously."
    ],
    "slides": [
@@ -76,7 +76,7 @@
     },
     {
      "label": "Results",
-     "text": "Methods conformed to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA 2020), and the protocol was entered in PROSPERO as CRD42023491269. Methodological bias was evaluated with Cochrane RoB 2.0."
+     "text": "Methodological bias was evaluated with Cochrane RoB 2.0. Pooled estimates favored electroacupuncture for both motor nerve conduction velocity (MNCV; MD&#x202f;=&#x202f;4.34, 95% CI [3.07, 5.62], p&#x202f;&#x202f;90%)."
     },
     {
      "label": "Conclusion",
@@ -179,49 +179,6 @@
    "journal": "Pain physician",
    "date": "Nov 2026",
    "title_en": "",
-   "title_he": "The Efficacy of Stellate Ganglion Block versus Combined Oral Anticholinergic and Antidepressant Drugs on Treatment of Idiopathic Palmar Hyperhidrosis: A Randomized Controlled Trial.",
-   "summary_he": "Primary palmar hyperhidrosis causes functional and psychosocial complications. Open-label, prospective, randomized comparative clinical trial. Forty-six patients completed follow-up (23 per group).",
-   "bottom_line_he": "In primary palmar hyperhidrosis refractory to topical therapy a symptom-guided stellate ganglion block retreatment program provided superior early symptom control and higher patient satisfaction compared with combined oral anticholinergic and antidepressant therapy, albeit with a higher risk of compensatory sweating.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43123773/",
-   "video": [
-    "Randomized trial · Pain physician",
-    "Available therapies may be limited by tolerability or recurrence, supporting evaluation of minimally invasive sympathetic-modulating interventions.",
-    "Open-label, prospective, randomized comparative clinical trial.",
-    "Forty-six patients completed follow-up (23 per group).",
-    "In primary palmar hyperhidrosis refractory to topical therapy a symptom-guided stellate ganglion block retreatment program provided superior early symptom control and higher…"
-   ],
-   "slides": [
-    {
-     "label": "Randomized trial",
-     "text": "The Efficacy of Stellate Ganglion Block versus Combined Oral Anticholinergic and Antidepressant Drugs on Treatment of Idiopathic Palmar Hyperhidrosis: A Randomized Controlled Trial."
-    },
-    {
-     "label": "Aim",
-     "text": "Available therapies may be limited by tolerability or recurrence, supporting evaluation of minimally invasive sympathetic-modulating interventions."
-    },
-    {
-     "label": "Methods",
-     "text": "Open-label, prospective, randomized comparative clinical trial."
-    },
-    {
-     "label": "Results",
-     "text": "Forty-six patients completed follow-up (23 per group). Both groups showed significant improvement in HDSS compared with baseline (P 0.05)."
-    },
-    {
-     "label": "Conclusion",
-     "text": "In primary palmar hyperhidrosis refractory to topical therapy a symptom-guided stellate ganglion block retreatment program provided superior early symptom control and higher patient satisfaction compared with combined oral anticholinergic and antidepressant therapy, albeit with a higher risk of compensatory sweating. This minimally invasive option represents…"
-    },
-    {
-     "label": "Source",
-     "text": "Pain physician · Nov 2026\npubmed.ncbi.nlm.nih.gov/43123773"
-    }
-   ]
-  },
-  {
-   "type": "Randomized trial",
-   "journal": "Pain physician",
-   "date": "Nov 2026",
-   "title_en": "",
    "title_he": "Dose Response and Safety of Dexmedetomidine as Adjuvant to Epidural Local Anesthetic/Steroid Injectate to Improve Pain and Quality of Walking in Patients with Chronic Low Back Pain: A Randomized Controlled Trial.",
    "summary_he": "Chronic low back pain (CLBP) is a disabling condition that impacts patients' quality of work (QOW) and activities. A prospective randomized, multicenter controlled trial. The percentages of decrease in pain scores depended on the dose of DXM, and the frequency of patients who had a &#x2265; 50% decrease in their pain scores was highest at 24 hours PP.",
    "bottom_line_he": "Epidural injectate of LA/triamcinolone and DXM significantly improved the QOW and pain scores of CLBP patients in a fashion dependent on the DXM dose.",
@@ -257,6 +214,92 @@
     {
      "label": "Source",
      "text": "Pain physician · Nov 2026\npubmed.ncbi.nlm.nih.gov/43123775"
+    }
+   ]
+  },
+  {
+   "type": "Randomized trial",
+   "journal": "The Journal of the Association of Physicians of India",
+   "date": "Nov 2026",
+   "title_en": "",
+   "title_he": "Comparison of Hemodynamic Effects of Orotracheal Intubation using MacIntosh Blade C-MAC vs D-Blade C-MAC Video-laryngoscope in Hypertensive Patients with Normal Airway.",
+   "summary_he": "Orotracheal intubation triggers pronounced hemodynamic responses, particularly in hypertensive patients who exhibit exaggerated cardiovascular changes during laryngoscopy. This prospective randomized controlled trial was approved by the ethics committee and registered with the clinical trial registry. A total of 62 patients completed the study after 4 patients requiring multiple intubation attempts were excluded.",
+   "bottom_line_he": "The D-Blade C-MAC video laryngoscope provides superior hemodynamic stability compared with the MacIntosh blade C-MAC in hypertensive patients with normal airways.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43121186/",
+   "video": [
+    "Randomized trial · The Journal of the Association of Physicians of India",
+    "We hypothesized that the D-Blade C-MAC would demonstrate superior hemodynamic stability compared with the MacIntosh blade C-MAC during…",
+    "This prospective randomized controlled trial was approved by the ethics committee and registered with the clinical trial registry.",
+    "A total of 62 patients completed the study after 4 patients requiring multiple intubation attempts were excluded.",
+    "The D-Blade C-MAC video laryngoscope provides superior hemodynamic stability compared with the MacIntosh blade C-MAC in hypertensive patients with normal airways."
+   ],
+   "slides": [
+    {
+     "label": "Randomized trial",
+     "text": "Comparison of Hemodynamic Effects of Orotracheal Intubation using MacIntosh Blade C-MAC vs D-Blade C-MAC Video-laryngoscope in Hypertensive Patients with Normal Airway."
+    },
+    {
+     "label": "Aim",
+     "text": "We hypothesized that the D-Blade C-MAC would demonstrate superior hemodynamic stability compared with the MacIntosh blade C-MAC during intubation in hypertensive patients, potentially improving perioperative outcomes in this high-risk subset requiring careful cardiovascular management."
+    },
+    {
+     "label": "Methods",
+     "text": "This prospective randomized controlled trial was approved by the ethics committee and registered with the clinical trial registry. A total of 66 hypertensive patients [American Society of Anesthesiologists (ASA) physical status II, aged 18-65 years] requiring general anesthesia with endotracheal intubation were enrolled after informed…"
+    },
+    {
+     "label": "Results",
+     "text": "A total of 62 patients completed the study after 4 patients requiring multiple intubation attempts were excluded. Demographics were comparable between groups."
+    },
+    {
+     "label": "Conclusion",
+     "text": "The D-Blade C-MAC video laryngoscope provides superior hemodynamic stability compared with the MacIntosh blade C-MAC in hypertensive patients with normal airways."
+    },
+    {
+     "label": "Source",
+     "text": "The Journal of the Association of Physicians of India · Nov 2026\npubmed.ncbi.nlm.nih.gov/43121186"
+    }
+   ]
+  },
+  {
+   "type": "Randomized trial",
+   "journal": "Pain physician",
+   "date": "Nov 2026",
+   "title_en": "",
+   "title_he": "The Efficacy of Stellate Ganglion Block versus Combined Oral Anticholinergic and Antidepressant Drugs on Treatment of Idiopathic Palmar Hyperhidrosis: A Randomized Controlled Trial.",
+   "summary_he": "Primary palmar hyperhidrosis causes functional and psychosocial complications. Open-label, prospective, randomized comparative clinical trial. Forty-six patients completed follow-up (23 per group).",
+   "bottom_line_he": "In primary palmar hyperhidrosis refractory to topical therapy a symptom-guided stellate ganglion block retreatment program provided superior early symptom control and higher patient satisfaction compared with combined oral anticholinergic and antidepressant therapy, albeit with a higher risk of compensatory sweating.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43123773/",
+   "video": [
+    "Randomized trial · Pain physician",
+    "Available therapies may be limited by tolerability or recurrence, supporting evaluation of minimally invasive sympathetic-modulating interventions.",
+    "Open-label, prospective, randomized comparative clinical trial.",
+    "Forty-six patients completed follow-up (23 per group).",
+    "In primary palmar hyperhidrosis refractory to topical therapy a symptom-guided stellate ganglion block retreatment program provided superior early symptom control and higher…"
+   ],
+   "slides": [
+    {
+     "label": "Randomized trial",
+     "text": "The Efficacy of Stellate Ganglion Block versus Combined Oral Anticholinergic and Antidepressant Drugs on Treatment of Idiopathic Palmar Hyperhidrosis: A Randomized Controlled Trial."
+    },
+    {
+     "label": "Aim",
+     "text": "Available therapies may be limited by tolerability or recurrence, supporting evaluation of minimally invasive sympathetic-modulating interventions."
+    },
+    {
+     "label": "Methods",
+     "text": "Open-label, prospective, randomized comparative clinical trial."
+    },
+    {
+     "label": "Results",
+     "text": "Forty-six patients completed follow-up (23 per group). Both groups showed significant improvement in HDSS compared with baseline (P 0.05)."
+    },
+    {
+     "label": "Conclusion",
+     "text": "In primary palmar hyperhidrosis refractory to topical therapy a symptom-guided stellate ganglion block retreatment program provided superior early symptom control and higher patient satisfaction compared with combined oral anticholinergic and antidepressant therapy, albeit with a higher risk of compensatory sweating. This minimally invasive option represents…"
+    },
+    {
+     "label": "Source",
+     "text": "Pain physician · Nov 2026\npubmed.ncbi.nlm.nih.gov/43123773"
     }
    ]
   },
@@ -300,49 +343,6 @@
     {
      "label": "Source",
      "text": "Frontiers in psychiatry · 11 2026\npubmed.ncbi.nlm.nih.gov/43121772"
-    }
-   ]
-  },
-  {
-   "type": "Original study",
-   "journal": "European journal of anaesthesiology",
-   "date": "Jan 2027",
-   "title_en": "",
-   "title_he": "Advances in obstetric anaesthesia 2024-2025: a narrative review of influential publications.",
-   "summary_he": "Obstetric anaesthesia is a core component of anaesthetic practice in many healthcare systems, with a substantial proportion of anaesthetists providing labour ward cover as part of their on-call duties, although access to such services varies globally. Key developments were identified across five domains: maternal morbidity and mortality, including postpartum mental health and neonatal outcomes; labour epidural and neuraxial techniques; anaesthesia for caesarean section, including peri-operative pain management; and the management of complications such as postpartum haemorrhage, accidental dural puncture, and epidural… A structured literature search was undertaken covering publications in obstetric anaesthesia from January 2024 to early May 2025.",
-   "bottom_line_he": "The recent literature suggests a shift towards safer, more patient-centred obstetric anaesthesia, with growing emphasis on equity and the development of structured, evidence-based pathways to support clinical practice.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43138619/",
-   "video": [
-    "Original study · European journal of anaesthesiology",
-    "Although the initial search was systematic, study selection for detailed discussion was interpretative; this review should therefore be…",
-    "Key developments were identified across five domains: maternal morbidity and mortality, including postpartum mental health and neonatal outcomes;…",
-    "A structured literature search was undertaken covering publications in obstetric anaesthesia from January 2024 to early May 2025.",
-    "The recent literature suggests a shift towards safer, more patient-centred obstetric anaesthesia, with growing emphasis on equity and the development of structured,…"
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Advances in obstetric anaesthesia 2024-2025: a narrative review of influential publications."
-    },
-    {
-     "label": "Aim",
-     "text": "Although the initial search was systematic, study selection for detailed discussion was interpretative; this review should therefore be regarded as an expert synthesis rather than a formal systematic review."
-    },
-    {
-     "label": "Methods",
-     "text": "Key developments were identified across five domains: maternal morbidity and mortality, including postpartum mental health and neonatal outcomes; labour epidural and neuraxial techniques; anaesthesia for caesarean section, including peri-operative pain management; and the management of complications such as postpartum haemorrhage, accidental dural puncture, and epidural…"
-    },
-    {
-     "label": "Results",
-     "text": "For this reason, maintaining up-to-date knowledge in obstetric anaesthesia is essential for all anaesthetists, not only subspecialists. This review highlights some of the most clinically relevant developments that may influence practice and guideline-directed care in obstetric anaesthesia."
-    },
-    {
-     "label": "Conclusion",
-     "text": "The recent literature suggests a shift towards safer, more patient-centred obstetric anaesthesia, with growing emphasis on equity and the development of structured, evidence-based pathways to support clinical practice."
-    },
-    {
-     "label": "Source",
-     "text": "European journal of anaesthesiology · Jan 2027\npubmed.ncbi.nlm.nih.gov/43138619"
     }
    ]
   }

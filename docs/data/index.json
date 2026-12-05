@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T22:26:32.413Z",
+ "at": "2026-12-05T22:27:14.479Z",
  "fields": [
   {
    "id": "anesthesia",
@@ -11,14 +11,14 @@
     "date": "Dec 2026",
     "title_en": "",
     "title_he": "Perioperative analgesia and recovery-related outcomes associated with ultrasound-guided regional blocks in robot-assisted nephrectomy: a systematic review and meta-analysis.",
-    "summary_he": "Postoperative pain remains a concern after robot-assisted nephrectomy. Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026. Using Stata version 18.0, pooled analyses were conducted for both continuous and dichotomous outcomes.",
+    "summary_he": "Postoperative pain remains a concern after robot-assisted nephrectomy. Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026. Continuous measures were reported as WMDs or SMDs with 95% CIs, whereas binary measures were expressed as ORs with 95% CIs.",
     "bottom_line_he": "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43120204/",
     "video": [
      "Meta-analysis · Journal of robotic surgery",
      "The analgesic efficacy of ultrasound-guided regional blocks in this setting remains uncertain.",
      "Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception…",
-     "Using Stata version 18.0, pooled analyses were conducted for both continuous and dichotomous outcomes.",
+     "Continuous measures were reported as WMDs or SMDs with 95% CIs, whereas binary measures were expressed as ORs with 95% CIs.",
      "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity."
     ],
     "slides": [
@@ -36,7 +36,7 @@
      },
      {
       "label": "Results",
-      "text": "Using Stata version 18.0, pooled analyses were conducted for both continuous and dichotomous outcomes. Continuous measures were reported as WMDs or SMDs with 95% CIs, whereas binary measures were expressed as ORs with 95% CIs."
+      "text": "Continuous measures were reported as WMDs or SMDs with 95% CIs, whereas binary measures were expressed as ORs with 95% CIs. Compared with controls, regional blocks were associated with lower pain scores at 24&#xa0;h during movement (SMD&#x2009;=&#x2009;-&#x2009;0.63; 95% CI: -0.96, -&#x2009;0.30; P&#x2009;<&#x2009;0.001), shorter hospital stay (WMD&#x2009;=&#x2009;-&#x2009;1.05 days; 95% CI: -1.86,…"
      },
      {
       "label": "Conclusion",
