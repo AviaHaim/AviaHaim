@@ -76,7 +76,7 @@ function englishDigest(a) {
     const mI = body.findIndex((x) => M.test(x));
     aim = (mI > 0 ? body.slice(0, mI) : body.slice(0, 1)).join(" ");
     design = mI >= 0 ? body.slice(mI).filter((x) => M.test(x) && !/\d+(\.\d+)?\s?%/.test(x)).join(" ") : "";
-    const META = /(Stata|PRISMA|RevMan|GRADE|were (conducted|performed|pooled|calculated)|registered|protocol|random-effects|fixed-effect)/i;
+    const META = /(reported as|expressed as|evaluated (with|using)|assessed (with|using)|risk of bias|RoB|heterogeneity was|Stata|PRISMA|RevMan|GRADE|were (conducted|performed|pooled|calculated)|registered|protocol|random-effects|fixed-effect)/i;
     results = body.slice(Math.max(mI, 1)).filter((x) => R.test(x) && !META.test(x) && !design.includes(x)).join(" ");
   }
   aim = aim || all[0] || "";
