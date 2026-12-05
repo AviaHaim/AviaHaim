@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T22:12:30.774Z",
+ "at": "2026-12-05T22:17:47.827Z",
  "field": "הרדמה",
  "items": [
   {
@@ -11,17 +11,6 @@
    "summary_he": "",
    "bottom_line_he": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43120204/",
-   "video": []
-  },
-  {
-   "type": "מטא־אנליזה",
-   "journal": "BMC ophthalmology",
-   "date": "Sep 2026",
-   "title_en": "Topical Rho kinase inhibitors as a perioperative adjunct in fuchs endothelial corneal dystrophy: a systematic review and meta-analysis.",
-   "title_he": "Topical Rho kinase inhibitors as a perioperative adjunct in fuchs endothelial corneal dystrophy: a systematic review and meta-analysis.",
-   "summary_he": "",
-   "bottom_line_he": "",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43127364/",
    "video": []
   },
   {
@@ -48,13 +37,24 @@
   },
   {
    "type": "ניסוי מבוקר",
-   "journal": "The Journal of the Association of Physicians of India",
-   "date": "Nov 2026",
-   "title_en": "Comparison of Hemodynamic Effects of Orotracheal Intubation using MacIntosh Blade C-MAC vs D-Blade C-MAC Video-laryngoscope in Hypertensive Patients with Normal Airway.",
-   "title_he": "Comparison of Hemodynamic Effects of Orotracheal Intubation using MacIntosh Blade C-MAC vs D-Blade C-MAC Video-laryngoscope in Hypertensive Patients with Normal Airway.",
+   "journal": "International journal of medical sciences",
+   "date": "11 2026",
+   "title_en": "Effect of Manual Skin Traction on Pain During Local Anesthetic Infiltration before Lumbar Transforaminal Epidural Injection: A Randomized Within-Patient Study.",
+   "title_he": "Effect of Manual Skin Traction on Pain During Local Anesthetic Infiltration before Lumbar Transforaminal Epidural Injection: A Randomized Within-Patient Study.",
    "summary_he": "",
    "bottom_line_he": "",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43121186/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43129195/",
+   "video": []
+  },
+  {
+   "type": "ניסוי מבוקר",
+   "journal": "Pain physician",
+   "date": "Nov 2026",
+   "title_en": "Dose Response and Safety of Dexmedetomidine as Adjuvant to Epidural Local Anesthetic/Steroid Injectate to Improve Pain and Quality of Walking in Patients with Chronic Low Back Pain: A Randomized Controlled Trial.",
+   "title_he": "Dose Response and Safety of Dexmedetomidine as Adjuvant to Epidural Local Anesthetic/Steroid Injectate to Improve Pain and Quality of Walking in Patients with Chronic Low Back Pain: A Randomized Controlled Trial.",
+   "summary_he": "",
+   "bottom_line_he": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43123775/",
    "video": []
   },
   {
@@ -69,14 +69,14 @@
    "video": []
   },
   {
-   "type": "מחקר מקורי",
-   "journal": "BMC anesthesiology",
-   "date": "Sep 2026",
-   "title_en": "Induction-to-delivery time and neonatal resuscitation after cesarean delivery under general anesthesia: a multicenter retrospective cohort study.",
-   "title_he": "Induction-to-delivery time and neonatal resuscitation after cesarean delivery under general anesthesia: a multicenter retrospective cohort study.",
+   "type": "ניסוי מבוקר",
+   "journal": "Complementary medicine research",
+   "date": "Dec 2026",
+   "title_en": "Effect of Electroacupuncture Combined with Dexmedetomidine on Postoperative Cognitive Dysfunction in Hip and Knee Arthroplasty Patients.",
+   "title_he": "Effect of Electroacupuncture Combined with Dexmedetomidine on Postoperative Cognitive Dysfunction in Hip and Knee Arthroplasty Patients.",
    "summary_he": "",
    "bottom_line_he": "",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43127309/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43122942/",
    "video": []
   },
   {
