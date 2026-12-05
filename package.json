@@ -1,0 +1,7 @@
+{
+  "name": "daily-academic-updates",
+  "private": true,
+  "type": "module",
+  "scripts": { "daily": "node scripts/daily.mjs" },
+  "dependencies": { "@anthropic-ai/sdk": "latest", "web-push": "^3.6.7" }
+}

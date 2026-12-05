@@ -1,0 +1,6 @@
+{
+  "appUrl": "",
+  "fields": [
+    { "id": "anesthesia", "he": "הרדמה", "query": "(anesthesia[MeSH Terms] OR anesthesiology[MeSH Terms] OR anesthesia[Title] OR anaesthesia[Title] OR anesthetic[Title] OR perioperative[Title] OR \"nerve block\"[Title])" }
+  ]
+}

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="עדכון יומי">
+<meta name="theme-color" content="#0e5a63">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>העדכון האקדמי היומי</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Assistant:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: clinical, calm, trustworthy — a morning handover sheet for a physician.
+   IDEA: the anesthesia monitor and record chart: a live trace runs across the header, each update is a charted entry.
+   PICTURE: the vertical "video" screen of today's lead update, playing like a monitor.
+   COLOUR and TYPE: OR-scrub teal field, ink, one alarm coral; Rubik titles, Assistant body.
+   LAYOUT: teal band with title, fields and trace; lead update + video; then the list; settings at the end. */
+:root{color-scheme:light dark;--bg:light-dark(#f7fafa,#081619);--ink:light-dark(#0b1f24,#e6f1f2);--mute:light-dark(#4f6469,#9db3b7);--card:light-dark(#fff,#0f2328);--line:light-dark(#d6e3e4,#1f3a40);--teal:#0e5a63;--teal2:light-dark(#d9eeef,#12363c);--alarm:#e4572e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Assistant,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Rubik,Assistant,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+a{color:inherit}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--teal);color:#fff;padding-bottom:0}
+header h1{font-size:clamp(32px,5vw,50px);font-weight:700}
+.date{opacity:.85;margin-top:6px}
+.trace{display:block;width:100%;height:70px;margin-top:18px}
+.trace path{fill:none;stroke:#7fe0d0;stroke-width:2.2;stroke-dasharray:1400;stroke-dashoffset:1400;animation:run 6s linear infinite}
+@keyframes run{to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.trace path{animation:none;stroke-dashoffset:0}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:6px 14px;font:inherit;font-size:15px;min-height:40px}
+.chip.on{background:#fff;color:var(--teal);font-weight:600}
+.chip button{all:unset;cursor:pointer;padding:0 4px;opacity:.7}
+.add{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+input[type=text]{font:inherit;font-size:16px;padding:9px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:44px}
+header input[type=text]{border-color:rgba(255,255,255,.4);background:rgba(255,255,255,.1);color:#fff}
+header input::placeholder{color:#cfe8ea}
+.btn{font:inherit;font-weight:600;font-size:16px;border:0;border-radius:10px;padding:10px 18px;min-height:44px;cursor:pointer;background:var(--teal);color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn.alt{background:var(--teal2);color:var(--ink)}
+.btn.light{background:#fff;color:var(--teal)}
+.btn:focus-visible,.chip:focus-visible,input:focus-visible{outline:3px solid var(--alarm);outline-offset:2px}
+.btn[disabled]{opacity:.5;cursor:wait}
+.status{font-size:15px;color:var(--mute);margin-top:10px;min-height:1.4em}
+.lead{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.tag{display:inline-block;font-size:14px;font-weight:600;padding:2px 10px;border-radius:6px;background:var(--teal2);color:var(--ink);margin-inline-end:6px}
+.tag.hot{background:var(--alarm);color:#fff}
+.lead h2{font-size:clamp(28px,3.6vw,42px);margin:12px 0}
+.en{direction:ltr;text-align:left;color:var(--mute);font-size:15px;margin:6px 0 12px}
+.bl{border-inline-start:4px solid var(--alarm);padding:4px 14px;margin:14px 0;font-weight:600}
+.screen{background:#061215;border-radius:22px;padding:12px;box-shadow:0 18px 40px -20px rgba(0,0,0,.5)}
+.screen canvas{display:block;width:100%;aspect-ratio:9/16;max-height:72vh;margin:0 auto;border-radius:12px;object-fit:contain}
+.ctl{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;justify-content:center}
+.list{display:grid;gap:14px;margin-top:20px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:start}
+.item h3{font-size:21px;margin:8px 0 4px}
+.item p{margin:6px 0}
+.meta{font-size:14px;color:var(--mute)}
+.acts{display:flex;flex-direction:column;gap:8px}
+.note{font-size:14px;color:var(--mute)}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:16px}
+.how div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.how h3{font-size:19px;margin-bottom:6px}
+@media(max-width:760px){.lead{grid-template-columns:minmax(0,1fr)}.screen{order:-1}.item{grid-template-columns:minmax(0,1fr)}.acts{flex-direction:row;flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <h1>העדכון האקדמי היומי</h1>
+  <div class="date" id="date"></div>
+  <div class="chips" id="chips"></div>
+  <div class="add">
+   <button class="btn light" type="button" id="notify">🔔 הפעל התראות בטלפון</button>
+  </div>
+  <div id="subbox" hidden style="margin-top:12px">
+   <p style="margin:0 0 6px">ההתראות הופעלו במכשיר הזה. העתק את הקוד ושלח אותו ל־Claude בצ'אט, כדי שהמכשיר יירשם לקבלת ההתראה היומית:</p>
+   <textarea id="subjson" readonly rows="3" style="width:100%;font:13px monospace;direction:ltr;border-radius:10px;padding:8px"></textarea>
+   <button class="btn light" type="button" id="copy">העתק קוד</button>
+  </div>
+  <div class="status" id="status" style="color:#d4ecee"></div>
+  <svg class="trace" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 H140 l14 -4 l10 4 H230 l8 -30 l10 52 l8 -22 H330 l18 -8 l18 8 H520 l14 -4 l10 4 H610 l8 -30 l10 52 l8 -22 H710 l18 -8 l18 8 H900 l14 -4 l10 4 H990 l8 -30 l10 52 l8 -22 H1090 l18 -8 l18 8 H1200"/></svg>
+ </div>
+</header>
+
+<main>
+ <section class="band"><div class="wrap lead" id="lead">
+  <div id="leadText"><p>טוען…</p></div>
+  <div class="screen">
+   <canvas id="cv" width="720" height="1280" aria-label="סרטון העדכון"></canvas>
+   <div class="ctl">
+    <button class="btn" id="play">▶ נגן סרטון</button>
+    <button class="btn alt" id="stop">עצור</button>
+    <button class="btn alt" id="rec">שמור סרטון</button>
+    <a id="dl" hidden></a>
+   </div>
+  </div>
+ </div></section>
+
+ <section class="band" style="padding-top:0"><div class="wrap">
+  <h2 style="font-size:30px">כל העדכונים של היום</h2>
+  <p class="note" id="srcnote"></p>
+  <div class="list" id="list"></div>
+ </div></section>
+
+ <section class="band" style="background:var(--teal2)"><div class="wrap">
+  <h2 style="font-size:30px">קבלת העדכון</h2>
+  <div class="how">
+   <div><h3>התקנה בטלפון</h3><p>באייפון (Safari): כפתור השיתוף ואז "הוסף למסך הבית", ואז פותחים את האפליקציה מהאייקון ולוחצים "הפעל התראות". באנדרואיד (Chrome): תפריט ⋮ ואז "התקן אפליקציה". כל יום בעשר בבוקר תקפוץ התראה עם העדכון המוביל.</p></div>
+   <div><h3>מתי מתעדכן</h3><p>כל יום ב־10:00 שעון ישראל נאספים הפרסומים מהימים האחרונים, ונשלחת התראה לכל טלפון שהפעיל התראות.</p></div>
+   <div><h3>מאילו מקורות</h3><p>PubMed (כולל כל כתבי העת המאונדקסים, ניסויים מבוקרים, מטא־אנליזות והנחיות קליניות). התקצירים בעברית נכתבים על ידי Claude מתוך התקציר המקורי, ותמיד כדאי לקרוא את המקור לפני שינוי פרקטיקה.</p></div>
+  </div>
+ </div></section>
+</main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\//.test(u||'')?u:'#';
+const today=new Date();
+const dkey=`${today.getFullYear()}-${today.getMonth()+1}-${today.getDate()}`;
+$('date').textContent=today.toLocaleDateString('he-IL',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let fields=store.get('fields',['הרדמה']);
+let active=store.get('active','הרדמה');
+if(!fields.includes(active))active=fields[0];
+
+/* Seed: real recent anesthesiology items (titles from Anesthesiology journal, Nov 2026), shown until the first refresh. */
+const SEED={field:'הרדמה',date:'seed',items:[
+{type:'מחקר מקורי',journal:'Anesthesiology',date:'2026',title_en:'Greenhouse Gas Emissions of Sevoflurane versus Those of Carrier Gas and Carbon Dioxide Absorbers across the Fresh Gas Flow range',title_he:'פליטות גזי חממה: סבופלורן לעומת גז נשא וסופחי CO2 בטווחי זרימת גז טרי',summary_he:'מחקר שבוחן את טביעת הרגל הפחמנית הכוללת של הרדמה בסבופלורן, ומשווה בין תרומת התרופה עצמה לתרומת גז הנשא וסופחי הפחמן הדו־חמצני בזרימות שונות.',bottom_line_he:'רלוונטי לבחירת זרימת הגז הטרי בהרדמה בשאיפה.',url:'https://pubmed.ncbi.nlm.nih.gov/42461090/',video:['הרדמה ירוקה','כמה פולט באמת סבופלורן?','השוואה: התרופה, גז הנשא וסופחי CO2','ההשפעה של זרימת הגז הטרי','למאמר המלא: Anesthesiology']},
+{type:'מחקר מקורי',journal:'Anesthesiology',date:'19.11.2026',title_en:'Prefrontal hemodynamic fluctuations and functional connectivity during propofol and sevoflurane anesthesia',title_he:'תנודות המודינמיות וקישוריות תפקודית בקליפה הקדם־מצחית בהרדמה בפרופופול ובסבופלורן',summary_he:'מחקר הדמיה תפקודית שמשווה את פעילות המוח הקדם־מצחי תחת שני חומרי ההרדמה הנפוצים.',bottom_line_he:'תורם להבנת המנגנון של אובדן ההכרה בהרדמה.',url:'https://pubmed.ncbi.nlm.nih.gov/43055373/',video:['מה קורה במוח בהרדמה?','פרופופול מול סבופלורן','קישוריות בקליפה הקדם־מצחית','למאמר המלא: Anesthesiology']},
+{type:'מאמר דעה',journal:'Anesthesiology',date:'16.11.2026',title_en:'Rethinking the Responsible Adult Requirement after Ambulatory Anesthesia: Toward Risk-stratified Discharge',title_he:'חשיבה מחדש על דרישת "מבוגר אחראי" אחרי הרדמה אמבולטורית: לקראת שחרור לפי ריבוד סיכון',summary_he:'מאמר שמציע להחליף את הדרישה הגורפת למלווה בשחרור אחרי ניתוח יום בגישה מבוססת סיכון.',bottom_line_he:'עשוי להשפיע על נהלי שחרור ביחידות ניתוחי יום.',url:'https://pubmed.ncbi.nlm.nih.gov/43038372/',video:['שחרור אחרי ניתוח יום','האם תמיד צריך מלווה?','גישה של ריבוד סיכון','למאמר המלא: Anesthesiology']},
+{type:'מחקר מקורי',journal:'Anesthesiology',date:'21.10.2026',title_en:'Childhood Exposure to General Anesthesia for Surgery: Identification of a Subtle Post-Operative Cognitive Phenotype',title_he:'חשיפה להרדמה כללית בילדות: זיהוי דפוס קוגניטיבי עדין לאחר ניתוח',summary_he:'מחקר על השפעות קוגניטיביות אפשריות של הרדמה כללית בגיל הילדות.',bottom_line_he:'רלוונטי לשיחת ההסבר עם הורים לפני ניתוח.',url:'https://pubmed.ncbi.nlm.nih.gov/42904759/',video:['הרדמה בילדים','האם יש השפעה קוגניטיבית?','דפוס עדין אחרי ניתוח','למאמר המלא: Anesthesiology']},
+{type:'קונצנזוס',journal:'Anesthesiology',date:'3.11.2026',title_en:'Project SPRUCE: Formation of an International Consortium of Pediatric Anesthesia Groups',title_he:'פרויקט SPRUCE: הקמת קונסורציום בינלאומי של קבוצות הרדמת ילדים',summary_he:'הקמת שיתוף פעולה בינלאומי בין מרכזי הרדמת ילדים לשיפור הבטיחות.',bottom_line_he:'מסגרת למחקר רב־מרכזי עתידי בהרדמת ילדים.',url:'https://pubmed.ncbi.nlm.nih.gov/42975396/',video:['הרדמת ילדים','קונסורציום בינלאומי חדש','למאמר המלא: Anesthesiology']}
+]};
+
+let data=null,INDEX=null;
+
+
+function renderChips(){
+ $('chips').innerHTML=fields.map(f=>`<span class="chip${f===active?' on':''}"><button data-f="${esc(f)}" aria-pressed="${f===active}">${esc(f)}</button>${false?`<button data-x="${esc(f)}" aria-label="הסר ${esc(f)}">×</button>`:''}</span>`).join('');
+}
+function render(){
+ renderChips();
+ const d=data||(active==='הרדמה'?SEED:{items:[]});
+ const it=d.items||[];
+ $('srcnote').textContent=data?`נאסף מ־PubMed ב־${new Date(data.at).toLocaleString('he-IL')}. התקצירים נכתבו מתוך התקציר המקורי.`:(it.length?'דוגמה: מאמרים אמיתיים מהשבועות האחרונים לפי כותרתם בלבד, עד לריצה היומית הראשונה.':'');
+ if(!it.length){$('leadText').innerHTML=`<h2>אין עדיין עדכונים בתחום ${esc(active)}</h2><p>העדכון הבא יגיע בעשר בבוקר.</p>`;$('list').innerHTML='';cur=null;drawSlide(null,0);return}
+ const a=it[0];
+ $('leadText').innerHTML=`<span class="tag hot">העדכון המוביל</span><span class="tag">${esc(a.type)}</span><h2>${esc(a.title_he)}</h2><div class="en">${esc(a.title_en)}</div><div class="meta">${esc(a.journal)} · ${esc(a.date)}</div><p>${esc(a.summary_he)}</p><div class="bl">${esc(a.bottom_line_he)}</div><a class="btn" href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener">למסמך המקורי ↗</a>`;
+ $('list').innerHTML=it.map((x,i)=>`<article class="item"><div><span class="tag">${esc(x.type)}</span><span class="meta">${esc(x.journal)} · ${esc(x.date)}</span><h3>${esc(x.title_he)}</h3><div class="en">${esc(x.title_en)}</div><p>${esc(x.summary_he)}</p>${x.bottom_line_he?`<p><b>בשורה התחתונה:</b> ${esc(x.bottom_line_he)}</p>`:''}</div><div class="acts"><a class="btn" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">מסמך מקורי ↗</a><button class="btn alt" data-v="${i}">▶ סרטון</button></div></article>`).join('');
+ cur=a;drawSlide(a,0);
+}
+
+/* ---------- video ---------- */
+const cv=$('cv'),cx=cv.getContext('2d');let cur=null,timer=null,tts=null;
+function slidesOf(a){return a?[a.title_he,...(a.video||[]).slice(0,5),a.bottom_line_he,'המקור: '+a.journal].filter(Boolean):[]}
+function wrap(t,maxW){const w=String(t).split(/\s+/),L=[];let l='';for(const x of w){const tt=l?l+' '+x:x;if(cx.measureText(tt).width>maxW&&l){L.push(l);l=x}else l=tt}if(l)L.push(l);return L}
+function drawSlide(a,i){
+ const W=720,H=1280,s=slidesOf(a);
+ const g=cx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0e5a63');g.addColorStop(1,'#06262b');cx.fillStyle=g;cx.fillRect(0,0,W,H);
+ cx.strokeStyle='rgba(127,224,208,.5)';cx.lineWidth=3;cx.beginPath();const y=1040;cx.moveTo(0,y);for(let x=0;x<=W;x+=180){cx.lineTo(x+60,y);cx.lineTo(x+75,y-60);cx.lineTo(x+90,y+40);cx.lineTo(x+105,y);}cx.stroke();
+ cx.direction='rtl';cx.textAlign='right';cx.fillStyle='#7fe0d0';cx.font='600 34px Assistant, sans-serif';cx.fillText('העדכון היומי · '+active,W-50,90);
+ if(!a){cx.fillStyle='#fff';cx.font='700 52px Rubik, sans-serif';cx.fillText('אין עדכון עדיין',W-50,600);return}
+ const t=s[i]||'';cx.fillStyle='#fff';cx.font=(i===0?'700 54px':'500 60px')+' Rubik, sans-serif';
+ const L=wrap(t,W-100);const lh=i===0?70:78;let yy=Math.max(260,620-L.length*lh/2);for(const l of L){cx.fillText(l,W-50,yy);yy+=lh}
+ cx.fillStyle='rgba(255,255,255,.2)';cx.fillRect(50,1180,W-100,8);cx.fillStyle='#e4572e';cx.fillRect(W-50-(W-100)*(i+1)/s.length,1180,(W-100)*(i+1)/s.length,8);
+ cx.fillStyle='rgba(255,255,255,.7)';cx.font='400 26px Assistant, sans-serif';cx.fillText((a.journal||'')+' · '+(a.date||''),W-50,1150);
+}
+function stop(){clearTimeout(timer);timer=null;try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}}
+async function play(a,{silent=false,onEnd}={}){
+ stop();if(!a)return;cur=a;const s=slidesOf(a);let i=0;drawSlide(a,0);
+ const ss=window.speechSynthesis;
+ if(ss&&!silent){
+  let k=0;const next=()=>{if(k>=s.length){onEnd&&onEnd();return}drawSlide(a,k);const u=new SpeechSynthesisUtterance(s[k]);u.lang='he-IL';u.rate=1;u.onend=()=>{k++;timer=setTimeout(next,350)};ss.speak(u)};next();return;
+ }
+ const step=()=>{i++;if(i>=s.length){onEnd&&onEnd();timer=null;return}drawSlide(a,i);timer=setTimeout(step,3200)};timer=setTimeout(step,3200);
+}
+$('play').onclick=()=>play(cur);$('stop').onclick=stop;
+$('list').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;const d=data||SEED;play(d.items[+b.dataset.v]);$('cv').scrollIntoView({behavior:'smooth',block:'center'})});
+$('rec').onclick=async()=>{
+ if(!cur)return;
+ if(!window.MediaRecorder||!cv.captureStream){$('status').textContent='הדפדפן הזה לא תומך בשמירת סרטון.';return}
+ const ch=[],mr=new MediaRecorder(cv.captureStream(30),{mimeType:MediaRecorder.isTypeSupported('video/webm;codecs=vp9')?'video/webm;codecs=vp9':'video/webm'});
+ mr.ondataavailable=e=>e.data.size&&ch.push(e.data);
+ mr.onstop=()=>{const blob=new Blob(ch,{type:'video/webm'}),a=$('dl');a.href=URL.createObjectURL(blob);a.download='update-'+dkey+'.webm';a.click();$('status').textContent='הסרטון נשמר.'};
+ $('status').textContent='מקליט סרטון (ללא קול)…';mr.start();
+ let idx=0;
+ const s=slidesOf(cur);const tick=()=>{if(idx>=s.length-1){setTimeout(()=>mr.stop(),1500);return}idx++;drawSlide(cur,idx);setTimeout(tick,3200)};drawSlide(cur,0);setTimeout(tick,3200);
+};
+
+/* ---------- data ---------- */
+async function loadField(){
+ const f=(INDEX&&INDEX.fields||[]).find(x=>x.he===active);
+ data=null;
+ if(f){try{const r=await fetch('data/'+encodeURIComponent(f.id)+'.json',{cache:'no-cache'});if(r.ok)data=await r.json()}catch(e){}}
+ if(data&&!(data.items||[]).length)data=null;
+ render();
+}
+$('chips').addEventListener('click',e=>{const f=e.target.closest('[data-f]');if(f){active=f.dataset.f;store.set('active',active);stop();loadField()}});
+(async()=>{
+ try{const r=await fetch('data/index.json',{cache:'no-cache'});if(r.ok){INDEX=await r.json();fields=INDEX.fields.map(x=>x.he);if(!fields.includes(active))active=fields[0]}}catch(e){}
+ loadField();
+})();
+
+/* ---------- push notifications ---------- */
+const b64u=s=>{const p='='.repeat((4-s.length%4)%4),b=atob((s+p).replace(/-/g,'+').replace(/_/g,'/'));return Uint8Array.from(b,c=>c.charCodeAt(0))};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+$('notify').onclick=async()=>{
+ const st=$('status');
+ if(!('serviceWorker' in navigator)||!('PushManager' in window)){st.textContent='בטלפון הזה צריך קודם להוסיף את האפליקציה למסך הבית ולפתוח אותה משם.';return}
+ try{
+  const perm=await Notification.requestPermission();if(perm!=='granted'){st.textContent='ההתראות לא אושרו. אפשר לאשר אותן בהגדרות הטלפון.';return}
+  const v=await (await fetch('data/vapid.json',{cache:'no-cache'})).json();
+  const reg=await navigator.serviceWorker.ready;
+  const sub=(await reg.pushManager.getSubscription())||await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64u(v.publicKey)});
+  $('subjson').value=JSON.stringify(sub);$('subbox').hidden=false;st.textContent='';
+ }catch(e){st.textContent='הפעלת ההתראות נכשלה: '+(e.message||e)}
+};
+$('copy').onclick=()=>{navigator.clipboard.writeText($('subjson').value).then(()=>$('status').textContent='הקוד הועתק.',()=>{$('subjson').select()})};
+
+
+}
+</script>
+</body>
+</html>
