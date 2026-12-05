@@ -1,1 +1,21 @@
-{"at":null,"fields":[{"id":"anesthesia","he":"הרדמה","count":0,"top":null}]}
+{
+ "at": "2026-12-05T22:11:02.571Z",
+ "fields": [
+  {
+   "id": "anesthesia",
+   "he": "הרדמה",
+   "count": 8,
+   "top": {
+    "type": "מטא־אנליזה",
+    "journal": "Journal of robotic surgery",
+    "date": "Dec 2026",
+    "title_en": "Perioperative analgesia and recovery-related outcomes associated with ultrasound-guided regional blocks in robot-assisted nephrectomy: a systematic review and meta-analysis.",
+    "title_he": "Perioperative analgesia and recovery-related outcomes associated with ultrasound-guided regional blocks in robot-assisted nephrectomy: a systematic review and meta-analysis.",
+    "summary_he": "",
+    "bottom_line_he": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43120204/",
+    "video": []
+   }
+  }
+ ]
+}
