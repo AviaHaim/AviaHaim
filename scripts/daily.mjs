@@ -86,6 +86,7 @@ fs.writeFileSync("docs/data/index.json", JSON.stringify(out, null, 1));
 let push = { subscriptions: [] };
 try { push = JSON.parse(process.env.PUSH_CONFIG || "{\"subscriptions\":[]}"); } catch (e) { console.error("PUSH_CONFIG is not valid JSON"); }
 const subs = push.subscriptions || [];
+const status = { at: out.at, hasConfig: !!process.env.PUSH_CONFIG, subscriptions: subs.length, hasKeys: !!(push.privateKey && push.publicKey), results: [] };
 if (subs.length && push.privateKey) {
   webpush.setVapidDetails("https://github.com", push.publicKey, push.privateKey);
   const top = out.fields.find((f) => f.top)?.top;
@@ -94,7 +95,9 @@ if (subs.length && push.privateKey) {
     ? { title: `העדכון היומי: ${total} פרסומים חדשים`, body: `${top.title_he}${top.bottom_line_he ? " · " + top.bottom_line_he : ""}`, url: "./" }
     : { title: "העדכון היומי", body: "אין פרסומים חדשים היום בתחומים שלך.", url: "./" });
   for (const s of subs) {
-    try { await webpush.sendNotification(s, payload, { TTL: 6 * 3600 }); console.log("push sent"); }
-    catch (e) { console.error("push failed:", e.statusCode, e.body); }
+    const host = (() => { try { return new URL(s.endpoint).host; } catch { return "?"; } })();
+    try { const r = await webpush.sendNotification(s, payload, { TTL: 6 * 3600, urgency: "high" }); status.results.push({ host, ok: true, status: r.statusCode }); console.log("push sent", host, r.statusCode); }
+    catch (e) { status.results.push({ host, ok: false, status: e.statusCode || null, error: String(e.body || e.message).slice(0, 300) }); console.error("push failed:", host, e.statusCode, e.body || e.message); }
   }
 }
+fs.writeFileSync("docs/data/push-status.json", JSON.stringify(status, null, 1));

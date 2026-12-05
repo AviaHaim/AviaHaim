@@ -5,6 +5,8 @@ on:
     - cron: "0 7 * * *"
     - cron: "0 8 * * *"
   workflow_dispatch: {}
+  push:
+    paths: [".github/run-now"]
 permissions:
   contents: write
 jobs:
@@ -15,7 +17,7 @@ jobs:
         id: gate
         run: |
           H=$(TZ=Asia/Jerusalem date +%H)
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$H" = "10" ]; then echo "go=1" >> $GITHUB_OUTPUT; fi
+          if [ "${{ github.event_name }}" != "schedule" ] || [ "$H" = "10" ]; then echo "go=1" >> $GITHUB_OUTPUT; fi
       - uses: actions/checkout@v4
         if: steps.gate.outputs.go == '1'
       - uses: actions/setup-node@v4
