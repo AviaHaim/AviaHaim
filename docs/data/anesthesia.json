@@ -1,94 +1,139 @@
 {
- "at": "2026-12-05T22:17:47.827Z",
+ "at": "2026-12-05T22:23:03.147Z",
  "field": "הרדמה",
  "items": [
   {
-   "type": "מטא־אנליזה",
+   "type": "Meta-analysis",
    "journal": "Journal of robotic surgery",
    "date": "Dec 2026",
-   "title_en": "Perioperative analgesia and recovery-related outcomes associated with ultrasound-guided regional blocks in robot-assisted nephrectomy: a systematic review and meta-analysis.",
+   "title_en": "",
    "title_he": "Perioperative analgesia and recovery-related outcomes associated with ultrasound-guided regional blocks in robot-assisted nephrectomy: a systematic review and meta-analysis.",
-   "summary_he": "",
-   "bottom_line_he": "",
+   "summary_he": "Postoperative pain remains a concern after robot-assisted nephrectomy. Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026.",
+   "bottom_line_he": "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43120204/",
-   "video": []
+   "video": [
+    "Meta-analysis · Journal of robotic surgery",
+    "Postoperative pain remains a concern after robot-assisted nephrectomy.",
+    "Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026.",
+    "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity."
+   ]
   },
   {
-   "type": "סקירה שיטתית",
-   "journal": "BMC anesthesiology",
-   "date": "Sep 2026",
-   "title_en": "Global anesthesia care: a systematic review of capacity, workforce, and access.",
-   "title_he": "Global anesthesia care: a systematic review of capacity, workforce, and access.",
-   "summary_he": "",
-   "bottom_line_he": "",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43133170/",
-   "video": []
+   "type": "Meta-analysis",
+   "journal": "Frontiers in neurology",
+   "date": "11 2026",
+   "title_en": "",
+   "title_he": "Electroacupuncture for diabetic peripheral neuropathy: evidence on efficacy and safety from a systematic review and meta-analysis.",
+   "summary_he": "Diabetic peripheral neuropathy (DPN) is a chronic complication encountered in people with diabetes worldwide, and electroacupuncture has been incorporated into some treatment regimens. Searches of nine Chinese- and English-language databases through the end of 2025 yielded 2,732 records.",
+   "bottom_line_he": "Confirmation requires rigorously designed, high-quality RCTs conducted with standardized protocols.\nhttps://www.crd.york.ac.uk/prospero/display_record.php?RecordID=491269.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43121278/",
+   "video": [
+    "Meta-analysis · Frontiers in neurology",
+    "Diabetic peripheral neuropathy (DPN) is a chronic complication encountered in people with diabetes worldwide, and electroacupuncture has been…",
+    "Searches of nine Chinese- and English-language databases through the end of 2025 yielded 2,732 records.",
+    "Confirmation requires rigorously designed, high-quality RCTs conducted with standardized protocols.\nhttps://www.crd.york.ac.uk/prospero/display_record.php?RecordID=491269."
+   ]
   },
   {
-   "type": "סקירה שיטתית",
+   "type": "Systematic review",
    "journal": "Journal of oral & facial pain and headache",
    "date": "Nov 2026",
-   "title_en": "The efficacy of nerve block on headache intensity, frequency, and duration in patients with headache: a systematic review and meta-analysis.",
+   "title_en": "",
    "title_he": "The efficacy of nerve block on headache intensity, frequency, and duration in patients with headache: a systematic review and meta-analysis.",
-   "summary_he": "",
-   "bottom_line_he": "",
+   "summary_he": "Nerve block holds significant predictive and guiding value for subsequent minimally invasive procedures. We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (&#x2265;18 years) with cervicogenic headache who underwent nerve block. A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies further subjected to quantitative synthesis.",
+   "bottom_line_he": "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2 weeks.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43133808/",
-   "video": []
+   "video": [
+    "Systematic review · Journal of oral & facial pain and headache",
+    "This systematic review aimed to determine the effects of nerve block on cervicogenic headache.",
+    "We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults…",
+    "A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies…",
+    "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2…"
+   ]
   },
   {
-   "type": "ניסוי מבוקר",
-   "journal": "International journal of medical sciences",
-   "date": "11 2026",
-   "title_en": "Effect of Manual Skin Traction on Pain During Local Anesthetic Infiltration before Lumbar Transforaminal Epidural Injection: A Randomized Within-Patient Study.",
-   "title_he": "Effect of Manual Skin Traction on Pain During Local Anesthetic Infiltration before Lumbar Transforaminal Epidural Injection: A Randomized Within-Patient Study.",
-   "summary_he": "",
-   "bottom_line_he": "",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43129195/",
-   "video": []
+   "type": "Systematic review",
+   "journal": "BMC anesthesiology",
+   "date": "Sep 2026",
+   "title_en": "",
+   "title_he": "Global anesthesia care: a systematic review of capacity, workforce, and access.",
+   "summary_he": "Safe anesthesia is essential for surgical, obstetric, and diagnostic care; however, substantial global disparities persist in capacity, workforce, and access. This systematic review was conducted in accordance with the Preferred Reporting Items for Systematic reviews and Meta-Analysis (PRISMA 2020). A total of 1,946 records were identified, of which 51 studies from more than 25 countries met the inclusion criteria, predominantly representing low- and lower-middle-income settings.",
+   "bottom_line_he": "Anesthesia care remains profoundly unequal worldwide, with findings predominantly reflecting limitations in sub-Saharan Africa.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43133170/",
+   "video": [
+    "Systematic review · BMC anesthesiology",
+    "This systematic review aimed to map and synthesize the available evidence on structural gaps in anesthesia systems and…",
+    "This systematic review was conducted in accordance with the Preferred Reporting Items for Systematic reviews and Meta-Analysis (PRISMA…",
+    "A total of 1,946 records were identified, of which 51 studies from more than 25 countries met the inclusion criteria, predominantly representing…",
+    "Anesthesia care remains profoundly unequal worldwide, with findings predominantly reflecting limitations in sub-Saharan Africa."
+   ]
   },
   {
-   "type": "ניסוי מבוקר",
+   "type": "Randomized trial",
    "journal": "Pain physician",
    "date": "Nov 2026",
-   "title_en": "Dose Response and Safety of Dexmedetomidine as Adjuvant to Epidural Local Anesthetic/Steroid Injectate to Improve Pain and Quality of Walking in Patients with Chronic Low Back Pain: A Randomized Controlled Trial.",
-   "title_he": "Dose Response and Safety of Dexmedetomidine as Adjuvant to Epidural Local Anesthetic/Steroid Injectate to Improve Pain and Quality of Walking in Patients with Chronic Low Back Pain: A Randomized Controlled Trial.",
-   "summary_he": "",
-   "bottom_line_he": "",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43123775/",
-   "video": []
-  },
-  {
-   "type": "ניסוי מבוקר",
-   "journal": "Pain physician",
-   "date": "Nov 2026",
-   "title_en": "The Efficacy of Stellate Ganglion Block versus Combined Oral Anticholinergic and Antidepressant Drugs on Treatment of Idiopathic Palmar Hyperhidrosis: A Randomized Controlled Trial.",
+   "title_en": "",
    "title_he": "The Efficacy of Stellate Ganglion Block versus Combined Oral Anticholinergic and Antidepressant Drugs on Treatment of Idiopathic Palmar Hyperhidrosis: A Randomized Controlled Trial.",
-   "summary_he": "",
-   "bottom_line_he": "",
+   "summary_he": "Primary palmar hyperhidrosis causes functional and psychosocial complications. Open-label, prospective, randomized comparative clinical trial. Forty-six patients completed follow-up (23 per group).",
+   "bottom_line_he": "In primary palmar hyperhidrosis refractory to topical therapy a symptom-guided stellate ganglion block retreatment program provided superior early symptom control and higher patient satisfaction compared with combined oral anticholinergic and antidepressant therapy, albeit with a higher risk of compensatory sweating.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43123773/",
-   "video": []
+   "video": [
+    "Randomized trial · Pain physician",
+    "Available therapies may be limited by tolerability or recurrence, supporting evaluation of minimally invasive sympathetic-modulating interventions.",
+    "Open-label, prospective, randomized comparative clinical trial.",
+    "Forty-six patients completed follow-up (23 per group).",
+    "In primary palmar hyperhidrosis refractory to topical therapy a symptom-guided stellate ganglion block retreatment program provided superior early symptom control and higher…"
+   ]
   },
   {
-   "type": "ניסוי מבוקר",
+   "type": "Randomized trial",
+   "journal": "Pain physician",
+   "date": "Nov 2026",
+   "title_en": "",
+   "title_he": "Dose Response and Safety of Dexmedetomidine as Adjuvant to Epidural Local Anesthetic/Steroid Injectate to Improve Pain and Quality of Walking in Patients with Chronic Low Back Pain: A Randomized Controlled Trial.",
+   "summary_he": "Chronic low back pain (CLBP) is a disabling condition that impacts patients' quality of work (QOW) and activities. A prospective randomized, multicenter controlled trial. The percentages of decrease in pain scores depended on the dose of DXM, and the frequency of patients who had a &#x2265; 50% decrease in their pain scores was highest at 24 hours PP.",
+   "bottom_line_he": "Epidural injectate of LA/triamcinolone and DXM significantly improved the QOW and pain scores of CLBP patients in a fashion dependent on the DXM dose.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43123775/",
+   "video": [
+    "Randomized trial · Pain physician",
+    "The unique analgesic properties of dexmedetomidine (DXM) and minimal side effects due to its high selectivity have allowed…",
+    "A prospective randomized, multicenter controlled trial.",
+    "The percentages of decrease in pain scores depended on the dose of DXM, and the frequency of patients who had a &#x2265;…",
+    "Epidural injectate of LA/triamcinolone and DXM significantly improved the QOW and pain scores of CLBP patients in a fashion dependent on the…"
+   ]
+  },
+  {
+   "type": "Randomized trial",
    "journal": "Complementary medicine research",
    "date": "Dec 2026",
-   "title_en": "Effect of Electroacupuncture Combined with Dexmedetomidine on Postoperative Cognitive Dysfunction in Hip and Knee Arthroplasty Patients.",
+   "title_en": "",
    "title_he": "Effect of Electroacupuncture Combined with Dexmedetomidine on Postoperative Cognitive Dysfunction in Hip and Knee Arthroplasty Patients.",
-   "summary_he": "",
-   "bottom_line_he": "",
+   "summary_he": "Postoperative cognitive dysfunction (POCD) is a prevalent and burdensome complication in elderly surgical patients, yet effective preventive interventions remain insufficiently established. In this single-center, prospective, randomized controlled trial, 120 elderly patients were randomly assigned to three groups: the EA group, the Dex (D) group, and the combination (ED) group. Of the 120 randomized participants (mean [SD] age, 72.9 &#xb1; 5.9 years), 113 completed the study.",
+   "bottom_line_he": "The findings suggest that the ED group appears superior to the EA group in reducing the incidence of POCD at 1 month after hip or knee arthroplasty in elderly patients, without implying the generalizable efficacy of this combined therapy.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43122942/",
-   "video": []
+   "video": [
+    "Randomized trial · Complementary medicine research",
+    "The potential synergistic effect of combining electroacupuncture (EA) with dexmedetomidine (Dex) on POCD has not been well characterized.",
+    "In this single-center, prospective, randomized controlled trial, 120 elderly patients were randomly assigned to three groups: the EA…",
+    "Of the 120 randomized participants (mean [SD] age, 72.9 &#xb1; 5.9 years), 113 completed the study.",
+    "The findings suggest that the ED group appears superior to the EA group in reducing the incidence of POCD at 1 month…"
+   ]
   },
   {
-   "type": "סקירה",
+   "type": "Review",
    "journal": "Frontiers in psychiatry",
    "date": "11 2026",
-   "title_en": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
+   "title_en": "",
    "title_he": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
-   "summary_he": "",
-   "bottom_line_he": "",
+   "summary_he": "Rapid symptom relief remains an important unmet need in treatment-resistant depression (TRD) and in depressive episodes accompanied by acute suicidal ideation or behavior. N-methyl-D-aspartate (NMDA)-receptor blockade, increased &#x3b1;-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) throughput, and brain-derived neurotrophic factor (BDNF)-tropomyosin receptor kinase B (TrkB)-mechanistic target of rapamycin complex 1 (mTORC1) signaling provide a predominantly preclinical account of rapid synaptic plasticity, and randomized trials show improvement in depressive symptoms within hours to days.",
+   "bottom_line_he": "This is a narrative review without formal meta-analysis; findings should be interpreted considering heterogeneous trial designs and variable sample sizes.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43121772/",
-   "video": []
+   "video": [
+    "Review · Frontiers in psychiatry",
+    "Rapid symptom relief remains an important unmet need in treatment-resistant depression (TRD) and in depressive episodes accompanied by…",
+    "N-methyl-D-aspartate (NMDA)-receptor blockade, increased &#x3b1;-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) throughput, and brain-derived neurotrophic factor (BDNF)-tropomyosin receptor kinase B (TrkB)-mechanistic target of rapamycin complex 1…",
+    "This is a narrative review without formal meta-analysis; findings should be interpreted considering heterogeneous trial designs and variable sample sizes."
+   ]
   }
  ]
 }
