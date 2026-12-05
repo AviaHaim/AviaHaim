@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T22:28:10.584Z",
+ "at": "2026-12-05T22:34:34.503Z",
  "field": "הרדמה",
  "items": [
   {
@@ -43,50 +43,84 @@
      "label": "Source",
      "text": "Journal of robotic surgery · Dec 2026\npubmed.ncbi.nlm.nih.gov/43120204"
     }
-   ]
+   ],
+   "viz": {
+    "level": 1,
+    "methods": {
+     "studies": null,
+     "n": 252,
+     "rct": false
+    },
+    "res": {
+     "effect": {
+      "kind": "OR",
+      "est": 0.26,
+      "lo": 0.14,
+      "hi": 0.47
+     }
+    },
+    "verdict": "caution"
+   }
   },
   {
-   "type": "Systematic review",
-   "journal": "BMC anesthesiology",
-   "date": "Sep 2026",
+   "type": "Meta-analysis",
+   "journal": "Frontiers in neurology",
+   "date": "11 2026",
    "title_en": "",
-   "title_he": "Global anesthesia care: a systematic review of capacity, workforce, and access.",
-   "summary_he": "Safe anesthesia is essential for surgical, obstetric, and diagnostic care; however, substantial global disparities persist in capacity, workforce, and access. This systematic review was conducted in accordance with the Preferred Reporting Items for Systematic reviews and Meta-Analysis (PRISMA 2020). A total of 1,946 records were identified, of which 51 studies from more than 25 countries met the inclusion criteria, predominantly representing low- and lower-middle-income settings.",
-   "bottom_line_he": "Anesthesia care remains profoundly unequal worldwide, with findings predominantly reflecting limitations in sub-Saharan Africa.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43133170/",
+   "title_he": "Electroacupuncture for diabetic peripheral neuropathy: evidence on efficacy and safety from a systematic review and meta-analysis.",
+   "summary_he": "Diabetic peripheral neuropathy (DPN) is a chronic complication encountered in people with diabetes worldwide, and electroacupuncture has been incorporated into some treatment regimens. Searches of nine Chinese- and English-language databases through the end of 2025 yielded 2,732 records. Pooled estimates favored electroacupuncture for both motor nerve conduction velocity (MNCV; MD = 4.34, 95% CI [3.07, 5.62], p 90%).",
+   "bottom_line_he": "The results do not establish definitive clinical efficacy and should be read cautiously.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43121278/",
    "video": [
-    "Systematic review · BMC anesthesiology",
-    "This systematic review aimed to map and synthesize the available evidence on structural gaps in anesthesia systems and…",
-    "This systematic review was conducted in accordance with the Preferred Reporting Items for Systematic reviews and Meta-Analysis (PRISMA…",
-    "A total of 1,946 records were identified, of which 51 studies from more than 25 countries met the inclusion criteria, predominantly representing…",
-    "Anesthesia care remains profoundly unequal worldwide, with findings predominantly reflecting limitations in sub-Saharan Africa."
+    "Meta-analysis · Frontiers in neurology",
+    "We therefore examined the efficacy and safety of EA in DPN.",
+    "Searches of nine Chinese- and English-language databases through the end of 2025 yielded 2,732 records.",
+    "Pooled estimates favored electroacupuncture for both motor nerve conduction velocity (MNCV; MD = 4.34, 95% CI [3.07, 5.62], p 90%).",
+    "The results do not establish definitive clinical efficacy and should be read cautiously."
    ],
    "slides": [
     {
-     "label": "Systematic review",
-     "text": "Global anesthesia care: a systematic review of capacity, workforce, and access."
+     "label": "Meta-analysis",
+     "text": "Electroacupuncture for diabetic peripheral neuropathy: evidence on efficacy and safety from a systematic review and meta-analysis."
     },
     {
      "label": "Aim",
-     "text": "This systematic review aimed to map and synthesize the available evidence on structural gaps in anesthesia systems and to contextualize workforce inequities through complementary geospatial analysis."
+     "text": "We therefore examined the efficacy and safety of EA in DPN."
     },
     {
      "label": "Methods",
-     "text": "This systematic review was conducted in accordance with the Preferred Reporting Items for Systematic reviews and Meta-Analysis (PRISMA 2020). We systematically searched PubMed/MEDLINE, Scopus, and Web of Science from database inception to 19th February 2026, without restrictions on language or geographic region."
+     "text": "Searches of nine Chinese- and English-language databases through the end of 2025 yielded 2,732 records. The RStudio meta-analysis ultimately included 23 randomized controlled trials n = 1565 ."
     },
     {
      "label": "Results",
-     "text": "A total of 1,946 records were identified, of which 51 studies from more than 25 countries met the inclusion criteria, predominantly representing low- and lower-middle-income settings. Commonly reported capacity gaps included unreliable electricity and oxygen supply, limited monitoring capabilities, insufficient post-anesthesia and intensive care resources, and low surgical volumes."
+     "text": "Pooled estimates favored electroacupuncture for both motor nerve conduction velocity (MNCV; MD = 4.34, 95% CI [3.07, 5.62], p 90%). In subgroup analyses, comparatively favorable outcomes were seen with an 8-week course, a disease course of less than 10 years, stable waveforms, and electroacupuncture combined with medicine; estimates also varied…"
     },
     {
      "label": "Conclusion",
-     "text": "Anesthesia care remains profoundly unequal worldwide, with findings predominantly reflecting limitations in sub-Saharan Africa. Addressing these disparities will require coordinated and sustained investments in workforce development, infrastructure, monitoring systems, training, and equitable national health planning."
+     "text": "The results do not establish definitive clinical efficacy and should be read cautiously. Confirmation requires rigorously designed, high-quality RCTs conducted with standardized protocols."
     },
     {
      "label": "Source",
-     "text": "BMC anesthesiology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43133170"
+     "text": "Frontiers in neurology · 11 2026\npubmed.ncbi.nlm.nih.gov/43121278"
     }
-   ]
+   ],
+   "viz": {
+    "level": 1,
+    "methods": {
+     "studies": 23,
+     "n": 1565,
+     "rct": false
+    },
+    "res": {
+     "effect": {
+      "kind": "MD",
+      "est": 4.34,
+      "lo": 3.07,
+      "hi": 5.62
+     }
+    },
+    "verdict": "caution"
+   }
   },
   {
    "type": "Systematic review",
@@ -129,50 +163,70 @@
      "label": "Source",
      "text": "Journal of oral & facial pain and headache · Nov 2026\npubmed.ncbi.nlm.nih.gov/43133808"
     }
-   ]
+   ],
+   "viz": {
+    "level": 1,
+    "methods": {
+     "studies": 17,
+     "n": 885,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
   },
   {
-   "type": "Randomized trial",
-   "journal": "International journal of medical sciences",
-   "date": "11 2026",
+   "type": "Systematic review",
+   "journal": "BMC anesthesiology",
+   "date": "Sep 2026",
    "title_en": "",
-   "title_he": "Effect of Manual Skin Traction on Pain During Local Anesthetic Infiltration before Lumbar Transforaminal Epidural Injection: A Randomized Within-Patient Study.",
-   "summary_he": "To evaluate whether manual skin traction reduces local anesthetic injection pain before lumbar transforaminal epidural steroid injection. Prospective randomized within-patient clinical trial. A total of 104 participants were included in the primary analysis, and 98 completed the 4-week follow-up.",
-   "bottom_line_he": "Manual skin traction during local anesthetic infiltration reduces immediate injection pain without increasing delayed soreness, suggesting a simple, practical technique to improve patient comfort during spinal interventional procedures.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43129195/",
+   "title_he": "Global anesthesia care: a systematic review of capacity, workforce, and access.",
+   "summary_he": "Safe anesthesia is essential for surgical, obstetric, and diagnostic care; however, substantial global disparities persist in capacity, workforce, and access. This systematic review was conducted in accordance with the Preferred Reporting Items for Systematic reviews and Meta-Analysis (PRISMA 2020). A total of 1,946 records were identified, of which 51 studies from more than 25 countries met the inclusion criteria, predominantly representing low- and lower-middle-income settings.",
+   "bottom_line_he": "Anesthesia care remains profoundly unequal worldwide, with findings predominantly reflecting limitations in sub-Saharan Africa.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43133170/",
    "video": [
-    "Randomized trial · International journal of medical sciences",
-    "To evaluate whether manual skin traction reduces local anesthetic injection pain before lumbar transforaminal epidural steroid injection.",
-    "Prospective randomized within-patient clinical trial.",
-    "A total of 104 participants were included in the primary analysis, and 98 completed the 4-week follow-up.",
-    "Manual skin traction during local anesthetic infiltration reduces immediate injection pain without increasing delayed soreness, suggesting a simple, practical technique to improve…"
+    "Systematic review · BMC anesthesiology",
+    "This systematic review aimed to map and synthesize the available evidence on structural gaps in anesthesia systems and…",
+    "This systematic review was conducted in accordance with the Preferred Reporting Items for Systematic reviews and Meta-Analysis (PRISMA…",
+    "A total of 1,946 records were identified, of which 51 studies from more than 25 countries met the inclusion criteria, predominantly representing…",
+    "Anesthesia care remains profoundly unequal worldwide, with findings predominantly reflecting limitations in sub-Saharan Africa."
    ],
    "slides": [
     {
-     "label": "Randomized trial",
-     "text": "Effect of Manual Skin Traction on Pain During Local Anesthetic Infiltration before Lumbar Transforaminal Epidural Injection: A Randomized Within-Patient Study."
+     "label": "Systematic review",
+     "text": "Global anesthesia care: a systematic review of capacity, workforce, and access."
     },
     {
      "label": "Aim",
-     "text": "To evaluate whether manual skin traction reduces local anesthetic injection pain before lumbar transforaminal epidural steroid injection."
+     "text": "This systematic review aimed to map and synthesize the available evidence on structural gaps in anesthesia systems and to contextualize workforce inequities through complementary geospatial analysis."
     },
     {
      "label": "Methods",
-     "text": "Prospective randomized within-patient clinical trial. Adults undergoing bilateral fluoroscopy-guided transforaminal epidural steroid injection (TFESI) received bilateral local anesthetic infiltration during a single procedure."
+     "text": "This systematic review was conducted in accordance with the Preferred Reporting Items for Systematic reviews and Meta-Analysis (PRISMA 2020). We systematically searched PubMed/MEDLINE, Scopus, and Web of Science from database inception to 19th February 2026, without restrictions on language or geographic region."
     },
     {
      "label": "Results",
-     "text": "A total of 104 participants were included in the primary analysis, and 98 completed the 4-week follow-up. Immediate injection pain was lower with skin traction than without (median [interquartile range], 3 [2-4] vs. 4 [3-5]; P < 0.001)."
+     "text": "A total of 1,946 records were identified, of which 51 studies from more than 25 countries met the inclusion criteria, predominantly representing low- and lower-middle-income settings. Commonly reported capacity gaps included unreliable electricity and oxygen supply, limited monitoring capabilities, insufficient post-anesthesia and intensive care resources, and low surgical volumes."
     },
     {
      "label": "Conclusion",
-     "text": "Manual skin traction during local anesthetic infiltration reduces immediate injection pain without increasing delayed soreness, suggesting a simple, practical technique to improve patient comfort during spinal interventional procedures."
+     "text": "Anesthesia care remains profoundly unequal worldwide, with findings predominantly reflecting limitations in sub-Saharan Africa. Addressing these disparities will require coordinated and sustained investments in workforce development, infrastructure, monitoring systems, training, and equitable national health planning."
     },
     {
      "label": "Source",
-     "text": "International journal of medical sciences · 11 2026\npubmed.ncbi.nlm.nih.gov/43129195"
+     "text": "BMC anesthesiology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43133170"
     }
-   ]
+   ],
+   "viz": {
+    "level": 1,
+    "methods": {
+     "studies": 51,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
   },
   {
    "type": "Randomized trial",
@@ -215,7 +269,21 @@
      "label": "Source",
      "text": "The Journal of the Association of Physicians of India · Nov 2026\npubmed.ncbi.nlm.nih.gov/43121186"
     }
-   ]
+   ],
+   "viz": {
+    "level": 2,
+    "methods": {
+     "studies": null,
+     "n": 62,
+     "rct": true,
+     "arms": [
+      "Orotracheal Intubation using MacIntosh B",
+      "D-Blade C-MAC Video-laryngoscope"
+     ]
+    },
+    "res": {},
+    "verdict": "positive"
+   }
   },
   {
    "type": "Randomized trial",
@@ -258,7 +326,76 @@
      "label": "Source",
      "text": "Pain physician · Nov 2026\npubmed.ncbi.nlm.nih.gov/43123773"
     }
-   ]
+   ],
+   "viz": {
+    "level": 2,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": true,
+     "arms": [
+      "Stellate Ganglion Block",
+      "Combined Oral Anticholinergic and Antide"
+     ]
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Randomized trial",
+   "journal": "Pain physician",
+   "date": "Nov 2026",
+   "title_en": "",
+   "title_he": "Dose Response and Safety of Dexmedetomidine as Adjuvant to Epidural Local Anesthetic/Steroid Injectate to Improve Pain and Quality of Walking in Patients with Chronic Low Back Pain: A Randomized Controlled Trial.",
+   "summary_he": "Chronic low back pain (CLBP) is a disabling condition that impacts patients' quality of work (QOW) and activities. A prospective randomized, multicenter controlled trial. The percentages of decrease in pain scores depended on the dose of DXM, and the frequency of patients who had a ≥ 50% decrease in their pain scores was highest at 24 hours PP.",
+   "bottom_line_he": "Epidural injectate of LA/triamcinolone and DXM significantly improved the QOW and pain scores of CLBP patients in a fashion dependent on the DXM dose.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43123775/",
+   "video": [
+    "Randomized trial · Pain physician",
+    "The unique analgesic properties of dexmedetomidine (DXM) and minimal side effects due to its high selectivity have allowed…",
+    "A prospective randomized, multicenter controlled trial.",
+    "The percentages of decrease in pain scores depended on the dose of DXM, and the frequency of patients who had a ≥…",
+    "Epidural injectate of LA/triamcinolone and DXM significantly improved the QOW and pain scores of CLBP patients in a fashion dependent on the…"
+   ],
+   "slides": [
+    {
+     "label": "Randomized trial",
+     "text": "Dose Response and Safety of Dexmedetomidine as Adjuvant to Epidural Local Anesthetic/Steroid Injectate to Improve Pain and Quality of Walking in Patients with Chronic Low Back Pain: A Randomized Controlled Trial."
+    },
+    {
+     "label": "Aim",
+     "text": "The unique analgesic properties of dexmedetomidine (DXM) and minimal side effects due to its high selectivity have allowed the use of the medication for multiple indications."
+    },
+    {
+     "label": "Methods",
+     "text": "A prospective randomized, multicenter controlled trial."
+    },
+    {
+     "label": "Results",
+     "text": "The percentages of decrease in pain scores depended on the dose of DXM, and the frequency of patients who had a ≥ 50% decrease in their pain scores was highest at 24 hours PP. Significant intergroup differences appeared at and after 2 weeks, and at 3 months, 17 patients (14.2%)…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "Epidural injectate of LA/triamcinolone and DXM significantly improved the QOW and pain scores of CLBP patients in a fashion dependent on the DXM dose. DXM at a dose of 0.5 µg/kg is the optimal dose for reducing patients' pain and improving their QOW safely and…"
+    },
+    {
+     "label": "Source",
+     "text": "Pain physician · Nov 2026\npubmed.ncbi.nlm.nih.gov/43123775"
+    }
+   ],
+   "viz": {
+    "level": 2,
+    "methods": {
+     "studies": null,
+     "n": 17,
+     "rct": true
+    },
+    "res": {
+     "big": "50%"
+    },
+    "verdict": "positive"
+   }
   },
   {
    "type": "Review",
@@ -301,50 +438,17 @@
      "label": "Source",
      "text": "Frontiers in psychiatry · 11 2026\npubmed.ncbi.nlm.nih.gov/43121772"
     }
-   ]
-  },
-  {
-   "type": "Original study",
-   "journal": "European journal of anaesthesiology",
-   "date": "Jan 2027",
-   "title_en": "",
-   "title_he": "Advances in obstetric anaesthesia 2024-2025: a narrative review of influential publications.",
-   "summary_he": "Obstetric anaesthesia is a core component of anaesthetic practice in many healthcare systems, with a substantial proportion of anaesthetists providing labour ward cover as part of their on-call duties, although access to such services varies globally. Key developments were identified across five domains: maternal morbidity and mortality, including postpartum mental health and neonatal outcomes; labour epidural and neuraxial techniques; anaesthesia for caesarean section, including peri-operative pain management; and the management of complications such as postpartum haemorrhage, accidental dural puncture, and epidural… A structured literature search was undertaken covering publications in obstetric anaesthesia from January 2024 to early May 2025.",
-   "bottom_line_he": "The recent literature suggests a shift towards safer, more patient-centred obstetric anaesthesia, with growing emphasis on equity and the development of structured, evidence-based pathways to support clinical practice.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43138619/",
-   "video": [
-    "Original study · European journal of anaesthesiology",
-    "Although the initial search was systematic, study selection for detailed discussion was interpretative; this review should therefore be…",
-    "Key developments were identified across five domains: maternal morbidity and mortality, including postpartum mental health and neonatal outcomes;…",
-    "A structured literature search was undertaken covering publications in obstetric anaesthesia from January 2024 to early May 2025.",
-    "The recent literature suggests a shift towards safer, more patient-centred obstetric anaesthesia, with growing emphasis on equity and the development of structured,…"
    ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Advances in obstetric anaesthesia 2024-2025: a narrative review of influential publications."
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
     },
-    {
-     "label": "Aim",
-     "text": "Although the initial search was systematic, study selection for detailed discussion was interpretative; this review should therefore be regarded as an expert synthesis rather than a formal systematic review."
-    },
-    {
-     "label": "Methods",
-     "text": "Key developments were identified across five domains: maternal morbidity and mortality, including postpartum mental health and neonatal outcomes; labour epidural and neuraxial techniques; anaesthesia for caesarean section, including peri-operative pain management; and the management of complications such as postpartum haemorrhage, accidental dural puncture, and epidural…"
-    },
-    {
-     "label": "Results",
-     "text": "For this reason, maintaining up-to-date knowledge in obstetric anaesthesia is essential for all anaesthetists, not only subspecialists. This review highlights some of the most clinically relevant developments that may influence practice and guideline-directed care in obstetric anaesthesia."
-    },
-    {
-     "label": "Conclusion",
-     "text": "The recent literature suggests a shift towards safer, more patient-centred obstetric anaesthesia, with growing emphasis on equity and the development of structured, evidence-based pathways to support clinical practice."
-    },
-    {
-     "label": "Source",
-     "text": "European journal of anaesthesiology · Jan 2027\npubmed.ncbi.nlm.nih.gov/43138619"
-    }
-   ]
+    "res": {},
+    "verdict": "positive"
+   }
   }
  ]
 }

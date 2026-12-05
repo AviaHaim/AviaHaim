@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T22:28:10.584Z",
+ "at": "2026-12-05T22:34:34.503Z",
  "fields": [
   {
    "id": "anesthesia",
@@ -46,7 +46,24 @@
       "label": "Source",
       "text": "Journal of robotic surgery · Dec 2026\npubmed.ncbi.nlm.nih.gov/43120204"
      }
-    ]
+    ],
+    "viz": {
+     "level": 1,
+     "methods": {
+      "studies": null,
+      "n": 252,
+      "rct": false
+     },
+     "res": {
+      "effect": {
+       "kind": "OR",
+       "est": 0.26,
+       "lo": 0.14,
+       "hi": 0.47
+      }
+     },
+     "verdict": "caution"
+    }
    }
   }
  ]
