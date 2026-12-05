@@ -187,9 +187,10 @@ $('list').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!
 $('rec').onclick=async()=>{
  if(!cur)return;
  if(!window.MediaRecorder||!cv.captureStream){$('status').textContent='הדפדפן הזה לא תומך בשמירת סרטון.';return}
- const ch=[],mr=new MediaRecorder(cv.captureStream(30),{mimeType:MediaRecorder.isTypeSupported('video/webm;codecs=vp9')?'video/webm;codecs=vp9':'video/webm'});
+ const mt=['video/mp4','video/webm;codecs=vp9','video/webm'].find(t=>MediaRecorder.isTypeSupported(t))||'';const ext=mt.startsWith('video/mp4')?'mp4':'webm';
+ const ch=[],mr=new MediaRecorder(cv.captureStream(30),mt?{mimeType:mt}:{});
  mr.ondataavailable=e=>e.data.size&&ch.push(e.data);
- mr.onstop=()=>{const blob=new Blob(ch,{type:'video/webm'}),a=$('dl');a.href=URL.createObjectURL(blob);a.download='update-'+dkey+'.webm';a.click();$('status').textContent='הסרטון נשמר.'};
+ mr.onstop=()=>{const blob=new Blob(ch,{type:mt||'video/webm'}),a=$('dl');a.href=URL.createObjectURL(blob);a.download='update-'+dkey+'.'+ext;a.click();$('status').textContent='הסרטון נשמר.'};
  $('status').textContent='מקליט סרטון (ללא קול)…';mr.start();
  let idx=0;
  const s=slidesOf(cur);const tick=()=>{if(idx>=s.length-1){setTimeout(()=>mr.stop(),1500);return}idx++;drawSlide(cur,idx);setTimeout(tick,3200)};drawSlide(cur,0);setTimeout(tick,3200);
