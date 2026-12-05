@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T22:23:03.147Z",
+ "at": "2026-12-05T22:25:53.128Z",
  "fields": [
   {
    "id": "anesthesia",
@@ -19,6 +19,28 @@
      "Postoperative pain remains a concern after robot-assisted nephrectomy.",
      "Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026.",
      "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity."
+    ],
+    "slides": [
+     {
+      "label": "Meta-analysis",
+      "text": "Perioperative analgesia and recovery-related outcomes associated with ultrasound-guided regional blocks in robot-assisted nephrectomy: a systematic review and meta-analysis."
+     },
+     {
+      "label": "Aim",
+      "text": "Postoperative pain remains a concern after robot-assisted nephrectomy."
+     },
+     {
+      "label": "Results",
+      "text": "The analgesic efficacy of ultrasound-guided regional blocks in this setting remains uncertain. Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026."
+     },
+     {
+      "label": "Conclusion",
+      "text": "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity."
+     },
+     {
+      "label": "Source",
+      "text": "Journal of robotic surgery · Dec 2026\npubmed.ncbi.nlm.nih.gov/43120204"
+     }
     ]
    }
   }

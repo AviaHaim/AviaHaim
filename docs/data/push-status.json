@@ -1,13 +1,7 @@
 {
- "at": "2026-12-05T22:23:03.147Z",
+ "at": "2026-12-05T22:25:53.128Z",
  "hasConfig": true,
  "subscriptions": 1,
  "hasKeys": true,
- "results": [
-  {
-   "host": "web.push.apple.com",
-   "ok": true,
-   "status": 201
-  }
- ]
+ "results": []
 }
