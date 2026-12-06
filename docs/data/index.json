@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T22:34:34.503Z",
+ "at": "2026-12-06T08:09:38.631Z",
  "fields": [
   {
    "id": "anesthesia",
@@ -7,62 +7,57 @@
    "count": 8,
    "top": {
     "type": "Meta-analysis",
-    "journal": "Journal of robotic surgery",
-    "date": "Dec 2026",
+    "journal": "BMC ophthalmology",
+    "date": "Sep 2026",
     "title_en": "",
-    "title_he": "Perioperative analgesia and recovery-related outcomes associated with ultrasound-guided regional blocks in robot-assisted nephrectomy: a systematic review and meta-analysis.",
-    "summary_he": "Postoperative pain remains a concern after robot-assisted nephrectomy. Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026. Compared with controls, regional blocks were associated with lower pain scores at 24 h during movement (SMD = - 0.63; 95% CI: -0.96, - 0.30; P < 0.001), shorter hospital stay (WMD = - 1.05 days; 95% CI: -1.86, - 0.23; P = 0.012), and…",
-    "bottom_line_he": "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43120204/",
+    "title_he": "Topical Rho kinase inhibitors as a perioperative adjunct in fuchs endothelial corneal dystrophy: a systematic review and meta-analysis.",
+    "summary_he": "Fuchs endothelial corneal dystrophy (FECD) is the leading indication for corneal transplantation worldwide. PubMed, Embase, and Cochrane CENTRAL were searched from inception to May 2026. Four studies were included, comprising 100 patients and 131 eyes: three randomised controlled trials and one non-randomised comparative study.",
+    "bottom_line_he": "In this meta-analysis, pooled analyses of visual acuity and central corneal thickness did not demonstrate statistically significant differences favouring topical ROCK inhibitors, and the overall certainty of evidence was low to very low.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43127364/",
     "video": [
-     "Meta-analysis · Journal of robotic surgery",
-     "The analgesic efficacy of ultrasound-guided regional blocks in this setting remains uncertain.",
-     "Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception…",
-     "Compared with controls, regional blocks were associated with lower pain scores at 24 h during movement (SMD = - 0.63; 95% CI:…",
-     "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity."
+     "Meta-analysis · BMC ophthalmology",
+     "This systematic review and meta-analysis evaluates the efficacy and safety of topical ROCK inhibitors administered perioperatively in FECD…",
+     "PubMed, Embase, and Cochrane CENTRAL were searched from inception to May 2026.",
+     "Four studies were included, comprising 100 patients and 131 eyes: three randomised controlled trials and one non-randomised comparative study.",
+     "In this meta-analysis, pooled analyses of visual acuity and central corneal thickness did not demonstrate statistically significant differences favouring topical ROCK inhibitors,…"
     ],
     "slides": [
      {
       "label": "Meta-analysis",
-      "text": "Perioperative analgesia and recovery-related outcomes associated with ultrasound-guided regional blocks in robot-assisted nephrectomy: a systematic review and meta-analysis."
+      "text": "Topical Rho kinase inhibitors as a perioperative adjunct in fuchs endothelial corneal dystrophy: a systematic review and meta-analysis."
      },
      {
       "label": "Aim",
-      "text": "The analgesic efficacy of ultrasound-guided regional blocks in this setting remains uncertain."
+      "text": "This systematic review and meta-analysis evaluates the efficacy and safety of topical ROCK inhibitors administered perioperatively in FECD undergoing intraocular surgery."
      },
      {
       "label": "Methods",
-      "text": "Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026. The certainty of evidence was assessed using the GRADE approach, and clinical trial registries were also searched."
+      "text": "PubMed, Embase, and Cochrane CENTRAL were searched from inception to May 2026. Eligible studies were controlled studies of topical ROCK inhibitors in FECD undergoing intraocular surgery, including phacoemulsification, Descemet stripping, and endothelial keratoplasty."
      },
      {
       "label": "Results",
-      "text": "Compared with controls, regional blocks were associated with lower pain scores at 24 h during movement (SMD = - 0.63; 95% CI: -0.96, - 0.30; P < 0.001), shorter hospital stay (WMD = - 1.05 days; 95% CI: -1.86, - 0.23; P = 0.012), and lower PONV incidence (OR =…"
+      "text": "Four studies were included, comprising 100 patients and 131 eyes: three randomised controlled trials and one non-randomised comparative study. Pooled analysis demonstrated a non-significant standardised mean difference in BCVA favouring ripasudil (- 0.80; 95% CI - 2.26 to 0.66; p = 0.144; I² = 67.5%) and a non-significant mean difference…"
      },
      {
       "label": "Conclusion",
-      "text": "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity."
+      "text": "In this meta-analysis, pooled analyses of visual acuity and central corneal thickness did not demonstrate statistically significant differences favouring topical ROCK inhibitors, and the overall certainty of evidence was low to very low. A consistent direction of effect favouring ripasudil was observed across included studies,…"
      },
      {
       "label": "Source",
-      "text": "Journal of robotic surgery · Dec 2026\npubmed.ncbi.nlm.nih.gov/43120204"
+      "text": "BMC ophthalmology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43127364"
      }
     ],
     "viz": {
      "level": 1,
      "methods": {
       "studies": null,
-      "n": 252,
+      "n": 100,
       "rct": false
      },
      "res": {
-      "effect": {
-       "kind": "OR",
-       "est": 0.26,
-       "lo": 0.14,
-       "hi": 0.47
-      }
+      "big": "67.5%"
      },
-     "verdict": "caution"
+     "verdict": "positive"
     }
    }
   }

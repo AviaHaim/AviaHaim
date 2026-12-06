@@ -1,177 +1,59 @@
 {
- "at": "2026-12-05T22:34:34.503Z",
+ "at": "2026-12-06T08:09:38.631Z",
  "field": "הרדמה",
  "items": [
   {
    "type": "Meta-analysis",
-   "journal": "Journal of robotic surgery",
-   "date": "Dec 2026",
+   "journal": "BMC ophthalmology",
+   "date": "Sep 2026",
    "title_en": "",
-   "title_he": "Perioperative analgesia and recovery-related outcomes associated with ultrasound-guided regional blocks in robot-assisted nephrectomy: a systematic review and meta-analysis.",
-   "summary_he": "Postoperative pain remains a concern after robot-assisted nephrectomy. Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026. Compared with controls, regional blocks were associated with lower pain scores at 24 h during movement (SMD = - 0.63; 95% CI: -0.96, - 0.30; P < 0.001), shorter hospital stay (WMD = - 1.05 days; 95% CI: -1.86, - 0.23; P = 0.012), and…",
-   "bottom_line_he": "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43120204/",
+   "title_he": "Topical Rho kinase inhibitors as a perioperative adjunct in fuchs endothelial corneal dystrophy: a systematic review and meta-analysis.",
+   "summary_he": "Fuchs endothelial corneal dystrophy (FECD) is the leading indication for corneal transplantation worldwide. PubMed, Embase, and Cochrane CENTRAL were searched from inception to May 2026. Four studies were included, comprising 100 patients and 131 eyes: three randomised controlled trials and one non-randomised comparative study.",
+   "bottom_line_he": "In this meta-analysis, pooled analyses of visual acuity and central corneal thickness did not demonstrate statistically significant differences favouring topical ROCK inhibitors, and the overall certainty of evidence was low to very low.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43127364/",
    "video": [
-    "Meta-analysis · Journal of robotic surgery",
-    "The analgesic efficacy of ultrasound-guided regional blocks in this setting remains uncertain.",
-    "Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception…",
-    "Compared with controls, regional blocks were associated with lower pain scores at 24 h during movement (SMD = - 0.63; 95% CI:…",
-    "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity."
+    "Meta-analysis · BMC ophthalmology",
+    "This systematic review and meta-analysis evaluates the efficacy and safety of topical ROCK inhibitors administered perioperatively in FECD…",
+    "PubMed, Embase, and Cochrane CENTRAL were searched from inception to May 2026.",
+    "Four studies were included, comprising 100 patients and 131 eyes: three randomised controlled trials and one non-randomised comparative study.",
+    "In this meta-analysis, pooled analyses of visual acuity and central corneal thickness did not demonstrate statistically significant differences favouring topical ROCK inhibitors,…"
    ],
    "slides": [
     {
      "label": "Meta-analysis",
-     "text": "Perioperative analgesia and recovery-related outcomes associated with ultrasound-guided regional blocks in robot-assisted nephrectomy: a systematic review and meta-analysis."
+     "text": "Topical Rho kinase inhibitors as a perioperative adjunct in fuchs endothelial corneal dystrophy: a systematic review and meta-analysis."
     },
     {
      "label": "Aim",
-     "text": "The analgesic efficacy of ultrasound-guided regional blocks in this setting remains uncertain."
+     "text": "This systematic review and meta-analysis evaluates the efficacy and safety of topical ROCK inhibitors administered perioperatively in FECD undergoing intraocular surgery."
     },
     {
      "label": "Methods",
-     "text": "Eligible studies were identified by querying PubMed, Embase, the Cochrane Library, and Web of Science from database inception to March 2026. The certainty of evidence was assessed using the GRADE approach, and clinical trial registries were also searched."
+     "text": "PubMed, Embase, and Cochrane CENTRAL were searched from inception to May 2026. Eligible studies were controlled studies of topical ROCK inhibitors in FECD undergoing intraocular surgery, including phacoemulsification, Descemet stripping, and endothelial keratoplasty."
     },
     {
      "label": "Results",
-     "text": "Compared with controls, regional blocks were associated with lower pain scores at 24 h during movement (SMD = - 0.63; 95% CI: -0.96, - 0.30; P < 0.001), shorter hospital stay (WMD = - 1.05 days; 95% CI: -1.86, - 0.23; P = 0.012), and lower PONV incidence (OR =…"
+     "text": "Four studies were included, comprising 100 patients and 131 eyes: three randomised controlled trials and one non-randomised comparative study. Pooled analysis demonstrated a non-significant standardised mean difference in BCVA favouring ripasudil (- 0.80; 95% CI - 2.26 to 0.66; p = 0.144; I² = 67.5%) and a non-significant mean difference…"
     },
     {
      "label": "Conclusion",
-     "text": "These findings should be interpreted cautiously given the limited evidence base and substantial heterogeneity."
+     "text": "In this meta-analysis, pooled analyses of visual acuity and central corneal thickness did not demonstrate statistically significant differences favouring topical ROCK inhibitors, and the overall certainty of evidence was low to very low. A consistent direction of effect favouring ripasudil was observed across included studies,…"
     },
     {
      "label": "Source",
-     "text": "Journal of robotic surgery · Dec 2026\npubmed.ncbi.nlm.nih.gov/43120204"
+     "text": "BMC ophthalmology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43127364"
     }
    ],
    "viz": {
     "level": 1,
     "methods": {
      "studies": null,
-     "n": 252,
+     "n": 100,
      "rct": false
     },
     "res": {
-     "effect": {
-      "kind": "OR",
-      "est": 0.26,
-      "lo": 0.14,
-      "hi": 0.47
-     }
+     "big": "67.5%"
     },
-    "verdict": "caution"
-   }
-  },
-  {
-   "type": "Meta-analysis",
-   "journal": "Frontiers in neurology",
-   "date": "11 2026",
-   "title_en": "",
-   "title_he": "Electroacupuncture for diabetic peripheral neuropathy: evidence on efficacy and safety from a systematic review and meta-analysis.",
-   "summary_he": "Diabetic peripheral neuropathy (DPN) is a chronic complication encountered in people with diabetes worldwide, and electroacupuncture has been incorporated into some treatment regimens. Searches of nine Chinese- and English-language databases through the end of 2025 yielded 2,732 records. Pooled estimates favored electroacupuncture for both motor nerve conduction velocity (MNCV; MD = 4.34, 95% CI [3.07, 5.62], p 90%).",
-   "bottom_line_he": "The results do not establish definitive clinical efficacy and should be read cautiously.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43121278/",
-   "video": [
-    "Meta-analysis · Frontiers in neurology",
-    "We therefore examined the efficacy and safety of EA in DPN.",
-    "Searches of nine Chinese- and English-language databases through the end of 2025 yielded 2,732 records.",
-    "Pooled estimates favored electroacupuncture for both motor nerve conduction velocity (MNCV; MD = 4.34, 95% CI [3.07, 5.62], p 90%).",
-    "The results do not establish definitive clinical efficacy and should be read cautiously."
-   ],
-   "slides": [
-    {
-     "label": "Meta-analysis",
-     "text": "Electroacupuncture for diabetic peripheral neuropathy: evidence on efficacy and safety from a systematic review and meta-analysis."
-    },
-    {
-     "label": "Aim",
-     "text": "We therefore examined the efficacy and safety of EA in DPN."
-    },
-    {
-     "label": "Methods",
-     "text": "Searches of nine Chinese- and English-language databases through the end of 2025 yielded 2,732 records. The RStudio meta-analysis ultimately included 23 randomized controlled trials n = 1565 ."
-    },
-    {
-     "label": "Results",
-     "text": "Pooled estimates favored electroacupuncture for both motor nerve conduction velocity (MNCV; MD = 4.34, 95% CI [3.07, 5.62], p 90%). In subgroup analyses, comparatively favorable outcomes were seen with an 8-week course, a disease course of less than 10 years, stable waveforms, and electroacupuncture combined with medicine; estimates also varied…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "The results do not establish definitive clinical efficacy and should be read cautiously. Confirmation requires rigorously designed, high-quality RCTs conducted with standardized protocols."
-    },
-    {
-     "label": "Source",
-     "text": "Frontiers in neurology · 11 2026\npubmed.ncbi.nlm.nih.gov/43121278"
-    }
-   ],
-   "viz": {
-    "level": 1,
-    "methods": {
-     "studies": 23,
-     "n": 1565,
-     "rct": false
-    },
-    "res": {
-     "effect": {
-      "kind": "MD",
-      "est": 4.34,
-      "lo": 3.07,
-      "hi": 5.62
-     }
-    },
-    "verdict": "caution"
-   }
-  },
-  {
-   "type": "Systematic review",
-   "journal": "Journal of oral & facial pain and headache",
-   "date": "Nov 2026",
-   "title_en": "",
-   "title_he": "The efficacy of nerve block on headache intensity, frequency, and duration in patients with headache: a systematic review and meta-analysis.",
-   "summary_he": "Nerve block holds significant predictive and guiding value for subsequent minimally invasive procedures. We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (≥18 years) with cervicogenic headache who underwent nerve block. A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies further subjected to quantitative synthesis.",
-   "bottom_line_he": "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2 weeks.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43133808/",
-   "video": [
-    "Systematic review · Journal of oral & facial pain and headache",
-    "This systematic review aimed to determine the effects of nerve block on cervicogenic headache.",
-    "We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults…",
-    "A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies…",
-    "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2…"
-   ],
-   "slides": [
-    {
-     "label": "Systematic review",
-     "text": "The efficacy of nerve block on headache intensity, frequency, and duration in patients with headache: a systematic review and meta-analysis."
-    },
-    {
-     "label": "Aim",
-     "text": "This systematic review aimed to determine the effects of nerve block on cervicogenic headache."
-    },
-    {
-     "label": "Methods",
-     "text": "We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (≥18 years) with cervicogenic headache who underwent nerve block. The major outcomes were pain intensity scores, weekly headache frequency, and headache duration before and after nerve block."
-    },
-    {
-     "label": "Results",
-     "text": "A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies further subjected to quantitative synthesis. The results demonstrated that nerve block significantly alleviated pain, with a mean reduction of 1.62 points, and the effect was notable at 2…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2 weeks. Different target nerves, corticosteroid combinations, and guidance methods had no significant impact on efficacy."
-    },
-    {
-     "label": "Source",
-     "text": "Journal of oral & facial pain and headache · Nov 2026\npubmed.ncbi.nlm.nih.gov/43133808"
-    }
-   ],
-   "viz": {
-    "level": 1,
-    "methods": {
-     "studies": 17,
-     "n": 885,
-     "rct": false
-    },
-    "res": {},
     "verdict": "positive"
    }
   },
@@ -229,214 +111,305 @@
    }
   },
   {
-   "type": "Randomized trial",
-   "journal": "The Journal of the Association of Physicians of India",
+   "type": "Systematic review",
+   "journal": "Journal of oral & facial pain and headache",
    "date": "Nov 2026",
    "title_en": "",
-   "title_he": "Comparison of Hemodynamic Effects of Orotracheal Intubation using MacIntosh Blade C-MAC vs D-Blade C-MAC Video-laryngoscope in Hypertensive Patients with Normal Airway.",
-   "summary_he": "Orotracheal intubation triggers pronounced hemodynamic responses, particularly in hypertensive patients who exhibit exaggerated cardiovascular changes during laryngoscopy. This prospective randomized controlled trial was approved by the ethics committee and registered with the clinical trial registry. A total of 62 patients completed the study after 4 patients requiring multiple intubation attempts were excluded.",
-   "bottom_line_he": "The D-Blade C-MAC video laryngoscope provides superior hemodynamic stability compared with the MacIntosh blade C-MAC in hypertensive patients with normal airways.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43121186/",
+   "title_he": "The efficacy of nerve block on headache intensity, frequency, and duration in patients with headache: a systematic review and meta-analysis.",
+   "summary_he": "Nerve block holds significant predictive and guiding value for subsequent minimally invasive procedures. We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (≥18 years) with cervicogenic headache who underwent nerve block. A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies further subjected to quantitative synthesis.",
+   "bottom_line_he": "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2 weeks.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43133808/",
    "video": [
-    "Randomized trial · The Journal of the Association of Physicians of India",
-    "We hypothesized that the D-Blade C-MAC would demonstrate superior hemodynamic stability compared with the MacIntosh blade C-MAC during…",
-    "This prospective randomized controlled trial was approved by the ethics committee and registered with the clinical trial registry.",
-    "A total of 62 patients completed the study after 4 patients requiring multiple intubation attempts were excluded.",
-    "The D-Blade C-MAC video laryngoscope provides superior hemodynamic stability compared with the MacIntosh blade C-MAC in hypertensive patients with normal airways."
+    "Systematic review · Journal of oral & facial pain and headache",
+    "This systematic review aimed to determine the effects of nerve block on cervicogenic headache.",
+    "We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults…",
+    "A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies…",
+    "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2…"
    ],
    "slides": [
     {
-     "label": "Randomized trial",
-     "text": "Comparison of Hemodynamic Effects of Orotracheal Intubation using MacIntosh Blade C-MAC vs D-Blade C-MAC Video-laryngoscope in Hypertensive Patients with Normal Airway."
+     "label": "Systematic review",
+     "text": "The efficacy of nerve block on headache intensity, frequency, and duration in patients with headache: a systematic review and meta-analysis."
     },
     {
      "label": "Aim",
-     "text": "We hypothesized that the D-Blade C-MAC would demonstrate superior hemodynamic stability compared with the MacIntosh blade C-MAC during intubation in hypertensive patients, potentially improving perioperative outcomes in this high-risk subset requiring careful cardiovascular management."
+     "text": "This systematic review aimed to determine the effects of nerve block on cervicogenic headache."
     },
     {
      "label": "Methods",
-     "text": "This prospective randomized controlled trial was approved by the ethics committee and registered with the clinical trial registry. A total of 66 hypertensive patients [American Society of Anesthesiologists (ASA) physical status II, aged 18-65 years] requiring general anesthesia with endotracheal intubation were enrolled after informed…"
+     "text": "We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (≥18 years) with cervicogenic headache who underwent nerve block. The major outcomes were pain intensity scores, weekly headache frequency, and headache duration before and after nerve block."
     },
     {
      "label": "Results",
-     "text": "A total of 62 patients completed the study after 4 patients requiring multiple intubation attempts were excluded. Demographics were comparable between groups."
+     "text": "A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies further subjected to quantitative synthesis. The results demonstrated that nerve block significantly alleviated pain, with a mean reduction of 1.62 points, and the effect was notable at 2…"
     },
     {
      "label": "Conclusion",
-     "text": "The D-Blade C-MAC video laryngoscope provides superior hemodynamic stability compared with the MacIntosh blade C-MAC in hypertensive patients with normal airways."
+     "text": "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2 weeks. Different target nerves, corticosteroid combinations, and guidance methods had no significant impact on efficacy."
     },
     {
      "label": "Source",
-     "text": "The Journal of the Association of Physicians of India · Nov 2026\npubmed.ncbi.nlm.nih.gov/43121186"
+     "text": "Journal of oral & facial pain and headache · Nov 2026\npubmed.ncbi.nlm.nih.gov/43133808"
     }
    ],
    "viz": {
-    "level": 2,
+    "level": 1,
     "methods": {
-     "studies": null,
-     "n": 62,
-     "rct": true,
-     "arms": [
-      "Orotracheal Intubation using MacIntosh B",
-      "D-Blade C-MAC Video-laryngoscope"
-     ]
+     "studies": 17,
+     "n": 885,
+     "rct": false
     },
     "res": {},
     "verdict": "positive"
    }
   },
   {
-   "type": "Randomized trial",
-   "journal": "Pain physician",
-   "date": "Nov 2026",
+   "type": "Original study",
+   "journal": "Drug design, development and therapy",
+   "date": "11 2026",
    "title_en": "",
-   "title_he": "The Efficacy of Stellate Ganglion Block versus Combined Oral Anticholinergic and Antidepressant Drugs on Treatment of Idiopathic Palmar Hyperhidrosis: A Randomized Controlled Trial.",
-   "summary_he": "Primary palmar hyperhidrosis causes functional and psychosocial complications. Open-label, prospective, randomized comparative clinical trial. Forty-six patients completed follow-up (23 per group).",
-   "bottom_line_he": "In primary palmar hyperhidrosis refractory to topical therapy a symptom-guided stellate ganglion block retreatment program provided superior early symptom control and higher patient satisfaction compared with combined oral anticholinergic and antidepressant therapy, albeit with a higher risk of compensatory sweating.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43123773/",
+   "title_he": "Early Analgesia and Enhanced Recovery After Craniotomy Using Ultrasound-Guided Liposomal Bupivacaine Scalp Nerve Block: A Randomized, Double-Blind, Controlled Trial.",
+   "summary_he": "Scalp nerve block (SNB) with conventional local anesthetics provides limited postoperative analgesia after craniotomy. This prospective, randomized, double‑blind, placebo‑controlled trial randomized 102 adults undergoing elective craniotomy, of whom 98 completed the study and were included in the primary analysis (34 in the LB group, 32 in the Ropivacaine group, and 32 in the Con group). The LB group achieved the MCID versus ropivacaine and Con groups at 6 and 24 hours (all P < 0.001), although one 95% CI crossed this threshold.",
+   "bottom_line_he": "Ultrasound-guided LB SNB improved early postoperative analgesia and recovery after elective craniotomy, with the greatest analgesic effect observed at 6-24 hours.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43141914/",
    "video": [
-    "Randomized trial · Pain physician",
-    "Available therapies may be limited by tolerability or recurrence, supporting evaluation of minimally invasive sympathetic-modulating interventions.",
-    "Open-label, prospective, randomized comparative clinical trial.",
-    "Forty-six patients completed follow-up (23 per group).",
-    "In primary palmar hyperhidrosis refractory to topical therapy a symptom-guided stellate ganglion block retreatment program provided superior early symptom control and higher…"
+    "Original study · Drug design, development and therapy",
+    "Liposomal bupivacaine (LB) may offer extended relief, but data are lacking.",
+    "This prospective, randomized, double‑blind, placebo‑controlled trial randomized 102 adults undergoing elective craniotomy, of whom 98 completed the study…",
+    "The LB group achieved the MCID versus ropivacaine and Con groups at 6 and 24 hours (all P < 0.001), although one…",
+    "Ultrasound-guided LB SNB improved early postoperative analgesia and recovery after elective craniotomy, with the greatest analgesic effect observed at 6-24 hours."
    ],
    "slides": [
     {
-     "label": "Randomized trial",
-     "text": "The Efficacy of Stellate Ganglion Block versus Combined Oral Anticholinergic and Antidepressant Drugs on Treatment of Idiopathic Palmar Hyperhidrosis: A Randomized Controlled Trial."
+     "label": "Original study",
+     "text": "Early Analgesia and Enhanced Recovery After Craniotomy Using Ultrasound-Guided Liposomal Bupivacaine Scalp Nerve Block: A Randomized, Double-Blind, Controlled Trial."
     },
     {
      "label": "Aim",
-     "text": "Available therapies may be limited by tolerability or recurrence, supporting evaluation of minimally invasive sympathetic-modulating interventions."
+     "text": "Liposomal bupivacaine (LB) may offer extended relief, but data are lacking."
     },
     {
      "label": "Methods",
-     "text": "Open-label, prospective, randomized comparative clinical trial."
+     "text": "This prospective, randomized, double‑blind, placebo‑controlled trial randomized 102 adults undergoing elective craniotomy, of whom 98 completed the study and were included in the primary analysis (34 in the LB group, 32 in the Ropivacaine group, and 32 in the Con group). The primary outcome registered…"
     },
     {
      "label": "Results",
-     "text": "Forty-six patients completed follow-up (23 per group). Both groups showed significant improvement in HDSS compared with baseline (P 0.05)."
+     "text": "The LB group achieved the MCID versus ropivacaine and Con groups at 6 and 24 hours (all P < 0.001), although one 95% CI crossed this threshold. NRS-AUC was significantly lower in the LB group than in both the ropivacaine and Con groups (P < 0.001)."
     },
     {
      "label": "Conclusion",
-     "text": "In primary palmar hyperhidrosis refractory to topical therapy a symptom-guided stellate ganglion block retreatment program provided superior early symptom control and higher patient satisfaction compared with combined oral anticholinergic and antidepressant therapy, albeit with a higher risk of compensatory sweating. This minimally invasive option represents…"
+     "text": "Ultrasound-guided LB SNB improved early postoperative analgesia and recovery after elective craniotomy, with the greatest analgesic effect observed at 6-24 hours. These findings support further evaluation of LB as an opioid-sparing component of multimodal analgesia."
     },
     {
      "label": "Source",
-     "text": "Pain physician · Nov 2026\npubmed.ncbi.nlm.nih.gov/43123773"
+     "text": "Drug design, development and therapy · 11 2026\npubmed.ncbi.nlm.nih.gov/43141914"
     }
    ],
    "viz": {
-    "level": 2,
+    "level": 3,
+    "methods": {
+     "studies": null,
+     "n": 102,
+     "rct": false
+    },
+    "res": {
+     "bars": [
+      11.76,
+      12.5
+     ]
+    },
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "European journal of anaesthesiology",
+   "date": "Jan 2027",
+   "title_en": "",
+   "title_he": "Advances in obstetric anaesthesia 2024-2025: a narrative review of influential publications.",
+   "summary_he": "Obstetric anaesthesia is a core component of anaesthetic practice in many healthcare systems, with a substantial proportion of anaesthetists providing labour ward cover as part of their on-call duties, although access to such services varies globally. Key developments were identified across five domains: maternal morbidity and mortality, including postpartum mental health and neonatal outcomes; labour epidural and neuraxial techniques; anaesthesia for caesarean section, including peri-operative pain management; and the management of complications such as postpartum haemorrhage, accidental dural puncture, and epidural… A structured literature search was undertaken covering publications in obstetric anaesthesia from January 2024 to early May 2025.",
+   "bottom_line_he": "The recent literature suggests a shift towards safer, more patient-centred obstetric anaesthesia, with growing emphasis on equity and the development of structured, evidence-based pathways to support clinical practice.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43138619/",
+   "video": [
+    "Original study · European journal of anaesthesiology",
+    "Although the initial search was systematic, study selection for detailed discussion was interpretative; this review should therefore be…",
+    "Key developments were identified across five domains: maternal morbidity and mortality, including postpartum mental health and neonatal outcomes;…",
+    "A structured literature search was undertaken covering publications in obstetric anaesthesia from January 2024 to early May 2025.",
+    "The recent literature suggests a shift towards safer, more patient-centred obstetric anaesthesia, with growing emphasis on equity and the development of structured,…"
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Advances in obstetric anaesthesia 2024-2025: a narrative review of influential publications."
+    },
+    {
+     "label": "Aim",
+     "text": "Although the initial search was systematic, study selection for detailed discussion was interpretative; this review should therefore be regarded as an expert synthesis rather than a formal systematic review."
+    },
+    {
+     "label": "Methods",
+     "text": "Key developments were identified across five domains: maternal morbidity and mortality, including postpartum mental health and neonatal outcomes; labour epidural and neuraxial techniques; anaesthesia for caesarean section, including peri-operative pain management; and the management of complications such as postpartum haemorrhage, accidental dural puncture, and epidural…"
+    },
+    {
+     "label": "Results",
+     "text": "For this reason, maintaining up-to-date knowledge in obstetric anaesthesia is essential for all anaesthetists, not only subspecialists. This review highlights some of the most clinically relevant developments that may influence practice and guideline-directed care in obstetric anaesthesia."
+    },
+    {
+     "label": "Conclusion",
+     "text": "The recent literature suggests a shift towards safer, more patient-centred obstetric anaesthesia, with growing emphasis on equity and the development of structured, evidence-based pathways to support clinical practice."
+    },
+    {
+     "label": "Source",
+     "text": "European journal of anaesthesiology · Jan 2027\npubmed.ncbi.nlm.nih.gov/43138619"
+    }
+   ],
+   "viz": {
+    "level": 4,
     "methods": {
      "studies": null,
      "n": null,
-     "rct": true,
-     "arms": [
-      "Stellate Ganglion Block",
-      "Combined Oral Anticholinergic and Antide"
-     ]
+     "rct": false
     },
     "res": {},
     "verdict": "positive"
    }
   },
   {
-   "type": "Randomized trial",
-   "journal": "Pain physician",
-   "date": "Nov 2026",
+   "type": "Original study",
+   "journal": "Journal of investigative medicine high impact case reports",
+   "date": "12 2026",
    "title_en": "",
-   "title_he": "Dose Response and Safety of Dexmedetomidine as Adjuvant to Epidural Local Anesthetic/Steroid Injectate to Improve Pain and Quality of Walking in Patients with Chronic Low Back Pain: A Randomized Controlled Trial.",
-   "summary_he": "Chronic low back pain (CLBP) is a disabling condition that impacts patients' quality of work (QOW) and activities. A prospective randomized, multicenter controlled trial. The percentages of decrease in pain scores depended on the dose of DXM, and the frequency of patients who had a ≥ 50% decrease in their pain scores was highest at 24 hours PP.",
-   "bottom_line_he": "Epidural injectate of LA/triamcinolone and DXM significantly improved the QOW and pain scores of CLBP patients in a fashion dependent on the DXM dose.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43123775/",
+   "title_he": "Hyperacute Bronchoscopy Following Massive Perioperative Aspiration: A Case Series.",
+   "summary_he": "Pulmonary aspiration during anesthesia care is a rare but potentially life-threatening complication. All patients demonstrated rapid improvement in oxygenation and respiratory compliance and were extubated within 24 hours and discharged without respiratory complications.",
+   "bottom_line_he": "This case report suggests that prioritizing hyperacute bronchoscopy ahead of conventional supportive care alone may help reduce the risk of respiratory compromise following massive aspiration.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43127860/",
    "video": [
-    "Randomized trial · Pain physician",
-    "The unique analgesic properties of dexmedetomidine (DXM) and minimal side effects due to its high selectivity have allowed…",
-    "A prospective randomized, multicenter controlled trial.",
-    "The percentages of decrease in pain scores depended on the dose of DXM, and the frequency of patients who had a ≥…",
-    "Epidural injectate of LA/triamcinolone and DXM significantly improved the QOW and pain scores of CLBP patients in a fashion dependent on the…"
+    "Original study · Journal of investigative medicine high impact case reports",
+    "Pulmonary aspiration during anesthesia care is a rare but potentially life-threatening complication.",
+    "All patients demonstrated rapid improvement in oxygenation and respiratory compliance and were extubated within 24 hours and discharged without respiratory complications.",
+    "This case report suggests that prioritizing hyperacute bronchoscopy ahead of conventional supportive care alone may help reduce the risk of respiratory compromise…"
    ],
    "slides": [
     {
-     "label": "Randomized trial",
-     "text": "Dose Response and Safety of Dexmedetomidine as Adjuvant to Epidural Local Anesthetic/Steroid Injectate to Improve Pain and Quality of Walking in Patients with Chronic Low Back Pain: A Randomized Controlled Trial."
+     "label": "Original study",
+     "text": "Hyperacute Bronchoscopy Following Massive Perioperative Aspiration: A Case Series."
     },
     {
      "label": "Aim",
-     "text": "The unique analgesic properties of dexmedetomidine (DXM) and minimal side effects due to its high selectivity have allowed the use of the medication for multiple indications."
-    },
-    {
-     "label": "Methods",
-     "text": "A prospective randomized, multicenter controlled trial."
+     "text": "Pulmonary aspiration during anesthesia care is a rare but potentially life-threatening complication."
     },
     {
      "label": "Results",
-     "text": "The percentages of decrease in pain scores depended on the dose of DXM, and the frequency of patients who had a ≥ 50% decrease in their pain scores was highest at 24 hours PP. Significant intergroup differences appeared at and after 2 weeks, and at 3 months, 17 patients (14.2%)…"
+     "text": "All patients demonstrated rapid improvement in oxygenation and respiratory compliance and were extubated within 24 hours and discharged without respiratory complications."
     },
     {
      "label": "Conclusion",
-     "text": "Epidural injectate of LA/triamcinolone and DXM significantly improved the QOW and pain scores of CLBP patients in a fashion dependent on the DXM dose. DXM at a dose of 0.5 µg/kg is the optimal dose for reducing patients' pain and improving their QOW safely and…"
+     "text": "This case report suggests that prioritizing hyperacute bronchoscopy ahead of conventional supportive care alone may help reduce the risk of respiratory compromise following massive aspiration."
     },
     {
      "label": "Source",
-     "text": "Pain physician · Nov 2026\npubmed.ncbi.nlm.nih.gov/43123775"
+     "text": "Journal of investigative medicine high impact case reports · 12 2026\npubmed.ncbi.nlm.nih.gov/43127860"
     }
    ],
    "viz": {
-    "level": 2,
+    "level": 4,
     "methods": {
      "studies": null,
-     "n": 17,
-     "rct": true
+     "n": null,
+     "rct": false
     },
-    "res": {
-     "big": "50%"
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "Paediatric anaesthesia",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Transient Aphonia During Spinal Anesthesia in an Infant: A Case Report.",
+   "summary_he": "To describe the clinical presentation and pathophysiological mechanisms of transient aphonia following spinal anesthesia in an infant, a rare event mimicking a life-threatening high spinal block. An 8-week-old, 5 kg infant developed immediate, transient aphonia following the intrathecal injection for elective inguinal hernia repair.",
+   "bottom_line_he": "Recognizing this benign presentation prevents unnecessary airway interventions.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43133147/",
+   "video": [
+    "Original study · Paediatric anaesthesia",
+    "To describe the clinical presentation and pathophysiological mechanisms of transient aphonia following spinal anesthesia in an infant, a…",
+    "An 8-week-old, 5 kg infant developed immediate, transient aphonia following the intrathecal injection for elective inguinal hernia repair.",
+    "Recognizing this benign presentation prevents unnecessary airway interventions."
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Transient Aphonia During Spinal Anesthesia in an Infant: A Case Report."
     },
+    {
+     "label": "Aim",
+     "text": "To describe the clinical presentation and pathophysiological mechanisms of transient aphonia following spinal anesthesia in an infant, a rare event mimicking a life-threatening high spinal block."
+    },
+    {
+     "label": "Results",
+     "text": "An 8-week-old, 5 kg infant developed immediate, transient aphonia following the intrathecal injection for elective inguinal hernia repair."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Recognizing this benign presentation prevents unnecessary airway interventions."
+    },
+    {
+     "label": "Source",
+     "text": "Paediatric anaesthesia · Dec 2026\npubmed.ncbi.nlm.nih.gov/43133147"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
     "verdict": "positive"
    }
   },
   {
    "type": "Review",
-   "journal": "Frontiers in psychiatry",
+   "journal": "Frontiers in pharmacology",
    "date": "11 2026",
    "title_en": "",
-   "title_he": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
-   "summary_he": "Rapid symptom relief remains an important unmet need in treatment-resistant depression (TRD) and in depressive episodes accompanied by acute suicidal ideation or behavior. N-methyl-D-aspartate (NMDA)-receptor blockade, increased α-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) throughput, and brain-derived neurotrophic factor (BDNF)-tropomyosin receptor kinase B (TrkB)-mechanistic target of rapamycin complex 1 (mTORC1) signaling provide a predominantly preclinical account of rapid synaptic plasticity, and randomized trials show improvement in depressive symptoms within hours to days. Nitrous oxide has encouraging phase 2 evidence, though the primary-outcome point estimate was modest with wide confidence intervals and narrowly missed conventional statistical significance.",
-   "bottom_line_he": "This is a narrative review without formal meta-analysis; findings should be interpreted considering heterogeneous trial designs and variable sample sizes.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43121772/",
+   "title_he": "Perioperative brain health: a pharmacological gambit - an integrative perspective on the neuroprotective and neurotoxic mechanisms of anesthetic drugs.",
+   "summary_he": "Perioperative neurocognitive disorders (PND) represent one of the major challenges in the rehabilitation of elderly surgical patients.​ Their occurrence results from the complex interplay of surgical stress, patient vulnerability, and anesthetic drugs. This narrative review integrates animal and in vitro studies with human physiological studies, observational cohorts, randomized trials, and evidence syntheses. This framework focuses on four core axes: 1) Neuroinflammation and Immune Regulation, 2) Neural Network Synchrony and Synaptic Plasticity, 3) Sleep-Wake Cycle and Brain Homeostasis, and 4) Epigenetic Programming and Long-term Vulnerability.",
+   "bottom_line_he": "Predominantly preclinical evidence suggests that different drugs can exert divergent effects on the same pathological axis (e.g., dexmedetomidine suppresses neuroinflammation, whereas sevoflurane may exacerbate it), while the same drug can have interwoven benefits and drawbacks across different axes (e.g., propofol…",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43129406/",
    "video": [
-    "Review · Frontiers in psychiatry",
-    "This narrative review examines anesthetic and perioperative drugs that have been proposed as rapid-acting antidepressants.",
-    "N-methyl-D-aspartate (NMDA)-receptor blockade, increased α-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) throughput, and brain-derived neurotrophic factor (BDNF)-tropomyosin receptor kinase B (TrkB)-mechanistic target…",
-    "Nitrous oxide has encouraging phase 2 evidence, though the primary-outcome point estimate was modest with wide confidence intervals and narrowly missed conventional…",
-    "This is a narrative review without formal meta-analysis; findings should be interpreted considering heterogeneous trial designs and variable sample sizes."
+    "Review · Frontiers in pharmacology",
+    "Traditional review models, which categorize by drug class, fragment the holistic picture of how anesthetics act upon shared…",
+    "This narrative review integrates animal and in vitro studies with human physiological studies, observational cohorts, randomized trials, and…",
+    "This framework focuses on four core axes: 1) Neuroinflammation and Immune Regulation, 2) Neural Network Synchrony and Synaptic Plasticity, 3) Sleep-Wake Cycle…",
+    "Predominantly preclinical evidence suggests that different drugs can exert divergent effects on the same pathological axis (e.g., dexmedetomidine suppresses neuroinflammation, whereas sevoflurane…"
    ],
    "slides": [
     {
      "label": "Review",
-     "text": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries."
+     "text": "Perioperative brain health: a pharmacological gambit - an integrative perspective on the neuroprotective and neurotoxic mechanisms of anesthetic drugs."
     },
     {
      "label": "Aim",
-     "text": "This narrative review examines anesthetic and perioperative drugs that have been proposed as rapid-acting antidepressants."
+     "text": "Traditional review models, which categorize by drug class, fragment the holistic picture of how anesthetics act upon shared pathophysiological networks, making it difficult to decipher the common basis and differential roots of their heterogeneous cognitive effects."
     },
     {
      "label": "Methods",
-     "text": "N-methyl-D-aspartate (NMDA)-receptor blockade, increased α-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) throughput, and brain-derived neurotrophic factor (BDNF)-tropomyosin receptor kinase B (TrkB)-mechanistic target of rapamycin complex 1 (mTORC1) signaling provide a predominantly preclinical account of rapid synaptic plasticity, and randomized trials show improvement in depressive symptoms within hours to days."
+     "text": "This narrative review integrates animal and in vitro studies with human physiological studies, observational cohorts, randomized trials, and evidence syntheses."
     },
     {
      "label": "Results",
-     "text": "Nitrous oxide has encouraging phase 2 evidence, though the primary-outcome point estimate was modest with wide confidence intervals and narrowly missed conventional statistical significance."
+     "text": "This framework focuses on four core axes: 1) Neuroinflammation and Immune Regulation, 2) Neural Network Synchrony and Synaptic Plasticity, 3) Sleep-Wake Cycle and Brain Homeostasis, and 4) Epigenetic Programming and Long-term Vulnerability."
     },
     {
      "label": "Conclusion",
-     "text": "This is a narrative review without formal meta-analysis; findings should be interpreted considering heterogeneous trial designs and variable sample sizes."
+     "text": "Predominantly preclinical evidence suggests that different drugs can exert divergent effects on the same pathological axis (e.g., dexmedetomidine suppresses neuroinflammation, whereas sevoflurane may exacerbate it), while the same drug can have interwoven benefits and drawbacks across different axes (e.g., propofol combines reported anti-inflammatory properties with…"
     },
     {
      "label": "Source",
-     "text": "Frontiers in psychiatry · 11 2026\npubmed.ncbi.nlm.nih.gov/43121772"
+     "text": "Frontiers in pharmacology · 11 2026\npubmed.ncbi.nlm.nih.gov/43129406"
     }
    ],
    "viz": {
