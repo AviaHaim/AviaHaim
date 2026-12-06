@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T08:09:38.631Z",
+ "at": "2026-12-06T08:45:26.652Z",
  "field": "הרדמה",
  "items": [
   {
@@ -158,6 +158,59 @@
      "studies": 17,
      "n": 885,
      "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Randomized trial",
+   "journal": "Drug design, development and therapy",
+   "date": "11 2026",
+   "title_en": "",
+   "title_he": "Effect of Preoperative Ultrasound-Guided Stellate Ganglion Block on the Quality of Early Postoperative Recovery After Uvulopalatopharyngoplasty: A Randomized, Double-Blind, Controlled Trial.",
+   "summary_he": "This prospective, randomized, double-blind, single-center controlled trial evaluated whether preoperative ultrasound-guided stellate ganglion block (SGB) improves early postoperative recovery in patients undergoing uvulopalatopharyngoplasty (UPPP). Sixty patients scheduled for UPPP under general anesthesia were randomly assigned to receive either preoperative ultrasound-guided right-sided SGB with 6 mL 0.2% ropivacaine (SGB group, n=30) or no nerve block (Control group, n=30). Global QoR-40 scores at 24 h postoperatively were significantly higher in the SGB group than in the control group (180.70 ± 6.72 vs 170.56 ± 8.78; mean difference 10.14, 95% CI 6.09 to 14.17; P < 0.001).",
+   "bottom_line_he": "Preoperative ultrasound-guided SGB was associated with improved early recovery quality after UPPP, with benefits concentrated in the emotional, psychological and functional domains rather than in acute analgesia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43128817/",
+   "video": [
+    "Randomized trial · Drug design, development and therapy",
+    "This prospective, randomized, double-blind, single-center controlled trial evaluated whether preoperative ultrasound-guided stellate ganglion block (SGB) improves early postoperative…",
+    "Sixty patients scheduled for UPPP under general anesthesia were randomly assigned to receive either preoperative ultrasound-guided right-sided SGB…",
+    "Global QoR-40 scores at 24 h postoperatively were significantly higher in the SGB group than in the control group (180.70 ± 6.72…",
+    "Preoperative ultrasound-guided SGB was associated with improved early recovery quality after UPPP, with benefits concentrated in the emotional, psychological and functional domains…"
+   ],
+   "slides": [
+    {
+     "label": "Randomized trial",
+     "text": "Effect of Preoperative Ultrasound-Guided Stellate Ganglion Block on the Quality of Early Postoperative Recovery After Uvulopalatopharyngoplasty: A Randomized, Double-Blind, Controlled Trial."
+    },
+    {
+     "label": "Aim",
+     "text": "This prospective, randomized, double-blind, single-center controlled trial evaluated whether preoperative ultrasound-guided stellate ganglion block (SGB) improves early postoperative recovery in patients undergoing uvulopalatopharyngoplasty (UPPP)."
+    },
+    {
+     "label": "Methods",
+     "text": "Sixty patients scheduled for UPPP under general anesthesia were randomly assigned to receive either preoperative ultrasound-guided right-sided SGB with 6 mL 0.2% ropivacaine (SGB group, n=30) or no nerve block (Control group, n=30). The primary outcome was the global 40-item Quality of Recovery (QoR-40) score…"
+    },
+    {
+     "label": "Results",
+     "text": "Global QoR-40 scores at 24 h postoperatively were significantly higher in the SGB group than in the control group (180.70 ± 6.72 vs 170.56 ± 8.78; mean difference 10.14, 95% CI 6.09 to 14.17; P < 0.001). Domain-level analysis showed significantly higher scores in the SGB group for emotional state,…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "Preoperative ultrasound-guided SGB was associated with improved early recovery quality after UPPP, with benefits concentrated in the emotional, psychological and functional domains rather than in acute analgesia. These findings should be interpreted in the context of a small, single-center, all-male sample and a 24-h follow-up."
+    },
+    {
+     "label": "Source",
+     "text": "Drug design, development and therapy · 11 2026\npubmed.ncbi.nlm.nih.gov/43128817"
+    }
+   ],
+   "viz": {
+    "level": 2,
+    "methods": {
+     "studies": null,
+     "n": 30,
+     "rct": true
     },
     "res": {},
     "verdict": "positive"
@@ -357,59 +410,6 @@
     {
      "label": "Source",
      "text": "Paediatric anaesthesia · Dec 2026\npubmed.ncbi.nlm.nih.gov/43133147"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Review",
-   "journal": "Frontiers in pharmacology",
-   "date": "11 2026",
-   "title_en": "",
-   "title_he": "Perioperative brain health: a pharmacological gambit - an integrative perspective on the neuroprotective and neurotoxic mechanisms of anesthetic drugs.",
-   "summary_he": "Perioperative neurocognitive disorders (PND) represent one of the major challenges in the rehabilitation of elderly surgical patients.​ Their occurrence results from the complex interplay of surgical stress, patient vulnerability, and anesthetic drugs. This narrative review integrates animal and in vitro studies with human physiological studies, observational cohorts, randomized trials, and evidence syntheses. This framework focuses on four core axes: 1) Neuroinflammation and Immune Regulation, 2) Neural Network Synchrony and Synaptic Plasticity, 3) Sleep-Wake Cycle and Brain Homeostasis, and 4) Epigenetic Programming and Long-term Vulnerability.",
-   "bottom_line_he": "Predominantly preclinical evidence suggests that different drugs can exert divergent effects on the same pathological axis (e.g., dexmedetomidine suppresses neuroinflammation, whereas sevoflurane may exacerbate it), while the same drug can have interwoven benefits and drawbacks across different axes (e.g., propofol…",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43129406/",
-   "video": [
-    "Review · Frontiers in pharmacology",
-    "Traditional review models, which categorize by drug class, fragment the holistic picture of how anesthetics act upon shared…",
-    "This narrative review integrates animal and in vitro studies with human physiological studies, observational cohorts, randomized trials, and…",
-    "This framework focuses on four core axes: 1) Neuroinflammation and Immune Regulation, 2) Neural Network Synchrony and Synaptic Plasticity, 3) Sleep-Wake Cycle…",
-    "Predominantly preclinical evidence suggests that different drugs can exert divergent effects on the same pathological axis (e.g., dexmedetomidine suppresses neuroinflammation, whereas sevoflurane…"
-   ],
-   "slides": [
-    {
-     "label": "Review",
-     "text": "Perioperative brain health: a pharmacological gambit - an integrative perspective on the neuroprotective and neurotoxic mechanisms of anesthetic drugs."
-    },
-    {
-     "label": "Aim",
-     "text": "Traditional review models, which categorize by drug class, fragment the holistic picture of how anesthetics act upon shared pathophysiological networks, making it difficult to decipher the common basis and differential roots of their heterogeneous cognitive effects."
-    },
-    {
-     "label": "Methods",
-     "text": "This narrative review integrates animal and in vitro studies with human physiological studies, observational cohorts, randomized trials, and evidence syntheses."
-    },
-    {
-     "label": "Results",
-     "text": "This framework focuses on four core axes: 1) Neuroinflammation and Immune Regulation, 2) Neural Network Synchrony and Synaptic Plasticity, 3) Sleep-Wake Cycle and Brain Homeostasis, and 4) Epigenetic Programming and Long-term Vulnerability."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Predominantly preclinical evidence suggests that different drugs can exert divergent effects on the same pathological axis (e.g., dexmedetomidine suppresses neuroinflammation, whereas sevoflurane may exacerbate it), while the same drug can have interwoven benefits and drawbacks across different axes (e.g., propofol combines reported anti-inflammatory properties with…"
-    },
-    {
-     "label": "Source",
-     "text": "Frontiers in pharmacology · 11 2026\npubmed.ncbi.nlm.nih.gov/43129406"
     }
    ],
    "viz": {
