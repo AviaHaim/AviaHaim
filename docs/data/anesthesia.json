@@ -1,59 +1,57 @@
 {
- "at": "2026-12-06T08:45:26.652Z",
+ "at": "2026-12-07T08:32:09.537Z",
  "field": "הרדמה",
  "items": [
   {
    "type": "Meta-analysis",
-   "journal": "BMC ophthalmology",
-   "date": "Sep 2026",
+   "journal": "Journal of oral & facial pain and headache",
+   "date": "Nov 2026",
    "title_en": "",
-   "title_he": "Topical Rho kinase inhibitors as a perioperative adjunct in fuchs endothelial corneal dystrophy: a systematic review and meta-analysis.",
-   "summary_he": "Fuchs endothelial corneal dystrophy (FECD) is the leading indication for corneal transplantation worldwide. PubMed, Embase, and Cochrane CENTRAL were searched from inception to May 2026. Four studies were included, comprising 100 patients and 131 eyes: three randomised controlled trials and one non-randomised comparative study.",
-   "bottom_line_he": "In this meta-analysis, pooled analyses of visual acuity and central corneal thickness did not demonstrate statistically significant differences favouring topical ROCK inhibitors, and the overall certainty of evidence was low to very low.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43127364/",
+   "title_he": "The efficacy of nerve block on headache intensity, frequency, and duration in patients with headache: a systematic review and meta-analysis.",
+   "summary_he": "Nerve block holds significant predictive and guiding value for subsequent minimally invasive procedures. We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (≥18 years) with cervicogenic headache who underwent nerve block. A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies further subjected to quantitative synthesis.",
+   "bottom_line_he": "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2 weeks.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43133808/",
    "video": [
-    "Meta-analysis · BMC ophthalmology",
-    "This systematic review and meta-analysis evaluates the efficacy and safety of topical ROCK inhibitors administered perioperatively in FECD…",
-    "PubMed, Embase, and Cochrane CENTRAL were searched from inception to May 2026.",
-    "Four studies were included, comprising 100 patients and 131 eyes: three randomised controlled trials and one non-randomised comparative study.",
-    "In this meta-analysis, pooled analyses of visual acuity and central corneal thickness did not demonstrate statistically significant differences favouring topical ROCK inhibitors,…"
+    "Meta-analysis · Journal of oral & facial pain and headache",
+    "This systematic review aimed to determine the effects of nerve block on cervicogenic headache.",
+    "We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults…",
+    "A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies…",
+    "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2…"
    ],
    "slides": [
     {
      "label": "Meta-analysis",
-     "text": "Topical Rho kinase inhibitors as a perioperative adjunct in fuchs endothelial corneal dystrophy: a systematic review and meta-analysis."
+     "text": "The efficacy of nerve block on headache intensity, frequency, and duration in patients with headache: a systematic review and meta-analysis."
     },
     {
      "label": "Aim",
-     "text": "This systematic review and meta-analysis evaluates the efficacy and safety of topical ROCK inhibitors administered perioperatively in FECD undergoing intraocular surgery."
+     "text": "This systematic review aimed to determine the effects of nerve block on cervicogenic headache."
     },
     {
      "label": "Methods",
-     "text": "PubMed, Embase, and Cochrane CENTRAL were searched from inception to May 2026. Eligible studies were controlled studies of topical ROCK inhibitors in FECD undergoing intraocular surgery, including phacoemulsification, Descemet stripping, and endothelial keratoplasty."
+     "text": "We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (≥18 years) with cervicogenic headache who underwent nerve block. The major outcomes were pain intensity scores, weekly headache frequency, and headache duration before and after nerve block."
     },
     {
      "label": "Results",
-     "text": "Four studies were included, comprising 100 patients and 131 eyes: three randomised controlled trials and one non-randomised comparative study. Pooled analysis demonstrated a non-significant standardised mean difference in BCVA favouring ripasudil (- 0.80; 95% CI - 2.26 to 0.66; p = 0.144; I² = 67.5%) and a non-significant mean difference…"
+     "text": "A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies further subjected to quantitative synthesis. The results demonstrated that nerve block significantly alleviated pain, with a mean reduction of 1.62 points, and the effect was notable at 2…"
     },
     {
      "label": "Conclusion",
-     "text": "In this meta-analysis, pooled analyses of visual acuity and central corneal thickness did not demonstrate statistically significant differences favouring topical ROCK inhibitors, and the overall certainty of evidence was low to very low. A consistent direction of effect favouring ripasudil was observed across included studies,…"
+     "text": "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2 weeks. Different target nerves, corticosteroid combinations, and guidance methods had no significant impact on efficacy."
     },
     {
      "label": "Source",
-     "text": "BMC ophthalmology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43127364"
+     "text": "Journal of oral & facial pain and headache · Nov 2026\npubmed.ncbi.nlm.nih.gov/43133808"
     }
    ],
    "viz": {
     "level": 1,
     "methods": {
-     "studies": null,
-     "n": 100,
+     "studies": 17,
+     "n": 885,
      "rct": false
     },
-    "res": {
-     "big": "67.5%"
-    },
+    "res": {},
     "verdict": "positive"
    }
   },
@@ -111,53 +109,57 @@
    }
   },
   {
-   "type": "Systematic review",
-   "journal": "Journal of oral & facial pain and headache",
-   "date": "Nov 2026",
+   "type": "Randomized trial",
+   "journal": "BMC anesthesiology",
+   "date": "Sep 2026",
    "title_en": "",
-   "title_he": "The efficacy of nerve block on headache intensity, frequency, and duration in patients with headache: a systematic review and meta-analysis.",
-   "summary_he": "Nerve block holds significant predictive and guiding value for subsequent minimally invasive procedures. We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (≥18 years) with cervicogenic headache who underwent nerve block. A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies further subjected to quantitative synthesis.",
-   "bottom_line_he": "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2 weeks.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43133808/",
+   "title_he": "A randomized, double-blind trial comparing the effects of prophylactic norepinephrine versus phenylephrine infusion on umbilical artery hemodynamics during spinal anesthesia for elective cesarean delivery.",
+   "summary_he": "Hypotension following neuraxial anesthesia is one of the most common complications during cesarean delivery. Seventy-six parturients scheduled for elective cesarean delivery under neuraxial anesthesia with ropivacaine were randomly assigned to receive either phenylephrine (50 µg/min) or norepinephrine (4 µg/min) via titration to maintain systolic blood pressure at baseline. No significant differences were found between groups in umbilical artery blood gases or vascular resistance indices (S/D, PI, RI) at any time point.",
+   "bottom_line_he": "Both phenylephrine and norepinephrine demonstrated comparable effects on neonatal acid-base status, umbilical artery vascular resistance, and maternal hemodynamic stability.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43133216/",
    "video": [
-    "Systematic review · Journal of oral & facial pain and headache",
-    "This systematic review aimed to determine the effects of nerve block on cervicogenic headache.",
-    "We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults…",
-    "A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies…",
-    "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2…"
+    "Randomized trial · BMC anesthesiology",
+    "This study aimed to evaluate the effects of phenylephrine and norepinephrine on placental vascular resistance under neuraxial anesthesia…",
+    "Seventy-six parturients scheduled for elective cesarean delivery under neuraxial anesthesia with ropivacaine were randomly assigned to receive either…",
+    "No significant differences were found between groups in umbilical artery blood gases or vascular resistance indices (S/D, PI, RI) at any time…",
+    "Both phenylephrine and norepinephrine demonstrated comparable effects on neonatal acid-base status, umbilical artery vascular resistance, and maternal hemodynamic stability."
    ],
    "slides": [
     {
-     "label": "Systematic review",
-     "text": "The efficacy of nerve block on headache intensity, frequency, and duration in patients with headache: a systematic review and meta-analysis."
+     "label": "Randomized trial",
+     "text": "A randomized, double-blind trial comparing the effects of prophylactic norepinephrine versus phenylephrine infusion on umbilical artery hemodynamics during spinal anesthesia for elective cesarean delivery."
     },
     {
      "label": "Aim",
-     "text": "This systematic review aimed to determine the effects of nerve block on cervicogenic headache."
+     "text": "This study aimed to evaluate the effects of phenylephrine and norepinephrine on placental vascular resistance under neuraxial anesthesia for cesarean section using Doppler ultrasonography."
     },
     {
      "label": "Methods",
-     "text": "We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (≥18 years) with cervicogenic headache who underwent nerve block. The major outcomes were pain intensity scores, weekly headache frequency, and headache duration before and after nerve block."
+     "text": "Seventy-six parturients scheduled for elective cesarean delivery under neuraxial anesthesia with ropivacaine were randomly assigned to receive either phenylephrine (50 µg/min) or norepinephrine (4 µg/min) via titration to maintain systolic blood pressure at baseline. Doppler ultrasonography was used to measure the systolic-to-diastolic velocity ratio (S/D),…"
     },
     {
      "label": "Results",
-     "text": "A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies further subjected to quantitative synthesis. The results demonstrated that nerve block significantly alleviated pain, with a mean reduction of 1.62 points, and the effect was notable at 2…"
+     "text": "No significant differences were found between groups in umbilical artery blood gases or vascular resistance indices (S/D, PI, RI) at any time point. Within-group measurements remained stable."
     },
     {
      "label": "Conclusion",
-     "text": "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2 weeks. Different target nerves, corticosteroid combinations, and guidance methods had no significant impact on efficacy."
+     "text": "Both phenylephrine and norepinephrine demonstrated comparable effects on neonatal acid-base status, umbilical artery vascular resistance, and maternal hemodynamic stability."
     },
     {
      "label": "Source",
-     "text": "Journal of oral & facial pain and headache · Nov 2026\npubmed.ncbi.nlm.nih.gov/43133808"
+     "text": "BMC anesthesiology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43133216"
     }
    ],
    "viz": {
-    "level": 1,
+    "level": 2,
     "methods": {
-     "studies": 17,
-     "n": 885,
-     "rct": false
+     "studies": null,
+     "n": null,
+     "rct": true,
+     "arms": [
+      "prophylactic norepinephrine",
+      "phenylephrine"
+     ]
     },
     "res": {},
     "verdict": "positive"
@@ -165,51 +167,51 @@
   },
   {
    "type": "Randomized trial",
-   "journal": "Drug design, development and therapy",
-   "date": "11 2026",
+   "journal": "Psychotherapy and psychosomatics",
+   "date": "Nov 2026",
    "title_en": "",
-   "title_he": "Effect of Preoperative Ultrasound-Guided Stellate Ganglion Block on the Quality of Early Postoperative Recovery After Uvulopalatopharyngoplasty: A Randomized, Double-Blind, Controlled Trial.",
-   "summary_he": "This prospective, randomized, double-blind, single-center controlled trial evaluated whether preoperative ultrasound-guided stellate ganglion block (SGB) improves early postoperative recovery in patients undergoing uvulopalatopharyngoplasty (UPPP). Sixty patients scheduled for UPPP under general anesthesia were randomly assigned to receive either preoperative ultrasound-guided right-sided SGB with 6 mL 0.2% ropivacaine (SGB group, n=30) or no nerve block (Control group, n=30). Global QoR-40 scores at 24 h postoperatively were significantly higher in the SGB group than in the control group (180.70 ± 6.72 vs 170.56 ± 8.78; mean difference 10.14, 95% CI 6.09 to 14.17; P < 0.001).",
-   "bottom_line_he": "Preoperative ultrasound-guided SGB was associated with improved early recovery quality after UPPP, with benefits concentrated in the emotional, psychological and functional domains rather than in acute analgesia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43128817/",
+   "title_he": "Effectiveness of Combined Cognitive Processing Therapy with Stellate Ganglion Block: An Open-Label Randomized Wait-List Clinical Trial.",
+   "summary_he": "Posttraumatic stress disorder (PTSD) is common among military personnel and veterans and is associated with numerous psychological problems and negative outcomes. In this open-label randomized wait-list trial, 86 military personnel and veterans were assigned to receive SGB before or after massed CPT. Relative to baseline, PCL-5 scores decreased in both groups (SGB-before-CPT: F(12,724) = 23.4, p < 0.001; SGB-after-CPT: F(12,724) = 21.1, p < 0.001), but reductions in PTSD symptoms were faster in SGB-before-CPT.",
+   "bottom_line_he": "Results support SGB increasing CPT's effectiveness when received prior to CPT.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43142672/",
    "video": [
-    "Randomized trial · Drug design, development and therapy",
-    "This prospective, randomized, double-blind, single-center controlled trial evaluated whether preoperative ultrasound-guided stellate ganglion block (SGB) improves early postoperative…",
-    "Sixty patients scheduled for UPPP under general anesthesia were randomly assigned to receive either preoperative ultrasound-guided right-sided SGB…",
-    "Global QoR-40 scores at 24 h postoperatively were significantly higher in the SGB group than in the control group (180.70 ± 6.72…",
-    "Preoperative ultrasound-guided SGB was associated with improved early recovery quality after UPPP, with benefits concentrated in the emotional, psychological and functional domains…"
+    "Randomized trial · Psychotherapy and psychosomatics",
+    "The effectiveness of CPT combined with SGB remains understudied.",
+    "In this open-label randomized wait-list trial, 86 military personnel and veterans were assigned to receive SGB before or…",
+    "Relative to baseline, PCL-5 scores decreased in both groups (SGB-before-CPT: F(12,724) = 23.4, p < 0.001; SGB-after-CPT: F(12,724) = 21.1, p <…",
+    "Results support SGB increasing CPT's effectiveness when received prior to CPT."
    ],
    "slides": [
     {
      "label": "Randomized trial",
-     "text": "Effect of Preoperative Ultrasound-Guided Stellate Ganglion Block on the Quality of Early Postoperative Recovery After Uvulopalatopharyngoplasty: A Randomized, Double-Blind, Controlled Trial."
+     "text": "Effectiveness of Combined Cognitive Processing Therapy with Stellate Ganglion Block: An Open-Label Randomized Wait-List Clinical Trial."
     },
     {
      "label": "Aim",
-     "text": "This prospective, randomized, double-blind, single-center controlled trial evaluated whether preoperative ultrasound-guided stellate ganglion block (SGB) improves early postoperative recovery in patients undergoing uvulopalatopharyngoplasty (UPPP)."
+     "text": "The effectiveness of CPT combined with SGB remains understudied."
     },
     {
      "label": "Methods",
-     "text": "Sixty patients scheduled for UPPP under general anesthesia were randomly assigned to receive either preoperative ultrasound-guided right-sided SGB with 6 mL 0.2% ropivacaine (SGB group, n=30) or no nerve block (Control group, n=30). The primary outcome was the global 40-item Quality of Recovery (QoR-40) score…"
+     "text": "In this open-label randomized wait-list trial, 86 military personnel and veterans were assigned to receive SGB before or after massed CPT. PTSD symptoms were assessed using the PTSD Checklist for DSM-5 (PCL-5)."
     },
     {
      "label": "Results",
-     "text": "Global QoR-40 scores at 24 h postoperatively were significantly higher in the SGB group than in the control group (180.70 ± 6.72 vs 170.56 ± 8.78; mean difference 10.14, 95% CI 6.09 to 14.17; P < 0.001). Domain-level analysis showed significantly higher scores in the SGB group for emotional state,…"
+     "text": "Relative to baseline, PCL-5 scores decreased in both groups (SGB-before-CPT: F(12,724) = 23.4, p < 0.001; SGB-after-CPT: F(12,724) = 21.1, p < 0.001), but reductions in PTSD symptoms were faster in SGB-before-CPT. Among the SGB-after-CPT participants who had not yet reached good end-state functioning by week 8, PCL-5 scores significantly…"
     },
     {
      "label": "Conclusion",
-     "text": "Preoperative ultrasound-guided SGB was associated with improved early recovery quality after UPPP, with benefits concentrated in the emotional, psychological and functional domains rather than in acute analgesia. These findings should be interpreted in the context of a small, single-center, all-male sample and a 24-h follow-up."
+     "text": "Results support SGB increasing CPT's effectiveness when received prior to CPT. Additionally, military personnel and veterans who do not benefit from an initial course of massed CPT have significant reductions in PTSD symptoms when SGB was performed after CPT."
     },
     {
      "label": "Source",
-     "text": "Drug design, development and therapy · 11 2026\npubmed.ncbi.nlm.nih.gov/43128817"
+     "text": "Psychotherapy and psychosomatics · Nov 2026\npubmed.ncbi.nlm.nih.gov/43142672"
     }
    ],
    "viz": {
     "level": 2,
     "methods": {
      "studies": null,
-     "n": 30,
+     "n": null,
      "rct": true
     },
     "res": {},
@@ -217,65 +219,62 @@
    }
   },
   {
-   "type": "Original study",
-   "journal": "Drug design, development and therapy",
-   "date": "11 2026",
+   "type": "Randomized trial",
+   "journal": "BMC pulmonary medicine",
+   "date": "Sep 2026",
    "title_en": "",
-   "title_he": "Early Analgesia and Enhanced Recovery After Craniotomy Using Ultrasound-Guided Liposomal Bupivacaine Scalp Nerve Block: A Randomized, Double-Blind, Controlled Trial.",
-   "summary_he": "Scalp nerve block (SNB) with conventional local anesthetics provides limited postoperative analgesia after craniotomy. This prospective, randomized, double‑blind, placebo‑controlled trial randomized 102 adults undergoing elective craniotomy, of whom 98 completed the study and were included in the primary analysis (34 in the LB group, 32 in the Ropivacaine group, and 32 in the Con group). The LB group achieved the MCID versus ropivacaine and Con groups at 6 and 24 hours (all P < 0.001), although one 95% CI crossed this threshold.",
-   "bottom_line_he": "Ultrasound-guided LB SNB improved early postoperative analgesia and recovery after elective craniotomy, with the greatest analgesic effect observed at 6-24 hours.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43141914/",
+   "title_he": "Ultrasound-guided superior laryngeal nerve block reduces the cardiovascular response during bronchoscopy in awake patients: a randomised controlled trial.",
+   "summary_he": "In bronchoscopy, conscious patients often have excessive sympathetic stimulation due to the high intensity of stimulation and strong discomfort, causing an increase in heart rate and blood pressure during the procedure. This randomised controlled trial included 80 patients that were randomly assigned to two groups of 40 patients each in Fourth Hospital of Hebei Medical University (1 July to 20 December 2022). Repeated‑measures ANOVA revealed significant group × time interactions for both heart rate (HR) and mean arterial pressure (MAP) (all p 0.05).",
+   "bottom_line_he": "Ultrasound-guided superior laryngeal nerve block can effectively reduce cardiovascular response and maintain stable haemodynamics in conscious patients during bronchoscopy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43133368/",
    "video": [
-    "Original study · Drug design, development and therapy",
-    "Liposomal bupivacaine (LB) may offer extended relief, but data are lacking.",
-    "This prospective, randomized, double‑blind, placebo‑controlled trial randomized 102 adults undergoing elective craniotomy, of whom 98 completed the study…",
-    "The LB group achieved the MCID versus ropivacaine and Con groups at 6 and 24 hours (all P < 0.001), although one…",
-    "Ultrasound-guided LB SNB improved early postoperative analgesia and recovery after elective craniotomy, with the greatest analgesic effect observed at 6-24 hours."
+    "Randomized trial · BMC pulmonary medicine",
+    "The purpose of this study was to explore whether superior laryngeal nerve block can reduce cardiovascular response in…",
+    "This randomised controlled trial included 80 patients that were randomly assigned to two groups of 40 patients each…",
+    "Repeated‑measures ANOVA revealed significant group × time interactions for both heart rate (HR) and mean arterial pressure (MAP) (all p 0.05).",
+    "Ultrasound-guided superior laryngeal nerve block can effectively reduce cardiovascular response and maintain stable haemodynamics in conscious patients during bronchoscopy."
    ],
    "slides": [
     {
-     "label": "Original study",
-     "text": "Early Analgesia and Enhanced Recovery After Craniotomy Using Ultrasound-Guided Liposomal Bupivacaine Scalp Nerve Block: A Randomized, Double-Blind, Controlled Trial."
+     "label": "Randomized trial",
+     "text": "Ultrasound-guided superior laryngeal nerve block reduces the cardiovascular response during bronchoscopy in awake patients: a randomised controlled trial."
     },
     {
      "label": "Aim",
-     "text": "Liposomal bupivacaine (LB) may offer extended relief, but data are lacking."
+     "text": "The purpose of this study was to explore whether superior laryngeal nerve block can reduce cardiovascular response in patients during bronchoscopy."
     },
     {
      "label": "Methods",
-     "text": "This prospective, randomized, double‑blind, placebo‑controlled trial randomized 102 adults undergoing elective craniotomy, of whom 98 completed the study and were included in the primary analysis (34 in the LB group, 32 in the Ropivacaine group, and 32 in the Con group). The primary outcome registered…"
+     "text": "This randomised controlled trial included 80 patients that were randomly assigned to two groups of 40 patients each in Fourth Hospital of Hebei Medical University (1 July to 20 December 2022). Group L was anaesthetised with a superior laryngeal nerve block + direct injection of…"
     },
     {
      "label": "Results",
-     "text": "The LB group achieved the MCID versus ropivacaine and Con groups at 6 and 24 hours (all P < 0.001), although one 95% CI crossed this threshold. NRS-AUC was significantly lower in the LB group than in both the ropivacaine and Con groups (P < 0.001)."
+     "text": "Repeated‑measures ANOVA revealed significant group × time interactions for both heart rate (HR) and mean arterial pressure (MAP) (all p 0.05). Compared with Group C, Group L had significantly lower HR at T2 and T3 (92.72 ± 13.76 vs. 101.38 ± 12.04 beats/min, p = 0.004; 90.10 ± 14.72 vs.…"
     },
     {
      "label": "Conclusion",
-     "text": "Ultrasound-guided LB SNB improved early postoperative analgesia and recovery after elective craniotomy, with the greatest analgesic effect observed at 6-24 hours. These findings support further evaluation of LB as an opioid-sparing component of multimodal analgesia."
+     "text": "Ultrasound-guided superior laryngeal nerve block can effectively reduce cardiovascular response and maintain stable haemodynamics in conscious patients during bronchoscopy."
     },
     {
      "label": "Source",
-     "text": "Drug design, development and therapy · 11 2026\npubmed.ncbi.nlm.nih.gov/43141914"
+     "text": "BMC pulmonary medicine · Sep 2026\npubmed.ncbi.nlm.nih.gov/43133368"
     }
    ],
    "viz": {
-    "level": 3,
+    "level": 2,
     "methods": {
      "studies": null,
-     "n": 102,
-     "rct": false
+     "n": 80,
+     "rct": true
     },
     "res": {
-     "bars": [
-      11.76,
-      12.5
-     ]
+     "big": "5%"
     },
     "verdict": "positive"
    }
   },
   {
-   "type": "Original study",
+   "type": "Review",
    "journal": "European journal of anaesthesiology",
    "date": "Jan 2027",
    "title_en": "",
@@ -284,7 +283,7 @@
    "bottom_line_he": "The recent literature suggests a shift towards safer, more patient-centred obstetric anaesthesia, with growing emphasis on equity and the development of structured, evidence-based pathways to support clinical practice.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43138619/",
    "video": [
-    "Original study · European journal of anaesthesiology",
+    "Review · European journal of anaesthesiology",
     "Although the initial search was systematic, study selection for detailed discussion was interpretative; this review should therefore be…",
     "Key developments were identified across five domains: maternal morbidity and mortality, including postpartum mental health and neonatal outcomes;…",
     "A structured literature search was undertaken covering publications in obstetric anaesthesia from January 2024 to early May 2025.",
@@ -292,7 +291,7 @@
    ],
    "slides": [
     {
-     "label": "Original study",
+     "label": "Review",
      "text": "Advances in obstetric anaesthesia 2024-2025: a narrative review of influential publications."
     },
     {
@@ -328,44 +327,44 @@
    }
   },
   {
-   "type": "Original study",
-   "journal": "Journal of investigative medicine high impact case reports",
-   "date": "12 2026",
+   "type": "Review",
+   "journal": "European journal of anaesthesiology",
+   "date": "Jan 2027",
    "title_en": "",
-   "title_he": "Hyperacute Bronchoscopy Following Massive Perioperative Aspiration: A Case Series.",
-   "summary_he": "Pulmonary aspiration during anesthesia care is a rare but potentially life-threatening complication. All patients demonstrated rapid improvement in oxygenation and respiratory compliance and were extubated within 24 hours and discharged without respiratory complications.",
-   "bottom_line_he": "This case report suggests that prioritizing hyperacute bronchoscopy ahead of conventional supportive care alone may help reduce the risk of respiratory compromise following massive aspiration.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43127860/",
+   "title_he": "2026 ESAIC consensus document: end of life care, palliative medicine, and the anaesthetist. Paper 1: an ethical overview: In collaboration with the European Geriatric Medicine Society.",
+   "summary_he": "While previously seen as a field exclusively of theatre service provision, anaesthesiology has developed into a speciality with skills and knowledge which can influence and enhance patient outcome, care and experience across whole hospitals and beyond. Anaesthesiologists can make an impact on palliation and end-of-life care both within and outside of the theatre environment as both peri-operative physicians and as patient advocates.",
+   "bottom_line_he": "While a universal definition of a 'good' death may not (yet) exist, an inversion strategy; agreeing on what a 'bad' death looks like and how this may be prevented can be employed.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43138618/",
    "video": [
-    "Original study · Journal of investigative medicine high impact case reports",
-    "Pulmonary aspiration during anesthesia care is a rare but potentially life-threatening complication.",
-    "All patients demonstrated rapid improvement in oxygenation and respiratory compliance and were extubated within 24 hours and discharged without respiratory complications.",
-    "This case report suggests that prioritizing hyperacute bronchoscopy ahead of conventional supportive care alone may help reduce the risk of respiratory compromise…"
+    "Review · European journal of anaesthesiology",
+    "While previously seen as a field exclusively of theatre service provision, anaesthesiology has developed into a speciality with…",
+    "Anaesthesiologists can make an impact on palliation and end-of-life care both within and outside of the theatre environment as both peri-operative physicians…",
+    "While a universal definition of a 'good' death may not (yet) exist, an inversion strategy; agreeing on what a 'bad' death looks…"
    ],
    "slides": [
     {
-     "label": "Original study",
-     "text": "Hyperacute Bronchoscopy Following Massive Perioperative Aspiration: A Case Series."
+     "label": "Review",
+     "text": "2026 ESAIC consensus document: end of life care, palliative medicine, and the anaesthetist. Paper 1: an ethical overview: In collaboration with the European Geriatric Medicine Society."
     },
     {
      "label": "Aim",
-     "text": "Pulmonary aspiration during anesthesia care is a rare but potentially life-threatening complication."
+     "text": "While previously seen as a field exclusively of theatre service provision, anaesthesiology has developed into a speciality with skills and knowledge which can influence and enhance patient outcome, care and experience across whole hospitals and beyond."
     },
     {
      "label": "Results",
-     "text": "All patients demonstrated rapid improvement in oxygenation and respiratory compliance and were extubated within 24 hours and discharged without respiratory complications."
+     "text": "Anaesthesiologists can make an impact on palliation and end-of-life care both within and outside of the theatre environment as both peri-operative physicians and as patient advocates. The European Society of Anaesthesiology and Intensive Care (ESAIC) in collaboration with the European Geriatric Medicine Society (EuGMS) will issue two guidance documents discussing…"
     },
     {
      "label": "Conclusion",
-     "text": "This case report suggests that prioritizing hyperacute bronchoscopy ahead of conventional supportive care alone may help reduce the risk of respiratory compromise following massive aspiration."
+     "text": "While a universal definition of a 'good' death may not (yet) exist, an inversion strategy; agreeing on what a 'bad' death looks like and how this may be prevented can be employed. While a rights-based approach is a helpful foundation, it is only part of…"
     },
     {
      "label": "Source",
-     "text": "Journal of investigative medicine high impact case reports · 12 2026\npubmed.ncbi.nlm.nih.gov/43127860"
+     "text": "European journal of anaesthesiology · Jan 2027\npubmed.ncbi.nlm.nih.gov/43138618"
     }
    ],
    "viz": {
-    "level": 4,
+    "level": 0,
     "methods": {
      "studies": null,
      "n": null,
@@ -377,46 +376,51 @@
   },
   {
    "type": "Original study",
-   "journal": "Paediatric anaesthesia",
-   "date": "Dec 2026",
+   "journal": "Indian journal of surgical oncology",
+   "date": "Nov 2026",
    "title_en": "",
-   "title_he": "Transient Aphonia During Spinal Anesthesia in an Infant: A Case Report.",
-   "summary_he": "To describe the clinical presentation and pathophysiological mechanisms of transient aphonia following spinal anesthesia in an infant, a rare event mimicking a life-threatening high spinal block. An 8-week-old, 5 kg infant developed immediate, transient aphonia following the intrathecal injection for elective inguinal hernia repair.",
-   "bottom_line_he": "Recognizing this benign presentation prevents unnecessary airway interventions.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43133147/",
+   "title_he": "Modulation of Inflammatory Markers by Perioperative Vitamin C in Head and Neck Cancer Surgery with Flap Reconstruction: A Randomized Controlled Trial.",
+   "summary_he": "Major head and neck oncologic surgeries cause significant systemic inflammation, with elevated CRP and IL-6. In this double-blind study, 60 ASA I-II adults scheduled for elective head and neck cancer surgery with flap reconstruction were randomized to receive either intravenous vitamin C (Group C, n = 30; 1 g in 100 mL preoperatively, pre-incision, and before extubation/weaning) or placebo (saline,… On POD1, the mean CRP and IL-6 levels were lower in the vitamin C group compared to placebo (CRP 7.6 ± 1.8 vs. 12.7 ± 6.5 mg/dL, p = 0.001; IL-6 43.3 ± 11.4 vs. 62.2 ± 21.5 pg/mL, p = 0.041).",
+   "bottom_line_he": "Perioperative vitamin C reduced early postoperative inflammatory markers, but the effect was transient.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143832/",
    "video": [
-    "Original study · Paediatric anaesthesia",
-    "To describe the clinical presentation and pathophysiological mechanisms of transient aphonia following spinal anesthesia in an infant, a…",
-    "An 8-week-old, 5 kg infant developed immediate, transient aphonia following the intrathecal injection for elective inguinal hernia repair.",
-    "Recognizing this benign presentation prevents unnecessary airway interventions."
+    "Original study · Indian journal of surgical oncology",
+    "Vitamin C may help reduce perioperative inflammation and improve hemodynamic stability.",
+    "In this double-blind study, 60 ASA I-II adults scheduled for elective head and neck cancer surgery with flap…",
+    "On POD1, the mean CRP and IL-6 levels were lower in the vitamin C group compared to placebo (CRP 7.6 ± 1.8…",
+    "Perioperative vitamin C reduced early postoperative inflammatory markers, but the effect was transient."
    ],
    "slides": [
     {
      "label": "Original study",
-     "text": "Transient Aphonia During Spinal Anesthesia in an Infant: A Case Report."
+     "text": "Modulation of Inflammatory Markers by Perioperative Vitamin C in Head and Neck Cancer Surgery with Flap Reconstruction: A Randomized Controlled Trial."
     },
     {
      "label": "Aim",
-     "text": "To describe the clinical presentation and pathophysiological mechanisms of transient aphonia following spinal anesthesia in an infant, a rare event mimicking a life-threatening high spinal block."
+     "text": "Vitamin C may help reduce perioperative inflammation and improve hemodynamic stability."
+    },
+    {
+     "label": "Methods",
+     "text": "In this double-blind study, 60 ASA I-II adults scheduled for elective head and neck cancer surgery with flap reconstruction were randomized to receive either intravenous vitamin C (Group C, n = 30; 1 g in 100 mL preoperatively, pre-incision, and before extubation/weaning) or placebo (saline,…"
     },
     {
      "label": "Results",
-     "text": "An 8-week-old, 5 kg infant developed immediate, transient aphonia following the intrathecal injection for elective inguinal hernia repair."
+     "text": "Baseline demographics and preoperative inflammatory markers were similar across groups. On POD1, the mean CRP and IL-6 levels were lower in the vitamin C group compared to placebo (CRP 7.6 ± 1.8 vs. 12.7 ± 6.5 mg/dL, p = 0.001; IL-6 43.3 ± 11.4 vs. 62.2 ± 21.5 pg/mL, p…"
     },
     {
      "label": "Conclusion",
-     "text": "Recognizing this benign presentation prevents unnecessary airway interventions."
+     "text": "Perioperative vitamin C reduced early postoperative inflammatory markers, but the effect was transient. The shorter hospital stay observed in the vitamin C group requires confirmation in larger studies."
     },
     {
      "label": "Source",
-     "text": "Paediatric anaesthesia · Dec 2026\npubmed.ncbi.nlm.nih.gov/43133147"
+     "text": "Indian journal of surgical oncology · Nov 2026\npubmed.ncbi.nlm.nih.gov/43143832"
     }
    ],
    "viz": {
     "level": 4,
     "methods": {
      "studies": null,
-     "n": null,
+     "n": 30,
      "rct": false
     },
     "res": {},

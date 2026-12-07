@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T08:45:26.652Z",
+ "at": "2026-12-07T08:32:09.537Z",
  "fields": [
   {
    "id": "anesthesia",
@@ -7,56 +7,54 @@
    "count": 8,
    "top": {
     "type": "Meta-analysis",
-    "journal": "BMC ophthalmology",
-    "date": "Sep 2026",
+    "journal": "Journal of oral & facial pain and headache",
+    "date": "Nov 2026",
     "title_en": "",
-    "title_he": "Topical Rho kinase inhibitors as a perioperative adjunct in fuchs endothelial corneal dystrophy: a systematic review and meta-analysis.",
-    "summary_he": "Fuchs endothelial corneal dystrophy (FECD) is the leading indication for corneal transplantation worldwide. PubMed, Embase, and Cochrane CENTRAL were searched from inception to May 2026. Four studies were included, comprising 100 patients and 131 eyes: three randomised controlled trials and one non-randomised comparative study.",
-    "bottom_line_he": "In this meta-analysis, pooled analyses of visual acuity and central corneal thickness did not demonstrate statistically significant differences favouring topical ROCK inhibitors, and the overall certainty of evidence was low to very low.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43127364/",
+    "title_he": "The efficacy of nerve block on headache intensity, frequency, and duration in patients with headache: a systematic review and meta-analysis.",
+    "summary_he": "Nerve block holds significant predictive and guiding value for subsequent minimally invasive procedures. We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (≥18 years) with cervicogenic headache who underwent nerve block. A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies further subjected to quantitative synthesis.",
+    "bottom_line_he": "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2 weeks.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43133808/",
     "video": [
-     "Meta-analysis · BMC ophthalmology",
-     "This systematic review and meta-analysis evaluates the efficacy and safety of topical ROCK inhibitors administered perioperatively in FECD…",
-     "PubMed, Embase, and Cochrane CENTRAL were searched from inception to May 2026.",
-     "Four studies were included, comprising 100 patients and 131 eyes: three randomised controlled trials and one non-randomised comparative study.",
-     "In this meta-analysis, pooled analyses of visual acuity and central corneal thickness did not demonstrate statistically significant differences favouring topical ROCK inhibitors,…"
+     "Meta-analysis · Journal of oral & facial pain and headache",
+     "This systematic review aimed to determine the effects of nerve block on cervicogenic headache.",
+     "We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults…",
+     "A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies…",
+     "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2…"
     ],
     "slides": [
      {
       "label": "Meta-analysis",
-      "text": "Topical Rho kinase inhibitors as a perioperative adjunct in fuchs endothelial corneal dystrophy: a systematic review and meta-analysis."
+      "text": "The efficacy of nerve block on headache intensity, frequency, and duration in patients with headache: a systematic review and meta-analysis."
      },
      {
       "label": "Aim",
-      "text": "This systematic review and meta-analysis evaluates the efficacy and safety of topical ROCK inhibitors administered perioperatively in FECD undergoing intraocular surgery."
+      "text": "This systematic review aimed to determine the effects of nerve block on cervicogenic headache."
      },
      {
       "label": "Methods",
-      "text": "PubMed, Embase, and Cochrane CENTRAL were searched from inception to May 2026. Eligible studies were controlled studies of topical ROCK inhibitors in FECD undergoing intraocular surgery, including phacoemulsification, Descemet stripping, and endothelial keratoplasty."
+      "text": "We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (≥18 years) with cervicogenic headache who underwent nerve block. The major outcomes were pain intensity scores, weekly headache frequency, and headache duration before and after nerve block."
      },
      {
       "label": "Results",
-      "text": "Four studies were included, comprising 100 patients and 131 eyes: three randomised controlled trials and one non-randomised comparative study. Pooled analysis demonstrated a non-significant standardised mean difference in BCVA favouring ripasudil (- 0.80; 95% CI - 2.26 to 0.66; p = 0.144; I² = 67.5%) and a non-significant mean difference…"
+      "text": "A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies further subjected to quantitative synthesis. The results demonstrated that nerve block significantly alleviated pain, with a mean reduction of 1.62 points, and the effect was notable at 2…"
      },
      {
       "label": "Conclusion",
-      "text": "In this meta-analysis, pooled analyses of visual acuity and central corneal thickness did not demonstrate statistically significant differences favouring topical ROCK inhibitors, and the overall certainty of evidence was low to very low. A consistent direction of effect favouring ripasudil was observed across included studies,…"
+      "text": "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2 weeks. Different target nerves, corticosteroid combinations, and guidance methods had no significant impact on efficacy."
      },
      {
       "label": "Source",
-      "text": "BMC ophthalmology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43127364"
+      "text": "Journal of oral & facial pain and headache · Nov 2026\npubmed.ncbi.nlm.nih.gov/43133808"
      }
     ],
     "viz": {
      "level": 1,
      "methods": {
-      "studies": null,
-      "n": 100,
+      "studies": 17,
+      "n": 885,
       "rct": false
      },
-     "res": {
-      "big": "67.5%"
-     },
+     "res": {},
      "verdict": "positive"
     }
    }
