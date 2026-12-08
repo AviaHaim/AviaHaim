@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T08:23:16.391Z",
+ "at": "2026-12-08T08:58:54.821Z",
  "field": "הרדמה",
  "items": [
   {
@@ -329,44 +329,39 @@
   },
   {
    "type": "Original study",
-   "journal": "Frontiers in neurology",
-   "date": "11 2026",
+   "journal": "Annals of African medicine",
+   "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Research on perioperative delirium prediction using evolutionary spiking neural networks.",
-   "summary_he": "Postoperative delirium is a serious complication after surgery. The hospital cohort included 577 orthopedic surgery patients, including 84 with physician-documented delirium, evaluated across three stratified splits. Across three hospital splits, the E-SNN achieved mean AUROC 0.629 (SD 0.075) and average precision 0.278 (SD 0.140); mean positive-class F1 at the common threshold of 0.50 was 0.279 (SD 0.167).",
-   "bottom_line_he": "The E-SNN showed modest, dataset-specific performance and did not outperform histogram gradient boosting on the main discrimination measures.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43140578/",
+   "title_he": "Perioperative Anesthesia Management of Orthopedic Surgery in High Cardiac Risk Patients: A Case Series.",
+   "summary_he": "Patients with severe left ventricular dysfunction, recent coronary interventions, arrhythmias, and valvular heart disease present significant perioperative challenges during noncardiac surgery. Here, we presented four high cardiac risk patients undergoing orthopedic procedures with reduced ejection fraction ranging from 20% to 35% (three cases) and significant valvular pathology in one elderly patient (severe pulmonary hypertension).",
+   "bottom_line_he": "Tous les patients ont été pris en charge avec succès sans événements cardiaques périopératoires.Conclusion:Cette série de cas souligne le rôle critique des anesthésistes dans la stratification du risque périopératoire, l’optimisation et la planification d’une anesthésie sur mesure chez les patients…",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43142625/",
    "video": [
-    "Original study · Frontiers in neurology",
-    "This study evaluates prediction from preoperative hospital records and a separate exploratory ICU classification task.",
-    "The hospital cohort included 577 orthopedic surgery patients, including 84 with physician-documented delirium, evaluated across three stratified splits.",
-    "Across three hospital splits, the E-SNN achieved mean AUROC 0.629 (SD 0.075) and average precision 0.278 (SD 0.140); mean positive-class F1 at…",
-    "The E-SNN showed modest, dataset-specific performance and did not outperform histogram gradient boosting on the main discrimination measures."
+    "Original study · Annals of African medicine",
+    "Patients with severe left ventricular dysfunction, recent coronary interventions, arrhythmias, and valvular heart disease present significant perioperative challenges…",
+    "Here, we presented four high cardiac risk patients undergoing orthopedic procedures with reduced ejection fraction ranging from 20% to 35% (three cases)…",
+    "Tous les patients ont été pris en charge avec succès sans événements cardiaques périopératoires.Conclusion:Cette série de cas souligne le rôle critique des…"
    ],
    "slides": [
     {
      "label": "Original study",
-     "text": "Research on perioperative delirium prediction using evolutionary spiking neural networks."
+     "text": "Perioperative Anesthesia Management of Orthopedic Surgery in High Cardiac Risk Patients: A Case Series."
     },
     {
      "label": "Aim",
-     "text": "This study evaluates prediction from preoperative hospital records and a separate exploratory ICU classification task."
-    },
-    {
-     "label": "Methods",
-     "text": "The hospital cohort included 577 orthopedic surgery patients, including 84 with physician-documented delirium, evaluated across three stratified splits. MIMIC-III was analyzed separately as an exploratory ICU classification dataset."
+     "text": "Patients with severe left ventricular dysfunction, recent coronary interventions, arrhythmias, and valvular heart disease present significant perioperative challenges during noncardiac surgery."
     },
     {
      "label": "Results",
-     "text": "Across three hospital splits, the E-SNN achieved mean AUROC 0.629 (SD 0.075) and average precision 0.278 (SD 0.140); mean positive-class F1 at the common threshold of 0.50 was 0.279 (SD 0.167). Histogram gradient boosting performed better on AUROC and average precision."
+     "text": "Here, we presented four high cardiac risk patients undergoing orthopedic procedures with reduced ejection fraction ranging from 20% to 35% (three cases) and significant valvular pathology in one elderly patient (severe pulmonary hypertension). L’anesthésiste joue un rôle central pour équilibrer l’offre et la demande en oxygène du myocarde, maintenir la…"
     },
     {
      "label": "Conclusion",
-     "text": "The E-SNN showed modest, dataset-specific performance and did not outperform histogram gradient boosting on the main discrimination measures. The MIMIC-III analysis should be interpreted as exploratory ICU classification, not external validation of postoperative delirium prediction."
+     "text": "Tous les patients ont été pris en charge avec succès sans événements cardiaques périopératoires.Conclusion:Cette série de cas souligne le rôle critique des anesthésistes dans la stratification du risque périopératoire, l’optimisation et la planification d’une anesthésie sur mesure chez les patients dont la fonction cardiaque est…"
     },
     {
      "label": "Source",
-     "text": "Frontiers in neurology · 11 2026\npubmed.ncbi.nlm.nih.gov/43140578"
+     "text": "Annals of African medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43142625"
     }
    ],
    "viz": {
@@ -376,61 +371,65 @@
      "n": null,
      "rct": false
     },
-    "res": {},
+    "res": {
+     "big": "20%"
+    },
     "verdict": "positive"
    }
   },
   {
-   "type": "Review",
-   "journal": "Therapeutic advances in urology",
-   "date": "11 2026",
+   "type": "Original study",
+   "journal": "Georgian medical news",
+   "date": "Oct 2026",
    "title_en": "",
-   "title_he": "Local anaesthesia for minimally invasive surgical therapies in benign prostatic obstruction: A systematic review of clinical outcomes and procedural tolerability.",
-   "summary_he": "Minimally invasive surgical therapies (MISTs) have emerged as alternatives to conventional endoscopic surgery for benign prostatic obstruction (BPO). This study was designed as a systematic review with narrative synthesis. Thirty-three studies comprising 2,036 patients were included.",
-   "bottom_line_he": "MISTs for BPO appear feasible and effective within predominantly local anaesthesia pathways, with meaningful improvements in symptoms and urinary flow and acceptable tolerability.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43140853/",
+   "title_he": "FUNCTIONAL AND PERIOPERATIVE OUTCOMES AFTER OPEN ADENOMECTOMY, TRANSURETHRAL RESECTION, AND PROSTATIC ARTERY EMBOLIZATION.",
+   "summary_he": "Surgical treatment of benign prostatic hyperplasia (BPH) should be evaluated using both functional and perioperative outcomes, while accounting for treatment-selection bias. This single-center retrospective comparative study included 98 men treated in 2018-2020: open adenomectomy (n=41), PAE (n=9), and TURP (n=48). Baseline age, prostate volume, and residual urine differed substantially across groups (all p<0.001).",
+   "bottom_line_he": "All groups improved during follow-up.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148529/",
    "video": [
-    "Review · Therapeutic advances in urology",
-    "However, evidence comparing clinical outcomes and tolerability across MISTs performed under LA remains limited.",
-    "This study was designed as a systematic review with narrative synthesis.",
-    "Thirty-three studies comprising 2,036 patients were included.",
-    "MISTs for BPO appear feasible and effective within predominantly local anaesthesia pathways, with meaningful improvements in symptoms and urinary flow and acceptable…"
+    "Original study · Georgian medical news",
+    "Surgical treatment of benign prostatic hyperplasia (BPH) should be evaluated using both functional and perioperative outcomes, while accounting…",
+    "This single-center retrospective comparative study included 98 men treated in 2018-2020: open adenomectomy (n=41), PAE (n=9), and TURP…",
+    "Baseline age, prostate volume, and residual urine differed substantially across groups (all p<0.001).",
+    "All groups improved during follow-up."
    ],
    "slides": [
     {
-     "label": "Review",
-     "text": "Local anaesthesia for minimally invasive surgical therapies in benign prostatic obstruction: A systematic review of clinical outcomes and procedural tolerability."
+     "label": "Original study",
+     "text": "FUNCTIONAL AND PERIOPERATIVE OUTCOMES AFTER OPEN ADENOMECTOMY, TRANSURETHRAL RESECTION, AND PROSTATIC ARTERY EMBOLIZATION."
     },
     {
      "label": "Aim",
-     "text": "However, evidence comparing clinical outcomes and tolerability across MISTs performed under LA remains limited."
+     "text": "Surgical treatment of benign prostatic hyperplasia (BPH) should be evaluated using both functional and perioperative outcomes, while accounting for treatment-selection bias."
     },
     {
      "label": "Methods",
-     "text": "This study was designed as a systematic review with narrative synthesis."
+     "text": "This single-center retrospective comparative study included 98 men treated in 2018-2020: open adenomectomy (n=41), PAE (n=9), and TURP (n=48). Treatment allocation was non-randomized."
     },
     {
      "label": "Results",
-     "text": "Thirty-three studies comprising 2,036 patients were included. Sixteen evaluated Rezūm®, thirteen UroLift®, three iTind®, and one TPLA."
+     "text": "Baseline age, prostate volume, and residual urine differed substantially across groups (all p<0.001). Hospital stay was shortest after PAE (3.56±0.34 vs 17.8±0.96 days after open surgery [difference 14.2 days, 95% CI 12.2 to 16.3] and 7.46±0.08 days after TURP; p<0.001)."
     },
     {
      "label": "Conclusion",
-     "text": "MISTs for BPO appear feasible and effective within predominantly local anaesthesia pathways, with meaningful improvements in symptoms and urinary flow and acceptable tolerability. However, certainty of evidence is limited by study heterogeneity, risk of bias, and inclusion of mixed anaesthetic cohorts."
+     "text": "All groups improved during follow-up. PAE showed a favorable perioperative profile, but the small PAE group and marked baseline imbalance preclude claims of comparative superiority."
     },
     {
      "label": "Source",
-     "text": "Therapeutic advances in urology · 11 2026\npubmed.ncbi.nlm.nih.gov/43140853"
+     "text": "Georgian medical news · Oct 2026\npubmed.ncbi.nlm.nih.gov/43148529"
     }
    ],
    "viz": {
     "level": 4,
     "methods": {
      "studies": null,
-     "n": 2036,
+     "n": 98,
      "rct": false
     },
-    "res": {},
-    "verdict": "caution"
+    "res": {
+     "big": "47.0%"
+    },
+    "verdict": "positive"
    }
   }
  ]
