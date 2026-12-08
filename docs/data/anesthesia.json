@@ -1,165 +1,55 @@
 {
- "at": "2026-12-07T08:32:09.537Z",
+ "at": "2026-12-08T08:23:16.391Z",
  "field": "הרדמה",
  "items": [
   {
    "type": "Meta-analysis",
-   "journal": "Journal of oral & facial pain and headache",
-   "date": "Nov 2026",
+   "journal": "Journal of orthopaedic surgery (Hong Kong)",
+   "date": "12 2026",
    "title_en": "",
-   "title_he": "The efficacy of nerve block on headache intensity, frequency, and duration in patients with headache: a systematic review and meta-analysis.",
-   "summary_he": "Nerve block holds significant predictive and guiding value for subsequent minimally invasive procedures. We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (≥18 years) with cervicogenic headache who underwent nerve block. A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies further subjected to quantitative synthesis.",
-   "bottom_line_he": "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2 weeks.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43133808/",
+   "title_he": "Perioperative corticosteroids after anterior cervical discectomy and fusion: A construct-specific systematic review and meta-analysis.",
+   "summary_he": "We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF). We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF). The core synthesis used 23 primary clinical reports.",
+   "bottom_line_he": "Future trials should measure swallowing function, fusion and airway events directly.RegistrationPROSPERO CRD420261375566.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148141/",
    "video": [
-    "Meta-analysis · Journal of oral & facial pain and headache",
-    "This systematic review aimed to determine the effects of nerve block on cervicogenic headache.",
-    "We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults…",
-    "A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies…",
-    "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2…"
+    "Meta-analysis · Journal of orthopaedic surgery (Hong Kong)",
+    "We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF).",
+    "We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF).",
+    "The core synthesis used 23 primary clinical reports.",
+    "Future trials should measure swallowing function, fusion and airway events directly.RegistrationPROSPERO CRD420261375566."
    ],
    "slides": [
     {
      "label": "Meta-analysis",
-     "text": "The efficacy of nerve block on headache intensity, frequency, and duration in patients with headache: a systematic review and meta-analysis."
+     "text": "Perioperative corticosteroids after anterior cervical discectomy and fusion: A construct-specific systematic review and meta-analysis."
     },
     {
      "label": "Aim",
-     "text": "This systematic review aimed to determine the effects of nerve block on cervicogenic headache."
+     "text": "We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF)."
     },
     {
      "label": "Methods",
-     "text": "We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (≥18 years) with cervicogenic headache who underwent nerve block. The major outcomes were pain intensity scores, weekly headache frequency, and headache duration before and after nerve block."
+     "text": "We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF). PubMed, Embase, Web of Science Core Collection and CENTRAL were searched on 24 October 2026, and CNKI, Wanfang and CQVIP on 5 November 2026."
     },
     {
      "label": "Results",
-     "text": "A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies further subjected to quantitative synthesis. The results demonstrated that nerve block significantly alleviated pain, with a mean reduction of 1.62 points, and the effect was notable at 2…"
+     "text": "The core synthesis used 23 primary clinical reports. In one trial, a single 10-mg intravenous dose of dexamethasone before incision lowered swallowing-pain scores at 24-72 hours versus saline (24-hour mean difference -2.030 VAS points, 95% CI -2.691 to -1.369; moderate certainty for direction, not clinical importance)."
     },
     {
      "label": "Conclusion",
-     "text": "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2 weeks. Different target nerves, corticosteroid combinations, and guidance methods had no significant impact on efficacy."
+     "text": "Future trials should measure swallowing function, fusion and airway events directly.RegistrationPROSPERO CRD420261375566."
     },
     {
      "label": "Source",
-     "text": "Journal of oral & facial pain and headache · Nov 2026\npubmed.ncbi.nlm.nih.gov/43133808"
+     "text": "Journal of orthopaedic surgery (Hong Kong) · 12 2026\npubmed.ncbi.nlm.nih.gov/43148141"
     }
    ],
    "viz": {
     "level": 1,
-    "methods": {
-     "studies": 17,
-     "n": 885,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Systematic review",
-   "journal": "BMC anesthesiology",
-   "date": "Sep 2026",
-   "title_en": "",
-   "title_he": "Global anesthesia care: a systematic review of capacity, workforce, and access.",
-   "summary_he": "Safe anesthesia is essential for surgical, obstetric, and diagnostic care; however, substantial global disparities persist in capacity, workforce, and access. This systematic review was conducted in accordance with the Preferred Reporting Items for Systematic reviews and Meta-Analysis (PRISMA 2020). A total of 1,946 records were identified, of which 51 studies from more than 25 countries met the inclusion criteria, predominantly representing low- and lower-middle-income settings.",
-   "bottom_line_he": "Anesthesia care remains profoundly unequal worldwide, with findings predominantly reflecting limitations in sub-Saharan Africa.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43133170/",
-   "video": [
-    "Systematic review · BMC anesthesiology",
-    "This systematic review aimed to map and synthesize the available evidence on structural gaps in anesthesia systems and…",
-    "This systematic review was conducted in accordance with the Preferred Reporting Items for Systematic reviews and Meta-Analysis (PRISMA…",
-    "A total of 1,946 records were identified, of which 51 studies from more than 25 countries met the inclusion criteria, predominantly representing…",
-    "Anesthesia care remains profoundly unequal worldwide, with findings predominantly reflecting limitations in sub-Saharan Africa."
-   ],
-   "slides": [
-    {
-     "label": "Systematic review",
-     "text": "Global anesthesia care: a systematic review of capacity, workforce, and access."
-    },
-    {
-     "label": "Aim",
-     "text": "This systematic review aimed to map and synthesize the available evidence on structural gaps in anesthesia systems and to contextualize workforce inequities through complementary geospatial analysis."
-    },
-    {
-     "label": "Methods",
-     "text": "This systematic review was conducted in accordance with the Preferred Reporting Items for Systematic reviews and Meta-Analysis (PRISMA 2020). We systematically searched PubMed/MEDLINE, Scopus, and Web of Science from database inception to 19th February 2026, without restrictions on language or geographic region."
-    },
-    {
-     "label": "Results",
-     "text": "A total of 1,946 records were identified, of which 51 studies from more than 25 countries met the inclusion criteria, predominantly representing low- and lower-middle-income settings. Commonly reported capacity gaps included unreliable electricity and oxygen supply, limited monitoring capabilities, insufficient post-anesthesia and intensive care resources, and low surgical volumes."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Anesthesia care remains profoundly unequal worldwide, with findings predominantly reflecting limitations in sub-Saharan Africa. Addressing these disparities will require coordinated and sustained investments in workforce development, infrastructure, monitoring systems, training, and equitable national health planning."
-    },
-    {
-     "label": "Source",
-     "text": "BMC anesthesiology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43133170"
-    }
-   ],
-   "viz": {
-    "level": 1,
-    "methods": {
-     "studies": 51,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Randomized trial",
-   "journal": "BMC anesthesiology",
-   "date": "Sep 2026",
-   "title_en": "",
-   "title_he": "A randomized, double-blind trial comparing the effects of prophylactic norepinephrine versus phenylephrine infusion on umbilical artery hemodynamics during spinal anesthesia for elective cesarean delivery.",
-   "summary_he": "Hypotension following neuraxial anesthesia is one of the most common complications during cesarean delivery. Seventy-six parturients scheduled for elective cesarean delivery under neuraxial anesthesia with ropivacaine were randomly assigned to receive either phenylephrine (50 µg/min) or norepinephrine (4 µg/min) via titration to maintain systolic blood pressure at baseline. No significant differences were found between groups in umbilical artery blood gases or vascular resistance indices (S/D, PI, RI) at any time point.",
-   "bottom_line_he": "Both phenylephrine and norepinephrine demonstrated comparable effects on neonatal acid-base status, umbilical artery vascular resistance, and maternal hemodynamic stability.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43133216/",
-   "video": [
-    "Randomized trial · BMC anesthesiology",
-    "This study aimed to evaluate the effects of phenylephrine and norepinephrine on placental vascular resistance under neuraxial anesthesia…",
-    "Seventy-six parturients scheduled for elective cesarean delivery under neuraxial anesthesia with ropivacaine were randomly assigned to receive either…",
-    "No significant differences were found between groups in umbilical artery blood gases or vascular resistance indices (S/D, PI, RI) at any time…",
-    "Both phenylephrine and norepinephrine demonstrated comparable effects on neonatal acid-base status, umbilical artery vascular resistance, and maternal hemodynamic stability."
-   ],
-   "slides": [
-    {
-     "label": "Randomized trial",
-     "text": "A randomized, double-blind trial comparing the effects of prophylactic norepinephrine versus phenylephrine infusion on umbilical artery hemodynamics during spinal anesthesia for elective cesarean delivery."
-    },
-    {
-     "label": "Aim",
-     "text": "This study aimed to evaluate the effects of phenylephrine and norepinephrine on placental vascular resistance under neuraxial anesthesia for cesarean section using Doppler ultrasonography."
-    },
-    {
-     "label": "Methods",
-     "text": "Seventy-six parturients scheduled for elective cesarean delivery under neuraxial anesthesia with ropivacaine were randomly assigned to receive either phenylephrine (50 µg/min) or norepinephrine (4 µg/min) via titration to maintain systolic blood pressure at baseline. Doppler ultrasonography was used to measure the systolic-to-diastolic velocity ratio (S/D),…"
-    },
-    {
-     "label": "Results",
-     "text": "No significant differences were found between groups in umbilical artery blood gases or vascular resistance indices (S/D, PI, RI) at any time point. Within-group measurements remained stable."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Both phenylephrine and norepinephrine demonstrated comparable effects on neonatal acid-base status, umbilical artery vascular resistance, and maternal hemodynamic stability."
-    },
-    {
-     "label": "Source",
-     "text": "BMC anesthesiology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43133216"
-    }
-   ],
-   "viz": {
-    "level": 2,
     "methods": {
      "studies": null,
      "n": null,
-     "rct": true,
-     "arms": [
-      "prophylactic norepinephrine",
-      "phenylephrine"
-     ]
+     "rct": false
     },
     "res": {},
     "verdict": "positive"
@@ -220,151 +110,106 @@
   },
   {
    "type": "Randomized trial",
-   "journal": "BMC pulmonary medicine",
-   "date": "Sep 2026",
+   "journal": "Drug design, development and therapy",
+   "date": "11 2026",
    "title_en": "",
-   "title_he": "Ultrasound-guided superior laryngeal nerve block reduces the cardiovascular response during bronchoscopy in awake patients: a randomised controlled trial.",
-   "summary_he": "In bronchoscopy, conscious patients often have excessive sympathetic stimulation due to the high intensity of stimulation and strong discomfort, causing an increase in heart rate and blood pressure during the procedure. This randomised controlled trial included 80 patients that were randomly assigned to two groups of 40 patients each in Fourth Hospital of Hebei Medical University (1 July to 20 December 2022). Repeated‑measures ANOVA revealed significant group × time interactions for both heart rate (HR) and mean arterial pressure (MAP) (all p 0.05).",
-   "bottom_line_he": "Ultrasound-guided superior laryngeal nerve block can effectively reduce cardiovascular response and maintain stable haemodynamics in conscious patients during bronchoscopy.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43133368/",
+   "title_he": "Early Analgesia and Enhanced Recovery After Craniotomy Using Ultrasound-Guided Liposomal Bupivacaine Scalp Nerve Block: A Randomized, Double-Blind, Controlled Trial.",
+   "summary_he": "Scalp nerve block (SNB) with conventional local anesthetics provides limited postoperative analgesia after craniotomy. This prospective, randomized, double‑blind, placebo‑controlled trial randomized 102 adults undergoing elective craniotomy, of whom 98 completed the study and were included in the primary analysis (34 in the LB group, 32 in the Ropivacaine group, and 32 in the Con group). The LB group achieved the MCID versus ropivacaine and Con groups at 6 and 24 hours (all P < 0.001), although one 95% CI crossed this threshold.",
+   "bottom_line_he": "Ultrasound-guided LB SNB improved early postoperative analgesia and recovery after elective craniotomy, with the greatest analgesic effect observed at 6-24 hours.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43141914/",
    "video": [
-    "Randomized trial · BMC pulmonary medicine",
-    "The purpose of this study was to explore whether superior laryngeal nerve block can reduce cardiovascular response in…",
-    "This randomised controlled trial included 80 patients that were randomly assigned to two groups of 40 patients each…",
-    "Repeated‑measures ANOVA revealed significant group × time interactions for both heart rate (HR) and mean arterial pressure (MAP) (all p 0.05).",
-    "Ultrasound-guided superior laryngeal nerve block can effectively reduce cardiovascular response and maintain stable haemodynamics in conscious patients during bronchoscopy."
+    "Randomized trial · Drug design, development and therapy",
+    "Liposomal bupivacaine (LB) may offer extended relief, but data are lacking.",
+    "This prospective, randomized, double‑blind, placebo‑controlled trial randomized 102 adults undergoing elective craniotomy, of whom 98 completed the study…",
+    "The LB group achieved the MCID versus ropivacaine and Con groups at 6 and 24 hours (all P < 0.001), although one…",
+    "Ultrasound-guided LB SNB improved early postoperative analgesia and recovery after elective craniotomy, with the greatest analgesic effect observed at 6-24 hours."
    ],
    "slides": [
     {
      "label": "Randomized trial",
-     "text": "Ultrasound-guided superior laryngeal nerve block reduces the cardiovascular response during bronchoscopy in awake patients: a randomised controlled trial."
+     "text": "Early Analgesia and Enhanced Recovery After Craniotomy Using Ultrasound-Guided Liposomal Bupivacaine Scalp Nerve Block: A Randomized, Double-Blind, Controlled Trial."
     },
     {
      "label": "Aim",
-     "text": "The purpose of this study was to explore whether superior laryngeal nerve block can reduce cardiovascular response in patients during bronchoscopy."
+     "text": "Liposomal bupivacaine (LB) may offer extended relief, but data are lacking."
     },
     {
      "label": "Methods",
-     "text": "This randomised controlled trial included 80 patients that were randomly assigned to two groups of 40 patients each in Fourth Hospital of Hebei Medical University (1 July to 20 December 2022). Group L was anaesthetised with a superior laryngeal nerve block + direct injection of…"
+     "text": "This prospective, randomized, double‑blind, placebo‑controlled trial randomized 102 adults undergoing elective craniotomy, of whom 98 completed the study and were included in the primary analysis (34 in the LB group, 32 in the Ropivacaine group, and 32 in the Con group). The primary outcome registered…"
     },
     {
      "label": "Results",
-     "text": "Repeated‑measures ANOVA revealed significant group × time interactions for both heart rate (HR) and mean arterial pressure (MAP) (all p 0.05). Compared with Group C, Group L had significantly lower HR at T2 and T3 (92.72 ± 13.76 vs. 101.38 ± 12.04 beats/min, p = 0.004; 90.10 ± 14.72 vs.…"
+     "text": "The LB group achieved the MCID versus ropivacaine and Con groups at 6 and 24 hours (all P < 0.001), although one 95% CI crossed this threshold. NRS-AUC was significantly lower in the LB group than in both the ropivacaine and Con groups (P < 0.001)."
     },
     {
      "label": "Conclusion",
-     "text": "Ultrasound-guided superior laryngeal nerve block can effectively reduce cardiovascular response and maintain stable haemodynamics in conscious patients during bronchoscopy."
+     "text": "Ultrasound-guided LB SNB improved early postoperative analgesia and recovery after elective craniotomy, with the greatest analgesic effect observed at 6-24 hours. These findings support further evaluation of LB as an opioid-sparing component of multimodal analgesia."
     },
     {
      "label": "Source",
-     "text": "BMC pulmonary medicine · Sep 2026\npubmed.ncbi.nlm.nih.gov/43133368"
+     "text": "Drug design, development and therapy · 11 2026\npubmed.ncbi.nlm.nih.gov/43141914"
     }
    ],
    "viz": {
     "level": 2,
     "methods": {
      "studies": null,
-     "n": 80,
+     "n": 102,
      "rct": true
     },
     "res": {
-     "big": "5%"
+     "bars": [
+      11.76,
+      12.5
+     ]
     },
     "verdict": "positive"
    }
   },
   {
-   "type": "Review",
-   "journal": "European journal of anaesthesiology",
-   "date": "Jan 2027",
+   "type": "Original study",
+   "journal": "Journal of patient experience",
+   "date": "10 2026",
    "title_en": "",
-   "title_he": "Advances in obstetric anaesthesia 2024-2025: a narrative review of influential publications.",
-   "summary_he": "Obstetric anaesthesia is a core component of anaesthetic practice in many healthcare systems, with a substantial proportion of anaesthetists providing labour ward cover as part of their on-call duties, although access to such services varies globally. Key developments were identified across five domains: maternal morbidity and mortality, including postpartum mental health and neonatal outcomes; labour epidural and neuraxial techniques; anaesthesia for caesarean section, including peri-operative pain management; and the management of complications such as postpartum haemorrhage, accidental dural puncture, and epidural… A structured literature search was undertaken covering publications in obstetric anaesthesia from January 2024 to early May 2025.",
-   "bottom_line_he": "The recent literature suggests a shift towards safer, more patient-centred obstetric anaesthesia, with growing emphasis on equity and the development of structured, evidence-based pathways to support clinical practice.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43138619/",
+   "title_he": "Perioperative Experiences of Patients With Inflammatory Bowel Disease: A Qualitative Phenomenological Study.",
+   "summary_he": "This study aimed to gain an in-depth understanding of how patients with inflammatory bowel disease (IBD) experience the perioperative period and their unmet supportive care needs. A phenomenological qualitative design was adopted. Patients described a complex trajectory across the perioperative period, characterized by hesitation and uncertainty before surgery, emotional fluctuations surrounding surgery, and early postoperative adjustment.",
+   "bottom_line_he": "The perioperative experience of patients with IBD extends beyond the medical aspects of surgical care and involves substantial psychological and social challenges.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43144082/",
    "video": [
-    "Review · European journal of anaesthesiology",
-    "Although the initial search was systematic, study selection for detailed discussion was interpretative; this review should therefore be…",
-    "Key developments were identified across five domains: maternal morbidity and mortality, including postpartum mental health and neonatal outcomes;…",
-    "A structured literature search was undertaken covering publications in obstetric anaesthesia from January 2024 to early May 2025.",
-    "The recent literature suggests a shift towards safer, more patient-centred obstetric anaesthesia, with growing emphasis on equity and the development of structured,…"
+    "Original study · Journal of patient experience",
+    "This study aimed to gain an in-depth understanding of how patients with inflammatory bowel disease (IBD) experience the…",
+    "A phenomenological qualitative design was adopted.",
+    "Patients described a complex trajectory across the perioperative period, characterized by hesitation and uncertainty before surgery, emotional fluctuations surrounding surgery, and early…",
+    "The perioperative experience of patients with IBD extends beyond the medical aspects of surgical care and involves substantial psychological and social challenges."
    ],
    "slides": [
     {
-     "label": "Review",
-     "text": "Advances in obstetric anaesthesia 2024-2025: a narrative review of influential publications."
+     "label": "Original study",
+     "text": "Perioperative Experiences of Patients With Inflammatory Bowel Disease: A Qualitative Phenomenological Study."
     },
     {
      "label": "Aim",
-     "text": "Although the initial search was systematic, study selection for detailed discussion was interpretative; this review should therefore be regarded as an expert synthesis rather than a formal systematic review."
+     "text": "This study aimed to gain an in-depth understanding of how patients with inflammatory bowel disease (IBD) experience the perioperative period and their unmet supportive care needs."
     },
     {
      "label": "Methods",
-     "text": "Key developments were identified across five domains: maternal morbidity and mortality, including postpartum mental health and neonatal outcomes; labour epidural and neuraxial techniques; anaesthesia for caesarean section, including peri-operative pain management; and the management of complications such as postpartum haemorrhage, accidental dural puncture, and epidural…"
+     "text": "A phenomenological qualitative design was adopted. Twelve patients with IBD who had undergone intestinal surgery were recruited using purposive sampling."
     },
     {
      "label": "Results",
-     "text": "For this reason, maintaining up-to-date knowledge in obstetric anaesthesia is essential for all anaesthetists, not only subspecialists. This review highlights some of the most clinically relevant developments that may influence practice and guideline-directed care in obstetric anaesthesia."
+     "text": "Patients described a complex trajectory across the perioperative period, characterized by hesitation and uncertainty before surgery, emotional fluctuations surrounding surgery, and early postoperative adjustment. Four overarching themes emerged, including decision-making uncertainty, psychological transitions, multiple burdens, and unmet supportive care needs."
     },
     {
      "label": "Conclusion",
-     "text": "The recent literature suggests a shift towards safer, more patient-centred obstetric anaesthesia, with growing emphasis on equity and the development of structured, evidence-based pathways to support clinical practice."
+     "text": "The perioperative experience of patients with IBD extends beyond the medical aspects of surgical care and involves substantial psychological and social challenges. Addressing these challenges requires more personalized communication, continuous emotional support, and coordinated multidisciplinary care."
     },
     {
      "label": "Source",
-     "text": "European journal of anaesthesiology · Jan 2027\npubmed.ncbi.nlm.nih.gov/43138619"
+     "text": "Journal of patient experience · 10 2026\npubmed.ncbi.nlm.nih.gov/43144082"
     }
    ],
    "viz": {
     "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Review",
-   "journal": "European journal of anaesthesiology",
-   "date": "Jan 2027",
-   "title_en": "",
-   "title_he": "2026 ESAIC consensus document: end of life care, palliative medicine, and the anaesthetist. Paper 1: an ethical overview: In collaboration with the European Geriatric Medicine Society.",
-   "summary_he": "While previously seen as a field exclusively of theatre service provision, anaesthesiology has developed into a speciality with skills and knowledge which can influence and enhance patient outcome, care and experience across whole hospitals and beyond. Anaesthesiologists can make an impact on palliation and end-of-life care both within and outside of the theatre environment as both peri-operative physicians and as patient advocates.",
-   "bottom_line_he": "While a universal definition of a 'good' death may not (yet) exist, an inversion strategy; agreeing on what a 'bad' death looks like and how this may be prevented can be employed.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43138618/",
-   "video": [
-    "Review · European journal of anaesthesiology",
-    "While previously seen as a field exclusively of theatre service provision, anaesthesiology has developed into a speciality with…",
-    "Anaesthesiologists can make an impact on palliation and end-of-life care both within and outside of the theatre environment as both peri-operative physicians…",
-    "While a universal definition of a 'good' death may not (yet) exist, an inversion strategy; agreeing on what a 'bad' death looks…"
-   ],
-   "slides": [
-    {
-     "label": "Review",
-     "text": "2026 ESAIC consensus document: end of life care, palliative medicine, and the anaesthetist. Paper 1: an ethical overview: In collaboration with the European Geriatric Medicine Society."
-    },
-    {
-     "label": "Aim",
-     "text": "While previously seen as a field exclusively of theatre service provision, anaesthesiology has developed into a speciality with skills and knowledge which can influence and enhance patient outcome, care and experience across whole hospitals and beyond."
-    },
-    {
-     "label": "Results",
-     "text": "Anaesthesiologists can make an impact on palliation and end-of-life care both within and outside of the theatre environment as both peri-operative physicians and as patient advocates. The European Society of Anaesthesiology and Intensive Care (ESAIC) in collaboration with the European Geriatric Medicine Society (EuGMS) will issue two guidance documents discussing…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "While a universal definition of a 'good' death may not (yet) exist, an inversion strategy; agreeing on what a 'bad' death looks like and how this may be prevented can be employed. While a rights-based approach is a helpful foundation, it is only part of…"
-    },
-    {
-     "label": "Source",
-     "text": "European journal of anaesthesiology · Jan 2027\npubmed.ncbi.nlm.nih.gov/43138618"
-    }
-   ],
-   "viz": {
-    "level": 0,
     "methods": {
      "studies": null,
      "n": null,
@@ -376,55 +221,216 @@
   },
   {
    "type": "Original study",
-   "journal": "Indian journal of surgical oncology",
-   "date": "Nov 2026",
+   "journal": "A&A practice",
+   "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Modulation of Inflammatory Markers by Perioperative Vitamin C in Head and Neck Cancer Surgery with Flap Reconstruction: A Randomized Controlled Trial.",
-   "summary_he": "Major head and neck oncologic surgeries cause significant systemic inflammation, with elevated CRP and IL-6. In this double-blind study, 60 ASA I-II adults scheduled for elective head and neck cancer surgery with flap reconstruction were randomized to receive either intravenous vitamin C (Group C, n = 30; 1 g in 100 mL preoperatively, pre-incision, and before extubation/weaning) or placebo (saline,… On POD1, the mean CRP and IL-6 levels were lower in the vitamin C group compared to placebo (CRP 7.6 ± 1.8 vs. 12.7 ± 6.5 mg/dL, p = 0.001; IL-6 43.3 ± 11.4 vs. 62.2 ± 21.5 pg/mL, p = 0.041).",
-   "bottom_line_he": "Perioperative vitamin C reduced early postoperative inflammatory markers, but the effect was transient.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43143832/",
+   "title_he": "Refractory Postoperative Hypoxemia in a Pediatric Hematopoietic Cell Transplant Recipient: A Case Report.",
+   "summary_he": "Pediatric hematopoietic cell transplantation (HCT) recipients are frequently encountered by anesthesiologists for oncologic, surgical, and radiologic procedures. A 9-year-old boy with a history of allogeneic HCT underwent general anesthesia for central venous catheter removal but developed persistent hypoxemia in the postanesthesia care unit.",
+   "bottom_line_he": "This case highlights that postoperative hypoxemia disproportionate to the anesthetic course in HCT recipients should prompt broader diagnostic work-up, early subspecialty consultation, and timely escalation of care.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43146899/",
    "video": [
-    "Original study · Indian journal of surgical oncology",
-    "Vitamin C may help reduce perioperative inflammation and improve hemodynamic stability.",
-    "In this double-blind study, 60 ASA I-II adults scheduled for elective head and neck cancer surgery with flap…",
-    "On POD1, the mean CRP and IL-6 levels were lower in the vitamin C group compared to placebo (CRP 7.6 ± 1.8…",
-    "Perioperative vitamin C reduced early postoperative inflammatory markers, but the effect was transient."
+    "Original study · A&A practice",
+    "Pediatric hematopoietic cell transplantation (HCT) recipients are frequently encountered by anesthesiologists for oncologic, surgical, and radiologic procedures.",
+    "A 9-year-old boy with a history of allogeneic HCT underwent general anesthesia for central venous catheter removal but developed persistent hypoxemia in…",
+    "This case highlights that postoperative hypoxemia disproportionate to the anesthetic course in HCT recipients should prompt broader diagnostic work-up, early subspecialty consultation,…"
    ],
    "slides": [
     {
      "label": "Original study",
-     "text": "Modulation of Inflammatory Markers by Perioperative Vitamin C in Head and Neck Cancer Surgery with Flap Reconstruction: A Randomized Controlled Trial."
+     "text": "Refractory Postoperative Hypoxemia in a Pediatric Hematopoietic Cell Transplant Recipient: A Case Report."
     },
     {
      "label": "Aim",
-     "text": "Vitamin C may help reduce perioperative inflammation and improve hemodynamic stability."
-    },
-    {
-     "label": "Methods",
-     "text": "In this double-blind study, 60 ASA I-II adults scheduled for elective head and neck cancer surgery with flap reconstruction were randomized to receive either intravenous vitamin C (Group C, n = 30; 1 g in 100 mL preoperatively, pre-incision, and before extubation/weaning) or placebo (saline,…"
+     "text": "Pediatric hematopoietic cell transplantation (HCT) recipients are frequently encountered by anesthesiologists for oncologic, surgical, and radiologic procedures."
     },
     {
      "label": "Results",
-     "text": "Baseline demographics and preoperative inflammatory markers were similar across groups. On POD1, the mean CRP and IL-6 levels were lower in the vitamin C group compared to placebo (CRP 7.6 ± 1.8 vs. 12.7 ± 6.5 mg/dL, p = 0.001; IL-6 43.3 ± 11.4 vs. 62.2 ± 21.5 pg/mL, p…"
+     "text": "A 9-year-old boy with a history of allogeneic HCT underwent general anesthesia for central venous catheter removal but developed persistent hypoxemia in the postanesthesia care unit. Evaluation and treatment of his hypoxemia required a 3-week hospital admission, during which he was diagnosed with transplant-associated thrombotic microangiopathy."
     },
     {
      "label": "Conclusion",
-     "text": "Perioperative vitamin C reduced early postoperative inflammatory markers, but the effect was transient. The shorter hospital stay observed in the vitamin C group requires confirmation in larger studies."
+     "text": "This case highlights that postoperative hypoxemia disproportionate to the anesthetic course in HCT recipients should prompt broader diagnostic work-up, early subspecialty consultation, and timely escalation of care."
     },
     {
      "label": "Source",
-     "text": "Indian journal of surgical oncology · Nov 2026\npubmed.ncbi.nlm.nih.gov/43143832"
+     "text": "A&A practice · Dec 2026\npubmed.ncbi.nlm.nih.gov/43146899"
     }
    ],
    "viz": {
     "level": 4,
     "methods": {
      "studies": null,
-     "n": 30,
+     "n": null,
      "rct": false
     },
     "res": {},
     "verdict": "positive"
+   }
+  },
+  {
+   "type": "Review",
+   "journal": "Indian journal of anaesthesia",
+   "date": "Nov 2026",
+   "title_en": "",
+   "title_he": "Comparison of tracheal intubation with and without muscle relaxants for paediatric general anaesthesia procedures: A systematic review and meta-analysis.",
+   "summary_he": "Tracheal intubation is a critical procedure in paediatric anaesthesia. The review was registered with the International Prospective Register of Systematic Reviews (PROSPERO) and includes 12 randomised controlled trials (RCTs) comparing muscle-relaxant (MR) versus non-MR groups with respect to intubation conditions. Twelve RCTs (850 paediatric patients) were incorporated.",
+   "bottom_line_he": "NMBAs significantly improve intubating conditions to excellent or acceptable levels in paediatric patients compared with non-NMBA techniques.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43142012/",
+   "video": [
+    "Review · Indian journal of anaesthesia",
+    "The aim of the review was to clarify the mixed findings from previously published studies on the effectiveness…",
+    "The review was registered with the International Prospective Register of Systematic Reviews (PROSPERO) and includes 12 randomised controlled…",
+    "Twelve RCTs (850 paediatric patients) were incorporated.",
+    "NMBAs significantly improve intubating conditions to excellent or acceptable levels in paediatric patients compared with non-NMBA techniques."
+   ],
+   "slides": [
+    {
+     "label": "Review",
+     "text": "Comparison of tracheal intubation with and without muscle relaxants for paediatric general anaesthesia procedures: A systematic review and meta-analysis."
+    },
+    {
+     "label": "Aim",
+     "text": "The aim of the review was to clarify the mixed findings from previously published studies on the effectiveness of either technique to establish the best practice for future use."
+    },
+    {
+     "label": "Methods",
+     "text": "The review was registered with the International Prospective Register of Systematic Reviews (PROSPERO) and includes 12 randomised controlled trials (RCTs) comparing muscle-relaxant (MR) versus non-MR groups with respect to intubation conditions. Several databases were searched."
+    },
+    {
+     "label": "Results",
+     "text": "Twelve RCTs (850 paediatric patients) were incorporated. A meta-analysis of ten RCTs (671 paediatric patients) showed a significant improvement in proportion of excellent intubation conditions with MRs [risk ratio (RR) = 1.60, 95% confidence interval (CI): 1.17, 2.19, P = 0.003], while nine RCTs (587 paediatric patients) found improvement in…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "NMBAs significantly improve intubating conditions to excellent or acceptable levels in paediatric patients compared with non-NMBA techniques."
+    },
+    {
+     "label": "Source",
+     "text": "Indian journal of anaesthesia · Nov 2026\npubmed.ncbi.nlm.nih.gov/43142012"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": 12,
+     "n": 850,
+     "rct": false
+    },
+    "res": {
+     "effect": {
+      "kind": "RR",
+      "est": 1.05,
+      "lo": 1,
+      "hi": 1.1
+     }
+    },
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "Frontiers in neurology",
+   "date": "11 2026",
+   "title_en": "",
+   "title_he": "Research on perioperative delirium prediction using evolutionary spiking neural networks.",
+   "summary_he": "Postoperative delirium is a serious complication after surgery. The hospital cohort included 577 orthopedic surgery patients, including 84 with physician-documented delirium, evaluated across three stratified splits. Across three hospital splits, the E-SNN achieved mean AUROC 0.629 (SD 0.075) and average precision 0.278 (SD 0.140); mean positive-class F1 at the common threshold of 0.50 was 0.279 (SD 0.167).",
+   "bottom_line_he": "The E-SNN showed modest, dataset-specific performance and did not outperform histogram gradient boosting on the main discrimination measures.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43140578/",
+   "video": [
+    "Original study · Frontiers in neurology",
+    "This study evaluates prediction from preoperative hospital records and a separate exploratory ICU classification task.",
+    "The hospital cohort included 577 orthopedic surgery patients, including 84 with physician-documented delirium, evaluated across three stratified splits.",
+    "Across three hospital splits, the E-SNN achieved mean AUROC 0.629 (SD 0.075) and average precision 0.278 (SD 0.140); mean positive-class F1 at…",
+    "The E-SNN showed modest, dataset-specific performance and did not outperform histogram gradient boosting on the main discrimination measures."
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Research on perioperative delirium prediction using evolutionary spiking neural networks."
+    },
+    {
+     "label": "Aim",
+     "text": "This study evaluates prediction from preoperative hospital records and a separate exploratory ICU classification task."
+    },
+    {
+     "label": "Methods",
+     "text": "The hospital cohort included 577 orthopedic surgery patients, including 84 with physician-documented delirium, evaluated across three stratified splits. MIMIC-III was analyzed separately as an exploratory ICU classification dataset."
+    },
+    {
+     "label": "Results",
+     "text": "Across three hospital splits, the E-SNN achieved mean AUROC 0.629 (SD 0.075) and average precision 0.278 (SD 0.140); mean positive-class F1 at the common threshold of 0.50 was 0.279 (SD 0.167). Histogram gradient boosting performed better on AUROC and average precision."
+    },
+    {
+     "label": "Conclusion",
+     "text": "The E-SNN showed modest, dataset-specific performance and did not outperform histogram gradient boosting on the main discrimination measures. The MIMIC-III analysis should be interpreted as exploratory ICU classification, not external validation of postoperative delirium prediction."
+    },
+    {
+     "label": "Source",
+     "text": "Frontiers in neurology · 11 2026\npubmed.ncbi.nlm.nih.gov/43140578"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Review",
+   "journal": "Therapeutic advances in urology",
+   "date": "11 2026",
+   "title_en": "",
+   "title_he": "Local anaesthesia for minimally invasive surgical therapies in benign prostatic obstruction: A systematic review of clinical outcomes and procedural tolerability.",
+   "summary_he": "Minimally invasive surgical therapies (MISTs) have emerged as alternatives to conventional endoscopic surgery for benign prostatic obstruction (BPO). This study was designed as a systematic review with narrative synthesis. Thirty-three studies comprising 2,036 patients were included.",
+   "bottom_line_he": "MISTs for BPO appear feasible and effective within predominantly local anaesthesia pathways, with meaningful improvements in symptoms and urinary flow and acceptable tolerability.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43140853/",
+   "video": [
+    "Review · Therapeutic advances in urology",
+    "However, evidence comparing clinical outcomes and tolerability across MISTs performed under LA remains limited.",
+    "This study was designed as a systematic review with narrative synthesis.",
+    "Thirty-three studies comprising 2,036 patients were included.",
+    "MISTs for BPO appear feasible and effective within predominantly local anaesthesia pathways, with meaningful improvements in symptoms and urinary flow and acceptable…"
+   ],
+   "slides": [
+    {
+     "label": "Review",
+     "text": "Local anaesthesia for minimally invasive surgical therapies in benign prostatic obstruction: A systematic review of clinical outcomes and procedural tolerability."
+    },
+    {
+     "label": "Aim",
+     "text": "However, evidence comparing clinical outcomes and tolerability across MISTs performed under LA remains limited."
+    },
+    {
+     "label": "Methods",
+     "text": "This study was designed as a systematic review with narrative synthesis."
+    },
+    {
+     "label": "Results",
+     "text": "Thirty-three studies comprising 2,036 patients were included. Sixteen evaluated Rezūm®, thirteen UroLift®, three iTind®, and one TPLA."
+    },
+    {
+     "label": "Conclusion",
+     "text": "MISTs for BPO appear feasible and effective within predominantly local anaesthesia pathways, with meaningful improvements in symptoms and urinary flow and acceptable tolerability. However, certainty of evidence is limited by study heterogeneity, risk of bias, and inclusion of mixed anaesthetic cohorts."
+    },
+    {
+     "label": "Source",
+     "text": "Therapeutic advances in urology · 11 2026\npubmed.ncbi.nlm.nih.gov/43140853"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": 2036,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "caution"
    }
   }
  ]

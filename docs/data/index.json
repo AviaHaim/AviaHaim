@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T08:32:09.537Z",
+ "at": "2026-12-08T08:23:16.391Z",
  "fields": [
   {
    "id": "anesthesia",
@@ -7,51 +7,51 @@
    "count": 8,
    "top": {
     "type": "Meta-analysis",
-    "journal": "Journal of oral & facial pain and headache",
-    "date": "Nov 2026",
+    "journal": "Journal of orthopaedic surgery (Hong Kong)",
+    "date": "12 2026",
     "title_en": "",
-    "title_he": "The efficacy of nerve block on headache intensity, frequency, and duration in patients with headache: a systematic review and meta-analysis.",
-    "summary_he": "Nerve block holds significant predictive and guiding value for subsequent minimally invasive procedures. We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (≥18 years) with cervicogenic headache who underwent nerve block. A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies further subjected to quantitative synthesis.",
-    "bottom_line_he": "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2 weeks.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43133808/",
+    "title_he": "Perioperative corticosteroids after anterior cervical discectomy and fusion: A construct-specific systematic review and meta-analysis.",
+    "summary_he": "We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF). We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF). The core synthesis used 23 primary clinical reports.",
+    "bottom_line_he": "Future trials should measure swallowing function, fusion and airway events directly.RegistrationPROSPERO CRD420261375566.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148141/",
     "video": [
-     "Meta-analysis · Journal of oral & facial pain and headache",
-     "This systematic review aimed to determine the effects of nerve block on cervicogenic headache.",
-     "We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults…",
-     "A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies…",
-     "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2…"
+     "Meta-analysis · Journal of orthopaedic surgery (Hong Kong)",
+     "We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF).",
+     "We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF).",
+     "The core synthesis used 23 primary clinical reports.",
+     "Future trials should measure swallowing function, fusion and airway events directly.RegistrationPROSPERO CRD420261375566."
     ],
     "slides": [
      {
       "label": "Meta-analysis",
-      "text": "The efficacy of nerve block on headache intensity, frequency, and duration in patients with headache: a systematic review and meta-analysis."
+      "text": "Perioperative corticosteroids after anterior cervical discectomy and fusion: A construct-specific systematic review and meta-analysis."
      },
      {
       "label": "Aim",
-      "text": "This systematic review aimed to determine the effects of nerve block on cervicogenic headache."
+      "text": "We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF)."
      },
      {
       "label": "Methods",
-      "text": "We searched the Cochrane Library, PubMed, EMBASE and Web of Science for randomized controlled trials (RCTs) involving adults (≥18 years) with cervicogenic headache who underwent nerve block. The major outcomes were pain intensity scores, weekly headache frequency, and headache duration before and after nerve block."
+      "text": "We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF). PubMed, Embase, Web of Science Core Collection and CENTRAL were searched on 24 October 2026, and CNKI, Wanfang and CQVIP on 5 November 2026."
      },
      {
       "label": "Results",
-      "text": "A total of 17 studies (n = 885) were included in the review, all of which underwent qualitative synthesis, with 11 studies further subjected to quantitative synthesis. The results demonstrated that nerve block significantly alleviated pain, with a mean reduction of 1.62 points, and the effect was notable at 2…"
+      "text": "The core synthesis used 23 primary clinical reports. In one trial, a single 10-mg intravenous dose of dexamethasone before incision lowered swallowing-pain scores at 24-72 hours versus saline (24-hour mean difference -2.030 VAS points, 95% CI -2.691 to -1.369; moderate certainty for direction, not clinical importance)."
      },
      {
       "label": "Conclusion",
-      "text": "Nerve block could relieve pain intensity and reduce the frequency and duration of cervicogenic headache, with the effect being significant at 2 weeks. Different target nerves, corticosteroid combinations, and guidance methods had no significant impact on efficacy."
+      "text": "Future trials should measure swallowing function, fusion and airway events directly.RegistrationPROSPERO CRD420261375566."
      },
      {
       "label": "Source",
-      "text": "Journal of oral & facial pain and headache · Nov 2026\npubmed.ncbi.nlm.nih.gov/43133808"
+      "text": "Journal of orthopaedic surgery (Hong Kong) · 12 2026\npubmed.ncbi.nlm.nih.gov/43148141"
      }
     ],
     "viz": {
      "level": 1,
      "methods": {
-      "studies": 17,
-      "n": 885,
+      "studies": null,
+      "n": null,
       "rct": false
      },
      "res": {},
