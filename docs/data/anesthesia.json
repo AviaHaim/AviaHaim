@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T08:58:54.821Z",
+ "at": "2026-12-09T08:58:09.985Z",
  "field": "הרדמה",
  "items": [
   {
@@ -52,6 +52,228 @@
      "rct": false
     },
     "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Meta-analysis",
+   "journal": "JAMA network open",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Lidocaine Paracervical Block and Intrauterine Device Placement Pain: A Systematic Review and Meta-Analysis.",
+   "summary_he": "To estimate the association between paracervical blocks and IUD placement pain. After screening, 8 trials including 645 individuals were included for analysis, although not all trials reported pain effects for all 4 procedure time points.",
+   "bottom_line_he": "In a meta-analysis of randomized trials on paracervical blocks for IUD placement procedures, significant pain reductions were observed throughout the procedure.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43153222/",
+   "video": [
+    "Meta-analysis · JAMA network open",
+    "To estimate the association between paracervical blocks and IUD placement pain.",
+    "After screening, 8 trials including 645 individuals were included for analysis, although not all trials reported pain effects for all 4 procedure…",
+    "In a meta-analysis of randomized trials on paracervical blocks for IUD placement procedures, significant pain reductions were observed throughout the procedure."
+   ],
+   "slides": [
+    {
+     "label": "Meta-analysis",
+     "text": "Lidocaine Paracervical Block and Intrauterine Device Placement Pain: A Systematic Review and Meta-Analysis."
+    },
+    {
+     "label": "Aim",
+     "text": "To estimate the association between paracervical blocks and IUD placement pain."
+    },
+    {
+     "label": "Results",
+     "text": "After screening, 8 trials including 645 individuals were included for analysis, although not all trials reported pain effects for all 4 procedure time points. In the meta-analysis, receiving a paracervical block was associated with significantly lower pain across all 4 time points: tenaculum placement (6 trials; MD: -1.87; 95% CI,…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "In a meta-analysis of randomized trials on paracervical blocks for IUD placement procedures, significant pain reductions were observed throughout the procedure. Current guidance conveys ambiguity about paracervical blocks for pain control in IUD placements."
+    },
+    {
+     "label": "Source",
+     "text": "JAMA network open · Dec 2026\npubmed.ncbi.nlm.nih.gov/43153222"
+    }
+   ],
+   "viz": {
+    "level": 1,
+    "methods": {
+     "studies": 8,
+     "n": 645,
+     "rct": false
+    },
+    "res": {
+     "effect": {
+      "kind": "MD",
+      "est": -1.87,
+      "lo": -3.05,
+      "hi": -0.69
+     }
+    },
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Meta-analysis",
+   "journal": "Medicine",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Analgesic comparison of erector spinae plane block versus intercostal nerve block for thoracoscopic surgery: A GRADE-assessed systematic review and updated meta-analysis.",
+   "summary_he": "Postoperative pain after thoracoscopic surgery remains clinically relevant despite its minimally invasive nature. PubMed, SCOPUS, and the Cochrane Library were systematically searched from inception through November 2025 for randomized controlled trials comparing ESPB with ICNB in adult patients undergoing video-assisted thoracoscopic surgery. Seven randomized controlled trials involving 461 patients were included.",
+   "bottom_line_he": "ESPB and ICNB provide comparable postoperative analgesia following thoracoscopic surgery.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43150455/",
+   "video": [
+    "Meta-analysis · Medicine",
+    "We performed an updated systematic review and meta-analysis to compare the effects of ESPB and ICNB on postoperative…",
+    "PubMed, SCOPUS, and the Cochrane Library were systematically searched from inception through November 2025 for randomized controlled trials…",
+    "Seven randomized controlled trials involving 461 patients were included.",
+    "ESPB and ICNB provide comparable postoperative analgesia following thoracoscopic surgery."
+   ],
+   "slides": [
+    {
+     "label": "Meta-analysis",
+     "text": "Analgesic comparison of erector spinae plane block versus intercostal nerve block for thoracoscopic surgery: A GRADE-assessed systematic review and updated meta-analysis."
+    },
+    {
+     "label": "Aim",
+     "text": "We performed an updated systematic review and meta-analysis to compare the effects of ESPB and ICNB on postoperative analgesia following thoracoscopic surgery."
+    },
+    {
+     "label": "Methods",
+     "text": "PubMed, SCOPUS, and the Cochrane Library were systematically searched from inception through November 2025 for randomized controlled trials comparing ESPB with ICNB in adult patients undergoing video-assisted thoracoscopic surgery. Pain scores at multiple postoperative time points and analgesic consumption were extracted."
+    },
+    {
+     "label": "Results",
+     "text": "Seven randomized controlled trials involving 461 patients were included. Compared with ICNB, ESPB demonstrated no significant difference in pain scores at 24 hours (standardized mean difference [SMD] = 0.05; 95% confidence interval [CI] = -0.45 to 0.54; P = .84) or 48 hours (SMD = -2.09; 95% CI = -5.58…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "ESPB and ICNB provide comparable postoperative analgesia following thoracoscopic surgery. ICNB may offer a modest opioid-sparing advantage in the early postoperative period."
+    },
+    {
+     "label": "Source",
+     "text": "Medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43150455"
+    }
+   ],
+   "viz": {
+    "level": 1,
+    "methods": {
+     "studies": null,
+     "n": 461,
+     "rct": false,
+     "arms": [
+      "erector spinae plane block",
+      "intercostal nerve block"
+     ]
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Systematic review",
+   "journal": "BMC anesthesiology",
+   "date": "Oct 2026",
+   "title_en": "",
+   "title_he": "Respiratory safety and analgesic efficacy of ultrasound-guided nerve block techniques for shoulder surgery: a systematic review and Bayesian network meta-analysis.",
+   "summary_he": "The ISB remains the reference standard for shoulder surgical analgesia, but its high incidence of HDP limits use in patients with compromised respiratory function. This network meta-analysis compared HDP incidence and 24-hour postoperative pain among six ultrasound-guided nerve block techniques: ISB, CCB, STB, SCB, SSNB, and ShB. Thirty-six RCTs involving 2,767 patients were included.",
+   "bottom_line_he": "Phrenic nerve-sparing alternatives showed no significant difference in 24-hour postoperative analgesia compared with ISB.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43149996/",
+   "video": [
+    "Systematic review · BMC anesthesiology",
+    "No study has simultaneously ranked all available techniques across both safety and efficacy domains.",
+    "This network meta-analysis compared HDP incidence and 24-hour postoperative pain among six ultrasound-guided nerve block techniques: ISB, CCB,…",
+    "Thirty-six RCTs involving 2,767 patients were included.",
+    "Phrenic nerve-sparing alternatives showed no significant difference in 24-hour postoperative analgesia compared with ISB."
+   ],
+   "slides": [
+    {
+     "label": "Systematic review",
+     "text": "Respiratory safety and analgesic efficacy of ultrasound-guided nerve block techniques for shoulder surgery: a systematic review and Bayesian network meta-analysis."
+    },
+    {
+     "label": "Aim",
+     "text": "No study has simultaneously ranked all available techniques across both safety and efficacy domains."
+    },
+    {
+     "label": "Methods",
+     "text": "This network meta-analysis compared HDP incidence and 24-hour postoperative pain among six ultrasound-guided nerve block techniques: ISB, CCB, STB, SCB, SSNB, and ShB. Six databases and one trial register were searched from inception to December 31, 2025, with an updated search on 13 August 2026."
+    },
+    {
+     "label": "Results",
+     "text": "Thirty-six RCTs involving 2,767 patients were included. Compared with ISB, CCB (OR < 0.01, 95% CrI: <0.01-0.02), SCB (OR 0.03, 95% CrI: <0.01-0.30), SSNB (OR 0.03, 95% CrI: <0.01-0.48), and STB (OR 0.04, 95% CrI: 0.01-0.22) significantly reduced HDP incidence."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Phrenic nerve-sparing alternatives showed no significant difference in 24-hour postoperative analgesia compared with ISB. CCB, SCB, SSNB, and STB significantly reduced HDP risk, while ShB showed a non-significant trend toward reduction."
+    },
+    {
+     "label": "Source",
+     "text": "BMC anesthesiology · Oct 2026\npubmed.ncbi.nlm.nih.gov/43149996"
+    }
+   ],
+   "viz": {
+    "level": 1,
+    "methods": {
+     "studies": null,
+     "n": 2767,
+     "rct": false
+    },
+    "res": {
+     "big": "95%"
+    },
+    "verdict": "neutral"
+   }
+  },
+  {
+   "type": "Systematic review",
+   "journal": "The journal of evidence-based dental practice",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "The Effect of Different Adjunctive Interventions on Pain Reactions During Local Anesthetic Injection in Pediatric Dentistry: A Systematic Review and Network Meta-Analysis.",
+   "summary_he": "Pain management during local anesthetic injection in pediatric dentistry is a significant challenge in clinical practice. This study adhered to the PRISMA-NMA guidelines and systematically searched PubMed, Web of Science, Embase, and the Cochrane Central Register of Controlled Trials for relevant studies up to June 30, 2025. In total, 33 randomized controlled trials involving 2341 pediatric patients were included.",
+   "bottom_line_he": "This study systematically assessed the relative efficacy of different adjunctive interventions in managing pain during local anesthetic injections in pediatric dentistry using NMA.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43154781/",
+   "video": [
+    "Systematic review · The journal of evidence-based dental practice",
+    "Therefore, a network meta-analysis (NMA) is required to comprehensively evaluate the relative effectiveness of different interventions.",
+    "This study adhered to the PRISMA-NMA guidelines and systematically searched PubMed, Web of Science, Embase, and the Cochrane…",
+    "In total, 33 randomized controlled trials involving 2341 pediatric patients were included.",
+    "This study systematically assessed the relative efficacy of different adjunctive interventions in managing pain during local anesthetic injections in pediatric dentistry using…"
+   ],
+   "slides": [
+    {
+     "label": "Systematic review",
+     "text": "The Effect of Different Adjunctive Interventions on Pain Reactions During Local Anesthetic Injection in Pediatric Dentistry: A Systematic Review and Network Meta-Analysis."
+    },
+    {
+     "label": "Aim",
+     "text": "Therefore, a network meta-analysis (NMA) is required to comprehensively evaluate the relative effectiveness of different interventions."
+    },
+    {
+     "label": "Methods",
+     "text": "This study adhered to the PRISMA-NMA guidelines and systematically searched PubMed, Web of Science, Embase, and the Cochrane Central Register of Controlled Trials for relevant studies up to June 30, 2025. The inclusion criteria comprised children and adolescents receiving dental local anesthetic injections, with comparisons…"
+    },
+    {
+     "label": "Results",
+     "text": "In total, 33 randomized controlled trials involving 2341 pediatric patients were included. In the NMA, different interventions exhibited varying effects on different outcome measures."
+    },
+    {
+     "label": "Conclusion",
+     "text": "This study systematically assessed the relative efficacy of different adjunctive interventions in managing pain during local anesthetic injections in pediatric dentistry using NMA. The results demonstrated that the Buzzy achieved superior efficacy in subjective pain assessments."
+    },
+    {
+     "label": "Source",
+     "text": "The journal of evidence-based dental practice · Dec 2026\npubmed.ncbi.nlm.nih.gov/43154781"
+    }
+   ],
+   "viz": {
+    "level": 1,
+    "methods": {
+     "studies": 33,
+     "n": 2341,
+     "rct": false
+    },
+    "res": {
+     "big": "88.97%"
+    },
     "verdict": "positive"
    }
   },
@@ -109,325 +331,106 @@
    }
   },
   {
-   "type": "Randomized trial",
-   "journal": "Drug design, development and therapy",
-   "date": "11 2026",
+   "type": "Original study",
+   "journal": "BMC cancer",
+   "date": "Sep 2026",
    "title_en": "",
-   "title_he": "Early Analgesia and Enhanced Recovery After Craniotomy Using Ultrasound-Guided Liposomal Bupivacaine Scalp Nerve Block: A Randomized, Double-Blind, Controlled Trial.",
-   "summary_he": "Scalp nerve block (SNB) with conventional local anesthetics provides limited postoperative analgesia after craniotomy. This prospective, randomized, double‑blind, placebo‑controlled trial randomized 102 adults undergoing elective craniotomy, of whom 98 completed the study and were included in the primary analysis (34 in the LB group, 32 in the Ropivacaine group, and 32 in the Con group). The LB group achieved the MCID versus ropivacaine and Con groups at 6 and 24 hours (all P < 0.001), although one 95% CI crossed this threshold.",
-   "bottom_line_he": "Ultrasound-guided LB SNB improved early postoperative analgesia and recovery after elective craniotomy, with the greatest analgesic effect observed at 6-24 hours.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43141914/",
+   "title_he": "Real world outcomes of perioperative FLOT in an Italian cohort of resectable gastric cancer: long term follow-up of prospective observational Real-FLOT study.",
+   "summary_he": "For patients with resectable gastric or gastroesophageal junction adenocarcinoma candidates for intensive therapy, the FLOT (fluorouracil, oxaliplatin, docetaxel) represents the standard perioperative chemotherapy. In this updated analysis of the RealFLOT trial, long-term feasibility, safety, and efficacy of FLOT were investigated. A total of 307 patients were enrolled, most with stage III disease (65.1%), gastric primary (57.0%), and non-intestinal histology (46.6%).",
+   "bottom_line_he": "Updated real-world evidence confirms the feasibility and efficacy of perioperative FLOT in routine clinical practice.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43150081/",
    "video": [
-    "Randomized trial · Drug design, development and therapy",
-    "Liposomal bupivacaine (LB) may offer extended relief, but data are lacking.",
-    "This prospective, randomized, double‑blind, placebo‑controlled trial randomized 102 adults undergoing elective craniotomy, of whom 98 completed the study…",
-    "The LB group achieved the MCID versus ropivacaine and Con groups at 6 and 24 hours (all P < 0.001), although one…",
-    "Ultrasound-guided LB SNB improved early postoperative analgesia and recovery after elective craniotomy, with the greatest analgesic effect observed at 6-24 hours."
+    "Original study · BMC cancer",
+    "The Italian RealFLOT multicentre observational study investigated the feasibility, safety, and efficacy of perioperative FLOT in a real-world…",
+    "In this updated analysis of the RealFLOT trial, long-term feasibility, safety, and efficacy of FLOT were investigated.",
+    "A total of 307 patients were enrolled, most with stage III disease (65.1%), gastric primary (57.0%), and non-intestinal histology (46.6%).",
+    "Updated real-world evidence confirms the feasibility and efficacy of perioperative FLOT in routine clinical practice."
    ],
    "slides": [
     {
-     "label": "Randomized trial",
-     "text": "Early Analgesia and Enhanced Recovery After Craniotomy Using Ultrasound-Guided Liposomal Bupivacaine Scalp Nerve Block: A Randomized, Double-Blind, Controlled Trial."
+     "label": "Original study",
+     "text": "Real world outcomes of perioperative FLOT in an Italian cohort of resectable gastric cancer: long term follow-up of prospective observational Real-FLOT study."
     },
     {
      "label": "Aim",
-     "text": "Liposomal bupivacaine (LB) may offer extended relief, but data are lacking."
+     "text": "The Italian RealFLOT multicentre observational study investigated the feasibility, safety, and efficacy of perioperative FLOT in a real-world setting."
     },
     {
      "label": "Methods",
-     "text": "This prospective, randomized, double‑blind, placebo‑controlled trial randomized 102 adults undergoing elective craniotomy, of whom 98 completed the study and were included in the primary analysis (34 in the LB group, 32 in the Ropivacaine group, and 32 in the Con group). The primary outcome registered…"
+     "text": "In this updated analysis of the RealFLOT trial, long-term feasibility, safety, and efficacy of FLOT were investigated. Endpoints included disease-free survival (DFS), overall survival (OS), pathological complete response (pCR), and major pathological response (MPR)."
     },
     {
      "label": "Results",
-     "text": "The LB group achieved the MCID versus ropivacaine and Con groups at 6 and 24 hours (all P < 0.001), although one 95% CI crossed this threshold. NRS-AUC was significantly lower in the LB group than in both the ropivacaine and Con groups (P < 0.001)."
+     "text": "A total of 307 patients were enrolled, most with stage III disease (65.1%), gastric primary (57.0%), and non-intestinal histology (46.6%). Microsatellite instability (MSI) was detected in 8.8% and HER2 positivity in 13.6% of tested cases."
     },
     {
      "label": "Conclusion",
-     "text": "Ultrasound-guided LB SNB improved early postoperative analgesia and recovery after elective craniotomy, with the greatest analgesic effect observed at 6-24 hours. These findings support further evaluation of LB as an opioid-sparing component of multimodal analgesia."
+     "text": "Updated real-world evidence confirms the feasibility and efficacy of perioperative FLOT in routine clinical practice. Prognostic outcomes are influenced by pCR, MPR, postoperative stage, and MSI status."
     },
     {
      "label": "Source",
-     "text": "Drug design, development and therapy · 11 2026\npubmed.ncbi.nlm.nih.gov/43141914"
+     "text": "BMC cancer · Sep 2026\npubmed.ncbi.nlm.nih.gov/43150081"
     }
    ],
    "viz": {
-    "level": 2,
+    "level": 3,
     "methods": {
      "studies": null,
-     "n": 102,
-     "rct": true
+     "n": 307,
+     "rct": false
     },
     "res": {
-     "bars": [
-      11.76,
-      12.5
-     ]
+     "big": "65.1%"
     },
     "verdict": "positive"
    }
   },
   {
    "type": "Original study",
-   "journal": "Journal of patient experience",
-   "date": "10 2026",
+   "journal": "Acta ortopedica brasileira",
+   "date": "12 2026",
    "title_en": "",
-   "title_he": "Perioperative Experiences of Patients With Inflammatory Bowel Disease: A Qualitative Phenomenological Study.",
-   "summary_he": "This study aimed to gain an in-depth understanding of how patients with inflammatory bowel disease (IBD) experience the perioperative period and their unmet supportive care needs. A phenomenological qualitative design was adopted. Patients described a complex trajectory across the perioperative period, characterized by hesitation and uncertainty before surgery, emotional fluctuations surrounding surgery, and early postoperative adjustment.",
-   "bottom_line_he": "The perioperative experience of patients with IBD extends beyond the medical aspects of surgical care and involves substantial psychological and social challenges.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43144082/",
+   "title_he": "ULTRASOUND-GUIDED ILIOHYPOGASTRIC NERVE BLOCK FOR DIAGNOSIS AND TREATMENT OF HIP PAIN.",
+   "summary_he": "Periarticular hip pain is a common complaint in clinical practice. This case series study evaluated the clinical outcomes of ultrasound-guided iliohypogastric nerve blocks in 11 patients with refractory periarticular hip pain.",
+   "bottom_line_he": "The findings support the use of ultrasound-guided iliohypogastric nerve block as a safe, low-cost, and effective diagnostic and therapeutic option for neuropathic periarticular hip pain, with potential for broader application in public health settings.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43152131/",
    "video": [
-    "Original study · Journal of patient experience",
-    "This study aimed to gain an in-depth understanding of how patients with inflammatory bowel disease (IBD) experience the…",
-    "A phenomenological qualitative design was adopted.",
-    "Patients described a complex trajectory across the perioperative period, characterized by hesitation and uncertainty before surgery, emotional fluctuations surrounding surgery, and early…",
-    "The perioperative experience of patients with IBD extends beyond the medical aspects of surgical care and involves substantial psychological and social challenges."
+    "Original study · Acta ortopedica brasileira",
+    "Periarticular hip pain is a common complaint in clinical practice.",
+    "This case series study evaluated the clinical outcomes of ultrasound-guided iliohypogastric nerve blocks in 11 patients with refractory periarticular hip pain.",
+    "The findings support the use of ultrasound-guided iliohypogastric nerve block as a safe, low-cost, and effective diagnostic and therapeutic option for neuropathic…"
    ],
    "slides": [
     {
      "label": "Original study",
-     "text": "Perioperative Experiences of Patients With Inflammatory Bowel Disease: A Qualitative Phenomenological Study."
+     "text": "ULTRASOUND-GUIDED ILIOHYPOGASTRIC NERVE BLOCK FOR DIAGNOSIS AND TREATMENT OF HIP PAIN."
     },
     {
      "label": "Aim",
-     "text": "This study aimed to gain an in-depth understanding of how patients with inflammatory bowel disease (IBD) experience the perioperative period and their unmet supportive care needs."
-    },
-    {
-     "label": "Methods",
-     "text": "A phenomenological qualitative design was adopted. Twelve patients with IBD who had undergone intestinal surgery were recruited using purposive sampling."
+     "text": "Periarticular hip pain is a common complaint in clinical practice."
     },
     {
      "label": "Results",
-     "text": "Patients described a complex trajectory across the perioperative period, characterized by hesitation and uncertainty before surgery, emotional fluctuations surrounding surgery, and early postoperative adjustment. Four overarching themes emerged, including decision-making uncertainty, psychological transitions, multiple burdens, and unmet supportive care needs."
+     "text": "This case series study evaluated the clinical outcomes of ultrasound-guided iliohypogastric nerve blocks in 11 patients with refractory periarticular hip pain. The procedure demonstrated high efficacy, with excellent outcomes in 100% of patients presenting isolated inguinal pain and a global success rate above 80%."
     },
     {
      "label": "Conclusion",
-     "text": "The perioperative experience of patients with IBD extends beyond the medical aspects of surgical care and involves substantial psychological and social challenges. Addressing these challenges requires more personalized communication, continuous emotional support, and coordinated multidisciplinary care."
+     "text": "The findings support the use of ultrasound-guided iliohypogastric nerve block as a safe, low-cost, and effective diagnostic and therapeutic option for neuropathic periarticular hip pain, with potential for broader application in public health settings. Level of evidence IV, case series."
     },
     {
      "label": "Source",
-     "text": "Journal of patient experience · 10 2026\npubmed.ncbi.nlm.nih.gov/43144082"
+     "text": "Acta ortopedica brasileira · 12 2026\npubmed.ncbi.nlm.nih.gov/43152131"
     }
    ],
    "viz": {
     "level": 4,
     "methods": {
      "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Original study",
-   "journal": "A&A practice",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Refractory Postoperative Hypoxemia in a Pediatric Hematopoietic Cell Transplant Recipient: A Case Report.",
-   "summary_he": "Pediatric hematopoietic cell transplantation (HCT) recipients are frequently encountered by anesthesiologists for oncologic, surgical, and radiologic procedures. A 9-year-old boy with a history of allogeneic HCT underwent general anesthesia for central venous catheter removal but developed persistent hypoxemia in the postanesthesia care unit.",
-   "bottom_line_he": "This case highlights that postoperative hypoxemia disproportionate to the anesthetic course in HCT recipients should prompt broader diagnostic work-up, early subspecialty consultation, and timely escalation of care.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43146899/",
-   "video": [
-    "Original study · A&A practice",
-    "Pediatric hematopoietic cell transplantation (HCT) recipients are frequently encountered by anesthesiologists for oncologic, surgical, and radiologic procedures.",
-    "A 9-year-old boy with a history of allogeneic HCT underwent general anesthesia for central venous catheter removal but developed persistent hypoxemia in…",
-    "This case highlights that postoperative hypoxemia disproportionate to the anesthetic course in HCT recipients should prompt broader diagnostic work-up, early subspecialty consultation,…"
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Refractory Postoperative Hypoxemia in a Pediatric Hematopoietic Cell Transplant Recipient: A Case Report."
-    },
-    {
-     "label": "Aim",
-     "text": "Pediatric hematopoietic cell transplantation (HCT) recipients are frequently encountered by anesthesiologists for oncologic, surgical, and radiologic procedures."
-    },
-    {
-     "label": "Results",
-     "text": "A 9-year-old boy with a history of allogeneic HCT underwent general anesthesia for central venous catheter removal but developed persistent hypoxemia in the postanesthesia care unit. Evaluation and treatment of his hypoxemia required a 3-week hospital admission, during which he was diagnosed with transplant-associated thrombotic microangiopathy."
-    },
-    {
-     "label": "Conclusion",
-     "text": "This case highlights that postoperative hypoxemia disproportionate to the anesthetic course in HCT recipients should prompt broader diagnostic work-up, early subspecialty consultation, and timely escalation of care."
-    },
-    {
-     "label": "Source",
-     "text": "A&A practice · Dec 2026\npubmed.ncbi.nlm.nih.gov/43146899"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Review",
-   "journal": "Indian journal of anaesthesia",
-   "date": "Nov 2026",
-   "title_en": "",
-   "title_he": "Comparison of tracheal intubation with and without muscle relaxants for paediatric general anaesthesia procedures: A systematic review and meta-analysis.",
-   "summary_he": "Tracheal intubation is a critical procedure in paediatric anaesthesia. The review was registered with the International Prospective Register of Systematic Reviews (PROSPERO) and includes 12 randomised controlled trials (RCTs) comparing muscle-relaxant (MR) versus non-MR groups with respect to intubation conditions. Twelve RCTs (850 paediatric patients) were incorporated.",
-   "bottom_line_he": "NMBAs significantly improve intubating conditions to excellent or acceptable levels in paediatric patients compared with non-NMBA techniques.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43142012/",
-   "video": [
-    "Review · Indian journal of anaesthesia",
-    "The aim of the review was to clarify the mixed findings from previously published studies on the effectiveness…",
-    "The review was registered with the International Prospective Register of Systematic Reviews (PROSPERO) and includes 12 randomised controlled…",
-    "Twelve RCTs (850 paediatric patients) were incorporated.",
-    "NMBAs significantly improve intubating conditions to excellent or acceptable levels in paediatric patients compared with non-NMBA techniques."
-   ],
-   "slides": [
-    {
-     "label": "Review",
-     "text": "Comparison of tracheal intubation with and without muscle relaxants for paediatric general anaesthesia procedures: A systematic review and meta-analysis."
-    },
-    {
-     "label": "Aim",
-     "text": "The aim of the review was to clarify the mixed findings from previously published studies on the effectiveness of either technique to establish the best practice for future use."
-    },
-    {
-     "label": "Methods",
-     "text": "The review was registered with the International Prospective Register of Systematic Reviews (PROSPERO) and includes 12 randomised controlled trials (RCTs) comparing muscle-relaxant (MR) versus non-MR groups with respect to intubation conditions. Several databases were searched."
-    },
-    {
-     "label": "Results",
-     "text": "Twelve RCTs (850 paediatric patients) were incorporated. A meta-analysis of ten RCTs (671 paediatric patients) showed a significant improvement in proportion of excellent intubation conditions with MRs [risk ratio (RR) = 1.60, 95% confidence interval (CI): 1.17, 2.19, P = 0.003], while nine RCTs (587 paediatric patients) found improvement in…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "NMBAs significantly improve intubating conditions to excellent or acceptable levels in paediatric patients compared with non-NMBA techniques."
-    },
-    {
-     "label": "Source",
-     "text": "Indian journal of anaesthesia · Nov 2026\npubmed.ncbi.nlm.nih.gov/43142012"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": 12,
-     "n": 850,
+     "n": 11,
      "rct": false
     },
     "res": {
-     "effect": {
-      "kind": "RR",
-      "est": 1.05,
-      "lo": 1,
-      "hi": 1.1
-     }
-    },
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Original study",
-   "journal": "Annals of African medicine",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Perioperative Anesthesia Management of Orthopedic Surgery in High Cardiac Risk Patients: A Case Series.",
-   "summary_he": "Patients with severe left ventricular dysfunction, recent coronary interventions, arrhythmias, and valvular heart disease present significant perioperative challenges during noncardiac surgery. Here, we presented four high cardiac risk patients undergoing orthopedic procedures with reduced ejection fraction ranging from 20% to 35% (three cases) and significant valvular pathology in one elderly patient (severe pulmonary hypertension).",
-   "bottom_line_he": "Tous les patients ont été pris en charge avec succès sans événements cardiaques périopératoires.Conclusion:Cette série de cas souligne le rôle critique des anesthésistes dans la stratification du risque périopératoire, l’optimisation et la planification d’une anesthésie sur mesure chez les patients…",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43142625/",
-   "video": [
-    "Original study · Annals of African medicine",
-    "Patients with severe left ventricular dysfunction, recent coronary interventions, arrhythmias, and valvular heart disease present significant perioperative challenges…",
-    "Here, we presented four high cardiac risk patients undergoing orthopedic procedures with reduced ejection fraction ranging from 20% to 35% (three cases)…",
-    "Tous les patients ont été pris en charge avec succès sans événements cardiaques périopératoires.Conclusion:Cette série de cas souligne le rôle critique des…"
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Perioperative Anesthesia Management of Orthopedic Surgery in High Cardiac Risk Patients: A Case Series."
-    },
-    {
-     "label": "Aim",
-     "text": "Patients with severe left ventricular dysfunction, recent coronary interventions, arrhythmias, and valvular heart disease present significant perioperative challenges during noncardiac surgery."
-    },
-    {
-     "label": "Results",
-     "text": "Here, we presented four high cardiac risk patients undergoing orthopedic procedures with reduced ejection fraction ranging from 20% to 35% (three cases) and significant valvular pathology in one elderly patient (severe pulmonary hypertension). L’anesthésiste joue un rôle central pour équilibrer l’offre et la demande en oxygène du myocarde, maintenir la…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "Tous les patients ont été pris en charge avec succès sans événements cardiaques périopératoires.Conclusion:Cette série de cas souligne le rôle critique des anesthésistes dans la stratification du risque périopératoire, l’optimisation et la planification d’une anesthésie sur mesure chez les patients dont la fonction cardiaque est…"
-    },
-    {
-     "label": "Source",
-     "text": "Annals of African medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43142625"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {
-     "big": "20%"
-    },
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Original study",
-   "journal": "Georgian medical news",
-   "date": "Oct 2026",
-   "title_en": "",
-   "title_he": "FUNCTIONAL AND PERIOPERATIVE OUTCOMES AFTER OPEN ADENOMECTOMY, TRANSURETHRAL RESECTION, AND PROSTATIC ARTERY EMBOLIZATION.",
-   "summary_he": "Surgical treatment of benign prostatic hyperplasia (BPH) should be evaluated using both functional and perioperative outcomes, while accounting for treatment-selection bias. This single-center retrospective comparative study included 98 men treated in 2018-2020: open adenomectomy (n=41), PAE (n=9), and TURP (n=48). Baseline age, prostate volume, and residual urine differed substantially across groups (all p<0.001).",
-   "bottom_line_he": "All groups improved during follow-up.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43148529/",
-   "video": [
-    "Original study · Georgian medical news",
-    "Surgical treatment of benign prostatic hyperplasia (BPH) should be evaluated using both functional and perioperative outcomes, while accounting…",
-    "This single-center retrospective comparative study included 98 men treated in 2018-2020: open adenomectomy (n=41), PAE (n=9), and TURP…",
-    "Baseline age, prostate volume, and residual urine differed substantially across groups (all p<0.001).",
-    "All groups improved during follow-up."
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "FUNCTIONAL AND PERIOPERATIVE OUTCOMES AFTER OPEN ADENOMECTOMY, TRANSURETHRAL RESECTION, AND PROSTATIC ARTERY EMBOLIZATION."
-    },
-    {
-     "label": "Aim",
-     "text": "Surgical treatment of benign prostatic hyperplasia (BPH) should be evaluated using both functional and perioperative outcomes, while accounting for treatment-selection bias."
-    },
-    {
-     "label": "Methods",
-     "text": "This single-center retrospective comparative study included 98 men treated in 2018-2020: open adenomectomy (n=41), PAE (n=9), and TURP (n=48). Treatment allocation was non-randomized."
-    },
-    {
-     "label": "Results",
-     "text": "Baseline age, prostate volume, and residual urine differed substantially across groups (all p<0.001). Hospital stay was shortest after PAE (3.56±0.34 vs 17.8±0.96 days after open surgery [difference 14.2 days, 95% CI 12.2 to 16.3] and 7.46±0.08 days after TURP; p<0.001)."
-    },
-    {
-     "label": "Conclusion",
-     "text": "All groups improved during follow-up. PAE showed a favorable perioperative profile, but the small PAE group and marked baseline imbalance preclude claims of comparative superiority."
-    },
-    {
-     "label": "Source",
-     "text": "Georgian medical news · Oct 2026\npubmed.ncbi.nlm.nih.gov/43148529"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": 98,
-     "rct": false
-    },
-    "res": {
-     "big": "47.0%"
+     "big": "100%"
     },
     "verdict": "positive"
    }
