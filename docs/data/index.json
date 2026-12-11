@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T08:58:09.985Z",
+ "at": "2026-12-11T08:49:59.110Z",
  "fields": [
   {
    "id": "anesthesia",
@@ -7,54 +7,56 @@
    "count": 8,
    "top": {
     "type": "Meta-analysis",
-    "journal": "Journal of orthopaedic surgery (Hong Kong)",
-    "date": "12 2026",
+    "journal": "JAMA network open",
+    "date": "Dec 2026",
     "title_en": "",
-    "title_he": "Perioperative corticosteroids after anterior cervical discectomy and fusion: A construct-specific systematic review and meta-analysis.",
-    "summary_he": "We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF). We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF). The core synthesis used 23 primary clinical reports.",
-    "bottom_line_he": "Future trials should measure swallowing function, fusion and airway events directly.RegistrationPROSPERO CRD420261375566.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43148141/",
+    "title_he": "Lidocaine Paracervical Block and Intrauterine Device Placement Pain: A Systematic Review and Meta-Analysis.",
+    "summary_he": "To estimate the association between paracervical blocks and IUD placement pain. After screening, 8 trials including 645 individuals were included for analysis, although not all trials reported pain effects for all 4 procedure time points.",
+    "bottom_line_he": "In a meta-analysis of randomized trials on paracervical blocks for IUD placement procedures, significant pain reductions were observed throughout the procedure.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153222/",
     "video": [
-     "Meta-analysis · Journal of orthopaedic surgery (Hong Kong)",
-     "We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF).",
-     "We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF).",
-     "The core synthesis used 23 primary clinical reports.",
-     "Future trials should measure swallowing function, fusion and airway events directly.RegistrationPROSPERO CRD420261375566."
+     "Meta-analysis · JAMA network open",
+     "To estimate the association between paracervical blocks and IUD placement pain.",
+     "After screening, 8 trials including 645 individuals were included for analysis, although not all trials reported pain effects for all 4 procedure…",
+     "In a meta-analysis of randomized trials on paracervical blocks for IUD placement procedures, significant pain reductions were observed throughout the procedure."
     ],
     "slides": [
      {
       "label": "Meta-analysis",
-      "text": "Perioperative corticosteroids after anterior cervical discectomy and fusion: A construct-specific systematic review and meta-analysis."
+      "text": "Lidocaine Paracervical Block and Intrauterine Device Placement Pain: A Systematic Review and Meta-Analysis."
      },
      {
       "label": "Aim",
-      "text": "We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF)."
-     },
-     {
-      "label": "Methods",
-      "text": "We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF). PubMed, Embase, Web of Science Core Collection and CENTRAL were searched on 24 October 2026, and CNKI, Wanfang and CQVIP on 5 November 2026."
+      "text": "To estimate the association between paracervical blocks and IUD placement pain."
      },
      {
       "label": "Results",
-      "text": "The core synthesis used 23 primary clinical reports. In one trial, a single 10-mg intravenous dose of dexamethasone before incision lowered swallowing-pain scores at 24-72 hours versus saline (24-hour mean difference -2.030 VAS points, 95% CI -2.691 to -1.369; moderate certainty for direction, not clinical importance)."
+      "text": "After screening, 8 trials including 645 individuals were included for analysis, although not all trials reported pain effects for all 4 procedure time points. In the meta-analysis, receiving a paracervical block was associated with significantly lower pain across all 4 time points: tenaculum placement (6 trials; MD: -1.87; 95% CI,…"
      },
      {
       "label": "Conclusion",
-      "text": "Future trials should measure swallowing function, fusion and airway events directly.RegistrationPROSPERO CRD420261375566."
+      "text": "In a meta-analysis of randomized trials on paracervical blocks for IUD placement procedures, significant pain reductions were observed throughout the procedure. Current guidance conveys ambiguity about paracervical blocks for pain control in IUD placements."
      },
      {
       "label": "Source",
-      "text": "Journal of orthopaedic surgery (Hong Kong) · 12 2026\npubmed.ncbi.nlm.nih.gov/43148141"
+      "text": "JAMA network open · Dec 2026\npubmed.ncbi.nlm.nih.gov/43153222"
      }
     ],
     "viz": {
      "level": 1,
      "methods": {
-      "studies": null,
-      "n": null,
+      "studies": 8,
+      "n": 645,
       "rct": false
      },
-     "res": {},
+     "res": {
+      "effect": {
+       "kind": "MD",
+       "est": -1.87,
+       "lo": -3.05,
+       "hi": -0.69
+      }
+     },
      "verdict": "positive"
     }
    }

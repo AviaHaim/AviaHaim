@@ -1,60 +1,7 @@
 {
- "at": "2026-12-09T08:58:09.985Z",
+ "at": "2026-12-11T08:49:59.110Z",
  "field": "הרדמה",
  "items": [
-  {
-   "type": "Meta-analysis",
-   "journal": "Journal of orthopaedic surgery (Hong Kong)",
-   "date": "12 2026",
-   "title_en": "",
-   "title_he": "Perioperative corticosteroids after anterior cervical discectomy and fusion: A construct-specific systematic review and meta-analysis.",
-   "summary_he": "We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF). We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF). The core synthesis used 23 primary clinical reports.",
-   "bottom_line_he": "Future trials should measure swallowing function, fusion and airway events directly.RegistrationPROSPERO CRD420261375566.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43148141/",
-   "video": [
-    "Meta-analysis · Journal of orthopaedic surgery (Hong Kong)",
-    "We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF).",
-    "We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF).",
-    "The core synthesis used 23 primary clinical reports.",
-    "Future trials should measure swallowing function, fusion and airway events directly.RegistrationPROSPERO CRD420261375566."
-   ],
-   "slides": [
-    {
-     "label": "Meta-analysis",
-     "text": "Perioperative corticosteroids after anterior cervical discectomy and fusion: A construct-specific systematic review and meta-analysis."
-    },
-    {
-     "label": "Aim",
-     "text": "We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF)."
-    },
-    {
-     "label": "Methods",
-     "text": "We reviewed perioperative intravenous or operative-field corticosteroids in adults undergoing anterior cervical discectomy and fusion (ACDF). PubMed, Embase, Web of Science Core Collection and CENTRAL were searched on 24 October 2026, and CNKI, Wanfang and CQVIP on 5 November 2026."
-    },
-    {
-     "label": "Results",
-     "text": "The core synthesis used 23 primary clinical reports. In one trial, a single 10-mg intravenous dose of dexamethasone before incision lowered swallowing-pain scores at 24-72 hours versus saline (24-hour mean difference -2.030 VAS points, 95% CI -2.691 to -1.369; moderate certainty for direction, not clinical importance)."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Future trials should measure swallowing function, fusion and airway events directly.RegistrationPROSPERO CRD420261375566."
-    },
-    {
-     "label": "Source",
-     "text": "Journal of orthopaedic surgery (Hong Kong) · 12 2026\npubmed.ncbi.nlm.nih.gov/43148141"
-    }
-   ],
-   "viz": {
-    "level": 1,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
   {
    "type": "Meta-analysis",
    "journal": "JAMA network open",
@@ -105,6 +52,126 @@
       "est": -1.87,
       "lo": -3.05,
       "hi": -0.69
+     }
+    },
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Meta-analysis",
+   "journal": "European journal of clinical pharmacology",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Effects and safety of perioperative esketamine in adults undergoing sevoflurane anesthesia: a systematic review and meta-analysis with trial sequential analysis.",
+   "summary_he": "Emergent agitation (EA) and early postoperative pain are common complications in adults undergoing sevoflurane-based general anesthesia. Randomized controlled trials (RCTs) comparing esketamine with placebo in adults aged ≥ 18 years undergoing sevoflurane-based general anesthesia were systematically searched in PubMed, Scopus, Embase, Web of Science, and Cochrane Library up to March 17, 2026. Sixteen RCTs enrolling 2,072 participants were included, of whom 1,883 contributed to the pooled analyses.",
+   "bottom_line_he": "In adults undergoing sevoflurane-based anesthesia, adjunctive perioperative esketamine was associated with a reduction in early postoperative pain scores and EA, as well as a lower incidence of intraoperative hypotension.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43149846/",
+   "video": [
+    "Meta-analysis · European journal of clinical pharmacology",
+    "Esketamine has been investigated as a perioperative adjunct to improve analgesia and reduce agitation.",
+    "Randomized controlled trials (RCTs) comparing esketamine with placebo in adults aged ≥ 18 years undergoing sevoflurane-based general anesthesia…",
+    "Sixteen RCTs enrolling 2,072 participants were included, of whom 1,883 contributed to the pooled analyses.",
+    "In adults undergoing sevoflurane-based anesthesia, adjunctive perioperative esketamine was associated with a reduction in early postoperative pain scores and EA, as well…"
+   ],
+   "slides": [
+    {
+     "label": "Meta-analysis",
+     "text": "Effects and safety of perioperative esketamine in adults undergoing sevoflurane anesthesia: a systematic review and meta-analysis with trial sequential analysis."
+    },
+    {
+     "label": "Aim",
+     "text": "Esketamine has been investigated as a perioperative adjunct to improve analgesia and reduce agitation."
+    },
+    {
+     "label": "Methods",
+     "text": "Randomized controlled trials (RCTs) comparing esketamine with placebo in adults aged ≥ 18 years undergoing sevoflurane-based general anesthesia were systematically searched in PubMed, Scopus, Embase, Web of Science, and Cochrane Library up to March 17, 2026. The primary outcomes were resting pain scores at 24…"
+    },
+    {
+     "label": "Results",
+     "text": "Sixteen RCTs enrolling 2,072 participants were included, of whom 1,883 contributed to the pooled analyses. Esketamine was associated with a statistically significant reduction in resting pain scores at 24 h compared with placebo (14 studies, 1,493 patients, SMD = - 0.86, 95% CI: -1.50 to - 0.21, p = 0.0091)."
+    },
+    {
+     "label": "Conclusion",
+     "text": "In adults undergoing sevoflurane-based anesthesia, adjunctive perioperative esketamine was associated with a reduction in early postoperative pain scores and EA, as well as a lower incidence of intraoperative hypotension. However, the certainty of evidence for pain outcomes was low, and the clinical relevance of the…"
+    },
+    {
+     "label": "Source",
+     "text": "European journal of clinical pharmacology · Dec 2026\npubmed.ncbi.nlm.nih.gov/43149846"
+    }
+   ],
+   "viz": {
+    "level": 1,
+    "methods": {
+     "studies": 14,
+     "n": 2072,
+     "rct": false
+    },
+    "res": {
+     "effect": {
+      "kind": "OR",
+      "est": 0.39,
+      "lo": 0.21,
+      "hi": 0.73
+     }
+    },
+    "verdict": "caution"
+   }
+  },
+  {
+   "type": "Meta-analysis",
+   "journal": "Frontiers in immunology",
+   "date": "11 2026",
+   "title_en": "",
+   "title_he": "Perioperative immune checkpoint blockade in hepatocellular carcinoma: a systematic review and meta-analysis of treatment effects and immune correlates of pathological response and recurrence.",
+   "summary_he": "Hepatocellular carcinoma (HCC) carries a substantial risk of recurrence after curative-intent liver resection. This systematic review and meta-analysis followed PRISMA 2020 and MOOSE guidelines and was registered in PROSPERO. Twelve studies encompassing 247 patients met the eligibility criteria.",
+   "bottom_line_he": "Perioperative immune checkpoint blockade in resectable HCC is associated with improved pathological response, higher resection rates, and a favorable immune-related adverse event profile.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43156545/",
+   "video": [
+    "Meta-analysis · Frontiers in immunology",
+    "However, the immunological correlates of pathological response and recurrence during perioperative immune checkpoint blockade remain incompletely defined.",
+    "This systematic review and meta-analysis followed PRISMA 2020 and MOOSE guidelines and was registered in PROSPERO.",
+    "Twelve studies encompassing 247 patients met the eligibility criteria.",
+    "Perioperative immune checkpoint blockade in resectable HCC is associated with improved pathological response, higher resection rates, and a favorable immune-related adverse event…"
+   ],
+   "slides": [
+    {
+     "label": "Meta-analysis",
+     "text": "Perioperative immune checkpoint blockade in hepatocellular carcinoma: a systematic review and meta-analysis of treatment effects and immune correlates of pathological response and recurrence."
+    },
+    {
+     "label": "Aim",
+     "text": "However, the immunological correlates of pathological response and recurrence during perioperative immune checkpoint blockade remain incompletely defined."
+    },
+    {
+     "label": "Methods",
+     "text": "This systematic review and meta-analysis followed PRISMA 2020 and MOOSE guidelines and was registered in PROSPERO. PubMed/MEDLINE, Embase, Web of Science Core Collection, the Cochrane Central Register of Controlled Trials, and Scopus were searched from inception to 1 September 2026, with supplementary searches of major…"
+    },
+    {
+     "label": "Results",
+     "text": "Twelve studies encompassing 247 patients met the eligibility criteria. Treatment-effect analyses (perioperative ICB vs comparator; OR > 1 denotes benefit for response and resection outcomes, OR 1 denotes association with favorable outcomes): TLS positivity/density was associated with favorable outcomes (OR 2.36, 95% CI 1.36-4.09), whereas ctDNA dynamics were not significantly…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "Perioperative immune checkpoint blockade in resectable HCC is associated with improved pathological response, higher resection rates, and a favorable immune-related adverse event profile. However, immunological correlates of response and recurrence remain incompletely defined, with substantial heterogeneity limiting robust biomarker identification."
+    },
+    {
+     "label": "Source",
+     "text": "Frontiers in immunology · 11 2026\npubmed.ncbi.nlm.nih.gov/43156545"
+    }
+   ],
+   "viz": {
+    "level": 1,
+    "methods": {
+     "studies": null,
+     "n": 247,
+     "rct": false
+    },
+    "res": {
+     "effect": {
+      "kind": "OR",
+      "est": 2.36,
+      "lo": 1.36,
+      "hi": 4.09
      }
     },
     "verdict": "positive"
@@ -169,6 +236,61 @@
   },
   {
    "type": "Systematic review",
+   "journal": "The journal of evidence-based dental practice",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "The Effect of Different Adjunctive Interventions on Pain Reactions During Local Anesthetic Injection in Pediatric Dentistry: A Systematic Review and Network Meta-Analysis.",
+   "summary_he": "Pain management during local anesthetic injection in pediatric dentistry is a significant challenge in clinical practice. This study adhered to the PRISMA-NMA guidelines and systematically searched PubMed, Web of Science, Embase, and the Cochrane Central Register of Controlled Trials for relevant studies up to June 30, 2025. In total, 33 randomized controlled trials involving 2341 pediatric patients were included.",
+   "bottom_line_he": "This study systematically assessed the relative efficacy of different adjunctive interventions in managing pain during local anesthetic injections in pediatric dentistry using NMA.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43154781/",
+   "video": [
+    "Systematic review · The journal of evidence-based dental practice",
+    "Therefore, a network meta-analysis (NMA) is required to comprehensively evaluate the relative effectiveness of different interventions.",
+    "This study adhered to the PRISMA-NMA guidelines and systematically searched PubMed, Web of Science, Embase, and the Cochrane…",
+    "In total, 33 randomized controlled trials involving 2341 pediatric patients were included.",
+    "This study systematically assessed the relative efficacy of different adjunctive interventions in managing pain during local anesthetic injections in pediatric dentistry using…"
+   ],
+   "slides": [
+    {
+     "label": "Systematic review",
+     "text": "The Effect of Different Adjunctive Interventions on Pain Reactions During Local Anesthetic Injection in Pediatric Dentistry: A Systematic Review and Network Meta-Analysis."
+    },
+    {
+     "label": "Aim",
+     "text": "Therefore, a network meta-analysis (NMA) is required to comprehensively evaluate the relative effectiveness of different interventions."
+    },
+    {
+     "label": "Methods",
+     "text": "This study adhered to the PRISMA-NMA guidelines and systematically searched PubMed, Web of Science, Embase, and the Cochrane Central Register of Controlled Trials for relevant studies up to June 30, 2025. The inclusion criteria comprised children and adolescents receiving dental local anesthetic injections, with comparisons…"
+    },
+    {
+     "label": "Results",
+     "text": "In total, 33 randomized controlled trials involving 2341 pediatric patients were included. In the NMA, different interventions exhibited varying effects on different outcome measures."
+    },
+    {
+     "label": "Conclusion",
+     "text": "This study systematically assessed the relative efficacy of different adjunctive interventions in managing pain during local anesthetic injections in pediatric dentistry using NMA. The results demonstrated that the Buzzy achieved superior efficacy in subjective pain assessments."
+    },
+    {
+     "label": "Source",
+     "text": "The journal of evidence-based dental practice · Dec 2026\npubmed.ncbi.nlm.nih.gov/43154781"
+    }
+   ],
+   "viz": {
+    "level": 1,
+    "methods": {
+     "studies": 33,
+     "n": 2341,
+     "rct": false
+    },
+    "res": {
+     "big": "88.97%"
+    },
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Systematic review",
    "journal": "BMC anesthesiology",
    "date": "Oct 2026",
    "title_en": "",
@@ -224,99 +346,108 @@
   },
   {
    "type": "Systematic review",
-   "journal": "The journal of evidence-based dental practice",
-   "date": "Dec 2026",
+   "journal": "Frontiers in dental medicine",
+   "date": "11 2026",
    "title_en": "",
-   "title_he": "The Effect of Different Adjunctive Interventions on Pain Reactions During Local Anesthetic Injection in Pediatric Dentistry: A Systematic Review and Network Meta-Analysis.",
-   "summary_he": "Pain management during local anesthetic injection in pediatric dentistry is a significant challenge in clinical practice. This study adhered to the PRISMA-NMA guidelines and systematically searched PubMed, Web of Science, Embase, and the Cochrane Central Register of Controlled Trials for relevant studies up to June 30, 2025. In total, 33 randomized controlled trials involving 2341 pediatric patients were included.",
-   "bottom_line_he": "This study systematically assessed the relative efficacy of different adjunctive interventions in managing pain during local anesthetic injections in pediatric dentistry using NMA.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43154781/",
+   "title_he": "Efficacy and safety of 4% articaine compared with 2% lidocaine for local anesthesia during pediatric tooth extractions: a systematic review and meta-analysis.",
+   "summary_he": "Effective local anesthesia is essential for successful pain control and treatment delivery in pediatric dentistry, particularly during tooth extraction. Randomized controlled trials involving children and adolescents younger than 18 years undergoing tooth extraction and comparing 4% articaine with 2% lidocaine were included. Two parallel-group trials contributed to the meta-analysis of anesthetic success, showing no statistically significant difference between articaine and lidocaine (RR: 1.04, 95% CI: 0.88-1.24; I 2 = 0%).",
+   "bottom_line_he": "In pediatric tooth extraction, 4% articaine appears broadly comparable with 2% lidocaine for anesthetic success.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43156604/",
    "video": [
-    "Systematic review · The journal of evidence-based dental practice",
-    "Therefore, a network meta-analysis (NMA) is required to comprehensively evaluate the relative effectiveness of different interventions.",
-    "This study adhered to the PRISMA-NMA guidelines and systematically searched PubMed, Web of Science, Embase, and the Cochrane…",
-    "In total, 33 randomized controlled trials involving 2341 pediatric patients were included.",
-    "This study systematically assessed the relative efficacy of different adjunctive interventions in managing pain during local anesthetic injections in pediatric dentistry using…"
+    "Systematic review · Frontiers in dental medicine",
+    "Although 4% articaine and 2% lidocaine are widely used local anesthetic agents, extraction-specific evidence remains heterogeneous with respect…",
+    "Randomized controlled trials involving children and adolescents younger than 18 years undergoing tooth extraction and comparing 4% articaine…",
+    "Two parallel-group trials contributed to the meta-analysis of anesthetic success, showing no statistically significant difference between articaine and lidocaine (RR: 1.04, 95%…",
+    "In pediatric tooth extraction, 4% articaine appears broadly comparable with 2% lidocaine for anesthetic success."
    ],
    "slides": [
     {
      "label": "Systematic review",
-     "text": "The Effect of Different Adjunctive Interventions on Pain Reactions During Local Anesthetic Injection in Pediatric Dentistry: A Systematic Review and Network Meta-Analysis."
+     "text": "Efficacy and safety of 4% articaine compared with 2% lidocaine for local anesthesia during pediatric tooth extractions: a systematic review and meta-analysis."
     },
     {
      "label": "Aim",
-     "text": "Therefore, a network meta-analysis (NMA) is required to comprehensively evaluate the relative effectiveness of different interventions."
+     "text": "Although 4% articaine and 2% lidocaine are widely used local anesthetic agents, extraction-specific evidence remains heterogeneous with respect to anesthetic technique, outcome measurement, and study design."
     },
     {
      "label": "Methods",
-     "text": "This study adhered to the PRISMA-NMA guidelines and systematically searched PubMed, Web of Science, Embase, and the Cochrane Central Register of Controlled Trials for relevant studies up to June 30, 2025. The inclusion criteria comprised children and adolescents receiving dental local anesthetic injections, with comparisons…"
+     "text": "Randomized controlled trials involving children and adolescents younger than 18 years undergoing tooth extraction and comparing 4% articaine with 2% lidocaine were included. PubMed, Scopus, Cochrane Library, and Web of Science were searched up to September 10, 2026."
     },
     {
      "label": "Results",
-     "text": "In total, 33 randomized controlled trials involving 2341 pediatric patients were included. In the NMA, different interventions exhibited varying effects on different outcome measures."
+     "text": "Seventeen randomized controlled trials were included. Two parallel-group trials contributed to the meta-analysis of anesthetic success, showing no statistically significant difference between articaine and lidocaine (RR: 1.04, 95% CI: 0.88-1.24; I 2 = 0%)."
     },
     {
      "label": "Conclusion",
-     "text": "This study systematically assessed the relative efficacy of different adjunctive interventions in managing pain during local anesthetic injections in pediatric dentistry using NMA. The results demonstrated that the Buzzy achieved superior efficacy in subjective pain assessments."
+     "text": "In pediatric tooth extraction, 4% articaine appears broadly comparable with 2% lidocaine for anesthetic success. The available evidence does not establish superiority for extraction pain or a safety advantage."
     },
     {
      "label": "Source",
-     "text": "The journal of evidence-based dental practice · Dec 2026\npubmed.ncbi.nlm.nih.gov/43154781"
+     "text": "Frontiers in dental medicine · 11 2026\npubmed.ncbi.nlm.nih.gov/43156604"
     }
    ],
    "viz": {
     "level": 1,
     "methods": {
-     "studies": 33,
-     "n": 2341,
-     "rct": false
+     "studies": null,
+     "n": null,
+     "rct": false,
+     "arms": [
+      "4% articaine",
+      "2% lidocaine"
+     ]
     },
     "res": {
-     "big": "88.97%"
+     "effect": {
+      "kind": "RR",
+      "est": 1.04,
+      "lo": 0.88,
+      "hi": 1.24
+     }
     },
-    "verdict": "positive"
+    "verdict": "caution"
    }
   },
   {
    "type": "Randomized trial",
-   "journal": "Psychotherapy and psychosomatics",
-   "date": "Nov 2026",
+   "journal": "BMC anesthesiology",
+   "date": "Sep 2026",
    "title_en": "",
-   "title_he": "Effectiveness of Combined Cognitive Processing Therapy with Stellate Ganglion Block: An Open-Label Randomized Wait-List Clinical Trial.",
-   "summary_he": "Posttraumatic stress disorder (PTSD) is common among military personnel and veterans and is associated with numerous psychological problems and negative outcomes. In this open-label randomized wait-list trial, 86 military personnel and veterans were assigned to receive SGB before or after massed CPT. Relative to baseline, PCL-5 scores decreased in both groups (SGB-before-CPT: F(12,724) = 23.4, p < 0.001; SGB-after-CPT: F(12,724) = 21.1, p < 0.001), but reductions in PTSD symptoms were faster in SGB-before-CPT.",
-   "bottom_line_he": "Results support SGB increasing CPT's effectiveness when received prior to CPT.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43142672/",
+   "title_he": "Effect of thoracic paravertebral block with liposomal bupivacaine on quality of recovery after video-assisted thoracic surgery: a randomized controlled trial.",
+   "summary_he": "The effect of thoracic paravertebral block with liposomal bupivacaine on recovery after video-assisted thoracic surgery remains uncertain. This single-centre, double-blind, randomized controlled trial enrolled ninety adults aged 18 to 65 years who were scheduled for lung cancer resection by video-assisted thoracic surgery. Patients receiving liposomal bupivacaine and bupivacaine hydrochloride had a higher median QoR-15 score than those receiving ropivacaine at 48 h postoperatively (134 vs. 125, p < 0.001), with a median difference of -9.00 (95% CI, -11 to -7) Additionally, the liposomal bupivacaine and bupivacaine hydrochloride…",
+   "bottom_line_he": "In video-assisted thoracic surgery, single-shot thoracic paravertebral block with liposomal bupivacaine enhances postoperative quality of recovery and reduces pain intensity during mobilization.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43161701/",
    "video": [
-    "Randomized trial · Psychotherapy and psychosomatics",
-    "The effectiveness of CPT combined with SGB remains understudied.",
-    "In this open-label randomized wait-list trial, 86 military personnel and veterans were assigned to receive SGB before or…",
-    "Relative to baseline, PCL-5 scores decreased in both groups (SGB-before-CPT: F(12,724) = 23.4, p < 0.001; SGB-after-CPT: F(12,724) = 21.1, p <…",
-    "Results support SGB increasing CPT's effectiveness when received prior to CPT."
+    "Randomized trial · BMC anesthesiology",
+    "The effect of thoracic paravertebral block with liposomal bupivacaine on recovery after video-assisted thoracic surgery remains uncertain.",
+    "This single-centre, double-blind, randomized controlled trial enrolled ninety adults aged 18 to 65 years who were scheduled for…",
+    "Patients receiving liposomal bupivacaine and bupivacaine hydrochloride had a higher median QoR-15 score than those receiving ropivacaine at 48 h postoperatively (134…",
+    "In video-assisted thoracic surgery, single-shot thoracic paravertebral block with liposomal bupivacaine enhances postoperative quality of recovery and reduces pain intensity during mobilization."
    ],
    "slides": [
     {
      "label": "Randomized trial",
-     "text": "Effectiveness of Combined Cognitive Processing Therapy with Stellate Ganglion Block: An Open-Label Randomized Wait-List Clinical Trial."
+     "text": "Effect of thoracic paravertebral block with liposomal bupivacaine on quality of recovery after video-assisted thoracic surgery: a randomized controlled trial."
     },
     {
      "label": "Aim",
-     "text": "The effectiveness of CPT combined with SGB remains understudied."
+     "text": "The effect of thoracic paravertebral block with liposomal bupivacaine on recovery after video-assisted thoracic surgery remains uncertain."
     },
     {
      "label": "Methods",
-     "text": "In this open-label randomized wait-list trial, 86 military personnel and veterans were assigned to receive SGB before or after massed CPT. PTSD symptoms were assessed using the PTSD Checklist for DSM-5 (PCL-5)."
+     "text": "This single-centre, double-blind, randomized controlled trial enrolled ninety adults aged 18 to 65 years who were scheduled for lung cancer resection by video-assisted thoracic surgery. Patients were randomly assigned to receive single-shot thoracic paravertebral block with liposomal bupivacaine 133 mg plus bupivacaine hydrochloride 50 mg,…"
     },
     {
      "label": "Results",
-     "text": "Relative to baseline, PCL-5 scores decreased in both groups (SGB-before-CPT: F(12,724) = 23.4, p < 0.001; SGB-after-CPT: F(12,724) = 21.1, p < 0.001), but reductions in PTSD symptoms were faster in SGB-before-CPT. Among the SGB-after-CPT participants who had not yet reached good end-state functioning by week 8, PCL-5 scores significantly…"
+     "text": "Forty-five patients were included in each group in the final analysis. Patients receiving liposomal bupivacaine and bupivacaine hydrochloride had a higher median QoR-15 score than those receiving ropivacaine at 48 h postoperatively (134 vs. 125, p < 0.001), with a median difference of -9.00 (95% CI, -11 to -7) Additionally,…"
     },
     {
      "label": "Conclusion",
-     "text": "Results support SGB increasing CPT's effectiveness when received prior to CPT. Additionally, military personnel and veterans who do not benefit from an initial course of massed CPT have significant reductions in PTSD symptoms when SGB was performed after CPT."
+     "text": "In video-assisted thoracic surgery, single-shot thoracic paravertebral block with liposomal bupivacaine enhances postoperative quality of recovery and reduces pain intensity during mobilization."
     },
     {
      "label": "Source",
-     "text": "Psychotherapy and psychosomatics · Nov 2026\npubmed.ncbi.nlm.nih.gov/43142672"
+     "text": "BMC anesthesiology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43161701"
     }
    ],
    "viz": {
@@ -327,111 +458,6 @@
      "rct": true
     },
     "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Original study",
-   "journal": "BMC cancer",
-   "date": "Sep 2026",
-   "title_en": "",
-   "title_he": "Real world outcomes of perioperative FLOT in an Italian cohort of resectable gastric cancer: long term follow-up of prospective observational Real-FLOT study.",
-   "summary_he": "For patients with resectable gastric or gastroesophageal junction adenocarcinoma candidates for intensive therapy, the FLOT (fluorouracil, oxaliplatin, docetaxel) represents the standard perioperative chemotherapy. In this updated analysis of the RealFLOT trial, long-term feasibility, safety, and efficacy of FLOT were investigated. A total of 307 patients were enrolled, most with stage III disease (65.1%), gastric primary (57.0%), and non-intestinal histology (46.6%).",
-   "bottom_line_he": "Updated real-world evidence confirms the feasibility and efficacy of perioperative FLOT in routine clinical practice.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43150081/",
-   "video": [
-    "Original study · BMC cancer",
-    "The Italian RealFLOT multicentre observational study investigated the feasibility, safety, and efficacy of perioperative FLOT in a real-world…",
-    "In this updated analysis of the RealFLOT trial, long-term feasibility, safety, and efficacy of FLOT were investigated.",
-    "A total of 307 patients were enrolled, most with stage III disease (65.1%), gastric primary (57.0%), and non-intestinal histology (46.6%).",
-    "Updated real-world evidence confirms the feasibility and efficacy of perioperative FLOT in routine clinical practice."
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Real world outcomes of perioperative FLOT in an Italian cohort of resectable gastric cancer: long term follow-up of prospective observational Real-FLOT study."
-    },
-    {
-     "label": "Aim",
-     "text": "The Italian RealFLOT multicentre observational study investigated the feasibility, safety, and efficacy of perioperative FLOT in a real-world setting."
-    },
-    {
-     "label": "Methods",
-     "text": "In this updated analysis of the RealFLOT trial, long-term feasibility, safety, and efficacy of FLOT were investigated. Endpoints included disease-free survival (DFS), overall survival (OS), pathological complete response (pCR), and major pathological response (MPR)."
-    },
-    {
-     "label": "Results",
-     "text": "A total of 307 patients were enrolled, most with stage III disease (65.1%), gastric primary (57.0%), and non-intestinal histology (46.6%). Microsatellite instability (MSI) was detected in 8.8% and HER2 positivity in 13.6% of tested cases."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Updated real-world evidence confirms the feasibility and efficacy of perioperative FLOT in routine clinical practice. Prognostic outcomes are influenced by pCR, MPR, postoperative stage, and MSI status."
-    },
-    {
-     "label": "Source",
-     "text": "BMC cancer · Sep 2026\npubmed.ncbi.nlm.nih.gov/43150081"
-    }
-   ],
-   "viz": {
-    "level": 3,
-    "methods": {
-     "studies": null,
-     "n": 307,
-     "rct": false
-    },
-    "res": {
-     "big": "65.1%"
-    },
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Original study",
-   "journal": "Acta ortopedica brasileira",
-   "date": "12 2026",
-   "title_en": "",
-   "title_he": "ULTRASOUND-GUIDED ILIOHYPOGASTRIC NERVE BLOCK FOR DIAGNOSIS AND TREATMENT OF HIP PAIN.",
-   "summary_he": "Periarticular hip pain is a common complaint in clinical practice. This case series study evaluated the clinical outcomes of ultrasound-guided iliohypogastric nerve blocks in 11 patients with refractory periarticular hip pain.",
-   "bottom_line_he": "The findings support the use of ultrasound-guided iliohypogastric nerve block as a safe, low-cost, and effective diagnostic and therapeutic option for neuropathic periarticular hip pain, with potential for broader application in public health settings.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43152131/",
-   "video": [
-    "Original study · Acta ortopedica brasileira",
-    "Periarticular hip pain is a common complaint in clinical practice.",
-    "This case series study evaluated the clinical outcomes of ultrasound-guided iliohypogastric nerve blocks in 11 patients with refractory periarticular hip pain.",
-    "The findings support the use of ultrasound-guided iliohypogastric nerve block as a safe, low-cost, and effective diagnostic and therapeutic option for neuropathic…"
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "ULTRASOUND-GUIDED ILIOHYPOGASTRIC NERVE BLOCK FOR DIAGNOSIS AND TREATMENT OF HIP PAIN."
-    },
-    {
-     "label": "Aim",
-     "text": "Periarticular hip pain is a common complaint in clinical practice."
-    },
-    {
-     "label": "Results",
-     "text": "This case series study evaluated the clinical outcomes of ultrasound-guided iliohypogastric nerve blocks in 11 patients with refractory periarticular hip pain. The procedure demonstrated high efficacy, with excellent outcomes in 100% of patients presenting isolated inguinal pain and a global success rate above 80%."
-    },
-    {
-     "label": "Conclusion",
-     "text": "The findings support the use of ultrasound-guided iliohypogastric nerve block as a safe, low-cost, and effective diagnostic and therapeutic option for neuropathic periarticular hip pain, with potential for broader application in public health settings. Level of evidence IV, case series."
-    },
-    {
-     "label": "Source",
-     "text": "Acta ortopedica brasileira · 12 2026\npubmed.ncbi.nlm.nih.gov/43152131"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": 11,
-     "rct": false
-    },
-    "res": {
-     "big": "100%"
-    },
     "verdict": "positive"
    }
   }
