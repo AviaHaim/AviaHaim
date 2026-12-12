@@ -1,236 +1,59 @@
 {
- "at": "2026-12-11T08:49:59.110Z",
+ "at": "2026-12-12T08:39:19.892Z",
  "field": "הרדמה",
  "items": [
   {
    "type": "Meta-analysis",
-   "journal": "JAMA network open",
-   "date": "Dec 2026",
+   "journal": "JPMA. The Journal of the Pakistan Medical Association",
+   "date": "Oct 2026",
    "title_en": "",
-   "title_he": "Lidocaine Paracervical Block and Intrauterine Device Placement Pain: A Systematic Review and Meta-Analysis.",
-   "summary_he": "To estimate the association between paracervical blocks and IUD placement pain. After screening, 8 trials including 645 individuals were included for analysis, although not all trials reported pain effects for all 4 procedure time points.",
-   "bottom_line_he": "In a meta-analysis of randomized trials on paracervical blocks for IUD placement procedures, significant pain reductions were observed throughout the procedure.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43153222/",
+   "title_he": "Efficacy of magnesium sulphate as an adjuvant for spinal anaesthesia in caesarean sections: A systematic review & meta-analysis.",
+   "summary_he": "To assess the effectiveness and safety of magnesium sulphate as an adjuvant to hyperbaric bupivacaine in spinal anaesthesia for patients undergoing caesarean section, with special focus on the duration of action, postoperative analgesia, maternal and neonatal outcomes. The systematic review and meta-analysis was conducted from June to August 2025, and comprised literature search on PubMed, Cochrane Library and Google Scholar databases along with manual search for randomised controlled trials comparing the use of magnesium sulphate as an adjuvant to intrathecal hyperbaric bupivacaine,… Of the 12 studies short-listed, 4(33.3%) were subjected to meta-analysis.",
+   "bottom_line_he": "The use of intrathecal magnesium sulphate could enhance the duration of motor block and delay the need for rescue analgesia in caesarean section cases.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43168028/",
    "video": [
-    "Meta-analysis · JAMA network open",
-    "To estimate the association between paracervical blocks and IUD placement pain.",
-    "After screening, 8 trials including 645 individuals were included for analysis, although not all trials reported pain effects for all 4 procedure…",
-    "In a meta-analysis of randomized trials on paracervical blocks for IUD placement procedures, significant pain reductions were observed throughout the procedure."
+    "Meta-analysis · JPMA. The Journal of the Pakistan Medical Association",
+    "To assess the effectiveness and safety of magnesium sulphate as an adjuvant to hyperbaric bupivacaine in spinal anaesthesia…",
+    "The systematic review and meta-analysis was conducted from June to August 2025, and comprised literature search on PubMed,…",
+    "Of the 12 studies short-listed, 4(33.3%) were subjected to meta-analysis.",
+    "The use of intrathecal magnesium sulphate could enhance the duration of motor block and delay the need for rescue analgesia in caesarean…"
    ],
    "slides": [
     {
      "label": "Meta-analysis",
-     "text": "Lidocaine Paracervical Block and Intrauterine Device Placement Pain: A Systematic Review and Meta-Analysis."
+     "text": "Efficacy of magnesium sulphate as an adjuvant for spinal anaesthesia in caesarean sections: A systematic review & meta-analysis."
     },
     {
      "label": "Aim",
-     "text": "To estimate the association between paracervical blocks and IUD placement pain."
-    },
-    {
-     "label": "Results",
-     "text": "After screening, 8 trials including 645 individuals were included for analysis, although not all trials reported pain effects for all 4 procedure time points. In the meta-analysis, receiving a paracervical block was associated with significantly lower pain across all 4 time points: tenaculum placement (6 trials; MD: -1.87; 95% CI,…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "In a meta-analysis of randomized trials on paracervical blocks for IUD placement procedures, significant pain reductions were observed throughout the procedure. Current guidance conveys ambiguity about paracervical blocks for pain control in IUD placements."
-    },
-    {
-     "label": "Source",
-     "text": "JAMA network open · Dec 2026\npubmed.ncbi.nlm.nih.gov/43153222"
-    }
-   ],
-   "viz": {
-    "level": 1,
-    "methods": {
-     "studies": 8,
-     "n": 645,
-     "rct": false
-    },
-    "res": {
-     "effect": {
-      "kind": "MD",
-      "est": -1.87,
-      "lo": -3.05,
-      "hi": -0.69
-     }
-    },
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Meta-analysis",
-   "journal": "European journal of clinical pharmacology",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Effects and safety of perioperative esketamine in adults undergoing sevoflurane anesthesia: a systematic review and meta-analysis with trial sequential analysis.",
-   "summary_he": "Emergent agitation (EA) and early postoperative pain are common complications in adults undergoing sevoflurane-based general anesthesia. Randomized controlled trials (RCTs) comparing esketamine with placebo in adults aged ≥ 18 years undergoing sevoflurane-based general anesthesia were systematically searched in PubMed, Scopus, Embase, Web of Science, and Cochrane Library up to March 17, 2026. Sixteen RCTs enrolling 2,072 participants were included, of whom 1,883 contributed to the pooled analyses.",
-   "bottom_line_he": "In adults undergoing sevoflurane-based anesthesia, adjunctive perioperative esketamine was associated with a reduction in early postoperative pain scores and EA, as well as a lower incidence of intraoperative hypotension.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43149846/",
-   "video": [
-    "Meta-analysis · European journal of clinical pharmacology",
-    "Esketamine has been investigated as a perioperative adjunct to improve analgesia and reduce agitation.",
-    "Randomized controlled trials (RCTs) comparing esketamine with placebo in adults aged ≥ 18 years undergoing sevoflurane-based general anesthesia…",
-    "Sixteen RCTs enrolling 2,072 participants were included, of whom 1,883 contributed to the pooled analyses.",
-    "In adults undergoing sevoflurane-based anesthesia, adjunctive perioperative esketamine was associated with a reduction in early postoperative pain scores and EA, as well…"
-   ],
-   "slides": [
-    {
-     "label": "Meta-analysis",
-     "text": "Effects and safety of perioperative esketamine in adults undergoing sevoflurane anesthesia: a systematic review and meta-analysis with trial sequential analysis."
-    },
-    {
-     "label": "Aim",
-     "text": "Esketamine has been investigated as a perioperative adjunct to improve analgesia and reduce agitation."
+     "text": "To assess the effectiveness and safety of magnesium sulphate as an adjuvant to hyperbaric bupivacaine in spinal anaesthesia for patients undergoing caesarean section, with special focus on the duration of action, postoperative analgesia, maternal and neonatal outcomes."
     },
     {
      "label": "Methods",
-     "text": "Randomized controlled trials (RCTs) comparing esketamine with placebo in adults aged ≥ 18 years undergoing sevoflurane-based general anesthesia were systematically searched in PubMed, Scopus, Embase, Web of Science, and Cochrane Library up to March 17, 2026. The primary outcomes were resting pain scores at 24…"
+     "text": "The systematic review and meta-analysis was conducted from June to August 2025, and comprised literature search on PubMed, Cochrane Library and Google Scholar databases along with manual search for randomised controlled trials comparing the use of magnesium sulphate as an adjuvant to intrathecal hyperbaric bupivacaine,…"
     },
     {
      "label": "Results",
-     "text": "Sixteen RCTs enrolling 2,072 participants were included, of whom 1,883 contributed to the pooled analyses. Esketamine was associated with a statistically significant reduction in resting pain scores at 24 h compared with placebo (14 studies, 1,493 patients, SMD = - 0.86, 95% CI: -1.50 to - 0.21, p = 0.0091)."
+     "text": "Of the 12 studies short-listed, 4(33.3%) were subjected to meta-analysis. Intrathecal magnesium sulphate significantly prolonged both sensory and motor blockade (pooled mean difference of 2.75 minutes; 95% CI: 0.44-5.06; p=0.0001 and 1.14 minutes; 95% CI: 0.6-1.92; p=0.0001 respectively, compared with controls."
     },
     {
      "label": "Conclusion",
-     "text": "In adults undergoing sevoflurane-based anesthesia, adjunctive perioperative esketamine was associated with a reduction in early postoperative pain scores and EA, as well as a lower incidence of intraoperative hypotension. However, the certainty of evidence for pain outcomes was low, and the clinical relevance of the…"
+     "text": "The use of intrathecal magnesium sulphate could enhance the duration of motor block and delay the need for rescue analgesia in caesarean section cases. It appeared to be safe and well-tolerated at dose up to 75mg, while higher doses could be associated with maternal side-effects."
     },
     {
      "label": "Source",
-     "text": "European journal of clinical pharmacology · Dec 2026\npubmed.ncbi.nlm.nih.gov/43149846"
+     "text": "JPMA. The Journal of the Pakistan Medical Association · Oct 2026\npubmed.ncbi.nlm.nih.gov/43168028"
     }
    ],
    "viz": {
     "level": 1,
     "methods": {
-     "studies": 14,
-     "n": 2072,
+     "studies": 12,
+     "n": null,
      "rct": false
     },
     "res": {
-     "effect": {
-      "kind": "OR",
-      "est": 0.39,
-      "lo": 0.21,
-      "hi": 0.73
-     }
+     "big": "33.3%"
     },
-    "verdict": "caution"
-   }
-  },
-  {
-   "type": "Meta-analysis",
-   "journal": "Frontiers in immunology",
-   "date": "11 2026",
-   "title_en": "",
-   "title_he": "Perioperative immune checkpoint blockade in hepatocellular carcinoma: a systematic review and meta-analysis of treatment effects and immune correlates of pathological response and recurrence.",
-   "summary_he": "Hepatocellular carcinoma (HCC) carries a substantial risk of recurrence after curative-intent liver resection. This systematic review and meta-analysis followed PRISMA 2020 and MOOSE guidelines and was registered in PROSPERO. Twelve studies encompassing 247 patients met the eligibility criteria.",
-   "bottom_line_he": "Perioperative immune checkpoint blockade in resectable HCC is associated with improved pathological response, higher resection rates, and a favorable immune-related adverse event profile.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43156545/",
-   "video": [
-    "Meta-analysis · Frontiers in immunology",
-    "However, the immunological correlates of pathological response and recurrence during perioperative immune checkpoint blockade remain incompletely defined.",
-    "This systematic review and meta-analysis followed PRISMA 2020 and MOOSE guidelines and was registered in PROSPERO.",
-    "Twelve studies encompassing 247 patients met the eligibility criteria.",
-    "Perioperative immune checkpoint blockade in resectable HCC is associated with improved pathological response, higher resection rates, and a favorable immune-related adverse event…"
-   ],
-   "slides": [
-    {
-     "label": "Meta-analysis",
-     "text": "Perioperative immune checkpoint blockade in hepatocellular carcinoma: a systematic review and meta-analysis of treatment effects and immune correlates of pathological response and recurrence."
-    },
-    {
-     "label": "Aim",
-     "text": "However, the immunological correlates of pathological response and recurrence during perioperative immune checkpoint blockade remain incompletely defined."
-    },
-    {
-     "label": "Methods",
-     "text": "This systematic review and meta-analysis followed PRISMA 2020 and MOOSE guidelines and was registered in PROSPERO. PubMed/MEDLINE, Embase, Web of Science Core Collection, the Cochrane Central Register of Controlled Trials, and Scopus were searched from inception to 1 September 2026, with supplementary searches of major…"
-    },
-    {
-     "label": "Results",
-     "text": "Twelve studies encompassing 247 patients met the eligibility criteria. Treatment-effect analyses (perioperative ICB vs comparator; OR > 1 denotes benefit for response and resection outcomes, OR 1 denotes association with favorable outcomes): TLS positivity/density was associated with favorable outcomes (OR 2.36, 95% CI 1.36-4.09), whereas ctDNA dynamics were not significantly…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "Perioperative immune checkpoint blockade in resectable HCC is associated with improved pathological response, higher resection rates, and a favorable immune-related adverse event profile. However, immunological correlates of response and recurrence remain incompletely defined, with substantial heterogeneity limiting robust biomarker identification."
-    },
-    {
-     "label": "Source",
-     "text": "Frontiers in immunology · 11 2026\npubmed.ncbi.nlm.nih.gov/43156545"
-    }
-   ],
-   "viz": {
-    "level": 1,
-    "methods": {
-     "studies": null,
-     "n": 247,
-     "rct": false
-    },
-    "res": {
-     "effect": {
-      "kind": "OR",
-      "est": 2.36,
-      "lo": 1.36,
-      "hi": 4.09
-     }
-    },
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Meta-analysis",
-   "journal": "Medicine",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Analgesic comparison of erector spinae plane block versus intercostal nerve block for thoracoscopic surgery: A GRADE-assessed systematic review and updated meta-analysis.",
-   "summary_he": "Postoperative pain after thoracoscopic surgery remains clinically relevant despite its minimally invasive nature. PubMed, SCOPUS, and the Cochrane Library were systematically searched from inception through November 2025 for randomized controlled trials comparing ESPB with ICNB in adult patients undergoing video-assisted thoracoscopic surgery. Seven randomized controlled trials involving 461 patients were included.",
-   "bottom_line_he": "ESPB and ICNB provide comparable postoperative analgesia following thoracoscopic surgery.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43150455/",
-   "video": [
-    "Meta-analysis · Medicine",
-    "We performed an updated systematic review and meta-analysis to compare the effects of ESPB and ICNB on postoperative…",
-    "PubMed, SCOPUS, and the Cochrane Library were systematically searched from inception through November 2025 for randomized controlled trials…",
-    "Seven randomized controlled trials involving 461 patients were included.",
-    "ESPB and ICNB provide comparable postoperative analgesia following thoracoscopic surgery."
-   ],
-   "slides": [
-    {
-     "label": "Meta-analysis",
-     "text": "Analgesic comparison of erector spinae plane block versus intercostal nerve block for thoracoscopic surgery: A GRADE-assessed systematic review and updated meta-analysis."
-    },
-    {
-     "label": "Aim",
-     "text": "We performed an updated systematic review and meta-analysis to compare the effects of ESPB and ICNB on postoperative analgesia following thoracoscopic surgery."
-    },
-    {
-     "label": "Methods",
-     "text": "PubMed, SCOPUS, and the Cochrane Library were systematically searched from inception through November 2025 for randomized controlled trials comparing ESPB with ICNB in adult patients undergoing video-assisted thoracoscopic surgery. Pain scores at multiple postoperative time points and analgesic consumption were extracted."
-    },
-    {
-     "label": "Results",
-     "text": "Seven randomized controlled trials involving 461 patients were included. Compared with ICNB, ESPB demonstrated no significant difference in pain scores at 24 hours (standardized mean difference [SMD] = 0.05; 95% confidence interval [CI] = -0.45 to 0.54; P = .84) or 48 hours (SMD = -2.09; 95% CI = -5.58…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "ESPB and ICNB provide comparable postoperative analgesia following thoracoscopic surgery. ICNB may offer a modest opioid-sparing advantage in the early postoperative period."
-    },
-    {
-     "label": "Source",
-     "text": "Medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43150455"
-    }
-   ],
-   "viz": {
-    "level": 1,
-    "methods": {
-     "studies": null,
-     "n": 461,
-     "rct": false,
-     "arms": [
-      "erector spinae plane block",
-      "intercostal nerve block"
-     ]
-    },
-    "res": {},
     "verdict": "positive"
    }
   },
@@ -291,57 +114,110 @@
   },
   {
    "type": "Systematic review",
-   "journal": "BMC anesthesiology",
-   "date": "Oct 2026",
+   "journal": "La Clinica terapeutica",
+   "date": "12 2027",
    "title_en": "",
-   "title_he": "Respiratory safety and analgesic efficacy of ultrasound-guided nerve block techniques for shoulder surgery: a systematic review and Bayesian network meta-analysis.",
-   "summary_he": "The ISB remains the reference standard for shoulder surgical analgesia, but its high incidence of HDP limits use in patients with compromised respiratory function. This network meta-analysis compared HDP incidence and 24-hour postoperative pain among six ultrasound-guided nerve block techniques: ISB, CCB, STB, SCB, SSNB, and ShB. Thirty-six RCTs involving 2,767 patients were included.",
-   "bottom_line_he": "Phrenic nerve-sparing alternatives showed no significant difference in 24-hour postoperative analgesia compared with ISB.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43149996/",
+   "title_he": "Anesthesia Strategies for the Prevention of Postoperative Acute Kidney Injury: A Systematic Review with Domain-Specific Meta-Analysis Across Major Surgical Procedures.",
+   "summary_he": "Postoperative acute kidney injury (PO-AKI) is a frequent complication of major surgery. This PROSPERO-registered review (CRD420261495945) assessed seven anesthesia-related domains in adults undergoing major noncardiac surgery. Eighteen studies (14 randomized trials, 4 cohorts) were included; AKI definitions and ascertainment windows (48 hours to 30 days) varied.",
+   "bottom_line_he": "Avoiding restrictive fluid regimens may reduce PO-AKI, whereas raising the intraoperative pressure floor appears ineffective.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43170631/",
    "video": [
-    "Systematic review · BMC anesthesiology",
-    "No study has simultaneously ranked all available techniques across both safety and efficacy domains.",
-    "This network meta-analysis compared HDP incidence and 24-hour postoperative pain among six ultrasound-guided nerve block techniques: ISB, CCB,…",
-    "Thirty-six RCTs involving 2,767 patients were included.",
-    "Phrenic nerve-sparing alternatives showed no significant difference in 24-hour postoperative analgesia compared with ISB."
+    "Systematic review · La Clinica terapeutica",
+    "Anesthesia-related strategies are modifiable but mechanistically distinct.",
+    "This PROSPERO-registered review (CRD420261495945) assessed seven anesthesia-related domains in adults undergoing major noncardiac surgery.",
+    "Eighteen studies (14 randomized trials, 4 cohorts) were included; AKI definitions and ascertainment windows (48 hours to 30 days) varied.",
+    "Avoiding restrictive fluid regimens may reduce PO-AKI, whereas raising the intraoperative pressure floor appears ineffective."
    ],
    "slides": [
     {
      "label": "Systematic review",
-     "text": "Respiratory safety and analgesic efficacy of ultrasound-guided nerve block techniques for shoulder surgery: a systematic review and Bayesian network meta-analysis."
+     "text": "Anesthesia Strategies for the Prevention of Postoperative Acute Kidney Injury: A Systematic Review with Domain-Specific Meta-Analysis Across Major Surgical Procedures."
     },
     {
      "label": "Aim",
-     "text": "No study has simultaneously ranked all available techniques across both safety and efficacy domains."
+     "text": "Anesthesia-related strategies are modifiable but mechanistically distinct."
     },
     {
      "label": "Methods",
-     "text": "This network meta-analysis compared HDP incidence and 24-hour postoperative pain among six ultrasound-guided nerve block techniques: ISB, CCB, STB, SCB, SSNB, and ShB. Six databases and one trial register were searched from inception to December 31, 2025, with an updated search on 13 August 2026."
+     "text": "This PROSPERO-registered review (CRD420261495945) assessed seven anesthesia-related domains in adults undergoing major noncardiac surgery. Randomized and nonrandomized comparative studies were analyzed separately."
     },
     {
      "label": "Results",
-     "text": "Thirty-six RCTs involving 2,767 patients were included. Compared with ISB, CCB (OR < 0.01, 95% CrI: <0.01-0.02), SCB (OR 0.03, 95% CrI: <0.01-0.30), SSNB (OR 0.03, 95% CrI: <0.01-0.48), and STB (OR 0.04, 95% CrI: 0.01-0.22) significantly reduced HDP incidence."
+     "text": "Eighteen studies (14 randomized trials, 4 cohorts) were included; AKI definitions and ascertainment windows (48 hours to 30 days) varied. One domain-specific meta-analysis was possible: individualized blood pressure management in abdominal surgery (2 trials, n = 323; risk ratio [RR] 0.82, 95% CI 0.47-1.42; Hartung-Knapp 95% CI 0.15-4.52)."
     },
     {
      "label": "Conclusion",
-     "text": "Phrenic nerve-sparing alternatives showed no significant difference in 24-hour postoperative analgesia compared with ISB. CCB, SCB, SSNB, and STB significantly reduced HDP risk, while ShB showed a non-significant trend toward reduction."
+     "text": "Avoiding restrictive fluid regimens may reduce PO-AKI, whereas raising the intraoperative pressure floor appears ineffective. Evidence for other anesthesia strategies is limited and heterogeneous; adequately powered trials with standardized KDIGO-defined outcomes are needed, particularly in vascular surgery."
     },
     {
      "label": "Source",
-     "text": "BMC anesthesiology · Oct 2026\npubmed.ncbi.nlm.nih.gov/43149996"
+     "text": "La Clinica terapeutica · 12 2027\npubmed.ncbi.nlm.nih.gov/43170631"
+    }
+   ],
+   "viz": {
+    "level": 1,
+    "methods": {
+     "studies": 14,
+     "n": 323,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "caution"
+   }
+  },
+  {
+   "type": "Systematic review",
+   "journal": "Frontiers in immunology",
+   "date": "11 2026",
+   "title_en": "",
+   "title_he": "Registered endpoint architecture and public survival evidence in perioperative immunotherapy trials for early triple-negative breast cancer.",
+   "summary_he": "Perioperative immunotherapy has expanded in early triple-negative breast cancer (TNBC), but registered long-term endpoints, publicly available survival evidence, trial maturity, and original endpoint prespecification represent distinct aspects of the evidence base and require different denominators. We performed a registry-linked meta-epidemiological study of 1,508 ClinicalTrials.gov records through 15 October 2026, including 750 from an earlier atlas. Among 1,508 records, 143 eligible trial families were identified, and one registration remained unresolved.",
+   "bottom_line_he": "Current registrations frequently included long-term endpoints, but verifiable numerical survival results were concentrated in completed trials.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43169404/",
+   "video": [
+    "Systematic review · Frontiers in immunology",
+    "Perioperative immunotherapy has expanded in early triple-negative breast cancer (TNBC), but registered long-term endpoints, publicly available survival evidence,…",
+    "We performed a registry-linked meta-epidemiological study of 1,508 ClinicalTrials.gov records through 15 October 2026, including 750 from an…",
+    "Among 1,508 records, 143 eligible trial families were identified, and one registration remained unresolved.",
+    "Current registrations frequently included long-term endpoints, but verifiable numerical survival results were concentrated in completed trials."
+   ],
+   "slides": [
+    {
+     "label": "Systematic review",
+     "text": "Registered endpoint architecture and public survival evidence in perioperative immunotherapy trials for early triple-negative breast cancer."
+    },
+    {
+     "label": "Aim",
+     "text": "Perioperative immunotherapy has expanded in early triple-negative breast cancer (TNBC), but registered long-term endpoints, publicly available survival evidence, trial maturity, and original endpoint prespecification represent distinct aspects of the evidence base and require different denominators."
+    },
+    {
+     "label": "Methods",
+     "text": "We performed a registry-linked meta-epidemiological study of 1,508 ClinicalTrials.gov records through 15 October 2026, including 750 from an earlier atlas. Europe PubMed Central (Europe PMC), registry references, and accessible protocols informed report linkage."
+    },
+    {
+     "label": "Results",
+     "text": "Among 1,508 records, 143 eligible trial families were identified, and one registration remained unresolved. Long-term endpoints were registered in 97 families (67.8%; 95% CI, 59.8%-74.9%), including 64 of 105 neoadjuvant families (61.0%) and 25 of 28 adjuvant families (89.3%; p = 0.006)."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Current registrations frequently included long-term endpoints, but verifiable numerical survival results were concentrated in completed trials. These findings require setting-specific and completion-conditioned denominators and separate interpretation of endpoint design, trial maturity, public disclosure, and historical source verifiability."
+    },
+    {
+     "label": "Source",
+     "text": "Frontiers in immunology · 11 2026\npubmed.ncbi.nlm.nih.gov/43169404"
     }
    ],
    "viz": {
     "level": 1,
     "methods": {
      "studies": null,
-     "n": 2767,
+     "n": null,
      "rct": false
     },
     "res": {
-     "big": "95%"
+     "big": "67.8%"
     },
-    "verdict": "neutral"
+    "verdict": "positive"
    }
   },
   {
@@ -409,6 +285,61 @@
    }
   },
   {
+   "type": "Systematic review",
+   "journal": "Frontiers in medicine",
+   "date": "11 2026",
+   "title_en": "",
+   "title_he": "Efficacy of seven 5-HT3 receptor antagonists in reducing postoperative nausea and vomiting following general anesthesia for laparoscopic gynaecological surgery: a systematic review and network meta-analysis.",
+   "summary_he": "5-HT3 receptor antagonists are commonly used for the prophylaxis of postoperative nausea and vomiting (PONV) following general anesthesia for laparoscopic gynaecological surgery. We searched PubMed, EMBASE, Cochrane Library, and Web of Science for eligible randomised controlled trials (RCTs). A total of 38 eligible RCTs involving 4,415 patients undergoing gynaecological laparoscopic surgery were included, comparing seven 5-HT3 receptor antagonists and placebo.",
+   "bottom_line_he": "Ondansetron, palonosetron, and ramosetron were effective in reducing nausea, while granisetron, ondansetron, and palonosetron were effective in reducing vomiting after laparoscopic gynaecological surgery.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43162993/",
+   "video": [
+    "Systematic review · Frontiers in medicine",
+    "However, no consensus has been reached regarding the optimal agent among them.",
+    "We searched PubMed, EMBASE, Cochrane Library, and Web of Science for eligible randomised controlled trials (RCTs).",
+    "A total of 38 eligible RCTs involving 4,415 patients undergoing gynaecological laparoscopic surgery were included, comparing seven 5-HT3 receptor antagonists and placebo.",
+    "Ondansetron, palonosetron, and ramosetron were effective in reducing nausea, while granisetron, ondansetron, and palonosetron were effective in reducing vomiting after laparoscopic gynaecological…"
+   ],
+   "slides": [
+    {
+     "label": "Systematic review",
+     "text": "Efficacy of seven 5-HT3 receptor antagonists in reducing postoperative nausea and vomiting following general anesthesia for laparoscopic gynaecological surgery: a systematic review and network meta-analysis."
+    },
+    {
+     "label": "Aim",
+     "text": "However, no consensus has been reached regarding the optimal agent among them."
+    },
+    {
+     "label": "Methods",
+     "text": "We searched PubMed, EMBASE, Cochrane Library, and Web of Science for eligible randomised controlled trials (RCTs). The primary outcomes were the incidences of acute nausea, late nausea, overall nausea, acute vomiting, late vomiting, and overall vomiting after laparoscopic gynaecological surgery."
+    },
+    {
+     "label": "Results",
+     "text": "A total of 38 eligible RCTs involving 4,415 patients undergoing gynaecological laparoscopic surgery were included, comparing seven 5-HT3 receptor antagonists and placebo. Bayesian models converged well; node-splitting tests showed no significant inconsistency."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Ondansetron, palonosetron, and ramosetron were effective in reducing nausea, while granisetron, ondansetron, and palonosetron were effective in reducing vomiting after laparoscopic gynaecological surgery. These findings should be interpreted cautiously given the risk of chance findings from multiple comparisons and incomplete adverse event data."
+    },
+    {
+     "label": "Source",
+     "text": "Frontiers in medicine · 11 2026\npubmed.ncbi.nlm.nih.gov/43162993"
+    }
+   ],
+   "viz": {
+    "level": 1,
+    "methods": {
+     "studies": 38,
+     "n": 4415,
+     "rct": false
+    },
+    "res": {
+     "big": "95%"
+    },
+    "verdict": "caution"
+   }
+  },
+  {
    "type": "Randomized trial",
    "journal": "BMC anesthesiology",
    "date": "Sep 2026",
@@ -458,6 +389,68 @@
      "rct": true
     },
     "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Randomized trial",
+   "journal": "Journal of orthopaedic surgery and research",
+   "date": "Sep 2026",
+   "title_en": "",
+   "title_he": "Effects of continuous intravenous lidocaine infusion versus adductor canal block on postoperative pain and functional recovery after arthroscopic knee surgery: a non-inferiority randomized controlled trial.",
+   "summary_he": "Arthroscopic knee surgery is increasingly performed in ambulatory settings, where effective analgesia and rapid recovery are essential. In this prospective, randomized, observer-blinded non-inferiority trial, 76 patients undergoing ambulatory arthroscopic meniscal surgery under general anesthesia were assigned to intravenous lidocaine (1.5 mg/kg loading, 2 mg/kg/h infusion) or ultrasound-guided ACB (15 mL 0.2% ropivacaine). Mean 24-hour pain scores were comparable (0.82 ± 0.75 vs. 0.79 ± 0.78), with a difference of 0.03.",
+   "bottom_line_he": "Intravenous lidocaine provides non-inferior analgesia to ACB and is associated with better quadriceps function, fewer sensory disturbances, and earlier discharge after ambulatory arthroscopic meniscal surgery.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43155816/",
+   "video": [
+    "Randomized trial · Journal of orthopaedic surgery and research",
+    "This study aimed to evaluate whether continuous intravenous lidocaine is non-inferior to ACB for postoperative analgesia and recovery.",
+    "In this prospective, randomized, observer-blinded non-inferiority trial, 76 patients undergoing ambulatory arthroscopic meniscal surgery under general anesthesia were…",
+    "Mean 24-hour pain scores were comparable (0.82 ± 0.75 vs. 0.79 ± 0.78), with a difference of 0.03.",
+    "Intravenous lidocaine provides non-inferior analgesia to ACB and is associated with better quadriceps function, fewer sensory disturbances, and earlier discharge after ambulatory…"
+   ],
+   "slides": [
+    {
+     "label": "Randomized trial",
+     "text": "Effects of continuous intravenous lidocaine infusion versus adductor canal block on postoperative pain and functional recovery after arthroscopic knee surgery: a non-inferiority randomized controlled trial."
+    },
+    {
+     "label": "Aim",
+     "text": "This study aimed to evaluate whether continuous intravenous lidocaine is non-inferior to ACB for postoperative analgesia and recovery."
+    },
+    {
+     "label": "Methods",
+     "text": "In this prospective, randomized, observer-blinded non-inferiority trial, 76 patients undergoing ambulatory arthroscopic meniscal surgery under general anesthesia were assigned to intravenous lidocaine (1.5 mg/kg loading, 2 mg/kg/h infusion) or ultrasound-guided ACB (15 mL 0.2% ropivacaine). The primary outcome was the mean 24-hour postoperative resting pain…"
+    },
+    {
+     "label": "Results",
+     "text": "Mean 24-hour pain scores were comparable (0.82 ± 0.75 vs. 0.79 ± 0.78), with a difference of 0.03. The upper bound of the one-sided 97.5% confidence interval was 0.4, which was below the predefined non-inferiority margin (Δ = 1.0), confirming non-inferiority."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Intravenous lidocaine provides non-inferior analgesia to ACB and is associated with better quadriceps function, fewer sensory disturbances, and earlier discharge after ambulatory arthroscopic meniscal surgery."
+    },
+    {
+     "label": "Source",
+     "text": "Journal of orthopaedic surgery and research · Sep 2026\npubmed.ncbi.nlm.nih.gov/43155816"
+    }
+   ],
+   "viz": {
+    "level": 2,
+    "methods": {
+     "studies": null,
+     "n": 76,
+     "rct": true,
+     "arms": [
+      "continuous intravenous lidocaine infusio",
+      "adductor canal block"
+     ]
+    },
+    "res": {
+     "bars": [
+      3,
+      26
+     ]
+    },
     "verdict": "positive"
    }
   }

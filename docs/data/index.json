@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T08:49:59.110Z",
+ "at": "2026-12-12T08:39:19.892Z",
  "fields": [
   {
    "id": "anesthesia",
@@ -7,55 +7,55 @@
    "count": 8,
    "top": {
     "type": "Meta-analysis",
-    "journal": "JAMA network open",
-    "date": "Dec 2026",
+    "journal": "JPMA. The Journal of the Pakistan Medical Association",
+    "date": "Oct 2026",
     "title_en": "",
-    "title_he": "Lidocaine Paracervical Block and Intrauterine Device Placement Pain: A Systematic Review and Meta-Analysis.",
-    "summary_he": "To estimate the association between paracervical blocks and IUD placement pain. After screening, 8 trials including 645 individuals were included for analysis, although not all trials reported pain effects for all 4 procedure time points.",
-    "bottom_line_he": "In a meta-analysis of randomized trials on paracervical blocks for IUD placement procedures, significant pain reductions were observed throughout the procedure.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43153222/",
+    "title_he": "Efficacy of magnesium sulphate as an adjuvant for spinal anaesthesia in caesarean sections: A systematic review & meta-analysis.",
+    "summary_he": "To assess the effectiveness and safety of magnesium sulphate as an adjuvant to hyperbaric bupivacaine in spinal anaesthesia for patients undergoing caesarean section, with special focus on the duration of action, postoperative analgesia, maternal and neonatal outcomes. The systematic review and meta-analysis was conducted from June to August 2025, and comprised literature search on PubMed, Cochrane Library and Google Scholar databases along with manual search for randomised controlled trials comparing the use of magnesium sulphate as an adjuvant to intrathecal hyperbaric bupivacaine,… Of the 12 studies short-listed, 4(33.3%) were subjected to meta-analysis.",
+    "bottom_line_he": "The use of intrathecal magnesium sulphate could enhance the duration of motor block and delay the need for rescue analgesia in caesarean section cases.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168028/",
     "video": [
-     "Meta-analysis · JAMA network open",
-     "To estimate the association between paracervical blocks and IUD placement pain.",
-     "After screening, 8 trials including 645 individuals were included for analysis, although not all trials reported pain effects for all 4 procedure…",
-     "In a meta-analysis of randomized trials on paracervical blocks for IUD placement procedures, significant pain reductions were observed throughout the procedure."
+     "Meta-analysis · JPMA. The Journal of the Pakistan Medical Association",
+     "To assess the effectiveness and safety of magnesium sulphate as an adjuvant to hyperbaric bupivacaine in spinal anaesthesia…",
+     "The systematic review and meta-analysis was conducted from June to August 2025, and comprised literature search on PubMed,…",
+     "Of the 12 studies short-listed, 4(33.3%) were subjected to meta-analysis.",
+     "The use of intrathecal magnesium sulphate could enhance the duration of motor block and delay the need for rescue analgesia in caesarean…"
     ],
     "slides": [
      {
       "label": "Meta-analysis",
-      "text": "Lidocaine Paracervical Block and Intrauterine Device Placement Pain: A Systematic Review and Meta-Analysis."
+      "text": "Efficacy of magnesium sulphate as an adjuvant for spinal anaesthesia in caesarean sections: A systematic review & meta-analysis."
      },
      {
       "label": "Aim",
-      "text": "To estimate the association between paracervical blocks and IUD placement pain."
+      "text": "To assess the effectiveness and safety of magnesium sulphate as an adjuvant to hyperbaric bupivacaine in spinal anaesthesia for patients undergoing caesarean section, with special focus on the duration of action, postoperative analgesia, maternal and neonatal outcomes."
+     },
+     {
+      "label": "Methods",
+      "text": "The systematic review and meta-analysis was conducted from June to August 2025, and comprised literature search on PubMed, Cochrane Library and Google Scholar databases along with manual search for randomised controlled trials comparing the use of magnesium sulphate as an adjuvant to intrathecal hyperbaric bupivacaine,…"
      },
      {
       "label": "Results",
-      "text": "After screening, 8 trials including 645 individuals were included for analysis, although not all trials reported pain effects for all 4 procedure time points. In the meta-analysis, receiving a paracervical block was associated with significantly lower pain across all 4 time points: tenaculum placement (6 trials; MD: -1.87; 95% CI,…"
+      "text": "Of the 12 studies short-listed, 4(33.3%) were subjected to meta-analysis. Intrathecal magnesium sulphate significantly prolonged both sensory and motor blockade (pooled mean difference of 2.75 minutes; 95% CI: 0.44-5.06; p=0.0001 and 1.14 minutes; 95% CI: 0.6-1.92; p=0.0001 respectively, compared with controls."
      },
      {
       "label": "Conclusion",
-      "text": "In a meta-analysis of randomized trials on paracervical blocks for IUD placement procedures, significant pain reductions were observed throughout the procedure. Current guidance conveys ambiguity about paracervical blocks for pain control in IUD placements."
+      "text": "The use of intrathecal magnesium sulphate could enhance the duration of motor block and delay the need for rescue analgesia in caesarean section cases. It appeared to be safe and well-tolerated at dose up to 75mg, while higher doses could be associated with maternal side-effects."
      },
      {
       "label": "Source",
-      "text": "JAMA network open · Dec 2026\npubmed.ncbi.nlm.nih.gov/43153222"
+      "text": "JPMA. The Journal of the Pakistan Medical Association · Oct 2026\npubmed.ncbi.nlm.nih.gov/43168028"
      }
     ],
     "viz": {
      "level": 1,
      "methods": {
-      "studies": 8,
-      "n": 645,
+      "studies": 12,
+      "n": null,
       "rct": false
      },
      "res": {
-      "effect": {
-       "kind": "MD",
-       "est": -1.87,
-       "lo": -3.05,
-       "hi": -0.69
-      }
+      "big": "33.3%"
      },
      "verdict": "positive"
     }
