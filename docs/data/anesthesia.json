@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T08:39:19.892Z",
+ "at": "2026-12-13T08:54:17.812Z",
  "field": "הרדמה",
  "items": [
   {
@@ -53,61 +53,6 @@
     },
     "res": {
      "big": "33.3%"
-    },
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Systematic review",
-   "journal": "The journal of evidence-based dental practice",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "The Effect of Different Adjunctive Interventions on Pain Reactions During Local Anesthetic Injection in Pediatric Dentistry: A Systematic Review and Network Meta-Analysis.",
-   "summary_he": "Pain management during local anesthetic injection in pediatric dentistry is a significant challenge in clinical practice. This study adhered to the PRISMA-NMA guidelines and systematically searched PubMed, Web of Science, Embase, and the Cochrane Central Register of Controlled Trials for relevant studies up to June 30, 2025. In total, 33 randomized controlled trials involving 2341 pediatric patients were included.",
-   "bottom_line_he": "This study systematically assessed the relative efficacy of different adjunctive interventions in managing pain during local anesthetic injections in pediatric dentistry using NMA.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43154781/",
-   "video": [
-    "Systematic review · The journal of evidence-based dental practice",
-    "Therefore, a network meta-analysis (NMA) is required to comprehensively evaluate the relative effectiveness of different interventions.",
-    "This study adhered to the PRISMA-NMA guidelines and systematically searched PubMed, Web of Science, Embase, and the Cochrane…",
-    "In total, 33 randomized controlled trials involving 2341 pediatric patients were included.",
-    "This study systematically assessed the relative efficacy of different adjunctive interventions in managing pain during local anesthetic injections in pediatric dentistry using…"
-   ],
-   "slides": [
-    {
-     "label": "Systematic review",
-     "text": "The Effect of Different Adjunctive Interventions on Pain Reactions During Local Anesthetic Injection in Pediatric Dentistry: A Systematic Review and Network Meta-Analysis."
-    },
-    {
-     "label": "Aim",
-     "text": "Therefore, a network meta-analysis (NMA) is required to comprehensively evaluate the relative effectiveness of different interventions."
-    },
-    {
-     "label": "Methods",
-     "text": "This study adhered to the PRISMA-NMA guidelines and systematically searched PubMed, Web of Science, Embase, and the Cochrane Central Register of Controlled Trials for relevant studies up to June 30, 2025. The inclusion criteria comprised children and adolescents receiving dental local anesthetic injections, with comparisons…"
-    },
-    {
-     "label": "Results",
-     "text": "In total, 33 randomized controlled trials involving 2341 pediatric patients were included. In the NMA, different interventions exhibited varying effects on different outcome measures."
-    },
-    {
-     "label": "Conclusion",
-     "text": "This study systematically assessed the relative efficacy of different adjunctive interventions in managing pain during local anesthetic injections in pediatric dentistry using NMA. The results demonstrated that the Buzzy achieved superior efficacy in subjective pain assessments."
-    },
-    {
-     "label": "Source",
-     "text": "The journal of evidence-based dental practice · Dec 2026\npubmed.ncbi.nlm.nih.gov/43154781"
-    }
-   ],
-   "viz": {
-    "level": 1,
-    "methods": {
-     "studies": 33,
-     "n": 2341,
-     "rct": false
-    },
-    "res": {
-     "big": "88.97%"
     },
     "verdict": "positive"
    }
@@ -222,70 +167,6 @@
   },
   {
    "type": "Systematic review",
-   "journal": "Frontiers in dental medicine",
-   "date": "11 2026",
-   "title_en": "",
-   "title_he": "Efficacy and safety of 4% articaine compared with 2% lidocaine for local anesthesia during pediatric tooth extractions: a systematic review and meta-analysis.",
-   "summary_he": "Effective local anesthesia is essential for successful pain control and treatment delivery in pediatric dentistry, particularly during tooth extraction. Randomized controlled trials involving children and adolescents younger than 18 years undergoing tooth extraction and comparing 4% articaine with 2% lidocaine were included. Two parallel-group trials contributed to the meta-analysis of anesthetic success, showing no statistically significant difference between articaine and lidocaine (RR: 1.04, 95% CI: 0.88-1.24; I 2 = 0%).",
-   "bottom_line_he": "In pediatric tooth extraction, 4% articaine appears broadly comparable with 2% lidocaine for anesthetic success.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43156604/",
-   "video": [
-    "Systematic review · Frontiers in dental medicine",
-    "Although 4% articaine and 2% lidocaine are widely used local anesthetic agents, extraction-specific evidence remains heterogeneous with respect…",
-    "Randomized controlled trials involving children and adolescents younger than 18 years undergoing tooth extraction and comparing 4% articaine…",
-    "Two parallel-group trials contributed to the meta-analysis of anesthetic success, showing no statistically significant difference between articaine and lidocaine (RR: 1.04, 95%…",
-    "In pediatric tooth extraction, 4% articaine appears broadly comparable with 2% lidocaine for anesthetic success."
-   ],
-   "slides": [
-    {
-     "label": "Systematic review",
-     "text": "Efficacy and safety of 4% articaine compared with 2% lidocaine for local anesthesia during pediatric tooth extractions: a systematic review and meta-analysis."
-    },
-    {
-     "label": "Aim",
-     "text": "Although 4% articaine and 2% lidocaine are widely used local anesthetic agents, extraction-specific evidence remains heterogeneous with respect to anesthetic technique, outcome measurement, and study design."
-    },
-    {
-     "label": "Methods",
-     "text": "Randomized controlled trials involving children and adolescents younger than 18 years undergoing tooth extraction and comparing 4% articaine with 2% lidocaine were included. PubMed, Scopus, Cochrane Library, and Web of Science were searched up to September 10, 2026."
-    },
-    {
-     "label": "Results",
-     "text": "Seventeen randomized controlled trials were included. Two parallel-group trials contributed to the meta-analysis of anesthetic success, showing no statistically significant difference between articaine and lidocaine (RR: 1.04, 95% CI: 0.88-1.24; I 2 = 0%)."
-    },
-    {
-     "label": "Conclusion",
-     "text": "In pediatric tooth extraction, 4% articaine appears broadly comparable with 2% lidocaine for anesthetic success. The available evidence does not establish superiority for extraction pain or a safety advantage."
-    },
-    {
-     "label": "Source",
-     "text": "Frontiers in dental medicine · 11 2026\npubmed.ncbi.nlm.nih.gov/43156604"
-    }
-   ],
-   "viz": {
-    "level": 1,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false,
-     "arms": [
-      "4% articaine",
-      "2% lidocaine"
-     ]
-    },
-    "res": {
-     "effect": {
-      "kind": "RR",
-      "est": 1.04,
-      "lo": 0.88,
-      "hi": 1.24
-     }
-    },
-    "verdict": "caution"
-   }
-  },
-  {
-   "type": "Systematic review",
    "journal": "Frontiers in medicine",
    "date": "11 2026",
    "title_en": "",
@@ -393,64 +274,175 @@
    }
   },
   {
-   "type": "Randomized trial",
-   "journal": "Journal of orthopaedic surgery and research",
-   "date": "Sep 2026",
+   "type": "Original study",
+   "journal": "Anaesthesia, critical care & pain medicine",
+   "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Effects of continuous intravenous lidocaine infusion versus adductor canal block on postoperative pain and functional recovery after arthroscopic knee surgery: a non-inferiority randomized controlled trial.",
-   "summary_he": "Arthroscopic knee surgery is increasingly performed in ambulatory settings, where effective analgesia and rapid recovery are essential. In this prospective, randomized, observer-blinded non-inferiority trial, 76 patients undergoing ambulatory arthroscopic meniscal surgery under general anesthesia were assigned to intravenous lidocaine (1.5 mg/kg loading, 2 mg/kg/h infusion) or ultrasound-guided ACB (15 mL 0.2% ropivacaine). Mean 24-hour pain scores were comparable (0.82 ± 0.75 vs. 0.79 ± 0.78), with a difference of 0.03.",
-   "bottom_line_he": "Intravenous lidocaine provides non-inferior analgesia to ACB and is associated with better quadriceps function, fewer sensory disturbances, and earlier discharge after ambulatory arthroscopic meniscal surgery.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43155816/",
+   "title_he": "Post-arrest anaesthesia and prehospital survival after out-of-hospital cardiac arrest: a retrospective multicentre cohort study.",
+   "summary_he": "Data regarding post-arrest anaesthesia (PAA) and prehospital survival after out-of-hospital cardiac arrest (OHCA) are lacking. In this retrospective multicentre cohort study, all emergency medical service missions in a study area covering approximately 1.08 million inhabitants from 01/2022 to 12/2024 were screened for OHCA and complemented with German Resuscitation Registry data. Among 750 eligible patients, 520 (69.3%) received PAA.",
+   "bottom_line_he": "PAA identified a selected cohort with higher odds of surviving the event and lower odds of re-arrest.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43166672/",
    "video": [
-    "Randomized trial · Journal of orthopaedic surgery and research",
-    "This study aimed to evaluate whether continuous intravenous lidocaine is non-inferior to ACB for postoperative analgesia and recovery.",
-    "In this prospective, randomized, observer-blinded non-inferiority trial, 76 patients undergoing ambulatory arthroscopic meniscal surgery under general anesthesia were…",
-    "Mean 24-hour pain scores were comparable (0.82 ± 0.75 vs. 0.79 ± 0.78), with a difference of 0.03.",
-    "Intravenous lidocaine provides non-inferior analgesia to ACB and is associated with better quadriceps function, fewer sensory disturbances, and earlier discharge after ambulatory…"
+    "Original study · Anaesthesia, critical care & pain medicine",
+    "We investigated the association between PAA, survival of the event and re-arrest following return of spontaneous circulation (ROSC).",
+    "In this retrospective multicentre cohort study, all emergency medical service missions in a study area covering approximately 1.08…",
+    "Among 750 eligible patients, 520 (69.3%) received PAA.",
+    "PAA identified a selected cohort with higher odds of surviving the event and lower odds of re-arrest."
    ],
    "slides": [
     {
-     "label": "Randomized trial",
-     "text": "Effects of continuous intravenous lidocaine infusion versus adductor canal block on postoperative pain and functional recovery after arthroscopic knee surgery: a non-inferiority randomized controlled trial."
+     "label": "Original study",
+     "text": "Post-arrest anaesthesia and prehospital survival after out-of-hospital cardiac arrest: a retrospective multicentre cohort study."
     },
     {
      "label": "Aim",
-     "text": "This study aimed to evaluate whether continuous intravenous lidocaine is non-inferior to ACB for postoperative analgesia and recovery."
+     "text": "We investigated the association between PAA, survival of the event and re-arrest following return of spontaneous circulation (ROSC)."
     },
     {
      "label": "Methods",
-     "text": "In this prospective, randomized, observer-blinded non-inferiority trial, 76 patients undergoing ambulatory arthroscopic meniscal surgery under general anesthesia were assigned to intravenous lidocaine (1.5 mg/kg loading, 2 mg/kg/h infusion) or ultrasound-guided ACB (15 mL 0.2% ropivacaine). The primary outcome was the mean 24-hour postoperative resting pain…"
+     "text": "In this retrospective multicentre cohort study, all emergency medical service missions in a study area covering approximately 1.08 million inhabitants from 01/2022 to 12/2024 were screened for OHCA and complemented with German Resuscitation Registry data. Unconscious adults after ROSC were included."
     },
     {
      "label": "Results",
-     "text": "Mean 24-hour pain scores were comparable (0.82 ± 0.75 vs. 0.79 ± 0.78), with a difference of 0.03. The upper bound of the one-sided 97.5% confidence interval was 0.4, which was below the predefined non-inferiority margin (Δ = 1.0), confirming non-inferiority."
+     "text": "Among 750 eligible patients, 520 (69.3%) received PAA. In the complete-case population (n = 655), PAA was associated with higher odds of survived event (n = 508 (77.6%); odds ratio (OR): 4.30, 95% confidence interval (CI): 2.34-7.90, p < 0.0001)."
     },
     {
      "label": "Conclusion",
-     "text": "Intravenous lidocaine provides non-inferior analgesia to ACB and is associated with better quadriceps function, fewer sensory disturbances, and earlier discharge after ambulatory arthroscopic meniscal surgery."
+     "text": "PAA identified a selected cohort with higher odds of surviving the event and lower odds of re-arrest. These findings do not suggest an excess risk of reduced early prehospital survival associated with PAA."
     },
     {
      "label": "Source",
-     "text": "Journal of orthopaedic surgery and research · Sep 2026\npubmed.ncbi.nlm.nih.gov/43155816"
+     "text": "Anaesthesia, critical care & pain medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43166672"
     }
    ],
    "viz": {
-    "level": 2,
+    "level": 4,
     "methods": {
      "studies": null,
-     "n": 76,
-     "rct": true,
-     "arms": [
-      "continuous intravenous lidocaine infusio",
-      "adductor canal block"
-     ]
+     "n": 750,
+     "rct": false
     },
     "res": {
-     "bars": [
-      3,
-      26
-     ]
+     "effect": {
+      "kind": "OR",
+      "est": 0.35,
+      "lo": 0.21,
+      "hi": 0.59
+     }
     },
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "Journal of clinical medicine",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Teaching During Nephrectomy: Perioperative and Oncological Outcomes from a Nationwide Registry.",
+   "summary_he": "The increasing adoption of minimally invasive nephrectomy may affect surgical training opportunities. We evaluated teaching involvement during radical and partial nephrectomy and its association with perioperative and surgical margin outcomes using a nationwide prospective registry. Results: Among 2503 nephrectomies, 387 of 2488 procedures with available teaching status (15.5%) involved teaching.",
+   "bottom_line_he": "Structured training remains essential as robotic surgery expands.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43175376/",
+   "video": [
+    "Original study · Journal of clinical medicine",
+    "The increasing adoption of minimally invasive nephrectomy may affect surgical training opportunities.",
+    "We evaluated teaching involvement during radical and partial nephrectomy and its association with perioperative and surgical margin outcomes…",
+    "Results: Among 2503 nephrectomies, 387 of 2488 procedures with available teaching status (15.5%) involved teaching.",
+    "Structured training remains essential as robotic surgery expands."
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Teaching During Nephrectomy: Perioperative and Oncological Outcomes from a Nationwide Registry."
+    },
+    {
+     "label": "Aim",
+     "text": "The increasing adoption of minimally invasive nephrectomy may affect surgical training opportunities."
+    },
+    {
+     "label": "Methods",
+     "text": "We evaluated teaching involvement during radical and partial nephrectomy and its association with perioperative and surgical margin outcomes using a nationwide prospective registry. Methods: We analysed the prospective Swiss nephrectomy registry (January 2020-March 2025)."
+    },
+    {
+     "label": "Results",
+     "text": "Results: Among 2503 nephrectomies, 387 of 2488 procedures with available teaching status (15.5%) involved teaching. Teaching was associated with greater complication severity in crude analysis (OR 1.78, 95% CI 1.38-2.30; p < 0.001) but not after adjustment for surgical approach and other covariates (OR 1.26, 95% CI 0.94-1.68; p =…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "Structured training remains essential as robotic surgery expands."
+    },
+    {
+     "label": "Source",
+     "text": "Journal of clinical medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43175376"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {
+     "effect": {
+      "kind": "OR",
+      "est": 1.78,
+      "lo": 1.38,
+      "hi": 2.3
+     }
+    },
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Review",
+   "journal": "Sensors (Basel, Switzerland)",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Electroencephalography Sensors for General Anesthesia and Epilepsy Monitoring: Interfaces, Acquisition Systems, and Clinical Validation.",
+   "summary_he": "Electroencephalography (EEG) supports general anesthesia and epilepsy monitoring, but the clinical information it provides depends on the electrode interface and the complete acquisition system. Targeted, iterative searches identified engineering studies, comparative recordings, clinical investigations, guidance, and selected trials. Reduced montages can miss focal abnormalities, and exclusion of poor-quality data can inflate apparent performance.",
+   "bottom_line_he": "Sensor selection should follow the clinical task and the evidence supporting the complete system.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43177218/",
+   "video": [
+    "Review · Sensors (Basel, Switzerland)",
+    "This narrative review relates wet, saline, semi-dry, dry, capacitive, flexible, ear-centered, subscalp, and intracranial sensors to their intended…",
+    "Targeted, iterative searches identified engineering studies, comparative recordings, clinical investigations, guidance, and selected trials.",
+    "Reduced montages can miss focal abnormalities, and exclusion of poor-quality data can inflate apparent performance.",
+    "Sensor selection should follow the clinical task and the evidence supporting the complete system."
+   ],
+   "slides": [
+    {
+     "label": "Review",
+     "text": "Electroencephalography Sensors for General Anesthesia and Epilepsy Monitoring: Interfaces, Acquisition Systems, and Clinical Validation."
+    },
+    {
+     "label": "Aim",
+     "text": "This narrative review relates wet, saline, semi-dry, dry, capacitive, flexible, ear-centered, subscalp, and intracranial sensors to their intended clinical tasks."
+    },
+    {
+     "label": "Methods",
+     "text": "Targeted, iterative searches identified engineering studies, comparative recordings, clinical investigations, guidance, and selected trials."
+    },
+    {
+     "label": "Results",
+     "text": "Reduced montages can miss focal abnormalities, and exclusion of poor-quality data can inflate apparent performance."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Sensor selection should follow the clinical task and the evidence supporting the complete system."
+    },
+    {
+     "label": "Source",
+     "text": "Sensors (Basel, Switzerland) · Dec 2026\npubmed.ncbi.nlm.nih.gov/43177218"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
     "verdict": "positive"
    }
   }
