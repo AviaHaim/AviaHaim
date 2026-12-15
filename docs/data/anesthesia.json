@@ -1,155 +1,47 @@
 {
- "at": "2026-12-13T08:54:17.812Z",
+ "at": "2026-12-15T08:55:12.621Z",
  "field": "הרדמה",
  "items": [
   {
-   "type": "Meta-analysis",
-   "journal": "JPMA. The Journal of the Pakistan Medical Association",
-   "date": "Oct 2026",
-   "title_en": "",
-   "title_he": "Efficacy of magnesium sulphate as an adjuvant for spinal anaesthesia in caesarean sections: A systematic review & meta-analysis.",
-   "summary_he": "To assess the effectiveness and safety of magnesium sulphate as an adjuvant to hyperbaric bupivacaine in spinal anaesthesia for patients undergoing caesarean section, with special focus on the duration of action, postoperative analgesia, maternal and neonatal outcomes. The systematic review and meta-analysis was conducted from June to August 2025, and comprised literature search on PubMed, Cochrane Library and Google Scholar databases along with manual search for randomised controlled trials comparing the use of magnesium sulphate as an adjuvant to intrathecal hyperbaric bupivacaine,… Of the 12 studies short-listed, 4(33.3%) were subjected to meta-analysis.",
-   "bottom_line_he": "The use of intrathecal magnesium sulphate could enhance the duration of motor block and delay the need for rescue analgesia in caesarean section cases.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43168028/",
-   "video": [
-    "Meta-analysis · JPMA. The Journal of the Pakistan Medical Association",
-    "To assess the effectiveness and safety of magnesium sulphate as an adjuvant to hyperbaric bupivacaine in spinal anaesthesia…",
-    "The systematic review and meta-analysis was conducted from June to August 2025, and comprised literature search on PubMed,…",
-    "Of the 12 studies short-listed, 4(33.3%) were subjected to meta-analysis.",
-    "The use of intrathecal magnesium sulphate could enhance the duration of motor block and delay the need for rescue analgesia in caesarean…"
-   ],
-   "slides": [
-    {
-     "label": "Meta-analysis",
-     "text": "Efficacy of magnesium sulphate as an adjuvant for spinal anaesthesia in caesarean sections: A systematic review & meta-analysis."
-    },
-    {
-     "label": "Aim",
-     "text": "To assess the effectiveness and safety of magnesium sulphate as an adjuvant to hyperbaric bupivacaine in spinal anaesthesia for patients undergoing caesarean section, with special focus on the duration of action, postoperative analgesia, maternal and neonatal outcomes."
-    },
-    {
-     "label": "Methods",
-     "text": "The systematic review and meta-analysis was conducted from June to August 2025, and comprised literature search on PubMed, Cochrane Library and Google Scholar databases along with manual search for randomised controlled trials comparing the use of magnesium sulphate as an adjuvant to intrathecal hyperbaric bupivacaine,…"
-    },
-    {
-     "label": "Results",
-     "text": "Of the 12 studies short-listed, 4(33.3%) were subjected to meta-analysis. Intrathecal magnesium sulphate significantly prolonged both sensory and motor blockade (pooled mean difference of 2.75 minutes; 95% CI: 0.44-5.06; p=0.0001 and 1.14 minutes; 95% CI: 0.6-1.92; p=0.0001 respectively, compared with controls."
-    },
-    {
-     "label": "Conclusion",
-     "text": "The use of intrathecal magnesium sulphate could enhance the duration of motor block and delay the need for rescue analgesia in caesarean section cases. It appeared to be safe and well-tolerated at dose up to 75mg, while higher doses could be associated with maternal side-effects."
-    },
-    {
-     "label": "Source",
-     "text": "JPMA. The Journal of the Pakistan Medical Association · Oct 2026\npubmed.ncbi.nlm.nih.gov/43168028"
-    }
-   ],
-   "viz": {
-    "level": 1,
-    "methods": {
-     "studies": 12,
-     "n": null,
-     "rct": false
-    },
-    "res": {
-     "big": "33.3%"
-    },
-    "verdict": "positive"
-   }
-  },
-  {
    "type": "Systematic review",
-   "journal": "La Clinica terapeutica",
-   "date": "12 2027",
-   "title_en": "",
-   "title_he": "Anesthesia Strategies for the Prevention of Postoperative Acute Kidney Injury: A Systematic Review with Domain-Specific Meta-Analysis Across Major Surgical Procedures.",
-   "summary_he": "Postoperative acute kidney injury (PO-AKI) is a frequent complication of major surgery. This PROSPERO-registered review (CRD420261495945) assessed seven anesthesia-related domains in adults undergoing major noncardiac surgery. Eighteen studies (14 randomized trials, 4 cohorts) were included; AKI definitions and ascertainment windows (48 hours to 30 days) varied.",
-   "bottom_line_he": "Avoiding restrictive fluid regimens may reduce PO-AKI, whereas raising the intraoperative pressure floor appears ineffective.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43170631/",
-   "video": [
-    "Systematic review · La Clinica terapeutica",
-    "Anesthesia-related strategies are modifiable but mechanistically distinct.",
-    "This PROSPERO-registered review (CRD420261495945) assessed seven anesthesia-related domains in adults undergoing major noncardiac surgery.",
-    "Eighteen studies (14 randomized trials, 4 cohorts) were included; AKI definitions and ascertainment windows (48 hours to 30 days) varied.",
-    "Avoiding restrictive fluid regimens may reduce PO-AKI, whereas raising the intraoperative pressure floor appears ineffective."
-   ],
-   "slides": [
-    {
-     "label": "Systematic review",
-     "text": "Anesthesia Strategies for the Prevention of Postoperative Acute Kidney Injury: A Systematic Review with Domain-Specific Meta-Analysis Across Major Surgical Procedures."
-    },
-    {
-     "label": "Aim",
-     "text": "Anesthesia-related strategies are modifiable but mechanistically distinct."
-    },
-    {
-     "label": "Methods",
-     "text": "This PROSPERO-registered review (CRD420261495945) assessed seven anesthesia-related domains in adults undergoing major noncardiac surgery. Randomized and nonrandomized comparative studies were analyzed separately."
-    },
-    {
-     "label": "Results",
-     "text": "Eighteen studies (14 randomized trials, 4 cohorts) were included; AKI definitions and ascertainment windows (48 hours to 30 days) varied. One domain-specific meta-analysis was possible: individualized blood pressure management in abdominal surgery (2 trials, n = 323; risk ratio [RR] 0.82, 95% CI 0.47-1.42; Hartung-Knapp 95% CI 0.15-4.52)."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Avoiding restrictive fluid regimens may reduce PO-AKI, whereas raising the intraoperative pressure floor appears ineffective. Evidence for other anesthesia strategies is limited and heterogeneous; adequately powered trials with standardized KDIGO-defined outcomes are needed, particularly in vascular surgery."
-    },
-    {
-     "label": "Source",
-     "text": "La Clinica terapeutica · 12 2027\npubmed.ncbi.nlm.nih.gov/43170631"
-    }
-   ],
-   "viz": {
-    "level": 1,
-    "methods": {
-     "studies": 14,
-     "n": 323,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "caution"
-   }
-  },
-  {
-   "type": "Systematic review",
-   "journal": "Frontiers in immunology",
+   "journal": "Frontiers in surgery",
    "date": "11 2026",
    "title_en": "",
-   "title_he": "Registered endpoint architecture and public survival evidence in perioperative immunotherapy trials for early triple-negative breast cancer.",
-   "summary_he": "Perioperative immunotherapy has expanded in early triple-negative breast cancer (TNBC), but registered long-term endpoints, publicly available survival evidence, trial maturity, and original endpoint prespecification represent distinct aspects of the evidence base and require different denominators. We performed a registry-linked meta-epidemiological study of 1,508 ClinicalTrials.gov records through 15 October 2026, including 750 from an earlier atlas. Among 1,508 records, 143 eligible trial families were identified, and one registration remained unresolved.",
-   "bottom_line_he": "Current registrations frequently included long-term endpoints, but verifiable numerical survival results were concentrated in completed trials.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43169404/",
+   "title_he": "Perioperative outcomes and safety of da Vinci robot-assisted breast surgery in patients undergoing reconstruction for breast cancer: a meta-analysis.",
+   "summary_he": "To evaluate the perioperative outcomes and safety of da Vinci robot-assisted breast surgery in patients undergoing breast reconstruction for breast cancer. PubMed, Embase, Cochrane Library, and Web of Science were searched through July 2, 2026, for comparative studies of robot-assisted versus conventional breast surgery involving reconstruction. Compared with conventional surgery, robotic assistance was associated with longer operative time (MD = 48.32, 95% CI: 28.19-68.44) but shorter incisions (MD = -4.28, 95% CI: -4.73 to -3.83).",
+   "bottom_line_he": "Da Vinci robot-assisted breast surgery was associated with shorter incisions and fewer selected postoperative complications despite longer operative times.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43178213/",
    "video": [
-    "Systematic review · Frontiers in immunology",
-    "Perioperative immunotherapy has expanded in early triple-negative breast cancer (TNBC), but registered long-term endpoints, publicly available survival evidence,…",
-    "We performed a registry-linked meta-epidemiological study of 1,508 ClinicalTrials.gov records through 15 October 2026, including 750 from an…",
-    "Among 1,508 records, 143 eligible trial families were identified, and one registration remained unresolved.",
-    "Current registrations frequently included long-term endpoints, but verifiable numerical survival results were concentrated in completed trials."
+    "Systematic review · Frontiers in surgery",
+    "To evaluate the perioperative outcomes and safety of da Vinci robot-assisted breast surgery in patients undergoing breast reconstruction…",
+    "PubMed, Embase, Cochrane Library, and Web of Science were searched through July 2, 2026, for comparative studies of…",
+    "Compared with conventional surgery, robotic assistance was associated with longer operative time (MD = 48.32, 95% CI: 28.19-68.44) but shorter incisions (MD…",
+    "Da Vinci robot-assisted breast surgery was associated with shorter incisions and fewer selected postoperative complications despite longer operative times."
    ],
    "slides": [
     {
      "label": "Systematic review",
-     "text": "Registered endpoint architecture and public survival evidence in perioperative immunotherapy trials for early triple-negative breast cancer."
+     "text": "Perioperative outcomes and safety of da Vinci robot-assisted breast surgery in patients undergoing reconstruction for breast cancer: a meta-analysis."
     },
     {
      "label": "Aim",
-     "text": "Perioperative immunotherapy has expanded in early triple-negative breast cancer (TNBC), but registered long-term endpoints, publicly available survival evidence, trial maturity, and original endpoint prespecification represent distinct aspects of the evidence base and require different denominators."
+     "text": "To evaluate the perioperative outcomes and safety of da Vinci robot-assisted breast surgery in patients undergoing breast reconstruction for breast cancer."
     },
     {
      "label": "Methods",
-     "text": "We performed a registry-linked meta-epidemiological study of 1,508 ClinicalTrials.gov records through 15 October 2026, including 750 from an earlier atlas. Europe PubMed Central (Europe PMC), registry references, and accessible protocols informed report linkage."
+     "text": "PubMed, Embase, Cochrane Library, and Web of Science were searched through July 2, 2026, for comparative studies of robot-assisted versus conventional breast surgery involving reconstruction. Pooled mean differences (MDs) and odds ratios (ORs) with 95% confidence intervals (CIs) were calculated."
     },
     {
      "label": "Results",
-     "text": "Among 1,508 records, 143 eligible trial families were identified, and one registration remained unresolved. Long-term endpoints were registered in 97 families (67.8%; 95% CI, 59.8%-74.9%), including 64 of 105 neoadjuvant families (61.0%) and 25 of 28 adjuvant families (89.3%; p = 0.006)."
+     "text": "Eight studies, including one randomized trial and seven non-randomized studies, were included. Compared with conventional surgery, robotic assistance was associated with longer operative time (MD = 48.32, 95% CI: 28.19-68.44) but shorter incisions (MD = -4.28, 95% CI: -4.73 to -3.83)."
     },
     {
      "label": "Conclusion",
-     "text": "Current registrations frequently included long-term endpoints, but verifiable numerical survival results were concentrated in completed trials. These findings require setting-specific and completion-conditioned denominators and separate interpretation of endpoint design, trial maturity, public disclosure, and historical source verifiability."
+     "text": "Da Vinci robot-assisted breast surgery was associated with shorter incisions and fewer selected postoperative complications despite longer operative times. Given the predominantly observational evidence and limited data for some outcomes, further high-quality prospective studies are warranted."
     },
     {
      "label": "Source",
-     "text": "Frontiers in immunology · 11 2026\npubmed.ncbi.nlm.nih.gov/43169404"
+     "text": "Frontiers in surgery · 11 2026\npubmed.ncbi.nlm.nih.gov/43178213"
     }
    ],
    "viz": {
@@ -160,62 +52,12 @@
      "rct": false
     },
     "res": {
-     "big": "67.8%"
-    },
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Systematic review",
-   "journal": "Frontiers in medicine",
-   "date": "11 2026",
-   "title_en": "",
-   "title_he": "Efficacy of seven 5-HT3 receptor antagonists in reducing postoperative nausea and vomiting following general anesthesia for laparoscopic gynaecological surgery: a systematic review and network meta-analysis.",
-   "summary_he": "5-HT3 receptor antagonists are commonly used for the prophylaxis of postoperative nausea and vomiting (PONV) following general anesthesia for laparoscopic gynaecological surgery. We searched PubMed, EMBASE, Cochrane Library, and Web of Science for eligible randomised controlled trials (RCTs). A total of 38 eligible RCTs involving 4,415 patients undergoing gynaecological laparoscopic surgery were included, comparing seven 5-HT3 receptor antagonists and placebo.",
-   "bottom_line_he": "Ondansetron, palonosetron, and ramosetron were effective in reducing nausea, while granisetron, ondansetron, and palonosetron were effective in reducing vomiting after laparoscopic gynaecological surgery.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43162993/",
-   "video": [
-    "Systematic review · Frontiers in medicine",
-    "However, no consensus has been reached regarding the optimal agent among them.",
-    "We searched PubMed, EMBASE, Cochrane Library, and Web of Science for eligible randomised controlled trials (RCTs).",
-    "A total of 38 eligible RCTs involving 4,415 patients undergoing gynaecological laparoscopic surgery were included, comparing seven 5-HT3 receptor antagonists and placebo.",
-    "Ondansetron, palonosetron, and ramosetron were effective in reducing nausea, while granisetron, ondansetron, and palonosetron were effective in reducing vomiting after laparoscopic gynaecological…"
-   ],
-   "slides": [
-    {
-     "label": "Systematic review",
-     "text": "Efficacy of seven 5-HT3 receptor antagonists in reducing postoperative nausea and vomiting following general anesthesia for laparoscopic gynaecological surgery: a systematic review and network meta-analysis."
-    },
-    {
-     "label": "Aim",
-     "text": "However, no consensus has been reached regarding the optimal agent among them."
-    },
-    {
-     "label": "Methods",
-     "text": "We searched PubMed, EMBASE, Cochrane Library, and Web of Science for eligible randomised controlled trials (RCTs). The primary outcomes were the incidences of acute nausea, late nausea, overall nausea, acute vomiting, late vomiting, and overall vomiting after laparoscopic gynaecological surgery."
-    },
-    {
-     "label": "Results",
-     "text": "A total of 38 eligible RCTs involving 4,415 patients undergoing gynaecological laparoscopic surgery were included, comparing seven 5-HT3 receptor antagonists and placebo. Bayesian models converged well; node-splitting tests showed no significant inconsistency."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Ondansetron, palonosetron, and ramosetron were effective in reducing nausea, while granisetron, ondansetron, and palonosetron were effective in reducing vomiting after laparoscopic gynaecological surgery. These findings should be interpreted cautiously given the risk of chance findings from multiple comparisons and incomplete adverse event data."
-    },
-    {
-     "label": "Source",
-     "text": "Frontiers in medicine · 11 2026\npubmed.ncbi.nlm.nih.gov/43162993"
-    }
-   ],
-   "viz": {
-    "level": 1,
-    "methods": {
-     "studies": 38,
-     "n": 4415,
-     "rct": false
-    },
-    "res": {
-     "big": "95%"
+     "effect": {
+      "kind": "MD",
+      "est": 48.32,
+      "lo": 28.19,
+      "hi": 68.44
+     }
     },
     "verdict": "caution"
    }
@@ -225,41 +67,41 @@
    "journal": "BMC anesthesiology",
    "date": "Sep 2026",
    "title_en": "",
-   "title_he": "Effect of thoracic paravertebral block with liposomal bupivacaine on quality of recovery after video-assisted thoracic surgery: a randomized controlled trial.",
-   "summary_he": "The effect of thoracic paravertebral block with liposomal bupivacaine on recovery after video-assisted thoracic surgery remains uncertain. This single-centre, double-blind, randomized controlled trial enrolled ninety adults aged 18 to 65 years who were scheduled for lung cancer resection by video-assisted thoracic surgery. Patients receiving liposomal bupivacaine and bupivacaine hydrochloride had a higher median QoR-15 score than those receiving ropivacaine at 48 h postoperatively (134 vs. 125, p < 0.001), with a median difference of -9.00 (95% CI, -11 to -7) Additionally, the liposomal bupivacaine and bupivacaine hydrochloride…",
-   "bottom_line_he": "In video-assisted thoracic surgery, single-shot thoracic paravertebral block with liposomal bupivacaine enhances postoperative quality of recovery and reduces pain intensity during mobilization.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43161701/",
+   "title_he": "AI-assisted preoperative anesthesia evaluation workflow versus conventional bedside evaluation: a randomized controlled non-inferiority trial.",
+   "summary_he": "Digital tools may improve the efficiency and standardization of preoperative anesthesia assessment, but evidence comparing AI-assisted workflows with conventional bedside evaluation remains limited. In this single-center, open-label randomized controlled non-inferiority trial at Huashan Hospital, 600 hospitalized adults aged 18-65 years scheduled for elective non-cardiac surgery under general anesthesia were allocated 1:1 to conventional bedside evaluation or an AI-assisted workflow. ASA concordance was 93.3% (280/300) in the AI-assisted group and 91.7% (275/300) in the conventional group.",
+   "bottom_line_he": "Among selected adults aged 18-65 years at one institution, the AI-assisted workflow met the stated non-inferiority criterion for ASA concordance, shortened recorded assessment time, and produced more complete documentation.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43173365/",
    "video": [
     "Randomized trial · BMC anesthesiology",
-    "The effect of thoracic paravertebral block with liposomal bupivacaine on recovery after video-assisted thoracic surgery remains uncertain.",
-    "This single-centre, double-blind, randomized controlled trial enrolled ninety adults aged 18 to 65 years who were scheduled for…",
-    "Patients receiving liposomal bupivacaine and bupivacaine hydrochloride had a higher median QoR-15 score than those receiving ropivacaine at 48 h postoperatively (134…",
-    "In video-assisted thoracic surgery, single-shot thoracic paravertebral block with liposomal bupivacaine enhances postoperative quality of recovery and reduces pain intensity during mobilization."
+    "We compared ASA physical status classification concordance, documentation quality, recorded assessment duration, and patient-reported experience between an AI-assisted…",
+    "In this single-center, open-label randomized controlled non-inferiority trial at Huashan Hospital, 600 hospitalized adults aged 18-65 years scheduled…",
+    "ASA concordance was 93.3% (280/300) in the AI-assisted group and 91.7% (275/300) in the conventional group.",
+    "Among selected adults aged 18-65 years at one institution, the AI-assisted workflow met the stated non-inferiority criterion for ASA concordance, shortened recorded…"
    ],
    "slides": [
     {
      "label": "Randomized trial",
-     "text": "Effect of thoracic paravertebral block with liposomal bupivacaine on quality of recovery after video-assisted thoracic surgery: a randomized controlled trial."
+     "text": "AI-assisted preoperative anesthesia evaluation workflow versus conventional bedside evaluation: a randomized controlled non-inferiority trial."
     },
     {
      "label": "Aim",
-     "text": "The effect of thoracic paravertebral block with liposomal bupivacaine on recovery after video-assisted thoracic surgery remains uncertain."
+     "text": "We compared ASA physical status classification concordance, documentation quality, recorded assessment duration, and patient-reported experience between an AI-assisted clinical workflow and conventional bedside evaluation."
     },
     {
      "label": "Methods",
-     "text": "This single-centre, double-blind, randomized controlled trial enrolled ninety adults aged 18 to 65 years who were scheduled for lung cancer resection by video-assisted thoracic surgery. Patients were randomly assigned to receive single-shot thoracic paravertebral block with liposomal bupivacaine 133 mg plus bupivacaine hydrochloride 50 mg,…"
+     "text": "In this single-center, open-label randomized controlled non-inferiority trial at Huashan Hospital, 600 hospitalized adults aged 18-65 years scheduled for elective non-cardiac surgery under general anesthesia were allocated 1:1 to conventional bedside evaluation or an AI-assisted workflow. In the intervention group, patients or caregivers completed a…"
     },
     {
      "label": "Results",
-     "text": "Forty-five patients were included in each group in the final analysis. Patients receiving liposomal bupivacaine and bupivacaine hydrochloride had a higher median QoR-15 score than those receiving ropivacaine at 48 h postoperatively (134 vs. 125, p < 0.001), with a median difference of -9.00 (95% CI, -11 to -7) Additionally,…"
+     "text": "ASA concordance was 93.3% (280/300) in the AI-assisted group and 91.7% (275/300) in the conventional group. The risk difference was + 1.67 percentage points (95% CI - 2.55 to + 5.88)."
     },
     {
      "label": "Conclusion",
-     "text": "In video-assisted thoracic surgery, single-shot thoracic paravertebral block with liposomal bupivacaine enhances postoperative quality of recovery and reduces pain intensity during mobilization."
+     "text": "Among selected adults aged 18-65 years at one institution, the AI-assisted workflow met the stated non-inferiority criterion for ASA concordance, shortened recorded assessment time, and produced more complete documentation. Higher overall satisfaction did not correspond to improved communication outcomes."
     },
     {
      "label": "Source",
-     "text": "BMC anesthesiology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43161701"
+     "text": "BMC anesthesiology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43173365"
     }
    ],
    "viz": {
@@ -267,112 +109,53 @@
     "methods": {
      "studies": null,
      "n": null,
-     "rct": true
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Original study",
-   "journal": "Anaesthesia, critical care & pain medicine",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Post-arrest anaesthesia and prehospital survival after out-of-hospital cardiac arrest: a retrospective multicentre cohort study.",
-   "summary_he": "Data regarding post-arrest anaesthesia (PAA) and prehospital survival after out-of-hospital cardiac arrest (OHCA) are lacking. In this retrospective multicentre cohort study, all emergency medical service missions in a study area covering approximately 1.08 million inhabitants from 01/2022 to 12/2024 were screened for OHCA and complemented with German Resuscitation Registry data. Among 750 eligible patients, 520 (69.3%) received PAA.",
-   "bottom_line_he": "PAA identified a selected cohort with higher odds of surviving the event and lower odds of re-arrest.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43166672/",
-   "video": [
-    "Original study · Anaesthesia, critical care & pain medicine",
-    "We investigated the association between PAA, survival of the event and re-arrest following return of spontaneous circulation (ROSC).",
-    "In this retrospective multicentre cohort study, all emergency medical service missions in a study area covering approximately 1.08…",
-    "Among 750 eligible patients, 520 (69.3%) received PAA.",
-    "PAA identified a selected cohort with higher odds of surviving the event and lower odds of re-arrest."
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Post-arrest anaesthesia and prehospital survival after out-of-hospital cardiac arrest: a retrospective multicentre cohort study."
-    },
-    {
-     "label": "Aim",
-     "text": "We investigated the association between PAA, survival of the event and re-arrest following return of spontaneous circulation (ROSC)."
-    },
-    {
-     "label": "Methods",
-     "text": "In this retrospective multicentre cohort study, all emergency medical service missions in a study area covering approximately 1.08 million inhabitants from 01/2022 to 12/2024 were screened for OHCA and complemented with German Resuscitation Registry data. Unconscious adults after ROSC were included."
-    },
-    {
-     "label": "Results",
-     "text": "Among 750 eligible patients, 520 (69.3%) received PAA. In the complete-case population (n = 655), PAA was associated with higher odds of survived event (n = 508 (77.6%); odds ratio (OR): 4.30, 95% confidence interval (CI): 2.34-7.90, p < 0.0001)."
-    },
-    {
-     "label": "Conclusion",
-     "text": "PAA identified a selected cohort with higher odds of surviving the event and lower odds of re-arrest. These findings do not suggest an excess risk of reduced early prehospital survival associated with PAA."
-    },
-    {
-     "label": "Source",
-     "text": "Anaesthesia, critical care & pain medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43166672"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": 750,
-     "rct": false
+     "rct": true,
+     "arms": [
+      "AI-assisted preoperative anesthesia eval",
+      "conventional bedside evaluation"
+     ]
     },
     "res": {
-     "effect": {
-      "kind": "OR",
-      "est": 0.35,
-      "lo": 0.21,
-      "hi": 0.59
-     }
+     "big": "93.3%"
     },
-    "verdict": "positive"
+    "verdict": "caution"
    }
   },
   {
    "type": "Original study",
-   "journal": "Journal of clinical medicine",
+   "journal": "Current opinion in anaesthesiology",
    "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Teaching During Nephrectomy: Perioperative and Oncological Outcomes from a Nationwide Registry.",
-   "summary_he": "The increasing adoption of minimally invasive nephrectomy may affect surgical training opportunities. We evaluated teaching involvement during radical and partial nephrectomy and its association with perioperative and surgical margin outcomes using a nationwide prospective registry. Results: Among 2503 nephrectomies, 387 of 2488 procedures with available teaching status (15.5%) involved teaching.",
-   "bottom_line_he": "Structured training remains essential as robotic surgery expands.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43175376/",
+   "title_he": "Obstetric anaesthesia and obstetric violence.",
+   "summary_he": "Too many people experience violations of their ethical or legal rights, or both, during childbirth. In recent years, there has been a substantial increase in English-language literature exploring the concept of obstetric violence, and the way this manifests globally.",
+   "bottom_line_he": "Working to recognise and prevent obstetric violence is the responsibility of everyone who works within healthcare institutions, including those working in obstetric anaesthesia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43177833/",
    "video": [
-    "Original study · Journal of clinical medicine",
-    "The increasing adoption of minimally invasive nephrectomy may affect surgical training opportunities.",
-    "We evaluated teaching involvement during radical and partial nephrectomy and its association with perioperative and surgical margin outcomes…",
-    "Results: Among 2503 nephrectomies, 387 of 2488 procedures with available teaching status (15.5%) involved teaching.",
-    "Structured training remains essential as robotic surgery expands."
+    "Original study · Current opinion in anaesthesiology",
+    "In this review, I explore how the concept of obstetric violence can help facilitate this attentiveness across obstetric…",
+    "In recent years, there has been a substantial increase in English-language literature exploring the concept of obstetric violence, and the way this…",
+    "Working to recognise and prevent obstetric violence is the responsibility of everyone who works within healthcare institutions, including those working in obstetric…"
    ],
    "slides": [
     {
      "label": "Original study",
-     "text": "Teaching During Nephrectomy: Perioperative and Oncological Outcomes from a Nationwide Registry."
+     "text": "Obstetric anaesthesia and obstetric violence."
     },
     {
      "label": "Aim",
-     "text": "The increasing adoption of minimally invasive nephrectomy may affect surgical training opportunities."
-    },
-    {
-     "label": "Methods",
-     "text": "We evaluated teaching involvement during radical and partial nephrectomy and its association with perioperative and surgical margin outcomes using a nationwide prospective registry. Methods: We analysed the prospective Swiss nephrectomy registry (January 2020-March 2025)."
+     "text": "In this review, I explore how the concept of obstetric violence can help facilitate this attentiveness across obstetric anaesthesia, drawing out some of the ways in which obstetric violence can manifest in relation to epidurals and caesarean birth."
     },
     {
      "label": "Results",
-     "text": "Results: Among 2503 nephrectomies, 387 of 2488 procedures with available teaching status (15.5%) involved teaching. Teaching was associated with greater complication severity in crude analysis (OR 1.78, 95% CI 1.38-2.30; p < 0.001) but not after adjustment for surgical approach and other covariates (OR 1.26, 95% CI 0.94-1.68; p =…"
+     "text": "In recent years, there has been a substantial increase in English-language literature exploring the concept of obstetric violence, and the way this manifests globally. However, there is a paucity of research connecting this concept specifically to the anaesthesia context."
     },
     {
      "label": "Conclusion",
-     "text": "Structured training remains essential as robotic surgery expands."
+     "text": "Working to recognise and prevent obstetric violence is the responsibility of everyone who works within healthcare institutions, including those working in obstetric anaesthesia."
     },
     {
      "label": "Source",
-     "text": "Journal of clinical medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43175376"
+     "text": "Current opinion in anaesthesiology · Dec 2026\npubmed.ncbi.nlm.nih.gov/43177833"
     }
    ],
    "viz": {
@@ -382,57 +165,93 @@
      "n": null,
      "rct": false
     },
-    "res": {
-     "effect": {
-      "kind": "OR",
-      "est": 1.78,
-      "lo": 1.38,
-      "hi": 2.3
-     }
-    },
+    "res": {},
     "verdict": "positive"
    }
   },
   {
    "type": "Review",
-   "journal": "Sensors (Basel, Switzerland)",
-   "date": "Dec 2026",
+   "journal": "Best practice & research. Clinical anaesthesiology",
+   "date": "Jun 2026",
    "title_en": "",
-   "title_he": "Electroencephalography Sensors for General Anesthesia and Epilepsy Monitoring: Interfaces, Acquisition Systems, and Clinical Validation.",
-   "summary_he": "Electroencephalography (EEG) supports general anesthesia and epilepsy monitoring, but the clinical information it provides depends on the electrode interface and the complete acquisition system. Targeted, iterative searches identified engineering studies, comparative recordings, clinical investigations, guidance, and selected trials. Reduced montages can miss focal abnormalities, and exclusion of poor-quality data can inflate apparent performance.",
-   "bottom_line_he": "Sensor selection should follow the clinical task and the evidence supporting the complete system.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43177218/",
+   "title_he": "Simulation in regional anesthesia education.",
+   "summary_he": "Simulation is an increasingly popular training tool to teach regional anesthesia techniques such as ultrasound-guided regional anesthesia (UGRA) or neuraxial anesthesia. Regional anesthesia simulation learning objectives address cognitive, technical, and non-technical skill domains.",
+   "bottom_line_he": "While the quality of simulation research varies and is often limited by small sample sizes and quality of study design, most evidence suggests that simulation bolsters UGRA and neuraxial anesthesia skill acquisition.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43187106/",
    "video": [
-    "Review · Sensors (Basel, Switzerland)",
-    "This narrative review relates wet, saline, semi-dry, dry, capacitive, flexible, ear-centered, subscalp, and intracranial sensors to their intended…",
-    "Targeted, iterative searches identified engineering studies, comparative recordings, clinical investigations, guidance, and selected trials.",
-    "Reduced montages can miss focal abnormalities, and exclusion of poor-quality data can inflate apparent performance.",
-    "Sensor selection should follow the clinical task and the evidence supporting the complete system."
+    "Review · Best practice & research. Clinical anaesthesiology",
+    "Simulation is an increasingly popular training tool to teach regional anesthesia techniques such as ultrasound-guided regional anesthesia (UGRA)…",
+    "Regional anesthesia simulation learning objectives address cognitive, technical, and non-technical skill domains.",
+    "While the quality of simulation research varies and is often limited by small sample sizes and quality of study design, most evidence…"
    ],
    "slides": [
     {
      "label": "Review",
-     "text": "Electroencephalography Sensors for General Anesthesia and Epilepsy Monitoring: Interfaces, Acquisition Systems, and Clinical Validation."
+     "text": "Simulation in regional anesthesia education."
     },
     {
      "label": "Aim",
-     "text": "This narrative review relates wet, saline, semi-dry, dry, capacitive, flexible, ear-centered, subscalp, and intracranial sensors to their intended clinical tasks."
-    },
-    {
-     "label": "Methods",
-     "text": "Targeted, iterative searches identified engineering studies, comparative recordings, clinical investigations, guidance, and selected trials."
+     "text": "Simulation is an increasingly popular training tool to teach regional anesthesia techniques such as ultrasound-guided regional anesthesia (UGRA) or neuraxial anesthesia."
     },
     {
      "label": "Results",
-     "text": "Reduced montages can miss focal abnormalities, and exclusion of poor-quality data can inflate apparent performance."
+     "text": "Regional anesthesia simulation learning objectives address cognitive, technical, and non-technical skill domains. A variety of simulator modalities to teach regional anesthesia exist, including part-task trainer, cadaveric, human-based, high-fidelity manikin-based, and extended reality/artificial intelligence simulators."
     },
     {
      "label": "Conclusion",
-     "text": "Sensor selection should follow the clinical task and the evidence supporting the complete system."
+     "text": "While the quality of simulation research varies and is often limited by small sample sizes and quality of study design, most evidence suggests that simulation bolsters UGRA and neuraxial anesthesia skill acquisition. It is imperative that educators have clear learning objectives for regional anesthesia education…"
     },
     {
      "label": "Source",
-     "text": "Sensors (Basel, Switzerland) · Dec 2026\npubmed.ncbi.nlm.nih.gov/43177218"
+     "text": "Best practice & research. Clinical anaesthesiology · Jun 2026\npubmed.ncbi.nlm.nih.gov/43187106"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "caution"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "Current opinion in anaesthesiology",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Updated anesthetic techniques for minimally invasive cardiac surgery.",
+   "summary_he": "In the past 15-20 years, minimally invasive cardiac surgical (MICS) techniques have been increasingly adopted. MICS generally refers to procedures that eschew a full sternotomy.",
+   "bottom_line_he": "Reducing the stress of the surgery to bring patients back to baseline functional status in a timely manner is a goal that can be achieved by implementing ERAS-C protocols that address all aspects of the anesthetic plan.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43177832/",
+   "video": [
+    "Original study · Current opinion in anaesthesiology",
+    "The combination of MICS and advanced anesthetic methods outlined in this review represents the future of cardiac surgery.",
+    "MICS generally refers to procedures that eschew a full sternotomy.",
+    "Reducing the stress of the surgery to bring patients back to baseline functional status in a timely manner is a goal that…"
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Updated anesthetic techniques for minimally invasive cardiac surgery."
+    },
+    {
+     "label": "Aim",
+     "text": "The combination of MICS and advanced anesthetic methods outlined in this review represents the future of cardiac surgery."
+    },
+    {
+     "label": "Results",
+     "text": "MICS generally refers to procedures that eschew a full sternotomy. A minimally invasive approach may be used for mitral, aortic, or tricuspid valve surgery; closure of an atrial septal defect or patent foramen ovale; resection of a left atrial myxoma; and coronary artery bypass grafting."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Reducing the stress of the surgery to bring patients back to baseline functional status in a timely manner is a goal that can be achieved by implementing ERAS-C protocols that address all aspects of the anesthetic plan."
+    },
+    {
+     "label": "Source",
+     "text": "Current opinion in anaesthesiology · Dec 2026\npubmed.ncbi.nlm.nih.gov/43177832"
     }
    ],
    "viz": {
@@ -444,6 +263,169 @@
     },
     "res": {},
     "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "Anaesthesia",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Socio-economic disadvantage and general anaesthesia for caesarean birth in Scotland: a population-based study.",
+   "summary_he": "Multiple national reports have shown that socio-economic deprivation is associated with increased maternal morbidity and mortality. This was a population-based study of all caesarean births in Scotland between 1 January 2009 and 23 October 2020. We included 179,562 parturients of whom 82,687 (46.0%) had a planned and 96,875 (54.0%) had an unplanned caesarean birth.",
+   "bottom_line_he": "More research is needed to understand why this happens and how to make sure all women receive safe and fair care.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43186643/",
+   "video": [
+    "Original study · Anaesthesia",
+    "This study aimed to examine the association between residential area deprivation and the use of general anaesthesia across…",
+    "This was a population-based study of all caesarean births in Scotland between 1 January 2009 and 23 October…",
+    "We included 179,562 parturients of whom 82,687 (46.0%) had a planned and 96,875 (54.0%) had an unplanned caesarean birth.",
+    "More research is needed to understand why this happens and how to make sure all women receive safe and fair care."
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Socio-economic disadvantage and general anaesthesia for caesarean birth in Scotland: a population-based study."
+    },
+    {
+     "label": "Aim",
+     "text": "This study aimed to examine the association between residential area deprivation and the use of general anaesthesia across all caesarean births, planned and unplanned caesarean births, and White and non-White ethnic groups."
+    },
+    {
+     "label": "Methods",
+     "text": "This was a population-based study of all caesarean births in Scotland between 1 January 2009 and 23 October 2020. Residential area deprivation was measured using the Scottish Index of Multiple Deprivation."
+    },
+    {
+     "label": "Results",
+     "text": "We included 179,562 parturients of whom 82,687 (46.0%) had a planned and 96,875 (54.0%) had an unplanned caesarean birth. General anaesthesia was performed in 11,438 (6.4%) of all caesarean births."
+    },
+    {
+     "label": "Conclusion",
+     "text": "More research is needed to understand why this happens and how to make sure all women receive safe and fair care."
+    },
+    {
+     "label": "Source",
+     "text": "Anaesthesia · Dec 2026\npubmed.ncbi.nlm.nih.gov/43186643"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": 179562,
+     "rct": false
+    },
+    "res": {
+     "effect": {
+      "kind": "RR",
+      "est": 1.59,
+      "lo": 1.59,
+      "hi": 1.61
+     }
+    },
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "Cureus",
+   "date": "Nov 2026",
+   "title_en": "",
+   "title_he": "Anesthetic Management in Machado-Joseph Disease: A Case Report and Literature Review.",
+   "summary_he": "Machado-Joseph disease (MJD), a type of spinocerebellar ataxia (SCA), is a rare genetic neurodegenerative disease with variable presentation. This article presents a 69-year-old female patient with a severe presentation of MJD who underwent a total hysterectomy with general anesthesia.",
+   "bottom_line_he": "As such, these patients often present with characteristics that convey a higher anesthetic risk and may be challenging to manage.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43182567/",
+   "video": [
+    "Original study · Cureus",
+    "Machado-Joseph disease (MJD), a type of spinocerebellar ataxia (SCA), is a rare genetic neurodegenerative disease with variable presentation.",
+    "This article presents a 69-year-old female patient with a severe presentation of MJD who underwent a total hysterectomy with general anesthesia.",
+    "As such, these patients often present with characteristics that convey a higher anesthetic risk and may be challenging to manage."
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Anesthetic Management in Machado-Joseph Disease: A Case Report and Literature Review."
+    },
+    {
+     "label": "Aim",
+     "text": "Machado-Joseph disease (MJD), a type of spinocerebellar ataxia (SCA), is a rare genetic neurodegenerative disease with variable presentation."
+    },
+    {
+     "label": "Results",
+     "text": "Symptoms may include ataxia, bulbar involvement, amyotrophy, extrapyramidal symptoms, dysautonomia, and peripheral neuropathy. As such, these patients often present with characteristics that convey a higher anesthetic risk and may be challenging to manage."
+    },
+    {
+     "label": "Conclusion",
+     "text": "As such, these patients often present with characteristics that convey a higher anesthetic risk and may be challenging to manage. As MJD is a rare condition, its manifestations and the specificities of the anesthetic approach to these patients may not be well known to most…"
+    },
+    {
+     "label": "Source",
+     "text": "Cureus · Nov 2026\npubmed.ncbi.nlm.nih.gov/43182567"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "Anesthesia progress",
+   "date": "Sep 2026",
+   "title_en": "",
+   "title_he": "Recognition of Local Anesthetic Systemic Toxicity During Dental Implant Surgery With Sedation.",
+   "summary_he": "Local anesthetic systemic toxicity (LAST) is a potentially serious complication associated with local anesthetic administration during dental implant surgery. In this retrospective observational study, 258 adults undergoing full-mouth dental implant surgery received either local anesthesia alone or local anesthesia combined with moderate sedation using midazolam and fentanyl. Among 92 sedated patients, 7 (7.6%) developed neurologic findings.",
+   "bottom_line_he": "Suspected LAST-compatible events were observed only in sedated patients in this cohort; however, this pattern likely reflects increased diagnostic complexity rather than a direct pharmacologic interaction.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43180212/",
+   "video": [
+    "Original study · Anesthesia progress",
+    "This study evaluated the incidence and characteristics of suspected LAST-compatible events during full-mouth implant surgery performed with or…",
+    "In this retrospective observational study, 258 adults undergoing full-mouth dental implant surgery received either local anesthesia alone or…",
+    "Among 92 sedated patients, 7 (7.6%) developed neurologic findings.",
+    "Suspected LAST-compatible events were observed only in sedated patients in this cohort; however, this pattern likely reflects increased diagnostic complexity rather than…"
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Recognition of Local Anesthetic Systemic Toxicity During Dental Implant Surgery With Sedation."
+    },
+    {
+     "label": "Aim",
+     "text": "This study evaluated the incidence and characteristics of suspected LAST-compatible events during full-mouth implant surgery performed with or without moderate sedation."
+    },
+    {
+     "label": "Methods",
+     "text": "In this retrospective observational study, 258 adults undergoing full-mouth dental implant surgery received either local anesthesia alone or local anesthesia combined with moderate sedation using midazolam and fentanyl. Demographic variables, total and weight-adjusted articaine doses, perioperative events, and clinical response to flumazenil were analyzed."
+    },
+    {
+     "label": "Results",
+     "text": "Among 92 sedated patients, 7 (7.6%) developed neurologic findings. Four cases resolved promptly after flumazenil and were classified as sedation-related reactions."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Suspected LAST-compatible events were observed only in sedated patients in this cohort; however, this pattern likely reflects increased diagnostic complexity rather than a direct pharmacologic interaction. Flumazenil response served as a pragmatic adjunct for distinguishing benzodiazepine-related oversedation from persistent neurologic findings."
+    },
+    {
+     "label": "Source",
+     "text": "Anesthesia progress · Sep 2026\npubmed.ncbi.nlm.nih.gov/43180212"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": 258,
+     "rct": false
+    },
+    "res": {
+     "big": "7.6%"
+    },
+    "verdict": "caution"
    }
   }
  ]
