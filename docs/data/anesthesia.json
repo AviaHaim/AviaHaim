@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T08:55:12.621Z",
+ "at": "2026-12-16T08:49:12.485Z",
  "field": "הרדמה",
  "items": [
   {
@@ -63,113 +63,6 @@
    }
   },
   {
-   "type": "Randomized trial",
-   "journal": "BMC anesthesiology",
-   "date": "Sep 2026",
-   "title_en": "",
-   "title_he": "AI-assisted preoperative anesthesia evaluation workflow versus conventional bedside evaluation: a randomized controlled non-inferiority trial.",
-   "summary_he": "Digital tools may improve the efficiency and standardization of preoperative anesthesia assessment, but evidence comparing AI-assisted workflows with conventional bedside evaluation remains limited. In this single-center, open-label randomized controlled non-inferiority trial at Huashan Hospital, 600 hospitalized adults aged 18-65 years scheduled for elective non-cardiac surgery under general anesthesia were allocated 1:1 to conventional bedside evaluation or an AI-assisted workflow. ASA concordance was 93.3% (280/300) in the AI-assisted group and 91.7% (275/300) in the conventional group.",
-   "bottom_line_he": "Among selected adults aged 18-65 years at one institution, the AI-assisted workflow met the stated non-inferiority criterion for ASA concordance, shortened recorded assessment time, and produced more complete documentation.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43173365/",
-   "video": [
-    "Randomized trial · BMC anesthesiology",
-    "We compared ASA physical status classification concordance, documentation quality, recorded assessment duration, and patient-reported experience between an AI-assisted…",
-    "In this single-center, open-label randomized controlled non-inferiority trial at Huashan Hospital, 600 hospitalized adults aged 18-65 years scheduled…",
-    "ASA concordance was 93.3% (280/300) in the AI-assisted group and 91.7% (275/300) in the conventional group.",
-    "Among selected adults aged 18-65 years at one institution, the AI-assisted workflow met the stated non-inferiority criterion for ASA concordance, shortened recorded…"
-   ],
-   "slides": [
-    {
-     "label": "Randomized trial",
-     "text": "AI-assisted preoperative anesthesia evaluation workflow versus conventional bedside evaluation: a randomized controlled non-inferiority trial."
-    },
-    {
-     "label": "Aim",
-     "text": "We compared ASA physical status classification concordance, documentation quality, recorded assessment duration, and patient-reported experience between an AI-assisted clinical workflow and conventional bedside evaluation."
-    },
-    {
-     "label": "Methods",
-     "text": "In this single-center, open-label randomized controlled non-inferiority trial at Huashan Hospital, 600 hospitalized adults aged 18-65 years scheduled for elective non-cardiac surgery under general anesthesia were allocated 1:1 to conventional bedside evaluation or an AI-assisted workflow. In the intervention group, patients or caregivers completed a…"
-    },
-    {
-     "label": "Results",
-     "text": "ASA concordance was 93.3% (280/300) in the AI-assisted group and 91.7% (275/300) in the conventional group. The risk difference was + 1.67 percentage points (95% CI - 2.55 to + 5.88)."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Among selected adults aged 18-65 years at one institution, the AI-assisted workflow met the stated non-inferiority criterion for ASA concordance, shortened recorded assessment time, and produced more complete documentation. Higher overall satisfaction did not correspond to improved communication outcomes."
-    },
-    {
-     "label": "Source",
-     "text": "BMC anesthesiology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43173365"
-    }
-   ],
-   "viz": {
-    "level": 2,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": true,
-     "arms": [
-      "AI-assisted preoperative anesthesia eval",
-      "conventional bedside evaluation"
-     ]
-    },
-    "res": {
-     "big": "93.3%"
-    },
-    "verdict": "caution"
-   }
-  },
-  {
-   "type": "Original study",
-   "journal": "Current opinion in anaesthesiology",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Obstetric anaesthesia and obstetric violence.",
-   "summary_he": "Too many people experience violations of their ethical or legal rights, or both, during childbirth. In recent years, there has been a substantial increase in English-language literature exploring the concept of obstetric violence, and the way this manifests globally.",
-   "bottom_line_he": "Working to recognise and prevent obstetric violence is the responsibility of everyone who works within healthcare institutions, including those working in obstetric anaesthesia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43177833/",
-   "video": [
-    "Original study · Current opinion in anaesthesiology",
-    "In this review, I explore how the concept of obstetric violence can help facilitate this attentiveness across obstetric…",
-    "In recent years, there has been a substantial increase in English-language literature exploring the concept of obstetric violence, and the way this…",
-    "Working to recognise and prevent obstetric violence is the responsibility of everyone who works within healthcare institutions, including those working in obstetric…"
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Obstetric anaesthesia and obstetric violence."
-    },
-    {
-     "label": "Aim",
-     "text": "In this review, I explore how the concept of obstetric violence can help facilitate this attentiveness across obstetric anaesthesia, drawing out some of the ways in which obstetric violence can manifest in relation to epidurals and caesarean birth."
-    },
-    {
-     "label": "Results",
-     "text": "In recent years, there has been a substantial increase in English-language literature exploring the concept of obstetric violence, and the way this manifests globally. However, there is a paucity of research connecting this concept specifically to the anaesthesia context."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Working to recognise and prevent obstetric violence is the responsibility of everyone who works within healthcare institutions, including those working in obstetric anaesthesia."
-    },
-    {
-     "label": "Source",
-     "text": "Current opinion in anaesthesiology · Dec 2026\npubmed.ncbi.nlm.nih.gov/43177833"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
    "type": "Review",
    "journal": "Best practice & research. Clinical anaesthesiology",
    "date": "Jun 2026",
@@ -215,54 +108,6 @@
     },
     "res": {},
     "verdict": "caution"
-   }
-  },
-  {
-   "type": "Original study",
-   "journal": "Current opinion in anaesthesiology",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Updated anesthetic techniques for minimally invasive cardiac surgery.",
-   "summary_he": "In the past 15-20 years, minimally invasive cardiac surgical (MICS) techniques have been increasingly adopted. MICS generally refers to procedures that eschew a full sternotomy.",
-   "bottom_line_he": "Reducing the stress of the surgery to bring patients back to baseline functional status in a timely manner is a goal that can be achieved by implementing ERAS-C protocols that address all aspects of the anesthetic plan.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43177832/",
-   "video": [
-    "Original study · Current opinion in anaesthesiology",
-    "The combination of MICS and advanced anesthetic methods outlined in this review represents the future of cardiac surgery.",
-    "MICS generally refers to procedures that eschew a full sternotomy.",
-    "Reducing the stress of the surgery to bring patients back to baseline functional status in a timely manner is a goal that…"
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Updated anesthetic techniques for minimally invasive cardiac surgery."
-    },
-    {
-     "label": "Aim",
-     "text": "The combination of MICS and advanced anesthetic methods outlined in this review represents the future of cardiac surgery."
-    },
-    {
-     "label": "Results",
-     "text": "MICS generally refers to procedures that eschew a full sternotomy. A minimally invasive approach may be used for mitral, aortic, or tricuspid valve surgery; closure of an atrial septal defect or patent foramen ovale; resection of a left atrial myxoma; and coronary artery bypass grafting."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Reducing the stress of the surgery to bring patients back to baseline functional status in a timely manner is a goal that can be achieved by implementing ERAS-C protocols that address all aspects of the anesthetic plan."
-    },
-    {
-     "label": "Source",
-     "text": "Current opinion in anaesthesiology · Dec 2026\npubmed.ncbi.nlm.nih.gov/43177832"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
    }
   },
   {
@@ -424,6 +269,169 @@
     },
     "res": {
      "big": "7.6%"
+    },
+    "verdict": "caution"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "Annals of African medicine",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Effect of Anticonvulsant Therapy on Dose Requirements of Anesthetic Agents in Epileptic Patients Requiring General Anesthesia.",
+   "summary_he": "Chronic use of antiepileptics alters the metabolism of many drugs through enzyme induction or inhibition of hepatic enzymes. It was a prospective, nonrandomized study conducted at a tertiary care teaching institute. The mean age of patients in Group A was significantly lower compared to Group B (30.07 ± 8.170 vs. 46.7 ± 9.573).",
+   "bottom_line_he": "Epileptic patients on valproate for more than 6 months required a significantly lesser dose of propofol for the induction of anesthesia, with lower intraoperative fentanyl and isoflurane consumption compared with normal patients.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43187489/",
+   "video": [
+    "Original study · Annals of African medicine",
+    "We compared the dose requirement of propofol for the induction of general anesthesia, intraoperative fentanyl, and isoflurane consumption…",
+    "It was a prospective, nonrandomized study conducted at a tertiary care teaching institute.",
+    "The mean age of patients in Group A was significantly lower compared to Group B (30.07 ± 8.170 vs. 46.7 ± 9.573).",
+    "Epileptic patients on valproate for more than 6 months required a significantly lesser dose of propofol for the induction of anesthesia, with…"
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Effect of Anticonvulsant Therapy on Dose Requirements of Anesthetic Agents in Epileptic Patients Requiring General Anesthesia."
+    },
+    {
+     "label": "Aim",
+     "text": "We compared the dose requirement of propofol for the induction of general anesthesia, intraoperative fentanyl, and isoflurane consumption and incidence of hypotension, in patients on anticonvulsant therapy with normal patients."
+    },
+    {
+     "label": "Methods",
+     "text": "It was a prospective, nonrandomized study conducted at a tertiary care teaching institute. There were two equal groups with 30 patients each; one group were on antiepileptics (sodium valproate) for at least 6 months (Group A) and other group had normal patients (Group B)."
+    },
+    {
+     "label": "Results",
+     "text": "The mean age of patients in Group A was significantly lower compared to Group B (30.07 ± 8.170 vs. 46.7 ± 9.573). Group B had a significantly higher number of females."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Epileptic patients on valproate for more than 6 months required a significantly lesser dose of propofol for the induction of anesthesia, with lower intraoperative fentanyl and isoflurane consumption compared with normal patients. They had a significantly higher incidence of intraoperative hypotension requiring vasopressors."
+    },
+    {
+     "label": "Source",
+     "text": "Annals of African medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43187489"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": 30,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "Journal of clinical medicine research",
+   "date": "12 2027",
+   "title_en": "",
+   "title_he": "Anesthetic Induction Practices in Patients 12 to 21 Years of Age: A Single-Center Prospective Observational Study.",
+   "summary_he": "Inhalation induction is common in younger pediatric patients, but data on anesthetic induction practices in adolescents and young adults are limited. A prospective observational quality improvement evaluation was conducted from September 2025 through April 2026. The cohort included 300 patients (median age 15 years, interquartile range 14-17).",
+   "bottom_line_he": "Although all patients were ≥ 12 years of age, inhalation induction was used in one-third.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43178988/",
+   "video": [
+    "Original study · Journal of clinical medicine research",
+    "This quality improvement project evaluated induction practices and induction-related adverse events in patients aged 12 to 21 years…",
+    "A prospective observational quality improvement evaluation was conducted from September 2025 through April 2026.",
+    "The cohort included 300 patients (median age 15 years, interquartile range 14-17).",
+    "Although all patients were ≥ 12 years of age, inhalation induction was used in one-third."
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Anesthetic Induction Practices in Patients 12 to 21 Years of Age: A Single-Center Prospective Observational Study."
+    },
+    {
+     "label": "Aim",
+     "text": "This quality improvement project evaluated induction practices and induction-related adverse events in patients aged 12 to 21 years at a tertiary care pediatric center."
+    },
+    {
+     "label": "Methods",
+     "text": "A prospective observational quality improvement evaluation was conducted from September 2025 through April 2026. Patients 12 to 21 years of age with American Society of Anesthesiologists (ASA) physical status I to III were included; emergency cases and ASA physical status IV or higher were excluded."
+    },
+    {
+     "label": "Results",
+     "text": "The cohort included 300 patients (median age 15 years, interquartile range 14-17). Intravenous (IV) induction without nitrous oxide was used in 152 patients (50.7%), nitrous oxide to facilitate IV placement in 49 (16.3%), and inhalation induction in 99 (33%)."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Although all patients were ≥ 12 years of age, inhalation induction was used in one-third. Adverse events were uncommon and generally minor, although more frequent with inhalation induction."
+    },
+    {
+     "label": "Source",
+     "text": "Journal of clinical medicine research · 12 2027\npubmed.ncbi.nlm.nih.gov/43178988"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": 300,
+     "rct": false
+    },
+    "res": {
+     "big": "50.7%"
+    },
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "The British journal of ophthalmology",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Consensus-based recommendations for perioperative management in cataract surgery: focus on inflammation and infection risk.",
+   "summary_he": "Perioperative pharmacological management in cataract surgery remains heterogeneous and controversial, particularly in patients at increased risk of postoperative infection or inflammation. Global consensus project using a modified Delphi methodology. Consensus was achieved for 10 of 17 categorical items (59%) in the first round and 4 of 9 items (44%) in the second.",
+   "bottom_line_he": "This international Delphi consensus provides pragmatic, risk-stratified recommendations for perioperative management in cataract surgery.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43187290/",
+   "video": [
+    "Original study · The British journal of ophthalmology",
+    "This study aimed to establish evidence-based, expert-driven recommendations for perioperative therapy in cataract surgery.",
+    "Global consensus project using a modified Delphi methodology.",
+    "Consensus was achieved for 10 of 17 categorical items (59%) in the first round and 4 of 9 items (44%) in the…",
+    "This international Delphi consensus provides pragmatic, risk-stratified recommendations for perioperative management in cataract surgery."
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Consensus-based recommendations for perioperative management in cataract surgery: focus on inflammation and infection risk."
+    },
+    {
+     "label": "Aim",
+     "text": "This study aimed to establish evidence-based, expert-driven recommendations for perioperative therapy in cataract surgery."
+    },
+    {
+     "label": "Methods",
+     "text": "Global consensus project using a modified Delphi methodology. A steering committee performed a targeted literature review and identified key topics for consensus."
+    },
+    {
+     "label": "Results",
+     "text": "Consensus was achieved for 10 of 17 categorical items (59%) in the first round and 4 of 9 items (44%) in the second. Strong agreement was reached on the omission of preoperative therapy in low-risk patients, universal use of 5% povidone-iodine antisepsis and intracameral antibiotics at surgery."
+    },
+    {
+     "label": "Conclusion",
+     "text": "This international Delphi consensus provides pragmatic, risk-stratified recommendations for perioperative management in cataract surgery. While consensus supports streamlined protocols in low-risk patients and targeted strategies in high-risk groups, significant uncertainty remains regarding NSAID use underscoring the need for further randomised trials."
+    },
+    {
+     "label": "Source",
+     "text": "The British journal of ophthalmology · Dec 2026\npubmed.ncbi.nlm.nih.gov/43187290"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {
+     "big": "59%"
     },
     "verdict": "caution"
    }
