@@ -1,68 +1,63 @@
 {
- "at": "2026-12-16T08:49:12.485Z",
+ "at": "2026-12-17T08:44:23.297Z",
  "fields": [
   {
    "id": "anesthesia",
    "he": "הרדמה",
    "count": 8,
    "top": {
-    "type": "Systematic review",
-    "journal": "Frontiers in surgery",
+    "type": "Original study",
+    "journal": "Frontiers in medicine",
     "date": "11 2026",
     "title_en": "",
-    "title_he": "Perioperative outcomes and safety of da Vinci robot-assisted breast surgery in patients undergoing reconstruction for breast cancer: a meta-analysis.",
-    "summary_he": "To evaluate the perioperative outcomes and safety of da Vinci robot-assisted breast surgery in patients undergoing breast reconstruction for breast cancer. PubMed, Embase, Cochrane Library, and Web of Science were searched through July 2, 2026, for comparative studies of robot-assisted versus conventional breast surgery involving reconstruction. Compared with conventional surgery, robotic assistance was associated with longer operative time (MD = 48.32, 95% CI: 28.19-68.44) but shorter incisions (MD = -4.28, 95% CI: -4.73 to -3.83).",
-    "bottom_line_he": "Da Vinci robot-assisted breast surgery was associated with shorter incisions and fewer selected postoperative complications despite longer operative times.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43178213/",
+    "title_he": "Median effective dose of ciprofol for achieving a prespecified hypnotic endpoint during anesthesia induction in elderly patients with Parkinson's disease.",
+    "summary_he": "To determine the median effective dose (ED50) of ciprofol for achieving a prespecified hypnotic endpoint during anesthesia induction in elderly patients with Parkinson's disease (PD) and to observe hemodynamic changes during the induction period. This single-center prospective study enrolled 32 elderly PD patients, classified as American Society of Anesthesiologists (ASA) physical status class Ⅰ or Ⅱ and aged 60-79 years, scheduled for deep brain stimulation implantation. The ED50 of ciprofol was 0.260 mg/kg (95% CI, 0.247-0.275 mg/kg) based on grouped-binomial Probit regression.",
+    "bottom_line_he": "The ED50 of ciprofol for achieving the prespecified hypnotic endpoint during anesthesia induction in elderly PD patients was 0.260 mg/kg (95% CI, 0.247-0.275 mg/kg).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43189532/",
     "video": [
-     "Systematic review · Frontiers in surgery",
-     "To evaluate the perioperative outcomes and safety of da Vinci robot-assisted breast surgery in patients undergoing breast reconstruction…",
-     "PubMed, Embase, Cochrane Library, and Web of Science were searched through July 2, 2026, for comparative studies of…",
-     "Compared with conventional surgery, robotic assistance was associated with longer operative time (MD = 48.32, 95% CI: 28.19-68.44) but shorter incisions (MD…",
-     "Da Vinci robot-assisted breast surgery was associated with shorter incisions and fewer selected postoperative complications despite longer operative times."
+     "Original study · Frontiers in medicine",
+     "To determine the median effective dose (ED50) of ciprofol for achieving a prespecified hypnotic endpoint during anesthesia induction…",
+     "This single-center prospective study enrolled 32 elderly PD patients, classified as American Society of Anesthesiologists (ASA) physical status…",
+     "The ED50 of ciprofol was 0.260 mg/kg (95% CI, 0.247-0.275 mg/kg) based on grouped-binomial Probit regression.",
+     "The ED50 of ciprofol for achieving the prespecified hypnotic endpoint during anesthesia induction in elderly PD patients was 0.260 mg/kg (95% CI,…"
     ],
     "slides": [
      {
-      "label": "Systematic review",
-      "text": "Perioperative outcomes and safety of da Vinci robot-assisted breast surgery in patients undergoing reconstruction for breast cancer: a meta-analysis."
+      "label": "Original study",
+      "text": "Median effective dose of ciprofol for achieving a prespecified hypnotic endpoint during anesthesia induction in elderly patients with Parkinson's disease."
      },
      {
       "label": "Aim",
-      "text": "To evaluate the perioperative outcomes and safety of da Vinci robot-assisted breast surgery in patients undergoing breast reconstruction for breast cancer."
+      "text": "To determine the median effective dose (ED50) of ciprofol for achieving a prespecified hypnotic endpoint during anesthesia induction in elderly patients with Parkinson's disease (PD) and to observe hemodynamic changes during the induction period."
      },
      {
       "label": "Methods",
-      "text": "PubMed, Embase, Cochrane Library, and Web of Science were searched through July 2, 2026, for comparative studies of robot-assisted versus conventional breast surgery involving reconstruction. Pooled mean differences (MDs) and odds ratios (ORs) with 95% confidence intervals (CIs) were calculated."
+      "text": "This single-center prospective study enrolled 32 elderly PD patients, classified as American Society of Anesthesiologists (ASA) physical status class Ⅰ or Ⅱ and aged 60-79 years, scheduled for deep brain stimulation implantation. A modified Dixon up-and-down method was used for sequential dose allocation."
      },
      {
       "label": "Results",
-      "text": "Eight studies, including one randomized trial and seven non-randomized studies, were included. Compared with conventional surgery, robotic assistance was associated with longer operative time (MD = 48.32, 95% CI: 28.19-68.44) but shorter incisions (MD = -4.28, 95% CI: -4.73 to -3.83)."
+      "text": "The ED50 of ciprofol was 0.260 mg/kg (95% CI, 0.247-0.275 mg/kg) based on grouped-binomial Probit regression. Sensitivity analysis using CIR yielded a comparable ED50 of 0.258 mg/kg (95% CI, 0.244-0.290 mg/kg)."
      },
      {
       "label": "Conclusion",
-      "text": "Da Vinci robot-assisted breast surgery was associated with shorter incisions and fewer selected postoperative complications despite longer operative times. Given the predominantly observational evidence and limited data for some outcomes, further high-quality prospective studies are warranted."
+      "text": "The ED50 of ciprofol for achieving the prespecified hypnotic endpoint during anesthesia induction in elderly PD patients was 0.260 mg/kg (95% CI, 0.247-0.275 mg/kg). Ciprofol was associated with a decrease in SBP and MAP after induction, without any patient experiencing an SBP <90 mmHg or…"
      },
      {
       "label": "Source",
-      "text": "Frontiers in surgery · 11 2026\npubmed.ncbi.nlm.nih.gov/43178213"
+      "text": "Frontiers in medicine · 11 2026\npubmed.ncbi.nlm.nih.gov/43189532"
      }
     ],
     "viz": {
-     "level": 1,
+     "level": 3,
      "methods": {
       "studies": null,
-      "n": null,
+      "n": 32,
       "rct": false
      },
      "res": {
-      "effect": {
-       "kind": "MD",
-       "est": 48.32,
-       "lo": 28.19,
-       "hi": 68.44
-      }
+      "big": "0.00%"
      },
-     "verdict": "caution"
+     "verdict": "positive"
     }
    }
   }

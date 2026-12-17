@@ -1,63 +1,113 @@
 {
- "at": "2026-12-16T08:49:12.485Z",
+ "at": "2026-12-17T08:44:23.297Z",
  "field": "הרדמה",
  "items": [
   {
-   "type": "Systematic review",
-   "journal": "Frontiers in surgery",
+   "type": "Original study",
+   "journal": "Frontiers in medicine",
    "date": "11 2026",
    "title_en": "",
-   "title_he": "Perioperative outcomes and safety of da Vinci robot-assisted breast surgery in patients undergoing reconstruction for breast cancer: a meta-analysis.",
-   "summary_he": "To evaluate the perioperative outcomes and safety of da Vinci robot-assisted breast surgery in patients undergoing breast reconstruction for breast cancer. PubMed, Embase, Cochrane Library, and Web of Science were searched through July 2, 2026, for comparative studies of robot-assisted versus conventional breast surgery involving reconstruction. Compared with conventional surgery, robotic assistance was associated with longer operative time (MD = 48.32, 95% CI: 28.19-68.44) but shorter incisions (MD = -4.28, 95% CI: -4.73 to -3.83).",
-   "bottom_line_he": "Da Vinci robot-assisted breast surgery was associated with shorter incisions and fewer selected postoperative complications despite longer operative times.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43178213/",
+   "title_he": "Median effective dose of ciprofol for achieving a prespecified hypnotic endpoint during anesthesia induction in elderly patients with Parkinson's disease.",
+   "summary_he": "To determine the median effective dose (ED50) of ciprofol for achieving a prespecified hypnotic endpoint during anesthesia induction in elderly patients with Parkinson's disease (PD) and to observe hemodynamic changes during the induction period. This single-center prospective study enrolled 32 elderly PD patients, classified as American Society of Anesthesiologists (ASA) physical status class Ⅰ or Ⅱ and aged 60-79 years, scheduled for deep brain stimulation implantation. The ED50 of ciprofol was 0.260 mg/kg (95% CI, 0.247-0.275 mg/kg) based on grouped-binomial Probit regression.",
+   "bottom_line_he": "The ED50 of ciprofol for achieving the prespecified hypnotic endpoint during anesthesia induction in elderly PD patients was 0.260 mg/kg (95% CI, 0.247-0.275 mg/kg).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43189532/",
    "video": [
-    "Systematic review · Frontiers in surgery",
-    "To evaluate the perioperative outcomes and safety of da Vinci robot-assisted breast surgery in patients undergoing breast reconstruction…",
-    "PubMed, Embase, Cochrane Library, and Web of Science were searched through July 2, 2026, for comparative studies of…",
-    "Compared with conventional surgery, robotic assistance was associated with longer operative time (MD = 48.32, 95% CI: 28.19-68.44) but shorter incisions (MD…",
-    "Da Vinci robot-assisted breast surgery was associated with shorter incisions and fewer selected postoperative complications despite longer operative times."
+    "Original study · Frontiers in medicine",
+    "To determine the median effective dose (ED50) of ciprofol for achieving a prespecified hypnotic endpoint during anesthesia induction…",
+    "This single-center prospective study enrolled 32 elderly PD patients, classified as American Society of Anesthesiologists (ASA) physical status…",
+    "The ED50 of ciprofol was 0.260 mg/kg (95% CI, 0.247-0.275 mg/kg) based on grouped-binomial Probit regression.",
+    "The ED50 of ciprofol for achieving the prespecified hypnotic endpoint during anesthesia induction in elderly PD patients was 0.260 mg/kg (95% CI,…"
    ],
    "slides": [
     {
-     "label": "Systematic review",
-     "text": "Perioperative outcomes and safety of da Vinci robot-assisted breast surgery in patients undergoing reconstruction for breast cancer: a meta-analysis."
+     "label": "Original study",
+     "text": "Median effective dose of ciprofol for achieving a prespecified hypnotic endpoint during anesthesia induction in elderly patients with Parkinson's disease."
     },
     {
      "label": "Aim",
-     "text": "To evaluate the perioperative outcomes and safety of da Vinci robot-assisted breast surgery in patients undergoing breast reconstruction for breast cancer."
+     "text": "To determine the median effective dose (ED50) of ciprofol for achieving a prespecified hypnotic endpoint during anesthesia induction in elderly patients with Parkinson's disease (PD) and to observe hemodynamic changes during the induction period."
     },
     {
      "label": "Methods",
-     "text": "PubMed, Embase, Cochrane Library, and Web of Science were searched through July 2, 2026, for comparative studies of robot-assisted versus conventional breast surgery involving reconstruction. Pooled mean differences (MDs) and odds ratios (ORs) with 95% confidence intervals (CIs) were calculated."
+     "text": "This single-center prospective study enrolled 32 elderly PD patients, classified as American Society of Anesthesiologists (ASA) physical status class Ⅰ or Ⅱ and aged 60-79 years, scheduled for deep brain stimulation implantation. A modified Dixon up-and-down method was used for sequential dose allocation."
     },
     {
      "label": "Results",
-     "text": "Eight studies, including one randomized trial and seven non-randomized studies, were included. Compared with conventional surgery, robotic assistance was associated with longer operative time (MD = 48.32, 95% CI: 28.19-68.44) but shorter incisions (MD = -4.28, 95% CI: -4.73 to -3.83)."
+     "text": "The ED50 of ciprofol was 0.260 mg/kg (95% CI, 0.247-0.275 mg/kg) based on grouped-binomial Probit regression. Sensitivity analysis using CIR yielded a comparable ED50 of 0.258 mg/kg (95% CI, 0.244-0.290 mg/kg)."
     },
     {
      "label": "Conclusion",
-     "text": "Da Vinci robot-assisted breast surgery was associated with shorter incisions and fewer selected postoperative complications despite longer operative times. Given the predominantly observational evidence and limited data for some outcomes, further high-quality prospective studies are warranted."
+     "text": "The ED50 of ciprofol for achieving the prespecified hypnotic endpoint during anesthesia induction in elderly PD patients was 0.260 mg/kg (95% CI, 0.247-0.275 mg/kg). Ciprofol was associated with a decrease in SBP and MAP after induction, without any patient experiencing an SBP <90 mmHg or…"
     },
     {
      "label": "Source",
-     "text": "Frontiers in surgery · 11 2026\npubmed.ncbi.nlm.nih.gov/43178213"
+     "text": "Frontiers in medicine · 11 2026\npubmed.ncbi.nlm.nih.gov/43189532"
     }
    ],
    "viz": {
-    "level": 1,
+    "level": 3,
+    "methods": {
+     "studies": null,
+     "n": 32,
+     "rct": false
+    },
+    "res": {
+     "big": "0.00%"
+    },
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "The British journal of ophthalmology",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Consensus-based recommendations for perioperative management in cataract surgery: focus on inflammation and infection risk.",
+   "summary_he": "Perioperative pharmacological management in cataract surgery remains heterogeneous and controversial, particularly in patients at increased risk of postoperative infection or inflammation. Global consensus project using a modified Delphi methodology. Consensus was achieved for 10 of 17 categorical items (59%) in the first round and 4 of 9 items (44%) in the second.",
+   "bottom_line_he": "This international Delphi consensus provides pragmatic, risk-stratified recommendations for perioperative management in cataract surgery.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43187290/",
+   "video": [
+    "Original study · The British journal of ophthalmology",
+    "This study aimed to establish evidence-based, expert-driven recommendations for perioperative therapy in cataract surgery.",
+    "Global consensus project using a modified Delphi methodology.",
+    "Consensus was achieved for 10 of 17 categorical items (59%) in the first round and 4 of 9 items (44%) in the…",
+    "This international Delphi consensus provides pragmatic, risk-stratified recommendations for perioperative management in cataract surgery."
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Consensus-based recommendations for perioperative management in cataract surgery: focus on inflammation and infection risk."
+    },
+    {
+     "label": "Aim",
+     "text": "This study aimed to establish evidence-based, expert-driven recommendations for perioperative therapy in cataract surgery."
+    },
+    {
+     "label": "Methods",
+     "text": "Global consensus project using a modified Delphi methodology. A steering committee performed a targeted literature review and identified key topics for consensus."
+    },
+    {
+     "label": "Results",
+     "text": "Consensus was achieved for 10 of 17 categorical items (59%) in the first round and 4 of 9 items (44%) in the second. Strong agreement was reached on the omission of preoperative therapy in low-risk patients, universal use of 5% povidone-iodine antisepsis and intracameral antibiotics at surgery."
+    },
+    {
+     "label": "Conclusion",
+     "text": "This international Delphi consensus provides pragmatic, risk-stratified recommendations for perioperative management in cataract surgery. While consensus supports streamlined protocols in low-risk patients and targeted strategies in high-risk groups, significant uncertainty remains regarding NSAID use underscoring the need for further randomised trials."
+    },
+    {
+     "label": "Source",
+     "text": "The British journal of ophthalmology · Dec 2026\npubmed.ncbi.nlm.nih.gov/43187290"
+    }
+   ],
+   "viz": {
+    "level": 4,
     "methods": {
      "studies": null,
      "n": null,
      "rct": false
     },
     "res": {
-     "effect": {
-      "kind": "MD",
-      "est": 48.32,
-      "lo": 28.19,
-      "hi": 68.44
-     }
+     "big": "59%"
     },
     "verdict": "caution"
    }
@@ -108,6 +158,70 @@
     },
     "res": {},
     "verdict": "caution"
+   }
+  },
+  {
+   "type": "Review",
+   "journal": "Anaesthesia",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Neuraxial vs. general anaesthesia for patients undergoing hip fracture surgery: recommendations from the International Consensus on Anaesthesia-Related Outcomes after Surgery (ICAROS) Group, based on a systematic review and meta-analysis.",
+   "summary_he": "Hip fracture surgery represents a major growing global health challenge, with high morbidity and mortality. We conducted a systematic review of 133 eligible studies (38 randomised controlled trials, 95 observational) with a primary meta-analysis of 108 studies comparing neuraxial vs. general anaesthesia in hip fractures. Pooled randomised controlled trials (n = 9749) showed statistically significant reductions with neuraxial anaesthesia in: acute kidney injury (odds ratio (OR) 0.54, 95%CI 0.36-0.82); pneumonia (OR 0.56, 95%CI 0.32-0.96); deep venous thrombosis (OR 0.26, 95%CI 0.14-0.48); and blood loss (mean difference -109 ml, 95%CI -209…",
+   "bottom_line_he": "The final choice should be made by the patient and their anaesthetist together.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43189071/",
+   "video": [
+    "Review · Anaesthesia",
+    "The comparative influence of mode of anaesthesia (neuraxial vs. general) remains uncertain for peri-operative complications, in part because…",
+    "We conducted a systematic review of 133 eligible studies (38 randomised controlled trials, 95 observational) with a primary…",
+    "Pooled randomised controlled trials (n = 9749) showed statistically significant reductions with neuraxial anaesthesia in: acute kidney injury (odds ratio (OR) 0.54,…",
+    "The final choice should be made by the patient and their anaesthetist together."
+   ],
+   "slides": [
+    {
+     "label": "Review",
+     "text": "Neuraxial vs. general anaesthesia for patients undergoing hip fracture surgery: recommendations from the International Consensus on Anaesthesia-Related Outcomes after Surgery (ICAROS) Group, based on a systematic review and meta-analysis."
+    },
+    {
+     "label": "Aim",
+     "text": "The comparative influence of mode of anaesthesia (neuraxial vs. general) remains uncertain for peri-operative complications, in part because randomised controlled trials have been underpowered to assess some major complications."
+    },
+    {
+     "label": "Methods",
+     "text": "We conducted a systematic review of 133 eligible studies (38 randomised controlled trials, 95 observational) with a primary meta-analysis of 108 studies comparing neuraxial vs. general anaesthesia in hip fractures. Certainty of evidence was assessed using GRADE."
+    },
+    {
+     "label": "Results",
+     "text": "Pooled randomised controlled trials (n = 9749) showed statistically significant reductions with neuraxial anaesthesia in: acute kidney injury (odds ratio (OR) 0.54, 95%CI 0.36-0.82); pneumonia (OR 0.56, 95%CI 0.32-0.96); deep venous thrombosis (OR 0.26, 95%CI 0.14-0.48); and blood loss (mean difference -109 ml, 95%CI -209 to -9). Observational data (n…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "The final choice should be made by the patient and their anaesthetist together."
+    },
+    {
+     "label": "Source",
+     "text": "Anaesthesia · Dec 2026\npubmed.ncbi.nlm.nih.gov/43189071"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": 133,
+     "n": 9749,
+     "rct": false,
+     "arms": [
+      "Neuraxial",
+      "general anaesthesia"
+     ]
+    },
+    "res": {
+     "effect": {
+      "kind": "OR",
+      "est": 0.56,
+      "lo": 0.32,
+      "hi": 0.96
+     }
+    },
+    "verdict": "positive"
    }
   },
   {
@@ -171,40 +285,93 @@
    }
   },
   {
-   "type": "Original study",
+   "type": "Review",
    "journal": "Cureus",
    "date": "Nov 2026",
    "title_en": "",
-   "title_he": "Anesthetic Management in Machado-Joseph Disease: A Case Report and Literature Review.",
-   "summary_he": "Machado-Joseph disease (MJD), a type of spinocerebellar ataxia (SCA), is a rare genetic neurodegenerative disease with variable presentation. This article presents a 69-year-old female patient with a severe presentation of MJD who underwent a total hysterectomy with general anesthesia.",
-   "bottom_line_he": "As such, these patients often present with characteristics that convey a higher anesthetic risk and may be challenging to manage.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43182567/",
+   "title_he": "Regional Anaesthesia in the Field Hospital During Armed Conflict and Disasters: A Practice-Oriented Narrative Review.",
+   "summary_he": "Regional anaesthesia (RA) has become a core component of anaesthetic care for casualties of war and natural disasters, because extremity injuries predominate; oxygen, ventilators, and recovery beds are scarce; and evacuation chains are long. Evidence remains dominated by retrospective series, single-centre reports, and expert opinion, with very few controlled studies. This narrative review synthesises clinical and operational literature on RA delivered in field hospitals (NATO Role 2 and Role 3 equivalents, disaster field hospitals, and makeshift conflict-zone facilities), drawing on recent experience from Ukraine, Gaza, Lebanon, and Türkiye.",
+   "bottom_line_he": "We propose a pragmatic framework covering technique selection, minimum equipment and drug stock, monitoring and handover, and training of non-anaesthetist personnel, and we identify priorities for prospective registries and trials in field settings.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43190245/",
    "video": [
-    "Original study · Cureus",
-    "Machado-Joseph disease (MJD), a type of spinocerebellar ataxia (SCA), is a rare genetic neurodegenerative disease with variable presentation.",
-    "This article presents a 69-year-old female patient with a severe presentation of MJD who underwent a total hysterectomy with general anesthesia.",
-    "As such, these patients often present with characteristics that convey a higher anesthetic risk and may be challenging to manage."
+    "Review · Cureus",
+    "Field-specific safety concerns include shock, anticoagulation, compartment syndrome, toxicity, and loss of follow-up after transfer.",
+    "Evidence remains dominated by retrospective series, single-centre reports, and expert opinion, with very few controlled studies.",
+    "This narrative review synthesises clinical and operational literature on RA delivered in field hospitals (NATO Role 2 and Role 3 equivalents, disaster…",
+    "We propose a pragmatic framework covering technique selection, minimum equipment and drug stock, monitoring and handover, and training of non-anaesthetist personnel, and…"
    ],
    "slides": [
     {
-     "label": "Original study",
-     "text": "Anesthetic Management in Machado-Joseph Disease: A Case Report and Literature Review."
+     "label": "Review",
+     "text": "Regional Anaesthesia in the Field Hospital During Armed Conflict and Disasters: A Practice-Oriented Narrative Review."
     },
     {
      "label": "Aim",
-     "text": "Machado-Joseph disease (MJD), a type of spinocerebellar ataxia (SCA), is a rare genetic neurodegenerative disease with variable presentation."
+     "text": "Field-specific safety concerns include shock, anticoagulation, compartment syndrome, toxicity, and loss of follow-up after transfer."
+    },
+    {
+     "label": "Methods",
+     "text": "Evidence remains dominated by retrospective series, single-centre reports, and expert opinion, with very few controlled studies."
     },
     {
      "label": "Results",
-     "text": "Symptoms may include ataxia, bulbar involvement, amyotrophy, extrapyramidal symptoms, dysautonomia, and peripheral neuropathy. As such, these patients often present with characteristics that convey a higher anesthetic risk and may be challenging to manage."
+     "text": "Several recent reviews have mapped the evidence or advocated wider use of RA on the battlefield, but practical guidance aimed at the deployed or disaster field hospital remains scattered. This narrative review synthesises clinical and operational literature on RA delivered in field hospitals (NATO Role 2 and Role 3 equivalents,…"
     },
     {
      "label": "Conclusion",
-     "text": "As such, these patients often present with characteristics that convey a higher anesthetic risk and may be challenging to manage. As MJD is a rare condition, its manifestations and the specificities of the anesthetic approach to these patients may not be well known to most…"
+     "text": "We propose a pragmatic framework covering technique selection, minimum equipment and drug stock, monitoring and handover, and training of non-anaesthetist personnel, and we identify priorities for prospective registries and trials in field settings."
     },
     {
      "label": "Source",
-     "text": "Cureus · Nov 2026\npubmed.ncbi.nlm.nih.gov/43182567"
+     "text": "Cureus · Nov 2026\npubmed.ncbi.nlm.nih.gov/43190245"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Review",
+   "journal": "Current opinion in pharmacology",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Precision anesthesia in the genomic era: From drug-gene associations to actionable perioperative pharmacology.",
+   "summary_he": "Perioperative drug responses vary substantially between patients despite standardized dosing protocols. The strongest perioperative evidence supports cytochrome P450 family 2 subfamily D member 6 (CYP2D6)-guided avoidance of codeine and tramadol in poor and ultrarapid metabolizers, recognition of inherited butyrylcholinesterase deficiency to prevent prolonged neuromuscular blockade, and management of patients with pathogenic RYR1 or CACNA1S variants at…",
+   "bottom_line_he": "Pharmacogenomics will likely evolve as a targeted tool for high-risk drug avoidance before serving as a broad platform for precision anesthesia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43186571/",
+   "video": [
+    "Review · Current opinion in pharmacology",
+    "Perioperative drug responses vary substantially between patients despite standardized dosing protocols.",
+    "The strongest perioperative evidence supports cytochrome P450 family 2 subfamily D member 6 (CYP2D6)-guided avoidance of codeine and tramadol in poor and…",
+    "Pharmacogenomics will likely evolve as a targeted tool for high-risk drug avoidance before serving as a broad platform for precision anesthesia."
+   ],
+   "slides": [
+    {
+     "label": "Review",
+     "text": "Precision anesthesia in the genomic era: From drug-gene associations to actionable perioperative pharmacology."
+    },
+    {
+     "label": "Aim",
+     "text": "Perioperative drug responses vary substantially between patients despite standardized dosing protocols."
+    },
+    {
+     "label": "Results",
+     "text": "The strongest perioperative evidence supports cytochrome P450 family 2 subfamily D member 6 (CYP2D6)-guided avoidance of codeine and tramadol in poor and ultrarapid metabolizers, recognition of inherited butyrylcholinesterase deficiency to prevent prolonged neuromuscular blockade, and management of patients with pathogenic RYR1 or CACNA1S variants at risk of malignant hyperthermia. In…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "Pharmacogenomics will likely evolve as a targeted tool for high-risk drug avoidance before serving as a broad platform for precision anesthesia."
+    },
+    {
+     "label": "Source",
+     "text": "Current opinion in pharmacology · Dec 2026\npubmed.ncbi.nlm.nih.gov/43186571"
     }
    ],
    "viz": {
@@ -220,220 +387,66 @@
   },
   {
    "type": "Original study",
-   "journal": "Anesthesia progress",
-   "date": "Sep 2026",
-   "title_en": "",
-   "title_he": "Recognition of Local Anesthetic Systemic Toxicity During Dental Implant Surgery With Sedation.",
-   "summary_he": "Local anesthetic systemic toxicity (LAST) is a potentially serious complication associated with local anesthetic administration during dental implant surgery. In this retrospective observational study, 258 adults undergoing full-mouth dental implant surgery received either local anesthesia alone or local anesthesia combined with moderate sedation using midazolam and fentanyl. Among 92 sedated patients, 7 (7.6%) developed neurologic findings.",
-   "bottom_line_he": "Suspected LAST-compatible events were observed only in sedated patients in this cohort; however, this pattern likely reflects increased diagnostic complexity rather than a direct pharmacologic interaction.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43180212/",
-   "video": [
-    "Original study · Anesthesia progress",
-    "This study evaluated the incidence and characteristics of suspected LAST-compatible events during full-mouth implant surgery performed with or…",
-    "In this retrospective observational study, 258 adults undergoing full-mouth dental implant surgery received either local anesthesia alone or…",
-    "Among 92 sedated patients, 7 (7.6%) developed neurologic findings.",
-    "Suspected LAST-compatible events were observed only in sedated patients in this cohort; however, this pattern likely reflects increased diagnostic complexity rather than…"
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Recognition of Local Anesthetic Systemic Toxicity During Dental Implant Surgery With Sedation."
-    },
-    {
-     "label": "Aim",
-     "text": "This study evaluated the incidence and characteristics of suspected LAST-compatible events during full-mouth implant surgery performed with or without moderate sedation."
-    },
-    {
-     "label": "Methods",
-     "text": "In this retrospective observational study, 258 adults undergoing full-mouth dental implant surgery received either local anesthesia alone or local anesthesia combined with moderate sedation using midazolam and fentanyl. Demographic variables, total and weight-adjusted articaine doses, perioperative events, and clinical response to flumazenil were analyzed."
-    },
-    {
-     "label": "Results",
-     "text": "Among 92 sedated patients, 7 (7.6%) developed neurologic findings. Four cases resolved promptly after flumazenil and were classified as sedation-related reactions."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Suspected LAST-compatible events were observed only in sedated patients in this cohort; however, this pattern likely reflects increased diagnostic complexity rather than a direct pharmacologic interaction. Flumazenil response served as a pragmatic adjunct for distinguishing benzodiazepine-related oversedation from persistent neurologic findings."
-    },
-    {
-     "label": "Source",
-     "text": "Anesthesia progress · Sep 2026\npubmed.ncbi.nlm.nih.gov/43180212"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": 258,
-     "rct": false
-    },
-    "res": {
-     "big": "7.6%"
-    },
-    "verdict": "caution"
-   }
-  },
-  {
-   "type": "Original study",
-   "journal": "Annals of African medicine",
+   "journal": "BMJ open",
    "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Effect of Anticonvulsant Therapy on Dose Requirements of Anesthetic Agents in Epileptic Patients Requiring General Anesthesia.",
-   "summary_he": "Chronic use of antiepileptics alters the metabolism of many drugs through enzyme induction or inhibition of hepatic enzymes. It was a prospective, nonrandomized study conducted at a tertiary care teaching institute. The mean age of patients in Group A was significantly lower compared to Group B (30.07 ± 8.170 vs. 46.7 ± 9.573).",
-   "bottom_line_he": "Epileptic patients on valproate for more than 6 months required a significantly lesser dose of propofol for the induction of anesthesia, with lower intraoperative fentanyl and isoflurane consumption compared with normal patients.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43187489/",
+   "title_he": "General anaesthesia utilisation in caesarean deliveries and its associations with hospital-level characteristics and regional economic factors: a large-scale, multicentre cross-sectional study.",
+   "summary_he": "To determine the general anaesthesia (GA) rate in caesarean deliveries (CDs) and the associations of hospital-level characteristics and regional economic factors with GA utilisation. A large-scale, real-world, multicentre retrospective cross-sectional study using multivariable logistic regression modelling. Of 36 537 CDs across 218 hospitals, 2857 (7.8%) received GA.",
+   "bottom_line_he": "Hospital-level factors and regional economic status are associated with GA utilisation in CDs in Central China.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43193151/",
    "video": [
-    "Original study · Annals of African medicine",
-    "We compared the dose requirement of propofol for the induction of general anesthesia, intraoperative fentanyl, and isoflurane consumption…",
-    "It was a prospective, nonrandomized study conducted at a tertiary care teaching institute.",
-    "The mean age of patients in Group A was significantly lower compared to Group B (30.07 ± 8.170 vs. 46.7 ± 9.573).",
-    "Epileptic patients on valproate for more than 6 months required a significantly lesser dose of propofol for the induction of anesthesia, with…"
+    "Original study · BMJ open",
+    "To determine the general anaesthesia (GA) rate in caesarean deliveries (CDs) and the associations of hospital-level characteristics and…",
+    "A large-scale, real-world, multicentre retrospective cross-sectional study using multivariable logistic regression modelling.",
+    "Of 36 537 CDs across 218 hospitals, 2857 (7.8%) received GA.",
+    "Hospital-level factors and regional economic status are associated with GA utilisation in CDs in Central China."
    ],
    "slides": [
     {
      "label": "Original study",
-     "text": "Effect of Anticonvulsant Therapy on Dose Requirements of Anesthetic Agents in Epileptic Patients Requiring General Anesthesia."
+     "text": "General anaesthesia utilisation in caesarean deliveries and its associations with hospital-level characteristics and regional economic factors: a large-scale, multicentre cross-sectional study."
     },
     {
      "label": "Aim",
-     "text": "We compared the dose requirement of propofol for the induction of general anesthesia, intraoperative fentanyl, and isoflurane consumption and incidence of hypotension, in patients on anticonvulsant therapy with normal patients."
+     "text": "To determine the general anaesthesia (GA) rate in caesarean deliveries (CDs) and the associations of hospital-level characteristics and regional economic factors with GA utilisation."
     },
     {
      "label": "Methods",
-     "text": "It was a prospective, nonrandomized study conducted at a tertiary care teaching institute. There were two equal groups with 30 patients each; one group were on antiepileptics (sodium valproate) for at least 6 months (Group A) and other group had normal patients (Group B)."
+     "text": "A large-scale, real-world, multicentre retrospective cross-sectional study using multivariable logistic regression modelling."
     },
     {
      "label": "Results",
-     "text": "The mean age of patients in Group A was significantly lower compared to Group B (30.07 ± 8.170 vs. 46.7 ± 9.573). Group B had a significantly higher number of females."
+     "text": "Of 36 537 CDs across 218 hospitals, 2857 (7.8%) received GA. The GA rate was significantly lower in specialised maternal hospitals than in general hospitals (4.9% vs. 9.5%, adjusted OR (aOR)=0.70, 95% CI 0.62 to 0.78, p<0.001)."
     },
     {
      "label": "Conclusion",
-     "text": "Epileptic patients on valproate for more than 6 months required a significantly lesser dose of propofol for the induction of anesthesia, with lower intraoperative fentanyl and isoflurane consumption compared with normal patients. They had a significantly higher incidence of intraoperative hypotension requiring vasopressors."
+     "text": "Hospital-level factors and regional economic status are associated with GA utilisation in CDs in Central China. Establishment of dedicated obstetric anaesthesia teams, educational strategies and interdisciplinary labour management is recommended."
     },
     {
      "label": "Source",
-     "text": "Annals of African medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43187489"
+     "text": "BMJ open · Dec 2026\npubmed.ncbi.nlm.nih.gov/43193151"
     }
    ],
    "viz": {
     "level": 4,
     "methods": {
      "studies": null,
-     "n": 30,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Original study",
-   "journal": "Journal of clinical medicine research",
-   "date": "12 2027",
-   "title_en": "",
-   "title_he": "Anesthetic Induction Practices in Patients 12 to 21 Years of Age: A Single-Center Prospective Observational Study.",
-   "summary_he": "Inhalation induction is common in younger pediatric patients, but data on anesthetic induction practices in adolescents and young adults are limited. A prospective observational quality improvement evaluation was conducted from September 2025 through April 2026. The cohort included 300 patients (median age 15 years, interquartile range 14-17).",
-   "bottom_line_he": "Although all patients were ≥ 12 years of age, inhalation induction was used in one-third.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43178988/",
-   "video": [
-    "Original study · Journal of clinical medicine research",
-    "This quality improvement project evaluated induction practices and induction-related adverse events in patients aged 12 to 21 years…",
-    "A prospective observational quality improvement evaluation was conducted from September 2025 through April 2026.",
-    "The cohort included 300 patients (median age 15 years, interquartile range 14-17).",
-    "Although all patients were ≥ 12 years of age, inhalation induction was used in one-third."
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Anesthetic Induction Practices in Patients 12 to 21 Years of Age: A Single-Center Prospective Observational Study."
-    },
-    {
-     "label": "Aim",
-     "text": "This quality improvement project evaluated induction practices and induction-related adverse events in patients aged 12 to 21 years at a tertiary care pediatric center."
-    },
-    {
-     "label": "Methods",
-     "text": "A prospective observational quality improvement evaluation was conducted from September 2025 through April 2026. Patients 12 to 21 years of age with American Society of Anesthesiologists (ASA) physical status I to III were included; emergency cases and ASA physical status IV or higher were excluded."
-    },
-    {
-     "label": "Results",
-     "text": "The cohort included 300 patients (median age 15 years, interquartile range 14-17). Intravenous (IV) induction without nitrous oxide was used in 152 patients (50.7%), nitrous oxide to facilitate IV placement in 49 (16.3%), and inhalation induction in 99 (33%)."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Although all patients were ≥ 12 years of age, inhalation induction was used in one-third. Adverse events were uncommon and generally minor, although more frequent with inhalation induction."
-    },
-    {
-     "label": "Source",
-     "text": "Journal of clinical medicine research · 12 2027\npubmed.ncbi.nlm.nih.gov/43178988"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": 300,
+     "n": 537,
      "rct": false
     },
     "res": {
-     "big": "50.7%"
+     "bars": [
+      4.9,
+      9.5
+     ],
+     "effect": {
+      "kind": "AOR",
+      "est": 4.2,
+      "lo": 3.8,
+      "hi": 4.65
+     }
     },
     "verdict": "positive"
-   }
-  },
-  {
-   "type": "Original study",
-   "journal": "The British journal of ophthalmology",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Consensus-based recommendations for perioperative management in cataract surgery: focus on inflammation and infection risk.",
-   "summary_he": "Perioperative pharmacological management in cataract surgery remains heterogeneous and controversial, particularly in patients at increased risk of postoperative infection or inflammation. Global consensus project using a modified Delphi methodology. Consensus was achieved for 10 of 17 categorical items (59%) in the first round and 4 of 9 items (44%) in the second.",
-   "bottom_line_he": "This international Delphi consensus provides pragmatic, risk-stratified recommendations for perioperative management in cataract surgery.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43187290/",
-   "video": [
-    "Original study · The British journal of ophthalmology",
-    "This study aimed to establish evidence-based, expert-driven recommendations for perioperative therapy in cataract surgery.",
-    "Global consensus project using a modified Delphi methodology.",
-    "Consensus was achieved for 10 of 17 categorical items (59%) in the first round and 4 of 9 items (44%) in the…",
-    "This international Delphi consensus provides pragmatic, risk-stratified recommendations for perioperative management in cataract surgery."
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Consensus-based recommendations for perioperative management in cataract surgery: focus on inflammation and infection risk."
-    },
-    {
-     "label": "Aim",
-     "text": "This study aimed to establish evidence-based, expert-driven recommendations for perioperative therapy in cataract surgery."
-    },
-    {
-     "label": "Methods",
-     "text": "Global consensus project using a modified Delphi methodology. A steering committee performed a targeted literature review and identified key topics for consensus."
-    },
-    {
-     "label": "Results",
-     "text": "Consensus was achieved for 10 of 17 categorical items (59%) in the first round and 4 of 9 items (44%) in the second. Strong agreement was reached on the omission of preoperative therapy in low-risk patients, universal use of 5% povidone-iodine antisepsis and intracameral antibiotics at surgery."
-    },
-    {
-     "label": "Conclusion",
-     "text": "This international Delphi consensus provides pragmatic, risk-stratified recommendations for perioperative management in cataract surgery. While consensus supports streamlined protocols in low-risk patients and targeted strategies in high-risk groups, significant uncertainty remains regarding NSAID use underscoring the need for further randomised trials."
-    },
-    {
-     "label": "Source",
-     "text": "The British journal of ophthalmology · Dec 2026\npubmed.ncbi.nlm.nih.gov/43187290"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {
-     "big": "59%"
-    },
-    "verdict": "caution"
    }
   }
  ]
