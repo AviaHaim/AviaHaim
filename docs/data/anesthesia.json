@@ -1,388 +1,230 @@
 {
- "at": "2026-12-17T08:44:23.297Z",
+ "at": "2026-12-18T08:44:36.233Z",
  "field": "הרדמה",
  "items": [
   {
-   "type": "Original study",
-   "journal": "Frontiers in medicine",
-   "date": "11 2026",
+   "type": "Meta-analysis",
+   "journal": "PeerJ",
+   "date": "12 2026",
    "title_en": "",
-   "title_he": "Median effective dose of ciprofol for achieving a prespecified hypnotic endpoint during anesthesia induction in elderly patients with Parkinson's disease.",
-   "summary_he": "To determine the median effective dose (ED50) of ciprofol for achieving a prespecified hypnotic endpoint during anesthesia induction in elderly patients with Parkinson's disease (PD) and to observe hemodynamic changes during the induction period. This single-center prospective study enrolled 32 elderly PD patients, classified as American Society of Anesthesiologists (ASA) physical status class Ⅰ or Ⅱ and aged 60-79 years, scheduled for deep brain stimulation implantation. The ED50 of ciprofol was 0.260 mg/kg (95% CI, 0.247-0.275 mg/kg) based on grouped-binomial Probit regression.",
-   "bottom_line_he": "The ED50 of ciprofol for achieving the prespecified hypnotic endpoint during anesthesia induction in elderly PD patients was 0.260 mg/kg (95% CI, 0.247-0.275 mg/kg).",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43189532/",
+   "title_he": "Systematic review and meta-analysis of risk factors for reduced tracheal tube tolerance during the recovery phase in patients under general anesthesia.",
+   "summary_he": "Many surgical patients undergo general anesthesia with tracheal intubation. Literature searches were conducted across PubMed, Embase, the Cochrane Library, Web of Science, CNKI, VIP, Wanfang Database, the China Biomedical Literature Database, and the Chinese Medical Association Database, covering publications from database inception to September 2025. A total of 11 studies involving 3,546 patients were ultimately included in this meta-analysis, all of which achieved high methodological quality with a NOS score of six or higher.",
+   "bottom_line_he": "Major statistically associated variables include advanced age, ASA physical status of grade III or higher, prolonged surgical and anesthetic duration, severe postoperative pain, indwelling urinary catheters, and preoperative anxiety.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43190080/",
    "video": [
-    "Original study · Frontiers in medicine",
-    "To determine the median effective dose (ED50) of ciprofol for achieving a prespecified hypnotic endpoint during anesthesia induction…",
-    "This single-center prospective study enrolled 32 elderly PD patients, classified as American Society of Anesthesiologists (ASA) physical status…",
-    "The ED50 of ciprofol was 0.260 mg/kg (95% CI, 0.247-0.275 mg/kg) based on grouped-binomial Probit regression.",
-    "The ED50 of ciprofol for achieving the prespecified hypnotic endpoint during anesthesia induction in elderly PD patients was 0.260 mg/kg (95% CI,…"
+    "Meta-analysis · PeerJ",
+    "The findings of this meta-analysis may support the development of targeted preventive measures and standardized clinical management strategies.",
+    "Literature searches were conducted across PubMed, Embase, the Cochrane Library, Web of Science, CNKI, VIP, Wanfang Database, the…",
+    "A total of 11 studies involving 3,546 patients were ultimately included in this meta-analysis, all of which achieved high methodological quality with…",
+    "Major statistically associated variables include advanced age, ASA physical status of grade III or higher, prolonged surgical and anesthetic duration, severe postoperative…"
    ],
    "slides": [
     {
-     "label": "Original study",
-     "text": "Median effective dose of ciprofol for achieving a prespecified hypnotic endpoint during anesthesia induction in elderly patients with Parkinson's disease."
+     "label": "Meta-analysis",
+     "text": "Systematic review and meta-analysis of risk factors for reduced tracheal tube tolerance during the recovery phase in patients under general anesthesia."
     },
     {
      "label": "Aim",
-     "text": "To determine the median effective dose (ED50) of ciprofol for achieving a prespecified hypnotic endpoint during anesthesia induction in elderly patients with Parkinson's disease (PD) and to observe hemodynamic changes during the induction period."
+     "text": "The findings of this meta-analysis may support the development of targeted preventive measures and standardized clinical management strategies."
     },
     {
      "label": "Methods",
-     "text": "This single-center prospective study enrolled 32 elderly PD patients, classified as American Society of Anesthesiologists (ASA) physical status class Ⅰ or Ⅱ and aged 60-79 years, scheduled for deep brain stimulation implantation. A modified Dixon up-and-down method was used for sequential dose allocation."
+     "text": "Literature searches were conducted across PubMed, Embase, the Cochrane Library, Web of Science, CNKI, VIP, Wanfang Database, the China Biomedical Literature Database, and the Chinese Medical Association Database, covering publications from database inception to September 2025. Two independent investigators completed literature screening, data extraction, and…"
     },
     {
      "label": "Results",
-     "text": "The ED50 of ciprofol was 0.260 mg/kg (95% CI, 0.247-0.275 mg/kg) based on grouped-binomial Probit regression. Sensitivity analysis using CIR yielded a comparable ED50 of 0.258 mg/kg (95% CI, 0.244-0.290 mg/kg)."
+     "text": "A total of 11 studies involving 3,546 patients were ultimately included in this meta-analysis, all of which achieved high methodological quality with a NOS score of six or higher. Pooled results demonstrated that, based on dichotomized threshold definitions derived from primary studies, advanced age was associated with reduced tracheal tube…"
     },
     {
      "label": "Conclusion",
-     "text": "The ED50 of ciprofol for achieving the prespecified hypnotic endpoint during anesthesia induction in elderly PD patients was 0.260 mg/kg (95% CI, 0.247-0.275 mg/kg). Ciprofol was associated with a decrease in SBP and MAP after induction, without any patient experiencing an SBP <90 mmHg or…"
+     "text": "Major statistically associated variables include advanced age, ASA physical status of grade III or higher, prolonged surgical and anesthetic duration, severe postoperative pain, indwelling urinary catheters, and preoperative anxiety. Surgical type showed no statistically significant association with reduced tracheal tube tolerance."
     },
     {
      "label": "Source",
-     "text": "Frontiers in medicine · 11 2026\npubmed.ncbi.nlm.nih.gov/43189532"
+     "text": "PeerJ · 12 2026\npubmed.ncbi.nlm.nih.gov/43190080"
     }
    ],
    "viz": {
-    "level": 3,
+    "level": 1,
     "methods": {
-     "studies": null,
-     "n": 32,
+     "studies": 11,
+     "n": 3546,
      "rct": false
-    },
-    "res": {
-     "big": "0.00%"
-    },
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Original study",
-   "journal": "The British journal of ophthalmology",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Consensus-based recommendations for perioperative management in cataract surgery: focus on inflammation and infection risk.",
-   "summary_he": "Perioperative pharmacological management in cataract surgery remains heterogeneous and controversial, particularly in patients at increased risk of postoperative infection or inflammation. Global consensus project using a modified Delphi methodology. Consensus was achieved for 10 of 17 categorical items (59%) in the first round and 4 of 9 items (44%) in the second.",
-   "bottom_line_he": "This international Delphi consensus provides pragmatic, risk-stratified recommendations for perioperative management in cataract surgery.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43187290/",
-   "video": [
-    "Original study · The British journal of ophthalmology",
-    "This study aimed to establish evidence-based, expert-driven recommendations for perioperative therapy in cataract surgery.",
-    "Global consensus project using a modified Delphi methodology.",
-    "Consensus was achieved for 10 of 17 categorical items (59%) in the first round and 4 of 9 items (44%) in the…",
-    "This international Delphi consensus provides pragmatic, risk-stratified recommendations for perioperative management in cataract surgery."
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Consensus-based recommendations for perioperative management in cataract surgery: focus on inflammation and infection risk."
-    },
-    {
-     "label": "Aim",
-     "text": "This study aimed to establish evidence-based, expert-driven recommendations for perioperative therapy in cataract surgery."
-    },
-    {
-     "label": "Methods",
-     "text": "Global consensus project using a modified Delphi methodology. A steering committee performed a targeted literature review and identified key topics for consensus."
-    },
-    {
-     "label": "Results",
-     "text": "Consensus was achieved for 10 of 17 categorical items (59%) in the first round and 4 of 9 items (44%) in the second. Strong agreement was reached on the omission of preoperative therapy in low-risk patients, universal use of 5% povidone-iodine antisepsis and intracameral antibiotics at surgery."
-    },
-    {
-     "label": "Conclusion",
-     "text": "This international Delphi consensus provides pragmatic, risk-stratified recommendations for perioperative management in cataract surgery. While consensus supports streamlined protocols in low-risk patients and targeted strategies in high-risk groups, significant uncertainty remains regarding NSAID use underscoring the need for further randomised trials."
-    },
-    {
-     "label": "Source",
-     "text": "The British journal of ophthalmology · Dec 2026\npubmed.ncbi.nlm.nih.gov/43187290"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {
-     "big": "59%"
-    },
-    "verdict": "caution"
-   }
-  },
-  {
-   "type": "Review",
-   "journal": "Best practice & research. Clinical anaesthesiology",
-   "date": "Jun 2026",
-   "title_en": "",
-   "title_he": "Simulation in regional anesthesia education.",
-   "summary_he": "Simulation is an increasingly popular training tool to teach regional anesthesia techniques such as ultrasound-guided regional anesthesia (UGRA) or neuraxial anesthesia. Regional anesthesia simulation learning objectives address cognitive, technical, and non-technical skill domains.",
-   "bottom_line_he": "While the quality of simulation research varies and is often limited by small sample sizes and quality of study design, most evidence suggests that simulation bolsters UGRA and neuraxial anesthesia skill acquisition.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43187106/",
-   "video": [
-    "Review · Best practice & research. Clinical anaesthesiology",
-    "Simulation is an increasingly popular training tool to teach regional anesthesia techniques such as ultrasound-guided regional anesthesia (UGRA)…",
-    "Regional anesthesia simulation learning objectives address cognitive, technical, and non-technical skill domains.",
-    "While the quality of simulation research varies and is often limited by small sample sizes and quality of study design, most evidence…"
-   ],
-   "slides": [
-    {
-     "label": "Review",
-     "text": "Simulation in regional anesthesia education."
-    },
-    {
-     "label": "Aim",
-     "text": "Simulation is an increasingly popular training tool to teach regional anesthesia techniques such as ultrasound-guided regional anesthesia (UGRA) or neuraxial anesthesia."
-    },
-    {
-     "label": "Results",
-     "text": "Regional anesthesia simulation learning objectives address cognitive, technical, and non-technical skill domains. A variety of simulator modalities to teach regional anesthesia exist, including part-task trainer, cadaveric, human-based, high-fidelity manikin-based, and extended reality/artificial intelligence simulators."
-    },
-    {
-     "label": "Conclusion",
-     "text": "While the quality of simulation research varies and is often limited by small sample sizes and quality of study design, most evidence suggests that simulation bolsters UGRA and neuraxial anesthesia skill acquisition. It is imperative that educators have clear learning objectives for regional anesthesia education…"
-    },
-    {
-     "label": "Source",
-     "text": "Best practice & research. Clinical anaesthesiology · Jun 2026\npubmed.ncbi.nlm.nih.gov/43187106"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "caution"
-   }
-  },
-  {
-   "type": "Review",
-   "journal": "Anaesthesia",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Neuraxial vs. general anaesthesia for patients undergoing hip fracture surgery: recommendations from the International Consensus on Anaesthesia-Related Outcomes after Surgery (ICAROS) Group, based on a systematic review and meta-analysis.",
-   "summary_he": "Hip fracture surgery represents a major growing global health challenge, with high morbidity and mortality. We conducted a systematic review of 133 eligible studies (38 randomised controlled trials, 95 observational) with a primary meta-analysis of 108 studies comparing neuraxial vs. general anaesthesia in hip fractures. Pooled randomised controlled trials (n = 9749) showed statistically significant reductions with neuraxial anaesthesia in: acute kidney injury (odds ratio (OR) 0.54, 95%CI 0.36-0.82); pneumonia (OR 0.56, 95%CI 0.32-0.96); deep venous thrombosis (OR 0.26, 95%CI 0.14-0.48); and blood loss (mean difference -109 ml, 95%CI -209…",
-   "bottom_line_he": "The final choice should be made by the patient and their anaesthetist together.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43189071/",
-   "video": [
-    "Review · Anaesthesia",
-    "The comparative influence of mode of anaesthesia (neuraxial vs. general) remains uncertain for peri-operative complications, in part because…",
-    "We conducted a systematic review of 133 eligible studies (38 randomised controlled trials, 95 observational) with a primary…",
-    "Pooled randomised controlled trials (n = 9749) showed statistically significant reductions with neuraxial anaesthesia in: acute kidney injury (odds ratio (OR) 0.54,…",
-    "The final choice should be made by the patient and their anaesthetist together."
-   ],
-   "slides": [
-    {
-     "label": "Review",
-     "text": "Neuraxial vs. general anaesthesia for patients undergoing hip fracture surgery: recommendations from the International Consensus on Anaesthesia-Related Outcomes after Surgery (ICAROS) Group, based on a systematic review and meta-analysis."
-    },
-    {
-     "label": "Aim",
-     "text": "The comparative influence of mode of anaesthesia (neuraxial vs. general) remains uncertain for peri-operative complications, in part because randomised controlled trials have been underpowered to assess some major complications."
-    },
-    {
-     "label": "Methods",
-     "text": "We conducted a systematic review of 133 eligible studies (38 randomised controlled trials, 95 observational) with a primary meta-analysis of 108 studies comparing neuraxial vs. general anaesthesia in hip fractures. Certainty of evidence was assessed using GRADE."
-    },
-    {
-     "label": "Results",
-     "text": "Pooled randomised controlled trials (n = 9749) showed statistically significant reductions with neuraxial anaesthesia in: acute kidney injury (odds ratio (OR) 0.54, 95%CI 0.36-0.82); pneumonia (OR 0.56, 95%CI 0.32-0.96); deep venous thrombosis (OR 0.26, 95%CI 0.14-0.48); and blood loss (mean difference -109 ml, 95%CI -209 to -9). Observational data (n…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "The final choice should be made by the patient and their anaesthetist together."
-    },
-    {
-     "label": "Source",
-     "text": "Anaesthesia · Dec 2026\npubmed.ncbi.nlm.nih.gov/43189071"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": 133,
-     "n": 9749,
-     "rct": false,
-     "arms": [
-      "Neuraxial",
-      "general anaesthesia"
-     ]
     },
     "res": {
      "effect": {
       "kind": "OR",
-      "est": 0.56,
-      "lo": 0.32,
-      "hi": 0.96
+      "est": 1.25,
+      "lo": 1.12,
+      "hi": 1.4
      }
     },
     "verdict": "positive"
    }
   },
   {
-   "type": "Original study",
-   "journal": "Anaesthesia",
-   "date": "Dec 2026",
+   "type": "Randomized trial",
+   "journal": "BMC anesthesiology",
+   "date": "Sep 2026",
    "title_en": "",
-   "title_he": "Socio-economic disadvantage and general anaesthesia for caesarean birth in Scotland: a population-based study.",
-   "summary_he": "Multiple national reports have shown that socio-economic deprivation is associated with increased maternal morbidity and mortality. This was a population-based study of all caesarean births in Scotland between 1 January 2009 and 23 October 2020. We included 179,562 parturients of whom 82,687 (46.0%) had a planned and 96,875 (54.0%) had an unplanned caesarean birth.",
-   "bottom_line_he": "More research is needed to understand why this happens and how to make sure all women receive safe and fair care.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43186643/",
+   "title_he": "Comparison of suprainguinal fascia iliaca compartment block and adductor canal block for postoperative analgesia in total knee arthroplasty: a randomized clinical trial.",
+   "summary_he": "This study aimed to compare suprainguinal fascia iliaca compartment block (S-FICB) and adductor canal block (ACB) in terms of postoperative pain scores, opioid consumption, and clinical outcomes in total knee arthroplasty (TKA). In this prospective, randomized clinical trial conducted in Turkey, patients undergoing TKA under spinal anesthesia were randomized to receive either S-FICB or ACB. Eighty-six patients were analyzed (S-FICB: n = 43; ACB: n = 43).",
+   "bottom_line_he": "Under the dosing protocols evaluated in this study, S-FICB was associated with lower postoperative pain scores, reduced opioid consumption, and higher patient satisfaction compared with ACB following TKA.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43188032/",
    "video": [
-    "Original study · Anaesthesia",
-    "This study aimed to examine the association between residential area deprivation and the use of general anaesthesia across…",
-    "This was a population-based study of all caesarean births in Scotland between 1 January 2009 and 23 October…",
-    "We included 179,562 parturients of whom 82,687 (46.0%) had a planned and 96,875 (54.0%) had an unplanned caesarean birth.",
-    "More research is needed to understand why this happens and how to make sure all women receive safe and fair care."
+    "Randomized trial · BMC anesthesiology",
+    "This study aimed to compare suprainguinal fascia iliaca compartment block (S-FICB) and adductor canal block (ACB) in terms…",
+    "In this prospective, randomized clinical trial conducted in Turkey, patients undergoing TKA under spinal anesthesia were randomized to…",
+    "Eighty-six patients were analyzed (S-FICB: n = 43; ACB: n = 43).",
+    "Under the dosing protocols evaluated in this study, S-FICB was associated with lower postoperative pain scores, reduced opioid consumption, and higher patient…"
    ],
    "slides": [
     {
-     "label": "Original study",
-     "text": "Socio-economic disadvantage and general anaesthesia for caesarean birth in Scotland: a population-based study."
+     "label": "Randomized trial",
+     "text": "Comparison of suprainguinal fascia iliaca compartment block and adductor canal block for postoperative analgesia in total knee arthroplasty: a randomized clinical trial."
     },
     {
      "label": "Aim",
-     "text": "This study aimed to examine the association between residential area deprivation and the use of general anaesthesia across all caesarean births, planned and unplanned caesarean births, and White and non-White ethnic groups."
+     "text": "This study aimed to compare suprainguinal fascia iliaca compartment block (S-FICB) and adductor canal block (ACB) in terms of postoperative pain scores, opioid consumption, and clinical outcomes in total knee arthroplasty (TKA)."
     },
     {
      "label": "Methods",
-     "text": "This was a population-based study of all caesarean births in Scotland between 1 January 2009 and 23 October 2020. Residential area deprivation was measured using the Scottish Index of Multiple Deprivation."
+     "text": "In this prospective, randomized clinical trial conducted in Turkey, patients undergoing TKA under spinal anesthesia were randomized to receive either S-FICB or ACB. Postoperative pain at rest and with movement was evaluated using a numerical rating scale (NRS)."
     },
     {
      "label": "Results",
-     "text": "We included 179,562 parturients of whom 82,687 (46.0%) had a planned and 96,875 (54.0%) had an unplanned caesarean birth. General anaesthesia was performed in 11,438 (6.4%) of all caesarean births."
+     "text": "Eighty-six patients were analyzed (S-FICB: n = 43; ACB: n = 43). Longitudinal analysis using generalized estimating equations demonstrated significant overall treatment-group effects for resting and movement NRS scores over the first 24 postoperative hours (Wald χ2 = 7.29, p = 0.007 and Wald χ2 = 17.09, p < 0.001,…"
     },
     {
      "label": "Conclusion",
-     "text": "More research is needed to understand why this happens and how to make sure all women receive safe and fair care."
+     "text": "Under the dosing protocols evaluated in this study, S-FICB was associated with lower postoperative pain scores, reduced opioid consumption, and higher patient satisfaction compared with ACB following TKA. These findings, however, should be interpreted with caution because different local anesthetic doses and injectate volumes were…"
     },
     {
      "label": "Source",
-     "text": "Anaesthesia · Dec 2026\npubmed.ncbi.nlm.nih.gov/43186643"
+     "text": "BMC anesthesiology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43188032"
     }
    ],
    "viz": {
-    "level": 4,
+    "level": 2,
     "methods": {
      "studies": null,
-     "n": 179562,
-     "rct": false
+     "n": 43,
+     "rct": true
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Randomized trial",
+   "journal": "Medical science monitor : international medical journal of experimental and clinical research",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Lung-Protective Ventilation With PCV-VG Attenuates Optic Nerve Sheath Diameter and Improves Oxygenation During Flexible Ureteroscopy in the Healthy-Side Running Position: A Randomized Trial.",
+   "summary_he": "BACKGROUND Retrograde intrarenal surgery under general anesthesia faces a trade-off between ventilation adequacy and surgical stability. MATERIAL AND METHODS Eighty patients were randomized to receive the PCV-VG strategy (n=40) or LTV-ApV strategy (n=40). The primary outcome was ONSD, measured at baseline (T0), 5 minutes after anesthesia induction (T1), 10 minutes after positioning (T2), 1 hour after positioning (T3), and 10 minutes after supine repositioning (T4).",
+   "bottom_line_he": "Direct intracranial pressure benefit and clinical outcome benefit were not established.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43188718/",
+   "video": [
+    "Randomized trial · Medical science monitor : international medical journal of experimental and clinical research",
+    "This trial evaluated PCV-VG strategy's effect on optic nerve sheath diameter (ONSD, an intracranial pressure surrogate) and oxygenation…",
+    "MATERIAL AND METHODS Eighty patients were randomized to receive the PCV-VG strategy (n=40) or LTV-ApV strategy (n=40).",
+    "The primary outcome was ONSD, measured at baseline (T0), 5 minutes after anesthesia induction (T1), 10 minutes after positioning (T2), 1 hour…",
+    "Direct intracranial pressure benefit and clinical outcome benefit were not established."
+   ],
+   "slides": [
+    {
+     "label": "Randomized trial",
+     "text": "Lung-Protective Ventilation With PCV-VG Attenuates Optic Nerve Sheath Diameter and Improves Oxygenation During Flexible Ureteroscopy in the Healthy-Side Running Position: A Randomized Trial."
+    },
+    {
+     "label": "Aim",
+     "text": "This trial evaluated PCV-VG strategy's effect on optic nerve sheath diameter (ONSD, an intracranial pressure surrogate) and oxygenation during retrograde intrarenal surgery."
+    },
+    {
+     "label": "Methods",
+     "text": "MATERIAL AND METHODS Eighty patients were randomized to receive the PCV-VG strategy (n=40) or LTV-ApV strategy (n=40). Secondary outcomes included arterial blood gases, end-tidal carbon dioxide, hemodynamics, and complications."
+    },
+    {
+     "label": "Results",
+     "text": "The primary outcome was ONSD, measured at baseline (T0), 5 minutes after anesthesia induction (T1), 10 minutes after positioning (T2), 1 hour after positioning (T3), and 10 minutes after supine repositioning (T4). RESULTS ONSD increased from baseline in both groups (all P<0.001) but was significantly lower in the PCV-VG strategy…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "Direct intracranial pressure benefit and clinical outcome benefit were not established."
+    },
+    {
+     "label": "Source",
+     "text": "Medical science monitor : international medical journal of experimental and clinical research · Dec 2026\npubmed.ncbi.nlm.nih.gov/43188718"
+    }
+   ],
+   "viz": {
+    "level": 2,
+    "methods": {
+     "studies": null,
+     "n": 40,
+     "rct": true
+    },
+    "res": {},
+    "verdict": "caution"
+   }
+  },
+  {
+   "type": "Randomized trial",
+   "journal": "Drug design, development and therapy",
+   "date": "12 2026",
+   "title_en": "",
+   "title_he": "Intravenous Lidocaine Infusion Vs. Ultrasound-Guided Transversus Abdominis Plane Block for Postoperative Analgesia in Laparoscopic Total Hysterectomy: A Randomized, Double-Blind, Double-Dummy Non-Inferiority Trial.",
+   "summary_he": "Both transversus abdominis plane (TAP) block and intravenous (IV) lidocaine are effective opioid-sparing strategies for minimally invasive abdominal surgery, but consensus guidance advises against their concurrent use because of the additive risk of local anesthetic systemic toxicity. In this randomized, double-blind, double-dummy, non-inferiority trial, 120 patients undergoing elective laparoscopic total hysterectomy received either IV lidocaine (1.5 mg/kg bolus followed by 1.5 mg/kg/h infusion) with saline TAP injection, or bilateral TAP block (0.375% ropivacaine 40 mL) with IV saline. All 120 randomized patients were included in the intention-to-treat analysis.",
+   "bottom_line_he": "Under the multimodal analgesic regimen studied, IV lidocaine met the prespecified non-inferiority criterion compared with TAP block for 24-hour postoperative opioid consumption.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43195814/",
+   "video": [
+    "Randomized trial · Drug design, development and therapy",
+    "We tested the hypothesis that IV lidocaine is non-inferior to TAP block for 24-hour opioid consumption after laparoscopic…",
+    "In this randomized, double-blind, double-dummy, non-inferiority trial, 120 patients undergoing elective laparoscopic total hysterectomy received either IV lidocaine…",
+    "All 120 randomized patients were included in the intention-to-treat analysis.",
+    "Under the multimodal analgesic regimen studied, IV lidocaine met the prespecified non-inferiority criterion compared with TAP block for 24-hour postoperative opioid consumption."
+   ],
+   "slides": [
+    {
+     "label": "Randomized trial",
+     "text": "Intravenous Lidocaine Infusion Vs. Ultrasound-Guided Transversus Abdominis Plane Block for Postoperative Analgesia in Laparoscopic Total Hysterectomy: A Randomized, Double-Blind, Double-Dummy Non-Inferiority Trial."
+    },
+    {
+     "label": "Aim",
+     "text": "We tested the hypothesis that IV lidocaine is non-inferior to TAP block for 24-hour opioid consumption after laparoscopic total hysterectomy."
+    },
+    {
+     "label": "Methods",
+     "text": "In this randomized, double-blind, double-dummy, non-inferiority trial, 120 patients undergoing elective laparoscopic total hysterectomy received either IV lidocaine (1.5 mg/kg bolus followed by 1.5 mg/kg/h infusion) with saline TAP injection, or bilateral TAP block (0.375% ropivacaine 40 mL) with IV saline. The primary outcome was…"
+    },
+    {
+     "label": "Results",
+     "text": "All 120 randomized patients were included in the intention-to-treat analysis. The 24-hour postoperative opioid consumption was median 3.00 mg (Q1-Q3, 0.00-12.00) in Group LIDO and median 3.00 mg (Q1-Q3, 0.00-13.50) in Group TAP."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Under the multimodal analgesic regimen studied, IV lidocaine met the prespecified non-inferiority criterion compared with TAP block for 24-hour postoperative opioid consumption. The lower PONV incidence was a secondary exploratory finding requiring confirmation."
+    },
+    {
+     "label": "Source",
+     "text": "Drug design, development and therapy · 12 2026\npubmed.ncbi.nlm.nih.gov/43195814"
+    }
+   ],
+   "viz": {
+    "level": 2,
+    "methods": {
+     "studies": null,
+     "n": 120,
+     "rct": true,
+     "arms": [
+      "Intravenous Lidocaine Infusion",
+      "Ultrasound-Guided Transversus Abdominis "
+     ]
     },
     "res": {
-     "effect": {
-      "kind": "RR",
-      "est": 1.59,
-      "lo": 1.59,
-      "hi": 1.61
-     }
+     "big": "13.3%"
     },
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Review",
-   "journal": "Cureus",
-   "date": "Nov 2026",
-   "title_en": "",
-   "title_he": "Regional Anaesthesia in the Field Hospital During Armed Conflict and Disasters: A Practice-Oriented Narrative Review.",
-   "summary_he": "Regional anaesthesia (RA) has become a core component of anaesthetic care for casualties of war and natural disasters, because extremity injuries predominate; oxygen, ventilators, and recovery beds are scarce; and evacuation chains are long. Evidence remains dominated by retrospective series, single-centre reports, and expert opinion, with very few controlled studies. This narrative review synthesises clinical and operational literature on RA delivered in field hospitals (NATO Role 2 and Role 3 equivalents, disaster field hospitals, and makeshift conflict-zone facilities), drawing on recent experience from Ukraine, Gaza, Lebanon, and Türkiye.",
-   "bottom_line_he": "We propose a pragmatic framework covering technique selection, minimum equipment and drug stock, monitoring and handover, and training of non-anaesthetist personnel, and we identify priorities for prospective registries and trials in field settings.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43190245/",
-   "video": [
-    "Review · Cureus",
-    "Field-specific safety concerns include shock, anticoagulation, compartment syndrome, toxicity, and loss of follow-up after transfer.",
-    "Evidence remains dominated by retrospective series, single-centre reports, and expert opinion, with very few controlled studies.",
-    "This narrative review synthesises clinical and operational literature on RA delivered in field hospitals (NATO Role 2 and Role 3 equivalents, disaster…",
-    "We propose a pragmatic framework covering technique selection, minimum equipment and drug stock, monitoring and handover, and training of non-anaesthetist personnel, and…"
-   ],
-   "slides": [
-    {
-     "label": "Review",
-     "text": "Regional Anaesthesia in the Field Hospital During Armed Conflict and Disasters: A Practice-Oriented Narrative Review."
-    },
-    {
-     "label": "Aim",
-     "text": "Field-specific safety concerns include shock, anticoagulation, compartment syndrome, toxicity, and loss of follow-up after transfer."
-    },
-    {
-     "label": "Methods",
-     "text": "Evidence remains dominated by retrospective series, single-centre reports, and expert opinion, with very few controlled studies."
-    },
-    {
-     "label": "Results",
-     "text": "Several recent reviews have mapped the evidence or advocated wider use of RA on the battlefield, but practical guidance aimed at the deployed or disaster field hospital remains scattered. This narrative review synthesises clinical and operational literature on RA delivered in field hospitals (NATO Role 2 and Role 3 equivalents,…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "We propose a pragmatic framework covering technique selection, minimum equipment and drug stock, monitoring and handover, and training of non-anaesthetist personnel, and we identify priorities for prospective registries and trials in field settings."
-    },
-    {
-     "label": "Source",
-     "text": "Cureus · Nov 2026\npubmed.ncbi.nlm.nih.gov/43190245"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Review",
-   "journal": "Current opinion in pharmacology",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Precision anesthesia in the genomic era: From drug-gene associations to actionable perioperative pharmacology.",
-   "summary_he": "Perioperative drug responses vary substantially between patients despite standardized dosing protocols. The strongest perioperative evidence supports cytochrome P450 family 2 subfamily D member 6 (CYP2D6)-guided avoidance of codeine and tramadol in poor and ultrarapid metabolizers, recognition of inherited butyrylcholinesterase deficiency to prevent prolonged neuromuscular blockade, and management of patients with pathogenic RYR1 or CACNA1S variants at…",
-   "bottom_line_he": "Pharmacogenomics will likely evolve as a targeted tool for high-risk drug avoidance before serving as a broad platform for precision anesthesia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43186571/",
-   "video": [
-    "Review · Current opinion in pharmacology",
-    "Perioperative drug responses vary substantially between patients despite standardized dosing protocols.",
-    "The strongest perioperative evidence supports cytochrome P450 family 2 subfamily D member 6 (CYP2D6)-guided avoidance of codeine and tramadol in poor and…",
-    "Pharmacogenomics will likely evolve as a targeted tool for high-risk drug avoidance before serving as a broad platform for precision anesthesia."
-   ],
-   "slides": [
-    {
-     "label": "Review",
-     "text": "Precision anesthesia in the genomic era: From drug-gene associations to actionable perioperative pharmacology."
-    },
-    {
-     "label": "Aim",
-     "text": "Perioperative drug responses vary substantially between patients despite standardized dosing protocols."
-    },
-    {
-     "label": "Results",
-     "text": "The strongest perioperative evidence supports cytochrome P450 family 2 subfamily D member 6 (CYP2D6)-guided avoidance of codeine and tramadol in poor and ultrarapid metabolizers, recognition of inherited butyrylcholinesterase deficiency to prevent prolonged neuromuscular blockade, and management of patients with pathogenic RYR1 or CACNA1S variants at risk of malignant hyperthermia. In…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "Pharmacogenomics will likely evolve as a targeted tool for high-risk drug avoidance before serving as a broad platform for precision anesthesia."
-    },
-    {
-     "label": "Source",
-     "text": "Current opinion in pharmacology · Dec 2026\npubmed.ncbi.nlm.nih.gov/43186571"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
+    "verdict": "caution"
    }
   },
   {
@@ -445,6 +287,165 @@
       "lo": 3.8,
       "hi": 4.65
      }
+    },
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "Molecular genetics and metabolism",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Peri-anesthetic management of children and young adults with mucopolysaccharidosis: French national consensus endorsed by the national reference center for inherited metabolic diseases.",
+   "summary_he": "Patients with mucopolysaccharidoses (MPS) are at exceptional anesthetic risk owing to progressive airway obstruction, skeletal dysplasia, and cardiopulmonary disease. A multidisciplinary task force of anesthesiologists, Ear, Nose and Throat (ENT) surgeons, intensivists, neurologists and metabolic specialists from the French Reference Network for MPS conducted a structured literature review (MEDLINE, Embase) and an iterative expert-consensus process. The consensus recommends systematic pre-anesthetic assessments (ENT fibroscopy, difficult airway assessment, airway and thoracic imaging, cardiopulmonary evaluation), prioritizes indirect airway techniques, and proposes ENT presence during induction and extubation.",
+   "bottom_line_he": "These national recommendations aim to harmonize and improve anesthetic safety for patients with MPS in France.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43206284/",
+   "video": [
+    "Original study · Molecular genetics and metabolism",
+    "Despite the frequency of surgical interventions in these patients, no national guidelines have previously standardized peri-anesthetic management in…",
+    "A multidisciplinary task force of anesthesiologists, Ear, Nose and Throat (ENT) surgeons, intensivists, neurologists and metabolic specialists from…",
+    "The consensus recommends systematic pre-anesthetic assessments (ENT fibroscopy, difficult airway assessment, airway and thoracic imaging, cardiopulmonary evaluation), prioritizes indirect airway techniques, and…",
+    "These national recommendations aim to harmonize and improve anesthetic safety for patients with MPS in France."
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Peri-anesthetic management of children and young adults with mucopolysaccharidosis: French national consensus endorsed by the national reference center for inherited metabolic diseases."
+    },
+    {
+     "label": "Aim",
+     "text": "Despite the frequency of surgical interventions in these patients, no national guidelines have previously standardized peri-anesthetic management in France."
+    },
+    {
+     "label": "Methods",
+     "text": "A multidisciplinary task force of anesthesiologists, Ear, Nose and Throat (ENT) surgeons, intensivists, neurologists and metabolic specialists from the French Reference Network for MPS conducted a structured literature review (MEDLINE, Embase) and an iterative expert-consensus process. The level of evidence supporting each recommendation was graded…"
+    },
+    {
+     "label": "Results",
+     "text": "The consensus recommends systematic pre-anesthetic assessments (ENT fibroscopy, difficult airway assessment, airway and thoracic imaging, cardiopulmonary evaluation), prioritizes indirect airway techniques, and proposes ENT presence during induction and extubation. It formalizes the use of multidisciplinary review meetings, recommends care centralization in expert centers, and specifies that, when peri-anesthetic risk outweighs…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "These national recommendations aim to harmonize and improve anesthetic safety for patients with MPS in France. They highlight the role of multidisciplinary coordination, structured preoperative evaluation, and institutional preparedness, and may serve as a model for future European consensus."
+    },
+    {
+     "label": "Source",
+     "text": "Molecular genetics and metabolism · Dec 2026\npubmed.ncbi.nlm.nih.gov/43206284"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Review",
+   "journal": "Aesthetic plastic surgery",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Lipedema and Hypermobility Spectrum Disorders: Clinical Overlap, Stromal Dysfunction, Surgical Implications, and Perioperative Considerations.",
+   "summary_he": "Lipedema and hypermobility spectrum disorders (HSD) and hypermobile Ehlers-Danlos syndrome (hEDS) have traditionally been considered distinct conditions: the former primarily associated with subcutaneous adipose tissue and the latter with connective tissue laxity and joint instability. Emerging evidence independently identifies extracellular matrix remodeling, altered mechanotransduction, microvascular alterations, and other tissue-level abnormalities within these conditions.",
+   "bottom_line_he": "We propose a hypothesis-generating interpretative model in which partially convergent alterations of the stromal microenvironment may contribute to distinct but clinically overlapping phenotypes: instability and laxity in hypermobility disorders, and proliferation, fibrosis, and altered tissue distribution in lipedema.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43199623/",
+   "video": [
+    "Review · Aesthetic plastic surgery",
+    "However, both conditions exhibit multisystem manifestations that are not fully explained by current models and show several areas…",
+    "Emerging evidence independently identifies extracellular matrix remodeling, altered mechanotransduction, microvascular alterations, and other tissue-level abnormalities within these conditions.",
+    "We propose a hypothesis-generating interpretative model in which partially convergent alterations of the stromal microenvironment may contribute to distinct but clinically overlapping…"
+   ],
+   "slides": [
+    {
+     "label": "Review",
+     "text": "Lipedema and Hypermobility Spectrum Disorders: Clinical Overlap, Stromal Dysfunction, Surgical Implications, and Perioperative Considerations."
+    },
+    {
+     "label": "Aim",
+     "text": "However, both conditions exhibit multisystem manifestations that are not fully explained by current models and show several areas of clinical, functional, and tissue-level overlap."
+    },
+    {
+     "label": "Results",
+     "text": "Emerging evidence independently identifies extracellular matrix remodeling, altered mechanotransduction, microvascular alterations, and other tissue-level abnormalities within these conditions. Although some of these findings appear convergent, current evidence does not establish a shared biological mechanism."
+    },
+    {
+     "label": "Conclusion",
+     "text": "We propose a hypothesis-generating interpretative model in which partially convergent alterations of the stromal microenvironment may contribute to distinct but clinically overlapping phenotypes: instability and laxity in hypermobility disorders, and proliferation, fibrosis, and altered tissue distribution in lipedema. This model should not be interpreted as…"
+    },
+    {
+     "label": "Source",
+     "text": "Aesthetic plastic surgery · Dec 2026\npubmed.ncbi.nlm.nih.gov/43199623"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Review",
+   "journal": "Anaesthesia, critical care & pain medicine",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "The application of Artificial Neural Networks in Anaesthesia: A Systematic Review.",
+   "summary_he": "Artificial neural networks (ANNs) have increasingly been explored in the context of anesthetic intraoperative applications. A systematic search of CINAHL, MEDLINE, Embase, and the Cochrane Library was conducted between August 10th and 20th, 2024. Included models addressed depth of anaesthesia (DoA) (71.3%), automated propofol administration (28.6%), and complication prediction (7.1%).",
+   "bottom_line_he": "ANNs exhibited promise in intraoperative anesthetic applications, with predictive performance often matching or modestly exceeding conventional methods.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198700/",
+   "video": [
+    "Review · Anaesthesia, critical care & pain medicine",
+    "The purpose of this systematic review was to determine the use cases, performance, functional redundancy, and translational challenges…",
+    "A systematic search of CINAHL, MEDLINE, Embase, and the Cochrane Library was conducted between August 10th and 20th,…",
+    "Included models addressed depth of anaesthesia (DoA) (71.3%), automated propofol administration (28.6%), and complication prediction (7.1%).",
+    "ANNs exhibited promise in intraoperative anesthetic applications, with predictive performance often matching or modestly exceeding conventional methods."
+   ],
+   "slides": [
+    {
+     "label": "Review",
+     "text": "The application of Artificial Neural Networks in Anaesthesia: A Systematic Review."
+    },
+    {
+     "label": "Aim",
+     "text": "The purpose of this systematic review was to determine the use cases, performance, functional redundancy, and translational challenges of ANNs in intraoperative anesthetic settings."
+    },
+    {
+     "label": "Methods",
+     "text": "A systematic search of CINAHL, MEDLINE, Embase, and the Cochrane Library was conducted between August 10th and 20th, 2024. Studies met the inclusion criteria if novel or substantively altered neural network architecture was used in intraoperative anesthetic use cases."
+    },
+    {
+     "label": "Results",
+     "text": "Fourteen studies met our inclusion criteria. Included models addressed depth of anaesthesia (DoA) (71.3%), automated propofol administration (28.6%), and complication prediction (7.1%)."
+    },
+    {
+     "label": "Conclusion",
+     "text": "ANNs exhibited promise in intraoperative anesthetic applications, with predictive performance often matching or modestly exceeding conventional methods. Translational barriers, however, continue to persist."
+    },
+    {
+     "label": "Source",
+     "text": "Anaesthesia, critical care & pain medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43198700"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {
+     "bars": [
+      90.1,
+      100
+     ]
     },
     "verdict": "positive"
    }
