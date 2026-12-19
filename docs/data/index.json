@@ -1,68 +1,63 @@
 {
- "at": "2026-12-18T08:44:36.233Z",
+ "at": "2026-12-19T08:32:58.846Z",
  "fields": [
   {
    "id": "anesthesia",
    "he": "הרדמה",
    "count": 8,
    "top": {
-    "type": "Meta-analysis",
-    "journal": "PeerJ",
-    "date": "12 2026",
+    "type": "Systematic review",
+    "journal": "Journal of orthopaedic surgery and research",
+    "date": "Sep 2026",
     "title_en": "",
-    "title_he": "Systematic review and meta-analysis of risk factors for reduced tracheal tube tolerance during the recovery phase in patients under general anesthesia.",
-    "summary_he": "Many surgical patients undergo general anesthesia with tracheal intubation. Literature searches were conducted across PubMed, Embase, the Cochrane Library, Web of Science, CNKI, VIP, Wanfang Database, the China Biomedical Literature Database, and the Chinese Medical Association Database, covering publications from database inception to September 2025. A total of 11 studies involving 3,546 patients were ultimately included in this meta-analysis, all of which achieved high methodological quality with a NOS score of six or higher.",
-    "bottom_line_he": "Major statistically associated variables include advanced age, ASA physical status of grade III or higher, prolonged surgical and anesthetic duration, severe postoperative pain, indwelling urinary catheters, and preoperative anxiety.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43190080/",
+    "title_he": "Balancing neurological safety and patient psychology in percutaneous endoscopic lumbar discectomy: a comparison of three anesthetic modalities.",
+    "summary_he": "Percutaneous endoscopic lumbar discectomy (PELD) is standard for lumbar disc herniation, but the optimal anesthesia-local (LA), general (GA), or epidural (EA)-remains controversial. Six databases were comprehensively searched up to June 1, 2026, strictly for randomized controlled trials (RCTs) comparing LA, GA, and EA in PELD. Seventeen RCTs comprising 1682 patients were included.",
+    "bottom_line_he": "Based on current indirect evidence, EA appears to provide a highly favorable balance for PELD, offering potential advantages in perioperative analgesia, accelerated functional recovery, and psychological protection.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43207039/",
     "video": [
-     "Meta-analysis · PeerJ",
-     "The findings of this meta-analysis may support the development of targeted preventive measures and standardized clinical management strategies.",
-     "Literature searches were conducted across PubMed, Embase, the Cochrane Library, Web of Science, CNKI, VIP, Wanfang Database, the…",
-     "A total of 11 studies involving 3,546 patients were ultimately included in this meta-analysis, all of which achieved high methodological quality with…",
-     "Major statistically associated variables include advanced age, ASA physical status of grade III or higher, prolonged surgical and anesthetic duration, severe postoperative…"
+     "Systematic review · Journal of orthopaedic surgery and research",
+     "This network meta-analysis systematically evaluated their comparative efficacy, safety, and patient-reported psychological outcomes.",
+     "Six databases were comprehensively searched up to June 1, 2026, strictly for randomized controlled trials (RCTs) comparing LA,…",
+     "Seventeen RCTs comprising 1682 patients were included.",
+     "Based on current indirect evidence, EA appears to provide a highly favorable balance for PELD, offering potential advantages in perioperative analgesia, accelerated…"
     ],
     "slides": [
      {
-      "label": "Meta-analysis",
-      "text": "Systematic review and meta-analysis of risk factors for reduced tracheal tube tolerance during the recovery phase in patients under general anesthesia."
+      "label": "Systematic review",
+      "text": "Balancing neurological safety and patient psychology in percutaneous endoscopic lumbar discectomy: a comparison of three anesthetic modalities."
      },
      {
       "label": "Aim",
-      "text": "The findings of this meta-analysis may support the development of targeted preventive measures and standardized clinical management strategies."
+      "text": "This network meta-analysis systematically evaluated their comparative efficacy, safety, and patient-reported psychological outcomes."
      },
      {
       "label": "Methods",
-      "text": "Literature searches were conducted across PubMed, Embase, the Cochrane Library, Web of Science, CNKI, VIP, Wanfang Database, the China Biomedical Literature Database, and the Chinese Medical Association Database, covering publications from database inception to September 2025. Two independent investigators completed literature screening, data extraction, and…"
+      "text": "Six databases were comprehensively searched up to June 1, 2026, strictly for randomized controlled trials (RCTs) comparing LA, GA, and EA in PELD. Key endpoints included functional recovery (ODI), pain (VAS), operative time, complications, and positive anesthesia experience."
      },
      {
       "label": "Results",
-      "text": "A total of 11 studies involving 3,546 patients were ultimately included in this meta-analysis, all of which achieved high methodological quality with a NOS score of six or higher. Pooled results demonstrated that, based on dichotomized threshold definitions derived from primary studies, advanced age was associated with reduced tracheal tube…"
+      "text": "Seventeen RCTs comprising 1682 patients were included. The network geometry lacked a closed loop, relying on indirect comparisons between GA and EA."
      },
      {
       "label": "Conclusion",
-      "text": "Major statistically associated variables include advanced age, ASA physical status of grade III or higher, prolonged surgical and anesthetic duration, severe postoperative pain, indwelling urinary catheters, and preoperative anxiety. Surgical type showed no statistically significant association with reduced tracheal tube tolerance."
+      "text": "Based on current indirect evidence, EA appears to provide a highly favorable balance for PELD, offering potential advantages in perioperative analgesia, accelerated functional recovery, and psychological protection. While LA remains the gold standard for high-risk cases requiring neurological feedback, it requires rigorous multimodal analgesic management…"
      },
      {
       "label": "Source",
-      "text": "PeerJ · 12 2026\npubmed.ncbi.nlm.nih.gov/43190080"
+      "text": "Journal of orthopaedic surgery and research · Sep 2026\npubmed.ncbi.nlm.nih.gov/43207039"
      }
     ],
     "viz": {
      "level": 1,
      "methods": {
-      "studies": 11,
-      "n": 3546,
+      "studies": null,
+      "n": 1682,
       "rct": false
      },
      "res": {
-      "effect": {
-       "kind": "OR",
-       "est": 1.25,
-       "lo": 1.12,
-       "hi": 1.4
-      }
+      "big": "98.4%"
      },
-     "verdict": "positive"
+     "verdict": "caution"
     }
    }
   }

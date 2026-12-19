@@ -1,64 +1,222 @@
 {
- "at": "2026-12-18T08:44:36.233Z",
+ "at": "2026-12-19T08:32:58.846Z",
  "field": "הרדמה",
  "items": [
   {
-   "type": "Meta-analysis",
-   "journal": "PeerJ",
-   "date": "12 2026",
+   "type": "Systematic review",
+   "journal": "Journal of orthopaedic surgery and research",
+   "date": "Sep 2026",
    "title_en": "",
-   "title_he": "Systematic review and meta-analysis of risk factors for reduced tracheal tube tolerance during the recovery phase in patients under general anesthesia.",
-   "summary_he": "Many surgical patients undergo general anesthesia with tracheal intubation. Literature searches were conducted across PubMed, Embase, the Cochrane Library, Web of Science, CNKI, VIP, Wanfang Database, the China Biomedical Literature Database, and the Chinese Medical Association Database, covering publications from database inception to September 2025. A total of 11 studies involving 3,546 patients were ultimately included in this meta-analysis, all of which achieved high methodological quality with a NOS score of six or higher.",
-   "bottom_line_he": "Major statistically associated variables include advanced age, ASA physical status of grade III or higher, prolonged surgical and anesthetic duration, severe postoperative pain, indwelling urinary catheters, and preoperative anxiety.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43190080/",
+   "title_he": "Balancing neurological safety and patient psychology in percutaneous endoscopic lumbar discectomy: a comparison of three anesthetic modalities.",
+   "summary_he": "Percutaneous endoscopic lumbar discectomy (PELD) is standard for lumbar disc herniation, but the optimal anesthesia-local (LA), general (GA), or epidural (EA)-remains controversial. Six databases were comprehensively searched up to June 1, 2026, strictly for randomized controlled trials (RCTs) comparing LA, GA, and EA in PELD. Seventeen RCTs comprising 1682 patients were included.",
+   "bottom_line_he": "Based on current indirect evidence, EA appears to provide a highly favorable balance for PELD, offering potential advantages in perioperative analgesia, accelerated functional recovery, and psychological protection.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43207039/",
    "video": [
-    "Meta-analysis · PeerJ",
-    "The findings of this meta-analysis may support the development of targeted preventive measures and standardized clinical management strategies.",
-    "Literature searches were conducted across PubMed, Embase, the Cochrane Library, Web of Science, CNKI, VIP, Wanfang Database, the…",
-    "A total of 11 studies involving 3,546 patients were ultimately included in this meta-analysis, all of which achieved high methodological quality with…",
-    "Major statistically associated variables include advanced age, ASA physical status of grade III or higher, prolonged surgical and anesthetic duration, severe postoperative…"
+    "Systematic review · Journal of orthopaedic surgery and research",
+    "This network meta-analysis systematically evaluated their comparative efficacy, safety, and patient-reported psychological outcomes.",
+    "Six databases were comprehensively searched up to June 1, 2026, strictly for randomized controlled trials (RCTs) comparing LA,…",
+    "Seventeen RCTs comprising 1682 patients were included.",
+    "Based on current indirect evidence, EA appears to provide a highly favorable balance for PELD, offering potential advantages in perioperative analgesia, accelerated…"
    ],
    "slides": [
     {
-     "label": "Meta-analysis",
-     "text": "Systematic review and meta-analysis of risk factors for reduced tracheal tube tolerance during the recovery phase in patients under general anesthesia."
+     "label": "Systematic review",
+     "text": "Balancing neurological safety and patient psychology in percutaneous endoscopic lumbar discectomy: a comparison of three anesthetic modalities."
     },
     {
      "label": "Aim",
-     "text": "The findings of this meta-analysis may support the development of targeted preventive measures and standardized clinical management strategies."
+     "text": "This network meta-analysis systematically evaluated their comparative efficacy, safety, and patient-reported psychological outcomes."
     },
     {
      "label": "Methods",
-     "text": "Literature searches were conducted across PubMed, Embase, the Cochrane Library, Web of Science, CNKI, VIP, Wanfang Database, the China Biomedical Literature Database, and the Chinese Medical Association Database, covering publications from database inception to September 2025. Two independent investigators completed literature screening, data extraction, and…"
+     "text": "Six databases were comprehensively searched up to June 1, 2026, strictly for randomized controlled trials (RCTs) comparing LA, GA, and EA in PELD. Key endpoints included functional recovery (ODI), pain (VAS), operative time, complications, and positive anesthesia experience."
     },
     {
      "label": "Results",
-     "text": "A total of 11 studies involving 3,546 patients were ultimately included in this meta-analysis, all of which achieved high methodological quality with a NOS score of six or higher. Pooled results demonstrated that, based on dichotomized threshold definitions derived from primary studies, advanced age was associated with reduced tracheal tube…"
+     "text": "Seventeen RCTs comprising 1682 patients were included. The network geometry lacked a closed loop, relying on indirect comparisons between GA and EA."
     },
     {
      "label": "Conclusion",
-     "text": "Major statistically associated variables include advanced age, ASA physical status of grade III or higher, prolonged surgical and anesthetic duration, severe postoperative pain, indwelling urinary catheters, and preoperative anxiety. Surgical type showed no statistically significant association with reduced tracheal tube tolerance."
+     "text": "Based on current indirect evidence, EA appears to provide a highly favorable balance for PELD, offering potential advantages in perioperative analgesia, accelerated functional recovery, and psychological protection. While LA remains the gold standard for high-risk cases requiring neurological feedback, it requires rigorous multimodal analgesic management…"
     },
     {
      "label": "Source",
-     "text": "PeerJ · 12 2026\npubmed.ncbi.nlm.nih.gov/43190080"
+     "text": "Journal of orthopaedic surgery and research · Sep 2026\npubmed.ncbi.nlm.nih.gov/43207039"
     }
    ],
    "viz": {
     "level": 1,
     "methods": {
-     "studies": 11,
-     "n": 3546,
+     "studies": null,
+     "n": 1682,
      "rct": false
     },
     "res": {
-     "effect": {
-      "kind": "OR",
-      "est": 1.25,
-      "lo": 1.12,
-      "hi": 1.4
-     }
+     "big": "98.4%"
     },
+    "verdict": "caution"
+   }
+  },
+  {
+   "type": "Systematic review",
+   "journal": "Frontiers in nutrition",
+   "date": "12 2026",
+   "title_en": "",
+   "title_he": "Best evidence summary of perioperative nutritional management in pediatric liver transplant patients.",
+   "summary_he": "Pediatric end-stage liver disease (ESLD) is associated with high mortality, and liver transplantation is its only curative therapy. Following the \"6S\" evidence-based resource retrieval model, we systematically searched international and domestic clinical decision support systems, guideline databases, professional association/government websites, and academic databases for relevant literature. A total of 10 documents were included: 3 clinical practice guidelines, 4 expert consensuses, 1 evidence summary, and 2 cohort studies.",
+   "bottom_line_he": "This study consolidates the best available evidence for perioperative nutritional management in pediatric liver trans-plant patients, offering a scientific basis for healthcare professionals to deliver standardized nutritional care and patient/family education.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43207747/",
+   "video": [
+    "Systematic review · Frontiers in nutrition",
+    "Existing research on perioperative nutritional management is scattered with inconsistent conclusions and lacks targeted guidelines, so this study…",
+    "Following the \"6S\" evidence-based resource retrieval model, we systematically searched international and domestic clinical decision support systems, guideline…",
+    "A total of 10 documents were included: 3 clinical practice guidelines, 4 expert consensuses, 1 evidence summary, and 2 cohort studies.",
+    "This study consolidates the best available evidence for perioperative nutritional management in pediatric liver trans-plant patients, offering a scientific basis for healthcare…"
+   ],
+   "slides": [
+    {
+     "label": "Systematic review",
+     "text": "Best evidence summary of perioperative nutritional management in pediatric liver transplant patients."
+    },
+    {
+     "label": "Aim",
+     "text": "Existing research on perioperative nutritional management is scattered with inconsistent conclusions and lacks targeted guidelines, so this study summarizes the best available evidence to address this gap."
+    },
+    {
+     "label": "Methods",
+     "text": "Following the \"6S\" evidence-based resource retrieval model, we systematically searched international and domestic clinical decision support systems, guideline databases, professional association/government websites, and academic databases for relevant literature. Eligible document types included clinical practice guidelines, evidence summaries, expert consensuses, systematic reviews/meta-analyses, and original studies focusing…"
+    },
+    {
+     "label": "Results",
+     "text": "A total of 10 documents were included: 3 clinical practice guidelines, 4 expert consensuses, 1 evidence summary, and 2 cohort studies. Twenty-five pieces of best evidence were synthesized across six core domains: establishment of a multi-disciplinary team, nutritional screening and assessment, preoperative nutritional management, intraoperative nutritional management, postoperative nutritional management,…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "This study consolidates the best available evidence for perioperative nutritional management in pediatric liver trans-plant patients, offering a scientific basis for healthcare professionals to deliver standardized nutritional care and patient/family education. Clinicians should integrate this evidence into practice, with full consideration of clinical context and…"
+    },
+    {
+     "label": "Source",
+     "text": "Frontiers in nutrition · 12 2026\npubmed.ncbi.nlm.nih.gov/43207747"
+    }
+   ],
+   "viz": {
+    "level": 1,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Randomized trial",
+   "journal": "Clinical oral investigations",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Intraligamentary anaesthesia delivered with a dedicated syringe versus infiltration anaesthesia for maxillary tooth extraction: a randomised controlled trial.",
+   "summary_he": "To compare, in adults undergoing uncomplicated maxillary tooth extraction, intraligamentary anaesthesia (ILA) delivered with a dedicated dose-metering syringe with infiltration anaesthesia (IA). In a prospective, randomised, open-label, parallel-group single-centre trial, 38 adults were randomised to IA or ILA; 30 (15 per group) completed the trial and were analysed. No significant differences were found for anaesthetic quality, pain during treatment, overall discomfort, need for re-injection, or injection pain (all p > 0.05).",
+   "bottom_line_he": "With a dedicated syringe, ILA shortened soft-tissue numbness and required less anaesthetic than IA.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43203362/",
+   "video": [
+    "Randomized trial · Clinical oral investigations",
+    "Injection pain and treatment duration were also assessed.",
+    "In a prospective, randomised, open-label, parallel-group single-centre trial, 38 adults were randomised to IA or ILA; 30 (15…",
+    "No significant differences were found for anaesthetic quality, pain during treatment, overall discomfort, need for re-injection, or injection pain (all p >…",
+    "With a dedicated syringe, ILA shortened soft-tissue numbness and required less anaesthetic than IA."
+   ],
+   "slides": [
+    {
+     "label": "Randomized trial",
+     "text": "Intraligamentary anaesthesia delivered with a dedicated syringe versus infiltration anaesthesia for maxillary tooth extraction: a randomised controlled trial."
+    },
+    {
+     "label": "Aim",
+     "text": "Injection pain and treatment duration were also assessed."
+    },
+    {
+     "label": "Methods",
+     "text": "In a prospective, randomised, open-label, parallel-group single-centre trial, 38 adults were randomised to IA or ILA; 30 (15 per group) completed the trial and were analysed. Patient-rated outcomes were recorded on a 0-10 numerical rating scale."
+    },
+    {
+     "label": "Results",
+     "text": "No significant differences were found for anaesthetic quality, pain during treatment, overall discomfort, need for re-injection, or injection pain (all p > 0.05). Soft-tissue numbness was approximately halved with ILA (134.7 ± 34.7 vs. 65.7 ± 22.6 min; mean difference 69.0 min, 95% CI 41.5 to 96.5; p < 0.001;…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "With a dedicated syringe, ILA shortened soft-tissue numbness and required less anaesthetic than IA. No significant differences in injection pain or intraoperative anaesthesia were detected, but the trial was too small to establish equivalence."
+    },
+    {
+     "label": "Source",
+     "text": "Clinical oral investigations · Dec 2026\npubmed.ncbi.nlm.nih.gov/43203362"
+    }
+   ],
+   "viz": {
+    "level": 2,
+    "methods": {
+     "studies": null,
+     "n": 38,
+     "rct": true,
+     "arms": [
+      "raligamentary anaesthesia delivered with",
+      "infiltration anaesthesia"
+     ]
+    },
+    "res": {},
+    "verdict": "neutral"
+   }
+  },
+  {
+   "type": "Randomized trial",
+   "journal": "Annali italiani di chirurgia",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Optimizing Regional Analgesia in Laparoscopic Sleeve Gastrectomy: A Prospective Randomized Trial Comparing Erector Spinae Plane Block With Quadratus Lumborum Block.",
+   "summary_he": "To compare the feasibility, analgesic efficacy, and recovery-related value of erector spinae plane block (ESPB) and quadratus lumborum block (QLB) in laparoscopic sleeve gastrectomy (LSG). This single-center, prospective, randomized controlled study enrolled 108 patients with obesity who were scheduled for elective LSG. The block procedure time was shorter in the ESPB group than in the QLB group (p 0.05).",
+   "bottom_line_he": "ESPB demonstrated good procedural feasibility in LSG and was associated with better early analgesia and a more favorable early recovery profile.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43194727/",
+   "video": [
+    "Randomized trial · Annali italiani di chirurgia",
+    "To compare the feasibility, analgesic efficacy, and recovery-related value of erector spinae plane block (ESPB) and quadratus lumborum…",
+    "This single-center, prospective, randomized controlled study enrolled 108 patients with obesity who were scheduled for elective LSG.",
+    "The block procedure time was shorter in the ESPB group than in the QLB group (p 0.05).",
+    "ESPB demonstrated good procedural feasibility in LSG and was associated with better early analgesia and a more favorable early recovery profile."
+   ],
+   "slides": [
+    {
+     "label": "Randomized trial",
+     "text": "Optimizing Regional Analgesia in Laparoscopic Sleeve Gastrectomy: A Prospective Randomized Trial Comparing Erector Spinae Plane Block With Quadratus Lumborum Block."
+    },
+    {
+     "label": "Aim",
+     "text": "To compare the feasibility, analgesic efficacy, and recovery-related value of erector spinae plane block (ESPB) and quadratus lumborum block (QLB) in laparoscopic sleeve gastrectomy (LSG)."
+    },
+    {
+     "label": "Methods",
+     "text": "This single-center, prospective, randomized controlled study enrolled 108 patients with obesity who were scheduled for elective LSG. They were randomly assigned to an ESPB group or a QLB group, with 54 patients in each group."
+    },
+    {
+     "label": "Results",
+     "text": "The block procedure time was shorter in the ESPB group than in the QLB group (p 0.05). No severe block-related complications or clinical manifestations suggestive of local anesthetic systemic toxicity (LAST) were observed in either group."
+    },
+    {
+     "label": "Conclusion",
+     "text": "ESPB demonstrated good procedural feasibility in LSG and was associated with better early analgesia and a more favorable early recovery profile. It can be considered a feasible option within multimodal analgesia for bariatric surgery."
+    },
+    {
+     "label": "Source",
+     "text": "Annali italiani di chirurgia · Dec 2026\npubmed.ncbi.nlm.nih.gov/43194727"
+    }
+   ],
+   "viz": {
+    "level": 2,
+    "methods": {
+     "studies": null,
+     "n": 108,
+     "rct": true
+    },
+    "res": {},
     "verdict": "positive"
    }
   },
@@ -67,228 +225,166 @@
    "journal": "BMC anesthesiology",
    "date": "Sep 2026",
    "title_en": "",
-   "title_he": "Comparison of suprainguinal fascia iliaca compartment block and adductor canal block for postoperative analgesia in total knee arthroplasty: a randomized clinical trial.",
-   "summary_he": "This study aimed to compare suprainguinal fascia iliaca compartment block (S-FICB) and adductor canal block (ACB) in terms of postoperative pain scores, opioid consumption, and clinical outcomes in total knee arthroplasty (TKA). In this prospective, randomized clinical trial conducted in Turkey, patients undergoing TKA under spinal anesthesia were randomized to receive either S-FICB or ACB. Eighty-six patients were analyzed (S-FICB: n = 43; ACB: n = 43).",
-   "bottom_line_he": "Under the dosing protocols evaluated in this study, S-FICB was associated with lower postoperative pain scores, reduced opioid consumption, and higher patient satisfaction compared with ACB following TKA.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43188032/",
+   "title_he": "Comparison of adding magnesium sulfate versus dexmedetomidine to intrathecal bupivacaine in patients undergoing total knee arthroplasty: a randomized double-blind clinical trial.",
+   "summary_he": "Total knee arthroplasty is frequently associated with substantial postoperative pain, and spinal anesthesia with intrathecal bupivacaine is commonly used to provide effective perioperative analgesia. In this prospective, double-blind, randomized trial, 90 patients undergoing total knee arthroplasty were allocated to receive intrathecal bupivacaine alone or combined with either 10 µg dexmedetomidine or 100 mg magnesium sulfate. Block onset was fastest and analgesia duration was longest in the dexmedetomidine group, followed by the magnesium sulfate group and then the control group (P < 0.001).",
+   "bottom_line_he": "Adding dexmedetomidine to intrathecal bupivacaine for total knee arthroplasty provides superior anesthesia and analgesia compared to magnesium sulfate or bupivacaine alone.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43206716/",
    "video": [
     "Randomized trial · BMC anesthesiology",
-    "This study aimed to compare suprainguinal fascia iliaca compartment block (S-FICB) and adductor canal block (ACB) in terms…",
-    "In this prospective, randomized clinical trial conducted in Turkey, patients undergoing TKA under spinal anesthesia were randomized to…",
-    "Eighty-six patients were analyzed (S-FICB: n = 43; ACB: n = 43).",
-    "Under the dosing protocols evaluated in this study, S-FICB was associated with lower postoperative pain scores, reduced opioid consumption, and higher patient…"
+    "This study aimed to compare the effects of adding magnesium sulfate versus dexmedetomidine to intrathecal bupivacaine in patients…",
+    "In this prospective, double-blind, randomized trial, 90 patients undergoing total knee arthroplasty were allocated to receive intrathecal bupivacaine…",
+    "Block onset was fastest and analgesia duration was longest in the dexmedetomidine group, followed by the magnesium sulfate group and then the…",
+    "Adding dexmedetomidine to intrathecal bupivacaine for total knee arthroplasty provides superior anesthesia and analgesia compared to magnesium sulfate or bupivacaine alone."
    ],
    "slides": [
     {
      "label": "Randomized trial",
-     "text": "Comparison of suprainguinal fascia iliaca compartment block and adductor canal block for postoperative analgesia in total knee arthroplasty: a randomized clinical trial."
+     "text": "Comparison of adding magnesium sulfate versus dexmedetomidine to intrathecal bupivacaine in patients undergoing total knee arthroplasty: a randomized double-blind clinical trial."
     },
     {
      "label": "Aim",
-     "text": "This study aimed to compare suprainguinal fascia iliaca compartment block (S-FICB) and adductor canal block (ACB) in terms of postoperative pain scores, opioid consumption, and clinical outcomes in total knee arthroplasty (TKA)."
+     "text": "This study aimed to compare the effects of adding magnesium sulfate versus dexmedetomidine to intrathecal bupivacaine in patients undergoing total knee arthroplasty."
     },
     {
      "label": "Methods",
-     "text": "In this prospective, randomized clinical trial conducted in Turkey, patients undergoing TKA under spinal anesthesia were randomized to receive either S-FICB or ACB. Postoperative pain at rest and with movement was evaluated using a numerical rating scale (NRS)."
+     "text": "In this prospective, double-blind, randomized trial, 90 patients undergoing total knee arthroplasty were allocated to receive intrathecal bupivacaine alone or combined with either 10 µg dexmedetomidine or 100 mg magnesium sulfate. The study evaluated sensory and motor block profiles, intraoperative hemodynamics, and postoperative recovery metrics,…"
     },
     {
      "label": "Results",
-     "text": "Eighty-six patients were analyzed (S-FICB: n = 43; ACB: n = 43). Longitudinal analysis using generalized estimating equations demonstrated significant overall treatment-group effects for resting and movement NRS scores over the first 24 postoperative hours (Wald χ2 = 7.29, p = 0.007 and Wald χ2 = 17.09, p < 0.001,…"
+     "text": "Block onset was fastest and analgesia duration was longest in the dexmedetomidine group, followed by the magnesium sulfate group and then the control group (P < 0.001). Postoperative VAS scores and 24-hour diclofenac consumption were lowest in the dexmedetomidine group, intermediate in the magnesium sulfate group, and highest in the…"
     },
     {
      "label": "Conclusion",
-     "text": "Under the dosing protocols evaluated in this study, S-FICB was associated with lower postoperative pain scores, reduced opioid consumption, and higher patient satisfaction compared with ACB following TKA. These findings, however, should be interpreted with caution because different local anesthetic doses and injectate volumes were…"
+     "text": "Adding dexmedetomidine to intrathecal bupivacaine for total knee arthroplasty provides superior anesthesia and analgesia compared to magnesium sulfate or bupivacaine alone. Dexmedetomidine significantly accelerates block onset, extends pain-free intervals, and reduces postoperative analgesic consumption without increasing adverse events."
     },
     {
      "label": "Source",
-     "text": "BMC anesthesiology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43188032"
+     "text": "BMC anesthesiology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43206716"
     }
    ],
    "viz": {
     "level": 2,
     "methods": {
      "studies": null,
-     "n": 43,
-     "rct": true
+     "n": 90,
+     "rct": true,
+     "arms": [
+      "adding magnesium sulfate",
+      "dexmedetomidine to"
+     ]
     },
     "res": {},
     "verdict": "positive"
    }
   },
   {
-   "type": "Randomized trial",
-   "journal": "Medical science monitor : international medical journal of experimental and clinical research",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Lung-Protective Ventilation With PCV-VG Attenuates Optic Nerve Sheath Diameter and Improves Oxygenation During Flexible Ureteroscopy in the Healthy-Side Running Position: A Randomized Trial.",
-   "summary_he": "BACKGROUND Retrograde intrarenal surgery under general anesthesia faces a trade-off between ventilation adequacy and surgical stability. MATERIAL AND METHODS Eighty patients were randomized to receive the PCV-VG strategy (n=40) or LTV-ApV strategy (n=40). The primary outcome was ONSD, measured at baseline (T0), 5 minutes after anesthesia induction (T1), 10 minutes after positioning (T2), 1 hour after positioning (T3), and 10 minutes after supine repositioning (T4).",
-   "bottom_line_he": "Direct intracranial pressure benefit and clinical outcome benefit were not established.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43188718/",
-   "video": [
-    "Randomized trial · Medical science monitor : international medical journal of experimental and clinical research",
-    "This trial evaluated PCV-VG strategy's effect on optic nerve sheath diameter (ONSD, an intracranial pressure surrogate) and oxygenation…",
-    "MATERIAL AND METHODS Eighty patients were randomized to receive the PCV-VG strategy (n=40) or LTV-ApV strategy (n=40).",
-    "The primary outcome was ONSD, measured at baseline (T0), 5 minutes after anesthesia induction (T1), 10 minutes after positioning (T2), 1 hour…",
-    "Direct intracranial pressure benefit and clinical outcome benefit were not established."
-   ],
-   "slides": [
-    {
-     "label": "Randomized trial",
-     "text": "Lung-Protective Ventilation With PCV-VG Attenuates Optic Nerve Sheath Diameter and Improves Oxygenation During Flexible Ureteroscopy in the Healthy-Side Running Position: A Randomized Trial."
-    },
-    {
-     "label": "Aim",
-     "text": "This trial evaluated PCV-VG strategy's effect on optic nerve sheath diameter (ONSD, an intracranial pressure surrogate) and oxygenation during retrograde intrarenal surgery."
-    },
-    {
-     "label": "Methods",
-     "text": "MATERIAL AND METHODS Eighty patients were randomized to receive the PCV-VG strategy (n=40) or LTV-ApV strategy (n=40). Secondary outcomes included arterial blood gases, end-tidal carbon dioxide, hemodynamics, and complications."
-    },
-    {
-     "label": "Results",
-     "text": "The primary outcome was ONSD, measured at baseline (T0), 5 minutes after anesthesia induction (T1), 10 minutes after positioning (T2), 1 hour after positioning (T3), and 10 minutes after supine repositioning (T4). RESULTS ONSD increased from baseline in both groups (all P<0.001) but was significantly lower in the PCV-VG strategy…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "Direct intracranial pressure benefit and clinical outcome benefit were not established."
-    },
-    {
-     "label": "Source",
-     "text": "Medical science monitor : international medical journal of experimental and clinical research · Dec 2026\npubmed.ncbi.nlm.nih.gov/43188718"
-    }
-   ],
-   "viz": {
-    "level": 2,
-    "methods": {
-     "studies": null,
-     "n": 40,
-     "rct": true
-    },
-    "res": {},
-    "verdict": "caution"
-   }
-  },
-  {
-   "type": "Randomized trial",
-   "journal": "Drug design, development and therapy",
-   "date": "12 2026",
-   "title_en": "",
-   "title_he": "Intravenous Lidocaine Infusion Vs. Ultrasound-Guided Transversus Abdominis Plane Block for Postoperative Analgesia in Laparoscopic Total Hysterectomy: A Randomized, Double-Blind, Double-Dummy Non-Inferiority Trial.",
-   "summary_he": "Both transversus abdominis plane (TAP) block and intravenous (IV) lidocaine are effective opioid-sparing strategies for minimally invasive abdominal surgery, but consensus guidance advises against their concurrent use because of the additive risk of local anesthetic systemic toxicity. In this randomized, double-blind, double-dummy, non-inferiority trial, 120 patients undergoing elective laparoscopic total hysterectomy received either IV lidocaine (1.5 mg/kg bolus followed by 1.5 mg/kg/h infusion) with saline TAP injection, or bilateral TAP block (0.375% ropivacaine 40 mL) with IV saline. All 120 randomized patients were included in the intention-to-treat analysis.",
-   "bottom_line_he": "Under the multimodal analgesic regimen studied, IV lidocaine met the prespecified non-inferiority criterion compared with TAP block for 24-hour postoperative opioid consumption.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43195814/",
-   "video": [
-    "Randomized trial · Drug design, development and therapy",
-    "We tested the hypothesis that IV lidocaine is non-inferior to TAP block for 24-hour opioid consumption after laparoscopic…",
-    "In this randomized, double-blind, double-dummy, non-inferiority trial, 120 patients undergoing elective laparoscopic total hysterectomy received either IV lidocaine…",
-    "All 120 randomized patients were included in the intention-to-treat analysis.",
-    "Under the multimodal analgesic regimen studied, IV lidocaine met the prespecified non-inferiority criterion compared with TAP block for 24-hour postoperative opioid consumption."
-   ],
-   "slides": [
-    {
-     "label": "Randomized trial",
-     "text": "Intravenous Lidocaine Infusion Vs. Ultrasound-Guided Transversus Abdominis Plane Block for Postoperative Analgesia in Laparoscopic Total Hysterectomy: A Randomized, Double-Blind, Double-Dummy Non-Inferiority Trial."
-    },
-    {
-     "label": "Aim",
-     "text": "We tested the hypothesis that IV lidocaine is non-inferior to TAP block for 24-hour opioid consumption after laparoscopic total hysterectomy."
-    },
-    {
-     "label": "Methods",
-     "text": "In this randomized, double-blind, double-dummy, non-inferiority trial, 120 patients undergoing elective laparoscopic total hysterectomy received either IV lidocaine (1.5 mg/kg bolus followed by 1.5 mg/kg/h infusion) with saline TAP injection, or bilateral TAP block (0.375% ropivacaine 40 mL) with IV saline. The primary outcome was…"
-    },
-    {
-     "label": "Results",
-     "text": "All 120 randomized patients were included in the intention-to-treat analysis. The 24-hour postoperative opioid consumption was median 3.00 mg (Q1-Q3, 0.00-12.00) in Group LIDO and median 3.00 mg (Q1-Q3, 0.00-13.50) in Group TAP."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Under the multimodal analgesic regimen studied, IV lidocaine met the prespecified non-inferiority criterion compared with TAP block for 24-hour postoperative opioid consumption. The lower PONV incidence was a secondary exploratory finding requiring confirmation."
-    },
-    {
-     "label": "Source",
-     "text": "Drug design, development and therapy · 12 2026\npubmed.ncbi.nlm.nih.gov/43195814"
-    }
-   ],
-   "viz": {
-    "level": 2,
-    "methods": {
-     "studies": null,
-     "n": 120,
-     "rct": true,
-     "arms": [
-      "Intravenous Lidocaine Infusion",
-      "Ultrasound-Guided Transversus Abdominis "
-     ]
-    },
-    "res": {
-     "big": "13.3%"
-    },
-    "verdict": "caution"
-   }
-  },
-  {
    "type": "Original study",
-   "journal": "BMJ open",
-   "date": "Dec 2026",
+   "journal": "Pain research & management",
+   "date": "10 2026",
    "title_en": "",
-   "title_he": "General anaesthesia utilisation in caesarean deliveries and its associations with hospital-level characteristics and regional economic factors: a large-scale, multicentre cross-sectional study.",
-   "summary_he": "To determine the general anaesthesia (GA) rate in caesarean deliveries (CDs) and the associations of hospital-level characteristics and regional economic factors with GA utilisation. A large-scale, real-world, multicentre retrospective cross-sectional study using multivariable logistic regression modelling. Of 36 537 CDs across 218 hospitals, 2857 (7.8%) received GA.",
-   "bottom_line_he": "Hospital-level factors and regional economic status are associated with GA utilisation in CDs in Central China.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43193151/",
+   "title_he": "Comparative Effectiveness of Ultrasound-Guided Thoracic Paravertebral Block Versus Erector Spinae Plane Block for Postoperative Analgesia in Open Upper Abdominal Surgery: A Multicenter Prospective Observational Study in Ethiopia.",
+   "summary_he": "Managing postoperative pain is an important part of perioperative care because untreated pain can have serious effects on the patients' physical, psychological well-being, and functional recovery. A multicenter prospective observational study was conducted at Asella Teaching and Referral Hospital and Wolaita Sodo Comprehensive Specialized Hospital. VAS scores were comparable at most time points, but ESPB showing a statistically significant difference at 12 h (p < 0.001) both at rest and during movement.",
+   "bottom_line_he": "In this study, ESPB was associated with a longer time to first rescue analgesia and reduced diclofenac consumption compared with TPVB, while overall pain scores remained comparable.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43196396/",
    "video": [
-    "Original study · BMJ open",
-    "To determine the general anaesthesia (GA) rate in caesarean deliveries (CDs) and the associations of hospital-level characteristics and…",
-    "A large-scale, real-world, multicentre retrospective cross-sectional study using multivariable logistic regression modelling.",
-    "Of 36 537 CDs across 218 hospitals, 2857 (7.8%) received GA.",
-    "Hospital-level factors and regional economic status are associated with GA utilisation in CDs in Central China."
+    "Original study · Pain research & management",
+    "The purpose of this study was to compare the ultrasound-guided thoracic paravertebral block and erector spinae plane block…",
+    "A multicenter prospective observational study was conducted at Asella Teaching and Referral Hospital and Wolaita Sodo Comprehensive Specialized…",
+    "VAS scores were comparable at most time points, but ESPB showing a statistically significant difference at 12 h (p < 0.001) both…",
+    "In this study, ESPB was associated with a longer time to first rescue analgesia and reduced diclofenac consumption compared with TPVB, while…"
    ],
    "slides": [
     {
      "label": "Original study",
-     "text": "General anaesthesia utilisation in caesarean deliveries and its associations with hospital-level characteristics and regional economic factors: a large-scale, multicentre cross-sectional study."
+     "text": "Comparative Effectiveness of Ultrasound-Guided Thoracic Paravertebral Block Versus Erector Spinae Plane Block for Postoperative Analgesia in Open Upper Abdominal Surgery: A Multicenter Prospective Observational Study in Ethiopia."
     },
     {
      "label": "Aim",
-     "text": "To determine the general anaesthesia (GA) rate in caesarean deliveries (CDs) and the associations of hospital-level characteristics and regional economic factors with GA utilisation."
+     "text": "The purpose of this study was to compare the ultrasound-guided thoracic paravertebral block and erector spinae plane block as pain relief methods for adult patients who had elective open upper abdominal surgery."
     },
     {
      "label": "Methods",
-     "text": "A large-scale, real-world, multicentre retrospective cross-sectional study using multivariable logistic regression modelling."
+     "text": "A multicenter prospective observational study was conducted at Asella Teaching and Referral Hospital and Wolaita Sodo Comprehensive Specialized Hospital. Seventy-six patients undergoing elective open upper abdominal surgery were included."
     },
     {
      "label": "Results",
-     "text": "Of 36 537 CDs across 218 hospitals, 2857 (7.8%) received GA. The GA rate was significantly lower in specialised maternal hospitals than in general hospitals (4.9% vs. 9.5%, adjusted OR (aOR)=0.70, 95% CI 0.62 to 0.78, p<0.001)."
+     "text": "VAS scores were comparable at most time points, but ESPB showing a statistically significant difference at 12 h (p < 0.001) both at rest and during movement. The time to first rescue analgesia was significantly longer in the ESPB group than in the TPVB group (774.1 ± 25.73 min and…"
     },
     {
      "label": "Conclusion",
-     "text": "Hospital-level factors and regional economic status are associated with GA utilisation in CDs in Central China. Establishment of dedicated obstetric anaesthesia teams, educational strategies and interdisciplinary labour management is recommended."
+     "text": "In this study, ESPB was associated with a longer time to first rescue analgesia and reduced diclofenac consumption compared with TPVB, while overall pain scores remained comparable. Both techniques appear effective and safe, but the modest magnitude of differences and the observational design suggest that…"
     },
     {
      "label": "Source",
-     "text": "BMJ open · Dec 2026\npubmed.ncbi.nlm.nih.gov/43193151"
+     "text": "Pain research & management · 10 2026\npubmed.ncbi.nlm.nih.gov/43196396"
+    }
+   ],
+   "viz": {
+    "level": 3,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false,
+     "arms": [
+      "Ultrasound-Guided Thoracic Paravertebral",
+      "Erector Spinae Plane Block"
+     ]
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "BMC anesthesiology",
+   "date": "Sep 2026",
+   "title_en": "",
+   "title_he": "Anesthetic management for surgical treatment of Abernethy malformation: a case report.",
+   "summary_he": "Abernethy malformation is a rare congenital extrahepatic portosystemic shunt in which portal venous blood bypasses the liver and drains into the systemic circulation. As no specific indication for continuous intraoperative echocardiography was identified, TEE was considered but was not required. Temporary shunt occlusion increased portal pressure only from 17 to 19 mmHg and improved intrahepatic portal and hepatic parenchymal opacification, supporting definitive ligation.",
+   "bottom_line_he": "This case illustrates a physiology-based anesthetic approach to the interacting challenges of severely limited oxygen-delivery reserve and abrupt portal-systemic flow redistribution during closure of a giant high-flow portosystemic shunt.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43193885/",
+   "video": [
+    "Original study · BMC anesthesiology",
+    "Preoperative transthoracic echocardiography showed normal right ventricular size and systolic function and a low echocardiographic probability of pulmonary…",
+    "As no specific indication for continuous intraoperative echocardiography was identified, TEE was considered but was not required.",
+    "Temporary shunt occlusion increased portal pressure only from 17 to 19 mmHg and improved intrahepatic portal and hepatic parenchymal opacification, supporting definitive…",
+    "This case illustrates a physiology-based anesthetic approach to the interacting challenges of severely limited oxygen-delivery reserve and abrupt portal-systemic flow redistribution during…"
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Anesthetic management for surgical treatment of Abernethy malformation: a case report."
+    },
+    {
+     "label": "Aim",
+     "text": "Preoperative transthoracic echocardiography showed normal right ventricular size and systolic function and a low echocardiographic probability of pulmonary hypertension."
+    },
+    {
+     "label": "Methods",
+     "text": "As no specific indication for continuous intraoperative echocardiography was identified, TEE was considered but was not required."
+    },
+    {
+     "label": "Results",
+     "text": "Temporary shunt occlusion increased portal pressure only from 17 to 19 mmHg and improved intrahepatic portal and hepatic parenchymal opacification, supporting definitive ligation. During the procedure, 1,000 mL of crystalloid and 260 mL of washed salvaged red cells were administered; no rescue fluid boluses or vasoactive agents were required."
+    },
+    {
+     "label": "Conclusion",
+     "text": "This case illustrates a physiology-based anesthetic approach to the interacting challenges of severely limited oxygen-delivery reserve and abrupt portal-systemic flow redistribution during closure of a giant high-flow portosystemic shunt."
+    },
+    {
+     "label": "Source",
+     "text": "BMC anesthesiology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43193885"
     }
    ],
    "viz": {
     "level": 4,
     "methods": {
      "studies": null,
-     "n": 537,
+     "n": null,
      "rct": false
     },
-    "res": {
-     "bars": [
-      4.9,
-      9.5
-     ],
-     "effect": {
-      "kind": "AOR",
-      "est": 4.2,
-      "lo": 3.8,
-      "hi": 4.65
-     }
-    },
-    "verdict": "positive"
+    "res": {},
+    "verdict": "caution"
    }
   },
   {
@@ -341,112 +437,6 @@
      "rct": false
     },
     "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Review",
-   "journal": "Aesthetic plastic surgery",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Lipedema and Hypermobility Spectrum Disorders: Clinical Overlap, Stromal Dysfunction, Surgical Implications, and Perioperative Considerations.",
-   "summary_he": "Lipedema and hypermobility spectrum disorders (HSD) and hypermobile Ehlers-Danlos syndrome (hEDS) have traditionally been considered distinct conditions: the former primarily associated with subcutaneous adipose tissue and the latter with connective tissue laxity and joint instability. Emerging evidence independently identifies extracellular matrix remodeling, altered mechanotransduction, microvascular alterations, and other tissue-level abnormalities within these conditions.",
-   "bottom_line_he": "We propose a hypothesis-generating interpretative model in which partially convergent alterations of the stromal microenvironment may contribute to distinct but clinically overlapping phenotypes: instability and laxity in hypermobility disorders, and proliferation, fibrosis, and altered tissue distribution in lipedema.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43199623/",
-   "video": [
-    "Review · Aesthetic plastic surgery",
-    "However, both conditions exhibit multisystem manifestations that are not fully explained by current models and show several areas…",
-    "Emerging evidence independently identifies extracellular matrix remodeling, altered mechanotransduction, microvascular alterations, and other tissue-level abnormalities within these conditions.",
-    "We propose a hypothesis-generating interpretative model in which partially convergent alterations of the stromal microenvironment may contribute to distinct but clinically overlapping…"
-   ],
-   "slides": [
-    {
-     "label": "Review",
-     "text": "Lipedema and Hypermobility Spectrum Disorders: Clinical Overlap, Stromal Dysfunction, Surgical Implications, and Perioperative Considerations."
-    },
-    {
-     "label": "Aim",
-     "text": "However, both conditions exhibit multisystem manifestations that are not fully explained by current models and show several areas of clinical, functional, and tissue-level overlap."
-    },
-    {
-     "label": "Results",
-     "text": "Emerging evidence independently identifies extracellular matrix remodeling, altered mechanotransduction, microvascular alterations, and other tissue-level abnormalities within these conditions. Although some of these findings appear convergent, current evidence does not establish a shared biological mechanism."
-    },
-    {
-     "label": "Conclusion",
-     "text": "We propose a hypothesis-generating interpretative model in which partially convergent alterations of the stromal microenvironment may contribute to distinct but clinically overlapping phenotypes: instability and laxity in hypermobility disorders, and proliferation, fibrosis, and altered tissue distribution in lipedema. This model should not be interpreted as…"
-    },
-    {
-     "label": "Source",
-     "text": "Aesthetic plastic surgery · Dec 2026\npubmed.ncbi.nlm.nih.gov/43199623"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Review",
-   "journal": "Anaesthesia, critical care & pain medicine",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "The application of Artificial Neural Networks in Anaesthesia: A Systematic Review.",
-   "summary_he": "Artificial neural networks (ANNs) have increasingly been explored in the context of anesthetic intraoperative applications. A systematic search of CINAHL, MEDLINE, Embase, and the Cochrane Library was conducted between August 10th and 20th, 2024. Included models addressed depth of anaesthesia (DoA) (71.3%), automated propofol administration (28.6%), and complication prediction (7.1%).",
-   "bottom_line_he": "ANNs exhibited promise in intraoperative anesthetic applications, with predictive performance often matching or modestly exceeding conventional methods.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43198700/",
-   "video": [
-    "Review · Anaesthesia, critical care & pain medicine",
-    "The purpose of this systematic review was to determine the use cases, performance, functional redundancy, and translational challenges…",
-    "A systematic search of CINAHL, MEDLINE, Embase, and the Cochrane Library was conducted between August 10th and 20th,…",
-    "Included models addressed depth of anaesthesia (DoA) (71.3%), automated propofol administration (28.6%), and complication prediction (7.1%).",
-    "ANNs exhibited promise in intraoperative anesthetic applications, with predictive performance often matching or modestly exceeding conventional methods."
-   ],
-   "slides": [
-    {
-     "label": "Review",
-     "text": "The application of Artificial Neural Networks in Anaesthesia: A Systematic Review."
-    },
-    {
-     "label": "Aim",
-     "text": "The purpose of this systematic review was to determine the use cases, performance, functional redundancy, and translational challenges of ANNs in intraoperative anesthetic settings."
-    },
-    {
-     "label": "Methods",
-     "text": "A systematic search of CINAHL, MEDLINE, Embase, and the Cochrane Library was conducted between August 10th and 20th, 2024. Studies met the inclusion criteria if novel or substantively altered neural network architecture was used in intraoperative anesthetic use cases."
-    },
-    {
-     "label": "Results",
-     "text": "Fourteen studies met our inclusion criteria. Included models addressed depth of anaesthesia (DoA) (71.3%), automated propofol administration (28.6%), and complication prediction (7.1%)."
-    },
-    {
-     "label": "Conclusion",
-     "text": "ANNs exhibited promise in intraoperative anesthetic applications, with predictive performance often matching or modestly exceeding conventional methods. Translational barriers, however, continue to persist."
-    },
-    {
-     "label": "Source",
-     "text": "Anaesthesia, critical care & pain medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43198700"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {
-     "bars": [
-      90.1,
-      100
-     ]
-    },
     "verdict": "positive"
    }
   }
