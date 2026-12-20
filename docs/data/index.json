@@ -1,61 +1,61 @@
 {
- "at": "2026-12-19T08:32:58.846Z",
+ "at": "2026-12-20T08:36:59.188Z",
  "fields": [
   {
    "id": "anesthesia",
    "he": "הרדמה",
    "count": 8,
    "top": {
-    "type": "Systematic review",
-    "journal": "Journal of orthopaedic surgery and research",
-    "date": "Sep 2026",
+    "type": "Meta-analysis",
+    "journal": "Medicine",
+    "date": "Dec 2026",
     "title_en": "",
-    "title_he": "Balancing neurological safety and patient psychology in percutaneous endoscopic lumbar discectomy: a comparison of three anesthetic modalities.",
-    "summary_he": "Percutaneous endoscopic lumbar discectomy (PELD) is standard for lumbar disc herniation, but the optimal anesthesia-local (LA), general (GA), or epidural (EA)-remains controversial. Six databases were comprehensively searched up to June 1, 2026, strictly for randomized controlled trials (RCTs) comparing LA, GA, and EA in PELD. Seventeen RCTs comprising 1682 patients were included.",
-    "bottom_line_he": "Based on current indirect evidence, EA appears to provide a highly favorable balance for PELD, offering potential advantages in perioperative analgesia, accelerated functional recovery, and psychological protection.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43207039/",
+    "title_he": "Multimedia interventions for perioperative anxiety: A systematic review and meta-analysis.",
+    "summary_he": "The perioperative period is a time of heightened anxiety for many patients. Randomized controlled trials were identified through searches of PubMed, Embase, and the Cochrane Library from inception to March 31st, 2023. Fifteen studies included 1283 adults and 576 pediatric patients.",
+    "bottom_line_he": "Multimedia-based educational videos may reduce anxiety scores in adults before anesthesia, although the clinical importance of the pooled differences remains uncertain.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210594/",
     "video": [
-     "Systematic review · Journal of orthopaedic surgery and research",
-     "This network meta-analysis systematically evaluated their comparative efficacy, safety, and patient-reported psychological outcomes.",
-     "Six databases were comprehensively searched up to June 1, 2026, strictly for randomized controlled trials (RCTs) comparing LA,…",
-     "Seventeen RCTs comprising 1682 patients were included.",
-     "Based on current indirect evidence, EA appears to provide a highly favorable balance for PELD, offering potential advantages in perioperative analgesia, accelerated…"
+     "Meta-analysis · Medicine",
+     "The purpose of this systematic review and meta-analysis was to summarize the effects of multimedia interventions on perioperative…",
+     "Randomized controlled trials were identified through searches of PubMed, Embase, and the Cochrane Library from inception to March…",
+     "Fifteen studies included 1283 adults and 576 pediatric patients.",
+     "Multimedia-based educational videos may reduce anxiety scores in adults before anesthesia, although the clinical importance of the pooled differences remains uncertain."
     ],
     "slides": [
      {
-      "label": "Systematic review",
-      "text": "Balancing neurological safety and patient psychology in percutaneous endoscopic lumbar discectomy: a comparison of three anesthetic modalities."
+      "label": "Meta-analysis",
+      "text": "Multimedia interventions for perioperative anxiety: A systematic review and meta-analysis."
      },
      {
       "label": "Aim",
-      "text": "This network meta-analysis systematically evaluated their comparative efficacy, safety, and patient-reported psychological outcomes."
+      "text": "The purpose of this systematic review and meta-analysis was to summarize the effects of multimedia interventions on perioperative anxiety in patients receiving anesthesia."
      },
      {
       "label": "Methods",
-      "text": "Six databases were comprehensively searched up to June 1, 2026, strictly for randomized controlled trials (RCTs) comparing LA, GA, and EA in PELD. Key endpoints included functional recovery (ODI), pain (VAS), operative time, complications, and positive anesthesia experience."
+      "text": "Randomized controlled trials were identified through searches of PubMed, Embase, and the Cochrane Library from inception to March 31st, 2023. Random-effects meta-analyses were conducted separately by patient population, anxiety assessment instrument, and assessment time point."
      },
      {
       "label": "Results",
-      "text": "Seventeen RCTs comprising 1682 patients were included. The network geometry lacked a closed loop, relying on indirect comparisons between GA and EA."
+      "text": "Fifteen studies included 1283 adults and 576 pediatric patients. No statistically significant difference was observed in pediatric anxiety scores in the waiting or holding area (2 trials, WMD=-10.08, 95%CI - 20.75 to 0.59, P = .06, I2 = 77%)."
      },
      {
       "label": "Conclusion",
-      "text": "Based on current indirect evidence, EA appears to provide a highly favorable balance for PELD, offering potential advantages in perioperative analgesia, accelerated functional recovery, and psychological protection. While LA remains the gold standard for high-risk cases requiring neurological feedback, it requires rigorous multimodal analgesic management…"
+      "text": "Multimedia-based educational videos may reduce anxiety scores in adults before anesthesia, although the clinical importance of the pooled differences remains uncertain. Evidence for pediatric patients in the waiting or holding area and before anesthesia remains inconclusive."
      },
      {
       "label": "Source",
-      "text": "Journal of orthopaedic surgery and research · Sep 2026\npubmed.ncbi.nlm.nih.gov/43207039"
+      "text": "Medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43210594"
      }
     ],
     "viz": {
      "level": 1,
      "methods": {
-      "studies": null,
-      "n": 1682,
+      "studies": 2,
+      "n": 1283,
       "rct": false
      },
      "res": {
-      "big": "98.4%"
+      "big": "77%"
      },
      "verdict": "caution"
     }

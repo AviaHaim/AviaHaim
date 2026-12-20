@@ -1,58 +1,58 @@
 {
- "at": "2026-12-19T08:32:58.846Z",
+ "at": "2026-12-20T08:36:59.188Z",
  "field": "הרדמה",
  "items": [
   {
-   "type": "Systematic review",
-   "journal": "Journal of orthopaedic surgery and research",
-   "date": "Sep 2026",
+   "type": "Meta-analysis",
+   "journal": "Medicine",
+   "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Balancing neurological safety and patient psychology in percutaneous endoscopic lumbar discectomy: a comparison of three anesthetic modalities.",
-   "summary_he": "Percutaneous endoscopic lumbar discectomy (PELD) is standard for lumbar disc herniation, but the optimal anesthesia-local (LA), general (GA), or epidural (EA)-remains controversial. Six databases were comprehensively searched up to June 1, 2026, strictly for randomized controlled trials (RCTs) comparing LA, GA, and EA in PELD. Seventeen RCTs comprising 1682 patients were included.",
-   "bottom_line_he": "Based on current indirect evidence, EA appears to provide a highly favorable balance for PELD, offering potential advantages in perioperative analgesia, accelerated functional recovery, and psychological protection.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43207039/",
+   "title_he": "Multimedia interventions for perioperative anxiety: A systematic review and meta-analysis.",
+   "summary_he": "The perioperative period is a time of heightened anxiety for many patients. Randomized controlled trials were identified through searches of PubMed, Embase, and the Cochrane Library from inception to March 31st, 2023. Fifteen studies included 1283 adults and 576 pediatric patients.",
+   "bottom_line_he": "Multimedia-based educational videos may reduce anxiety scores in adults before anesthesia, although the clinical importance of the pooled differences remains uncertain.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210594/",
    "video": [
-    "Systematic review · Journal of orthopaedic surgery and research",
-    "This network meta-analysis systematically evaluated their comparative efficacy, safety, and patient-reported psychological outcomes.",
-    "Six databases were comprehensively searched up to June 1, 2026, strictly for randomized controlled trials (RCTs) comparing LA,…",
-    "Seventeen RCTs comprising 1682 patients were included.",
-    "Based on current indirect evidence, EA appears to provide a highly favorable balance for PELD, offering potential advantages in perioperative analgesia, accelerated…"
+    "Meta-analysis · Medicine",
+    "The purpose of this systematic review and meta-analysis was to summarize the effects of multimedia interventions on perioperative…",
+    "Randomized controlled trials were identified through searches of PubMed, Embase, and the Cochrane Library from inception to March…",
+    "Fifteen studies included 1283 adults and 576 pediatric patients.",
+    "Multimedia-based educational videos may reduce anxiety scores in adults before anesthesia, although the clinical importance of the pooled differences remains uncertain."
    ],
    "slides": [
     {
-     "label": "Systematic review",
-     "text": "Balancing neurological safety and patient psychology in percutaneous endoscopic lumbar discectomy: a comparison of three anesthetic modalities."
+     "label": "Meta-analysis",
+     "text": "Multimedia interventions for perioperative anxiety: A systematic review and meta-analysis."
     },
     {
      "label": "Aim",
-     "text": "This network meta-analysis systematically evaluated their comparative efficacy, safety, and patient-reported psychological outcomes."
+     "text": "The purpose of this systematic review and meta-analysis was to summarize the effects of multimedia interventions on perioperative anxiety in patients receiving anesthesia."
     },
     {
      "label": "Methods",
-     "text": "Six databases were comprehensively searched up to June 1, 2026, strictly for randomized controlled trials (RCTs) comparing LA, GA, and EA in PELD. Key endpoints included functional recovery (ODI), pain (VAS), operative time, complications, and positive anesthesia experience."
+     "text": "Randomized controlled trials were identified through searches of PubMed, Embase, and the Cochrane Library from inception to March 31st, 2023. Random-effects meta-analyses were conducted separately by patient population, anxiety assessment instrument, and assessment time point."
     },
     {
      "label": "Results",
-     "text": "Seventeen RCTs comprising 1682 patients were included. The network geometry lacked a closed loop, relying on indirect comparisons between GA and EA."
+     "text": "Fifteen studies included 1283 adults and 576 pediatric patients. No statistically significant difference was observed in pediatric anxiety scores in the waiting or holding area (2 trials, WMD=-10.08, 95%CI - 20.75 to 0.59, P = .06, I2 = 77%)."
     },
     {
      "label": "Conclusion",
-     "text": "Based on current indirect evidence, EA appears to provide a highly favorable balance for PELD, offering potential advantages in perioperative analgesia, accelerated functional recovery, and psychological protection. While LA remains the gold standard for high-risk cases requiring neurological feedback, it requires rigorous multimodal analgesic management…"
+     "text": "Multimedia-based educational videos may reduce anxiety scores in adults before anesthesia, although the clinical importance of the pooled differences remains uncertain. Evidence for pediatric patients in the waiting or holding area and before anesthesia remains inconclusive."
     },
     {
      "label": "Source",
-     "text": "Journal of orthopaedic surgery and research · Sep 2026\npubmed.ncbi.nlm.nih.gov/43207039"
+     "text": "Medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43210594"
     }
    ],
    "viz": {
     "level": 1,
     "methods": {
-     "studies": null,
-     "n": 1682,
+     "studies": 2,
+     "n": 1283,
      "rct": false
     },
     "res": {
-     "big": "98.4%"
+     "big": "77%"
     },
     "verdict": "caution"
    }
@@ -108,6 +108,61 @@
     },
     "res": {},
     "verdict": "positive"
+   }
+  },
+  {
+   "type": "Systematic review",
+   "journal": "Journal of orthopaedic surgery and research",
+   "date": "Sep 2026",
+   "title_en": "",
+   "title_he": "Balancing neurological safety and patient psychology in percutaneous endoscopic lumbar discectomy: a comparison of three anesthetic modalities.",
+   "summary_he": "Percutaneous endoscopic lumbar discectomy (PELD) is standard for lumbar disc herniation, but the optimal anesthesia-local (LA), general (GA), or epidural (EA)-remains controversial. Six databases were comprehensively searched up to June 1, 2026, strictly for randomized controlled trials (RCTs) comparing LA, GA, and EA in PELD. Seventeen RCTs comprising 1682 patients were included.",
+   "bottom_line_he": "Based on current indirect evidence, EA appears to provide a highly favorable balance for PELD, offering potential advantages in perioperative analgesia, accelerated functional recovery, and psychological protection.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43207039/",
+   "video": [
+    "Systematic review · Journal of orthopaedic surgery and research",
+    "This network meta-analysis systematically evaluated their comparative efficacy, safety, and patient-reported psychological outcomes.",
+    "Six databases were comprehensively searched up to June 1, 2026, strictly for randomized controlled trials (RCTs) comparing LA,…",
+    "Seventeen RCTs comprising 1682 patients were included.",
+    "Based on current indirect evidence, EA appears to provide a highly favorable balance for PELD, offering potential advantages in perioperative analgesia, accelerated…"
+   ],
+   "slides": [
+    {
+     "label": "Systematic review",
+     "text": "Balancing neurological safety and patient psychology in percutaneous endoscopic lumbar discectomy: a comparison of three anesthetic modalities."
+    },
+    {
+     "label": "Aim",
+     "text": "This network meta-analysis systematically evaluated their comparative efficacy, safety, and patient-reported psychological outcomes."
+    },
+    {
+     "label": "Methods",
+     "text": "Six databases were comprehensively searched up to June 1, 2026, strictly for randomized controlled trials (RCTs) comparing LA, GA, and EA in PELD. Key endpoints included functional recovery (ODI), pain (VAS), operative time, complications, and positive anesthesia experience."
+    },
+    {
+     "label": "Results",
+     "text": "Seventeen RCTs comprising 1682 patients were included. The network geometry lacked a closed loop, relying on indirect comparisons between GA and EA."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Based on current indirect evidence, EA appears to provide a highly favorable balance for PELD, offering potential advantages in perioperative analgesia, accelerated functional recovery, and psychological protection. While LA remains the gold standard for high-risk cases requiring neurological feedback, it requires rigorous multimodal analgesic management…"
+    },
+    {
+     "label": "Source",
+     "text": "Journal of orthopaedic surgery and research · Sep 2026\npubmed.ncbi.nlm.nih.gov/43207039"
+    }
+   ],
+   "viz": {
+    "level": 1,
+    "methods": {
+     "studies": null,
+     "n": 1682,
+     "rct": false
+    },
+    "res": {
+     "big": "98.4%"
+    },
+    "verdict": "caution"
    }
   },
   {
@@ -169,59 +224,6 @@
   },
   {
    "type": "Randomized trial",
-   "journal": "Annali italiani di chirurgia",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Optimizing Regional Analgesia in Laparoscopic Sleeve Gastrectomy: A Prospective Randomized Trial Comparing Erector Spinae Plane Block With Quadratus Lumborum Block.",
-   "summary_he": "To compare the feasibility, analgesic efficacy, and recovery-related value of erector spinae plane block (ESPB) and quadratus lumborum block (QLB) in laparoscopic sleeve gastrectomy (LSG). This single-center, prospective, randomized controlled study enrolled 108 patients with obesity who were scheduled for elective LSG. The block procedure time was shorter in the ESPB group than in the QLB group (p 0.05).",
-   "bottom_line_he": "ESPB demonstrated good procedural feasibility in LSG and was associated with better early analgesia and a more favorable early recovery profile.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43194727/",
-   "video": [
-    "Randomized trial · Annali italiani di chirurgia",
-    "To compare the feasibility, analgesic efficacy, and recovery-related value of erector spinae plane block (ESPB) and quadratus lumborum…",
-    "This single-center, prospective, randomized controlled study enrolled 108 patients with obesity who were scheduled for elective LSG.",
-    "The block procedure time was shorter in the ESPB group than in the QLB group (p 0.05).",
-    "ESPB demonstrated good procedural feasibility in LSG and was associated with better early analgesia and a more favorable early recovery profile."
-   ],
-   "slides": [
-    {
-     "label": "Randomized trial",
-     "text": "Optimizing Regional Analgesia in Laparoscopic Sleeve Gastrectomy: A Prospective Randomized Trial Comparing Erector Spinae Plane Block With Quadratus Lumborum Block."
-    },
-    {
-     "label": "Aim",
-     "text": "To compare the feasibility, analgesic efficacy, and recovery-related value of erector spinae plane block (ESPB) and quadratus lumborum block (QLB) in laparoscopic sleeve gastrectomy (LSG)."
-    },
-    {
-     "label": "Methods",
-     "text": "This single-center, prospective, randomized controlled study enrolled 108 patients with obesity who were scheduled for elective LSG. They were randomly assigned to an ESPB group or a QLB group, with 54 patients in each group."
-    },
-    {
-     "label": "Results",
-     "text": "The block procedure time was shorter in the ESPB group than in the QLB group (p 0.05). No severe block-related complications or clinical manifestations suggestive of local anesthetic systemic toxicity (LAST) were observed in either group."
-    },
-    {
-     "label": "Conclusion",
-     "text": "ESPB demonstrated good procedural feasibility in LSG and was associated with better early analgesia and a more favorable early recovery profile. It can be considered a feasible option within multimodal analgesia for bariatric surgery."
-    },
-    {
-     "label": "Source",
-     "text": "Annali italiani di chirurgia · Dec 2026\npubmed.ncbi.nlm.nih.gov/43194727"
-    }
-   ],
-   "viz": {
-    "level": 2,
-    "methods": {
-     "studies": null,
-     "n": 108,
-     "rct": true
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Randomized trial",
    "journal": "BMC anesthesiology",
    "date": "Sep 2026",
    "title_en": "",
@@ -279,165 +281,170 @@
   },
   {
    "type": "Original study",
-   "journal": "Pain research & management",
-   "date": "10 2026",
-   "title_en": "",
-   "title_he": "Comparative Effectiveness of Ultrasound-Guided Thoracic Paravertebral Block Versus Erector Spinae Plane Block for Postoperative Analgesia in Open Upper Abdominal Surgery: A Multicenter Prospective Observational Study in Ethiopia.",
-   "summary_he": "Managing postoperative pain is an important part of perioperative care because untreated pain can have serious effects on the patients' physical, psychological well-being, and functional recovery. A multicenter prospective observational study was conducted at Asella Teaching and Referral Hospital and Wolaita Sodo Comprehensive Specialized Hospital. VAS scores were comparable at most time points, but ESPB showing a statistically significant difference at 12 h (p < 0.001) both at rest and during movement.",
-   "bottom_line_he": "In this study, ESPB was associated with a longer time to first rescue analgesia and reduced diclofenac consumption compared with TPVB, while overall pain scores remained comparable.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43196396/",
-   "video": [
-    "Original study · Pain research & management",
-    "The purpose of this study was to compare the ultrasound-guided thoracic paravertebral block and erector spinae plane block…",
-    "A multicenter prospective observational study was conducted at Asella Teaching and Referral Hospital and Wolaita Sodo Comprehensive Specialized…",
-    "VAS scores were comparable at most time points, but ESPB showing a statistically significant difference at 12 h (p < 0.001) both…",
-    "In this study, ESPB was associated with a longer time to first rescue analgesia and reduced diclofenac consumption compared with TPVB, while…"
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Comparative Effectiveness of Ultrasound-Guided Thoracic Paravertebral Block Versus Erector Spinae Plane Block for Postoperative Analgesia in Open Upper Abdominal Surgery: A Multicenter Prospective Observational Study in Ethiopia."
-    },
-    {
-     "label": "Aim",
-     "text": "The purpose of this study was to compare the ultrasound-guided thoracic paravertebral block and erector spinae plane block as pain relief methods for adult patients who had elective open upper abdominal surgery."
-    },
-    {
-     "label": "Methods",
-     "text": "A multicenter prospective observational study was conducted at Asella Teaching and Referral Hospital and Wolaita Sodo Comprehensive Specialized Hospital. Seventy-six patients undergoing elective open upper abdominal surgery were included."
-    },
-    {
-     "label": "Results",
-     "text": "VAS scores were comparable at most time points, but ESPB showing a statistically significant difference at 12 h (p < 0.001) both at rest and during movement. The time to first rescue analgesia was significantly longer in the ESPB group than in the TPVB group (774.1 ± 25.73 min and…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "In this study, ESPB was associated with a longer time to first rescue analgesia and reduced diclofenac consumption compared with TPVB, while overall pain scores remained comparable. Both techniques appear effective and safe, but the modest magnitude of differences and the observational design suggest that…"
-    },
-    {
-     "label": "Source",
-     "text": "Pain research & management · 10 2026\npubmed.ncbi.nlm.nih.gov/43196396"
-    }
-   ],
-   "viz": {
-    "level": 3,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false,
-     "arms": [
-      "Ultrasound-Guided Thoracic Paravertebral",
-      "Erector Spinae Plane Block"
-     ]
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Original study",
    "journal": "BMC anesthesiology",
    "date": "Sep 2026",
    "title_en": "",
-   "title_he": "Anesthetic management for surgical treatment of Abernethy malformation: a case report.",
-   "summary_he": "Abernethy malformation is a rare congenital extrahepatic portosystemic shunt in which portal venous blood bypasses the liver and drains into the systemic circulation. As no specific indication for continuous intraoperative echocardiography was identified, TEE was considered but was not required. Temporary shunt occlusion increased portal pressure only from 17 to 19 mmHg and improved intrahepatic portal and hepatic parenchymal opacification, supporting definitive ligation.",
-   "bottom_line_he": "This case illustrates a physiology-based anesthetic approach to the interacting challenges of severely limited oxygen-delivery reserve and abrupt portal-systemic flow redistribution during closure of a giant high-flow portosystemic shunt.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43193885/",
+   "title_he": "Anesthesia-related fear in adult surgical patients: prevalence, severity, and predictors in a multicenter cross-sectional study.",
+   "summary_he": "Anesthesia-related fear (ARF) is a clinically meaningful but poorly understood issue that can affect how patients do before, during, and after surgery. Between December 2023 and February 2024, we conducted a cross-sectional study at two teaching hospitals in Tehran (Modarres and Imam Hossein). Of 550 patients approached, 426 completed the study (response rate 90.7%).",
+   "bottom_line_he": "ARF is common among Iranian surgical patients.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43206714/",
    "video": [
     "Original study · BMC anesthesiology",
-    "Preoperative transthoracic echocardiography showed normal right ventricular size and systolic function and a low echocardiographic probability of pulmonary…",
-    "As no specific indication for continuous intraoperative echocardiography was identified, TEE was considered but was not required.",
-    "Temporary shunt occlusion increased portal pressure only from 17 to 19 mmHg and improved intrahepatic portal and hepatic parenchymal opacification, supporting definitive…",
-    "This case illustrates a physiology-based anesthetic approach to the interacting challenges of severely limited oxygen-delivery reserve and abrupt portal-systemic flow redistribution during…"
+    "This study looked at how common ARF is among adults having elective surgery in Iran and what factors…",
+    "Between December 2023 and February 2024, we conducted a cross-sectional study at two teaching hospitals in Tehran (Modarres…",
+    "Of 550 patients approached, 426 completed the study (response rate 90.7%).",
+    "ARF is common among Iranian surgical patients."
    ],
    "slides": [
     {
      "label": "Original study",
-     "text": "Anesthetic management for surgical treatment of Abernethy malformation: a case report."
+     "text": "Anesthesia-related fear in adult surgical patients: prevalence, severity, and predictors in a multicenter cross-sectional study."
     },
     {
      "label": "Aim",
-     "text": "Preoperative transthoracic echocardiography showed normal right ventricular size and systolic function and a low echocardiographic probability of pulmonary hypertension."
+     "text": "This study looked at how common ARF is among adults having elective surgery in Iran and what factors predict it."
     },
     {
      "label": "Methods",
-     "text": "As no specific indication for continuous intraoperative echocardiography was identified, TEE was considered but was not required."
+     "text": "Between December 2023 and February 2024, we conducted a cross-sectional study at two teaching hospitals in Tehran (Modarres and Imam Hossein). We enrolled 426 patients aged 18 or older who were scheduled for elective surgery."
     },
     {
      "label": "Results",
-     "text": "Temporary shunt occlusion increased portal pressure only from 17 to 19 mmHg and improved intrahepatic portal and hepatic parenchymal opacification, supporting definitive ligation. During the procedure, 1,000 mL of crystalloid and 260 mL of washed salvaged red cells were administered; no rescue fluid boluses or vasoactive agents were required."
+     "text": "Of 550 patients approached, 426 completed the study (response rate 90.7%). The average age was 45.3 ± 15.2 years; 54.7% were female."
     },
     {
      "label": "Conclusion",
-     "text": "This case illustrates a physiology-based anesthetic approach to the interacting challenges of severely limited oxygen-delivery reserve and abrupt portal-systemic flow redistribution during closure of a giant high-flow portosystemic shunt."
+     "text": "ARF is common among Iranian surgical patients. Higher anxiety scores, poorer physical status, being female, and being younger all independently predicted more severe fear."
     },
     {
      "label": "Source",
-     "text": "BMC anesthesiology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43193885"
+     "text": "BMC anesthesiology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43206714"
     }
    ],
    "viz": {
     "level": 4,
     "methods": {
      "studies": null,
-     "n": null,
+     "n": 426,
      "rct": false
     },
-    "res": {},
-    "verdict": "caution"
+    "res": {
+     "effect": {
+      "kind": "OR",
+      "est": 1.14,
+      "lo": 1.1,
+      "hi": 1.19
+     }
+    },
+    "verdict": "positive"
    }
   },
   {
-   "type": "Original study",
-   "journal": "Molecular genetics and metabolism",
+   "type": "Review",
+   "journal": "Journal of gastrointestinal cancer",
    "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Peri-anesthetic management of children and young adults with mucopolysaccharidosis: French national consensus endorsed by the national reference center for inherited metabolic diseases.",
-   "summary_he": "Patients with mucopolysaccharidoses (MPS) are at exceptional anesthetic risk owing to progressive airway obstruction, skeletal dysplasia, and cardiopulmonary disease. A multidisciplinary task force of anesthesiologists, Ear, Nose and Throat (ENT) surgeons, intensivists, neurologists and metabolic specialists from the French Reference Network for MPS conducted a structured literature review (MEDLINE, Embase) and an iterative expert-consensus process. The consensus recommends systematic pre-anesthetic assessments (ENT fibroscopy, difficult airway assessment, airway and thoracic imaging, cardiopulmonary evaluation), prioritizes indirect airway techniques, and proposes ENT presence during induction and extubation.",
-   "bottom_line_he": "These national recommendations aim to harmonize and improve anesthetic safety for patients with MPS in France.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43206284/",
+   "title_he": "Integrated Management with Oral Nutritional Supplements and Resistance Exercise for Non-Perioperative Gastric Cancer Patients with Coexisting Malnutrition and Sarcopenia: An Evidence Summary.",
+   "summary_he": "This study aims to systematically synthesize the evidence on the combined use of oral nutritional supplements (ONS) and resistance exercise (RE) for the management of coexisting malnutrition and sarcopenia in non-perioperative gastric cancer (GC) patients, with the goal of developing a standardized clinical protocol. Guided by the PIPOST framework, this study defined: Population-adult GC patients with malnutrition, sarcopenia, or the co-occurrence of both conditions (coexisting malnutrition and sarcopenia); Intervention-ONS + RE; Practitioners-multidisciplinary teams; Outcomes-nutritional/muscle metrics, clinical endpoints, cost-effectiveness; Settings-hospitals, communities, homes; Evidence types-guidelines, systematic reviews, RCTs, expert consensus, etc. A total of 56 articles were analyzed, comprising 10 guidelines, 19 expert consensus statements, 12 systematic reviews, 6 randomized controlled trials, 5 diagnostic studies, 2 quasi-experimental studies, and 2 cohort studies. 98 evidence statements were synthesized across six domains: Screening, Assessment, and Diagnosis; Decision on…",
+   "bottom_line_he": "This evidence summary indicates that ONS combined with RE is an evidence-supported core intervention for non-perioperative GC patients with coexisting malnutrition and sarcopenia; however, the supporting evidence derives predominantly from short-term studies, and several recommendations-particularly the monitoring intervals (Evidence 92-98)-rest…",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43203414/",
    "video": [
-    "Original study · Molecular genetics and metabolism",
-    "Despite the frequency of surgical interventions in these patients, no national guidelines have previously standardized peri-anesthetic management in…",
-    "A multidisciplinary task force of anesthesiologists, Ear, Nose and Throat (ENT) surgeons, intensivists, neurologists and metabolic specialists from…",
-    "The consensus recommends systematic pre-anesthetic assessments (ENT fibroscopy, difficult airway assessment, airway and thoracic imaging, cardiopulmonary evaluation), prioritizes indirect airway techniques, and…",
-    "These national recommendations aim to harmonize and improve anesthetic safety for patients with MPS in France."
+    "Review · Journal of gastrointestinal cancer",
+    "This study aims to systematically synthesize the evidence on the combined use of oral nutritional supplements (ONS) and…",
+    "Guided by the PIPOST framework, this study defined: Population-adult GC patients with malnutrition, sarcopenia, or the co-occurrence of…",
+    "A total of 56 articles were analyzed, comprising 10 guidelines, 19 expert consensus statements, 12 systematic reviews, 6 randomized controlled trials, 5…",
+    "This evidence summary indicates that ONS combined with RE is an evidence-supported core intervention for non-perioperative GC patients with coexisting malnutrition and…"
    ],
    "slides": [
     {
-     "label": "Original study",
-     "text": "Peri-anesthetic management of children and young adults with mucopolysaccharidosis: French national consensus endorsed by the national reference center for inherited metabolic diseases."
+     "label": "Review",
+     "text": "Integrated Management with Oral Nutritional Supplements and Resistance Exercise for Non-Perioperative Gastric Cancer Patients with Coexisting Malnutrition and Sarcopenia: An Evidence Summary."
     },
     {
      "label": "Aim",
-     "text": "Despite the frequency of surgical interventions in these patients, no national guidelines have previously standardized peri-anesthetic management in France."
+     "text": "This study aims to systematically synthesize the evidence on the combined use of oral nutritional supplements (ONS) and resistance exercise (RE) for the management of coexisting malnutrition and sarcopenia in non-perioperative gastric cancer (GC) patients, with the goal of developing…"
     },
     {
      "label": "Methods",
-     "text": "A multidisciplinary task force of anesthesiologists, Ear, Nose and Throat (ENT) surgeons, intensivists, neurologists and metabolic specialists from the French Reference Network for MPS conducted a structured literature review (MEDLINE, Embase) and an iterative expert-consensus process. The level of evidence supporting each recommendation was graded…"
+     "text": "Guided by the PIPOST framework, this study defined: Population-adult GC patients with malnutrition, sarcopenia, or the co-occurrence of both conditions (coexisting malnutrition and sarcopenia); Intervention-ONS + RE; Practitioners-multidisciplinary teams; Outcomes-nutritional/muscle metrics, clinical endpoints, cost-effectiveness; Settings-hospitals, communities, homes; Evidence types-guidelines, systematic reviews, RCTs, expert consensus, etc.…"
     },
     {
      "label": "Results",
-     "text": "The consensus recommends systematic pre-anesthetic assessments (ENT fibroscopy, difficult airway assessment, airway and thoracic imaging, cardiopulmonary evaluation), prioritizes indirect airway techniques, and proposes ENT presence during induction and extubation. It formalizes the use of multidisciplinary review meetings, recommends care centralization in expert centers, and specifies that, when peri-anesthetic risk outweighs…"
+     "text": "A total of 56 articles were analyzed, comprising 10 guidelines, 19 expert consensus statements, 12 systematic reviews, 6 randomized controlled trials, 5 diagnostic studies, 2 quasi-experimental studies, and 2 cohort studies. 98 evidence statements were synthesized across six domains: Screening, Assessment, and Diagnosis; Decision on ONS and RE Initiation Based…"
     },
     {
      "label": "Conclusion",
-     "text": "These national recommendations aim to harmonize and improve anesthetic safety for patients with MPS in France. They highlight the role of multidisciplinary coordination, structured preoperative evaluation, and institutional preparedness, and may serve as a model for future European consensus."
+     "text": "This evidence summary indicates that ONS combined with RE is an evidence-supported core intervention for non-perioperative GC patients with coexisting malnutrition and sarcopenia; however, the supporting evidence derives predominantly from short-term studies, and several recommendations-particularly the monitoring intervals (Evidence 92-98)-rest on expert consensus, while direct…"
     },
     {
      "label": "Source",
-     "text": "Molecular genetics and metabolism · Dec 2026\npubmed.ncbi.nlm.nih.gov/43206284"
+     "text": "Journal of gastrointestinal cancer · Dec 2026\npubmed.ncbi.nlm.nih.gov/43203414"
     }
    ],
    "viz": {
     "level": 4,
     "methods": {
-     "studies": null,
+     "studies": 5450,
      "n": null,
      "rct": false
     },
     "res": {},
     "verdict": "positive"
+   }
+  },
+  {
+   "type": "Review",
+   "journal": "Cureus",
+   "date": "Nov 2026",
+   "title_en": "",
+   "title_he": "Burden and Predictors of Perioperative Sepsis After Trauma and Emergency Surgery.",
+   "summary_he": "Sepsis is a leading cause of morbidity and death after major trauma and emergency surgery, but estimates of its prevalence and determinants are scattered across heterogeneous settings. This systematic review followed PRISMA 2020 and included 15 observational studies, of which 11 were included in the formal synthesis (adult trauma or surgical populations reporting sepsis arising after injury or surgery) and four as contextual evidence. In the formal synthesis, reported sepsis prevalence ranged from 0.1% after elective thyroidectomy to 10.2% in ICU-admitted polytrauma patients; in surgical ICU patients, severe sepsis was 6.6%, and septic shock was 12.7%.",
+   "bottom_line_he": "Evidence specific to trauma patients undergoing emergency surgery is limited and should be addressed by prospective studies using Sepsis-3 criteria.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43214995/",
+   "video": [
+    "Review · Cureus",
+    "Sepsis is a leading cause of morbidity and death after major trauma and emergency surgery, but estimates of…",
+    "This systematic review followed PRISMA 2020 and included 15 observational studies, of which 11 were included in the…",
+    "In the formal synthesis, reported sepsis prevalence ranged from 0.1% after elective thyroidectomy to 10.2% in ICU-admitted polytrauma patients; in surgical ICU…",
+    "Evidence specific to trauma patients undergoing emergency surgery is limited and should be addressed by prospective studies using Sepsis-3 criteria."
+   ],
+   "slides": [
+    {
+     "label": "Review",
+     "text": "Burden and Predictors of Perioperative Sepsis After Trauma and Emergency Surgery."
+    },
+    {
+     "label": "Aim",
+     "text": "Sepsis is a leading cause of morbidity and death after major trauma and emergency surgery, but estimates of its prevalence and determinants are scattered across heterogeneous settings."
+    },
+    {
+     "label": "Methods",
+     "text": "This systematic review followed PRISMA 2020 and included 15 observational studies, of which 11 were included in the formal synthesis (adult trauma or surgical populations reporting sepsis arising after injury or surgery) and four as contextual evidence."
+    },
+    {
+     "label": "Results",
+     "text": "In the formal synthesis, reported sepsis prevalence ranged from 0.1% after elective thyroidectomy to 10.2% in ICU-admitted polytrauma patients; in surgical ICU patients, severe sepsis was 6.6%, and septic shock was 12.7%. Among septic polytrauma patients, in-hospital mortality was 16.2%-22.0%, and sepsis after appendectomy was associated with 26.77-fold higher odds…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "Evidence specific to trauma patients undergoing emergency surgery is limited and should be addressed by prospective studies using Sepsis-3 criteria."
+    },
+    {
+     "label": "Source",
+     "text": "Cureus · Nov 2026\npubmed.ncbi.nlm.nih.gov/43214995"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": 15,
+     "n": null,
+     "rct": false
+    },
+    "res": {
+     "big": "0.1%"
+    },
+    "verdict": "caution"
    }
   }
  ]
