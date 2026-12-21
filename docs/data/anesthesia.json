@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T08:17:00.903Z",
+ "at": "2026-12-21T08:53:09.591Z",
  "field": "הרדמה",
  "items": [
   {
@@ -336,109 +336,95 @@
    }
   },
   {
-   "type": "Original study",
-   "journal": "Revista espanola de anestesiologia y reanimacion",
-   "date": "Dec 2026",
+   "type": "Review",
+   "journal": "Cureus",
+   "date": "Nov 2026",
    "title_en": "",
-   "title_he": "Ultrasonography versus anatomical landmark palpation for spinal anaesthesia in obese pregnant women undergoing caesarean delivery: A prospective comparative study.",
-   "summary_he": "Identifying the puncture site by anatomical landmark palpation can be challenging in pregnant women with obesity. A prospective comparative study was performed in 100 pregnant women with a body mass index ≥ 30 kg/m22 undergoing caesarean section under spinal anaesthesia. The ultrasonography group had a higher first-attempt puncture success rate (56 vs. 20%; RR, 2.45; 95% CI, 1.39-4.30; p < 0.001), fewer puncture attempts and needle redirections (p < 0.001), fewer rescue interventions (12 vs. 32%; p = 0.016), and a lower incidence of paraesthesia…",
-   "bottom_line_he": "Ultrasonography was associated with a higher first-attempt puncture success rate, fewer puncture attempts and needle redirections, and fewer rescue interventions, together with a lower incidence of paraesthesia and vascular puncture.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43216685/",
+   "title_he": "Burden and Predictors of Perioperative Sepsis After Trauma and Emergency Surgery.",
+   "summary_he": "Sepsis is a leading cause of morbidity and death after major trauma and emergency surgery, but estimates of its prevalence and determinants are scattered across heterogeneous settings. This systematic review followed PRISMA 2020 and included 15 observational studies, of which 11 were included in the formal synthesis (adult trauma or surgical populations reporting sepsis arising after injury or surgery) and four as contextual evidence. In the formal synthesis, reported sepsis prevalence ranged from 0.1% after elective thyroidectomy to 10.2% in ICU-admitted polytrauma patients; in surgical ICU patients, severe sepsis was 6.6%, and septic shock was 12.7%.",
+   "bottom_line_he": "Evidence specific to trauma patients undergoing emergency surgery is limited and should be addressed by prospective studies using Sepsis-3 criteria.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43214995/",
    "video": [
-    "Original study · Revista espanola de anestesiologia y reanimacion",
-    "Ultrasonography has been proposed as a technique to facilitate neuraxial access.",
-    "A prospective comparative study was performed in 100 pregnant women with a body mass index ≥ 30 kg/m22…",
-    "The ultrasonography group had a higher first-attempt puncture success rate (56 vs. 20%; RR, 2.45; 95% CI, 1.39-4.30; p < 0.001), fewer…",
-    "Ultrasonography was associated with a higher first-attempt puncture success rate, fewer puncture attempts and needle redirections, and fewer rescue interventions, together with…"
+    "Review · Cureus",
+    "Sepsis is a leading cause of morbidity and death after major trauma and emergency surgery, but estimates of…",
+    "This systematic review followed PRISMA 2020 and included 15 observational studies, of which 11 were included in the…",
+    "In the formal synthesis, reported sepsis prevalence ranged from 0.1% after elective thyroidectomy to 10.2% in ICU-admitted polytrauma patients; in surgical ICU…",
+    "Evidence specific to trauma patients undergoing emergency surgery is limited and should be addressed by prospective studies using Sepsis-3 criteria."
    ],
    "slides": [
     {
-     "label": "Original study",
-     "text": "Ultrasonography versus anatomical landmark palpation for spinal anaesthesia in obese pregnant women undergoing caesarean delivery: A prospective comparative study."
+     "label": "Review",
+     "text": "Burden and Predictors of Perioperative Sepsis After Trauma and Emergency Surgery."
     },
     {
      "label": "Aim",
-     "text": "Ultrasonography has been proposed as a technique to facilitate neuraxial access."
+     "text": "Sepsis is a leading cause of morbidity and death after major trauma and emergency surgery, but estimates of its prevalence and determinants are scattered across heterogeneous settings."
     },
     {
      "label": "Methods",
-     "text": "A prospective comparative study was performed in 100 pregnant women with a body mass index ≥ 30 kg/m22 undergoing caesarean section under spinal anaesthesia. Two groups were compared: ultrasonography (n = 50) and anatomical landmark palpation (n = 50)."
+     "text": "This systematic review followed PRISMA 2020 and included 15 observational studies, of which 11 were included in the formal synthesis (adult trauma or surgical populations reporting sepsis arising after injury or surgery) and four as contextual evidence."
     },
     {
      "label": "Results",
-     "text": "The ultrasonography group had a higher first-attempt puncture success rate (56 vs. 20%; RR, 2.45; 95% CI, 1.39-4.30; p < 0.001), fewer puncture attempts and needle redirections (p < 0.001), fewer rescue interventions (12 vs. 32%; p = 0.016), and a lower incidence of paraesthesia (2 vs. 16%; p =…"
+     "text": "In the formal synthesis, reported sepsis prevalence ranged from 0.1% after elective thyroidectomy to 10.2% in ICU-admitted polytrauma patients; in surgical ICU patients, severe sepsis was 6.6%, and septic shock was 12.7%. Among septic polytrauma patients, in-hospital mortality was 16.2%-22.0%, and sepsis after appendectomy was associated with 26.77-fold higher odds…"
     },
     {
      "label": "Conclusion",
-     "text": "Ultrasonography was associated with a higher first-attempt puncture success rate, fewer puncture attempts and needle redirections, and fewer rescue interventions, together with a lower incidence of paraesthesia and vascular puncture. Although ultrasonography was associated with longer total procedure and localization times, it was also associated…"
+     "text": "Evidence specific to trauma patients undergoing emergency surgery is limited and should be addressed by prospective studies using Sepsis-3 criteria."
     },
     {
      "label": "Source",
-     "text": "Revista espanola de anestesiologia y reanimacion · Dec 2026\npubmed.ncbi.nlm.nih.gov/43216685"
+     "text": "Cureus · Nov 2026\npubmed.ncbi.nlm.nih.gov/43214995"
     }
    ],
    "viz": {
     "level": 4,
     "methods": {
-     "studies": null,
-     "n": 50,
-     "rct": false,
-     "arms": [
-      "Ultrasonography",
-      "anatomical landmark palpation"
-     ]
+     "studies": 15,
+     "n": null,
+     "rct": false
     },
     "res": {
-     "effect": {
-      "kind": "RR",
-      "est": 2.45,
-      "lo": 1.39,
-      "hi": 4.3
-     }
+     "big": "0.1%"
     },
-    "verdict": "positive"
+    "verdict": "caution"
    }
   },
   {
-   "type": "Original study",
-   "journal": "BMC oral health",
+   "type": "Review",
+   "journal": "British journal of anaesthesia",
    "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Evaluation of the effect of computer-controlled Starpen automatic injection device versus traditional syringe on pain perception during nerve block anesthesia and extraction of mandibular primary molars: a randomized controlled trial.",
-   "summary_he": "Local anesthesia facilitates comfortable dental treatment; however, injection pain is a major contributor to anxiety and fear in pediatric patients. The study included 66 healthy children aged 6-8 years who required the extraction of mandibular primary molars. Pain scores measured by the Wong-Baker scale were significantly lower in the StarPen group during both injection (1.33 ± 1.71 vs. 5.15 ± 3.57; p < 0.0001) and extraction (1.82 ± 1.76 vs. 4.55 ± 3.33; p = 0.0004).",
-   "bottom_line_he": "The StarPen device was associated with lower pain perception than the conventional syringe during inferior alveolar nerve block injections and mandibular primary molar extractions.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43212517/",
+   "title_he": "Paediatric anaesthesia and developmental neurotoxicity: emerging mechanistic frameworks and human-relevant cerebral organoid models.",
+   "summary_he": "General anaesthesia is essential for many lifesaving and quality-of-life-improving procedures in neonates, infants, and children. Across species, early-life exposure to commonly used anaesthetics has been associated with neuronal apoptosis, impaired neurogenesis, altered dendritic and synaptic development, and later cognitive and behavioural abnormalities.",
+   "bottom_line_he": "These findings support an emerging mechanistic framework centred on epigenetic remodelling, mitochondrial dysfunction, tau phosphorylation, and neuroinflammation, which appear to interact and reinforce one another during brain maturation.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43212210/",
    "video": [
-    "Original study · BMC oral health",
-    "Accordingly, this study aims to evaluate the effect of the computer-controlled StarPen device versus the traditional syringe on…",
-    "The study included 66 healthy children aged 6-8 years who required the extraction of mandibular primary molars.",
-    "Pain scores measured by the Wong-Baker scale were significantly lower in the StarPen group during both injection (1.33 ± 1.71 vs. 5.15…",
-    "The StarPen device was associated with lower pain perception than the conventional syringe during inferior alveolar nerve block injections and mandibular primary…"
+    "Review · British journal of anaesthesia",
+    "General anaesthesia is essential for many lifesaving and quality-of-life-improving procedures in neonates, infants, and children.",
+    "Across species, early-life exposure to commonly used anaesthetics has been associated with neuronal apoptosis, impaired neurogenesis, altered dendritic and synaptic development, and…",
+    "These findings support an emerging mechanistic framework centred on epigenetic remodelling, mitochondrial dysfunction, tau phosphorylation, and neuroinflammation, which appear to interact and…"
    ],
    "slides": [
     {
-     "label": "Original study",
-     "text": "Evaluation of the effect of computer-controlled Starpen automatic injection device versus traditional syringe on pain perception during nerve block anesthesia and extraction of mandibular primary molars: a randomized controlled trial."
+     "label": "Review",
+     "text": "Paediatric anaesthesia and developmental neurotoxicity: emerging mechanistic frameworks and human-relevant cerebral organoid models."
     },
     {
      "label": "Aim",
-     "text": "Accordingly, this study aims to evaluate the effect of the computer-controlled StarPen device versus the traditional syringe on pain perception during inferior alveolar nerve block anesthesia and mandibular primary molar extraction."
-    },
-    {
-     "label": "Methods",
-     "text": "The study included 66 healthy children aged 6-8 years who required the extraction of mandibular primary molars. They were randomly allocated into two equal groups."
+     "text": "General anaesthesia is essential for many lifesaving and quality-of-life-improving procedures in neonates, infants, and children."
     },
     {
      "label": "Results",
-     "text": "Pain scores measured by the Wong-Baker scale were significantly lower in the StarPen group during both injection (1.33 ± 1.71 vs. 5.15 ± 3.57; p < 0.0001) and extraction (1.82 ± 1.76 vs. 4.55 ± 3.33; p = 0.0004). Similarly, FLACC scores were significantly reduced in the StarPen group during…"
+     "text": "Across species, early-life exposure to commonly used anaesthetics has been associated with neuronal apoptosis, impaired neurogenesis, altered dendritic and synaptic development, and later cognitive and behavioural abnormalities."
     },
     {
      "label": "Conclusion",
-     "text": "The StarPen device was associated with lower pain perception than the conventional syringe during inferior alveolar nerve block injections and mandibular primary molar extractions. Therefore, computer-controlled anesthetic delivery systems may improve pain control and cooperation during pediatric dental procedures."
+     "text": "These findings support an emerging mechanistic framework centred on epigenetic remodelling, mitochondrial dysfunction, tau phosphorylation, and neuroinflammation, which appear to interact and reinforce one another during brain maturation. A major challenge is determining how well these mechanisms apply to the developing human brain."
     },
     {
      "label": "Source",
-     "text": "BMC oral health · Dec 2026\npubmed.ncbi.nlm.nih.gov/43212517"
+     "text": "British journal of anaesthesia · Dec 2026\npubmed.ncbi.nlm.nih.gov/43212210"
     }
    ],
    "viz": {
@@ -446,11 +432,7 @@
     "methods": {
      "studies": null,
      "n": null,
-     "rct": false,
-     "arms": [
-      "computer-controlled Starpen automatic in",
-      "traditional syringe"
-     ]
+     "rct": false
     },
     "res": {},
     "verdict": "positive"
