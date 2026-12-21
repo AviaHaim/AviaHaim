@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T08:36:59.188Z",
+ "at": "2026-12-21T08:17:00.903Z",
  "field": "הרדמה",
  "items": [
   {
@@ -59,59 +59,6 @@
   },
   {
    "type": "Systematic review",
-   "journal": "Frontiers in nutrition",
-   "date": "12 2026",
-   "title_en": "",
-   "title_he": "Best evidence summary of perioperative nutritional management in pediatric liver transplant patients.",
-   "summary_he": "Pediatric end-stage liver disease (ESLD) is associated with high mortality, and liver transplantation is its only curative therapy. Following the \"6S\" evidence-based resource retrieval model, we systematically searched international and domestic clinical decision support systems, guideline databases, professional association/government websites, and academic databases for relevant literature. A total of 10 documents were included: 3 clinical practice guidelines, 4 expert consensuses, 1 evidence summary, and 2 cohort studies.",
-   "bottom_line_he": "This study consolidates the best available evidence for perioperative nutritional management in pediatric liver trans-plant patients, offering a scientific basis for healthcare professionals to deliver standardized nutritional care and patient/family education.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43207747/",
-   "video": [
-    "Systematic review · Frontiers in nutrition",
-    "Existing research on perioperative nutritional management is scattered with inconsistent conclusions and lacks targeted guidelines, so this study…",
-    "Following the \"6S\" evidence-based resource retrieval model, we systematically searched international and domestic clinical decision support systems, guideline…",
-    "A total of 10 documents were included: 3 clinical practice guidelines, 4 expert consensuses, 1 evidence summary, and 2 cohort studies.",
-    "This study consolidates the best available evidence for perioperative nutritional management in pediatric liver trans-plant patients, offering a scientific basis for healthcare…"
-   ],
-   "slides": [
-    {
-     "label": "Systematic review",
-     "text": "Best evidence summary of perioperative nutritional management in pediatric liver transplant patients."
-    },
-    {
-     "label": "Aim",
-     "text": "Existing research on perioperative nutritional management is scattered with inconsistent conclusions and lacks targeted guidelines, so this study summarizes the best available evidence to address this gap."
-    },
-    {
-     "label": "Methods",
-     "text": "Following the \"6S\" evidence-based resource retrieval model, we systematically searched international and domestic clinical decision support systems, guideline databases, professional association/government websites, and academic databases for relevant literature. Eligible document types included clinical practice guidelines, evidence summaries, expert consensuses, systematic reviews/meta-analyses, and original studies focusing…"
-    },
-    {
-     "label": "Results",
-     "text": "A total of 10 documents were included: 3 clinical practice guidelines, 4 expert consensuses, 1 evidence summary, and 2 cohort studies. Twenty-five pieces of best evidence were synthesized across six core domains: establishment of a multi-disciplinary team, nutritional screening and assessment, preoperative nutritional management, intraoperative nutritional management, postoperative nutritional management,…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "This study consolidates the best available evidence for perioperative nutritional management in pediatric liver trans-plant patients, offering a scientific basis for healthcare professionals to deliver standardized nutritional care and patient/family education. Clinicians should integrate this evidence into practice, with full consideration of clinical context and…"
-    },
-    {
-     "label": "Source",
-     "text": "Frontiers in nutrition · 12 2026\npubmed.ncbi.nlm.nih.gov/43207747"
-    }
-   ],
-   "viz": {
-    "level": 1,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Systematic review",
    "journal": "Journal of orthopaedic surgery and research",
    "date": "Sep 2026",
    "title_en": "",
@@ -166,60 +113,109 @@
    }
   },
   {
-   "type": "Randomized trial",
-   "journal": "Clinical oral investigations",
-   "date": "Dec 2026",
+   "type": "Systematic review",
+   "journal": "Frontiers in nutrition",
+   "date": "12 2026",
    "title_en": "",
-   "title_he": "Intraligamentary anaesthesia delivered with a dedicated syringe versus infiltration anaesthesia for maxillary tooth extraction: a randomised controlled trial.",
-   "summary_he": "To compare, in adults undergoing uncomplicated maxillary tooth extraction, intraligamentary anaesthesia (ILA) delivered with a dedicated dose-metering syringe with infiltration anaesthesia (IA). In a prospective, randomised, open-label, parallel-group single-centre trial, 38 adults were randomised to IA or ILA; 30 (15 per group) completed the trial and were analysed. No significant differences were found for anaesthetic quality, pain during treatment, overall discomfort, need for re-injection, or injection pain (all p > 0.05).",
-   "bottom_line_he": "With a dedicated syringe, ILA shortened soft-tissue numbness and required less anaesthetic than IA.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43203362/",
+   "title_he": "Best evidence summary of perioperative nutritional management in pediatric liver transplant patients.",
+   "summary_he": "Pediatric end-stage liver disease (ESLD) is associated with high mortality, and liver transplantation is its only curative therapy. Following the \"6S\" evidence-based resource retrieval model, we systematically searched international and domestic clinical decision support systems, guideline databases, professional association/government websites, and academic databases for relevant literature. A total of 10 documents were included: 3 clinical practice guidelines, 4 expert consensuses, 1 evidence summary, and 2 cohort studies.",
+   "bottom_line_he": "This study consolidates the best available evidence for perioperative nutritional management in pediatric liver trans-plant patients, offering a scientific basis for healthcare professionals to deliver standardized nutritional care and patient/family education.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43207747/",
    "video": [
-    "Randomized trial · Clinical oral investigations",
-    "Injection pain and treatment duration were also assessed.",
-    "In a prospective, randomised, open-label, parallel-group single-centre trial, 38 adults were randomised to IA or ILA; 30 (15…",
-    "No significant differences were found for anaesthetic quality, pain during treatment, overall discomfort, need for re-injection, or injection pain (all p >…",
-    "With a dedicated syringe, ILA shortened soft-tissue numbness and required less anaesthetic than IA."
+    "Systematic review · Frontiers in nutrition",
+    "Existing research on perioperative nutritional management is scattered with inconsistent conclusions and lacks targeted guidelines, so this study…",
+    "Following the \"6S\" evidence-based resource retrieval model, we systematically searched international and domestic clinical decision support systems, guideline…",
+    "A total of 10 documents were included: 3 clinical practice guidelines, 4 expert consensuses, 1 evidence summary, and 2 cohort studies.",
+    "This study consolidates the best available evidence for perioperative nutritional management in pediatric liver trans-plant patients, offering a scientific basis for healthcare…"
    ],
    "slides": [
     {
-     "label": "Randomized trial",
-     "text": "Intraligamentary anaesthesia delivered with a dedicated syringe versus infiltration anaesthesia for maxillary tooth extraction: a randomised controlled trial."
+     "label": "Systematic review",
+     "text": "Best evidence summary of perioperative nutritional management in pediatric liver transplant patients."
     },
     {
      "label": "Aim",
-     "text": "Injection pain and treatment duration were also assessed."
+     "text": "Existing research on perioperative nutritional management is scattered with inconsistent conclusions and lacks targeted guidelines, so this study summarizes the best available evidence to address this gap."
     },
     {
      "label": "Methods",
-     "text": "In a prospective, randomised, open-label, parallel-group single-centre trial, 38 adults were randomised to IA or ILA; 30 (15 per group) completed the trial and were analysed. Patient-rated outcomes were recorded on a 0-10 numerical rating scale."
+     "text": "Following the \"6S\" evidence-based resource retrieval model, we systematically searched international and domestic clinical decision support systems, guideline databases, professional association/government websites, and academic databases for relevant literature. Eligible document types included clinical practice guidelines, evidence summaries, expert consensuses, systematic reviews/meta-analyses, and original studies focusing…"
     },
     {
      "label": "Results",
-     "text": "No significant differences were found for anaesthetic quality, pain during treatment, overall discomfort, need for re-injection, or injection pain (all p > 0.05). Soft-tissue numbness was approximately halved with ILA (134.7 ± 34.7 vs. 65.7 ± 22.6 min; mean difference 69.0 min, 95% CI 41.5 to 96.5; p < 0.001;…"
+     "text": "A total of 10 documents were included: 3 clinical practice guidelines, 4 expert consensuses, 1 evidence summary, and 2 cohort studies. Twenty-five pieces of best evidence were synthesized across six core domains: establishment of a multi-disciplinary team, nutritional screening and assessment, preoperative nutritional management, intraoperative nutritional management, postoperative nutritional management,…"
     },
     {
      "label": "Conclusion",
-     "text": "With a dedicated syringe, ILA shortened soft-tissue numbness and required less anaesthetic than IA. No significant differences in injection pain or intraoperative anaesthesia were detected, but the trial was too small to establish equivalence."
+     "text": "This study consolidates the best available evidence for perioperative nutritional management in pediatric liver trans-plant patients, offering a scientific basis for healthcare professionals to deliver standardized nutritional care and patient/family education. Clinicians should integrate this evidence into practice, with full consideration of clinical context and…"
     },
     {
      "label": "Source",
-     "text": "Clinical oral investigations · Dec 2026\npubmed.ncbi.nlm.nih.gov/43203362"
+     "text": "Frontiers in nutrition · 12 2026\npubmed.ncbi.nlm.nih.gov/43207747"
     }
    ],
    "viz": {
-    "level": 2,
+    "level": 1,
     "methods": {
      "studies": null,
-     "n": 38,
-     "rct": true,
-     "arms": [
-      "raligamentary anaesthesia delivered with",
-      "infiltration anaesthesia"
-     ]
+     "n": null,
+     "rct": false
     },
     "res": {},
-    "verdict": "neutral"
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Systematic review",
+   "journal": "BMC anesthesiology",
+   "date": "Sep 2026",
+   "title_en": "",
+   "title_he": "Biological sex and gender related differences in pharmacological requirements, physiological response and perioperative outcomes: current evidence and clinical implications.",
+   "summary_he": "Psychosocial factors related to biological sex and gender are recognized as relevant determinants of perioperative outcomes [1]. A systematic review of the literature was conducted to examine the influence of gender and sex on anesthetic pharmacology and postoperative outcomes. Several studies have reported greater postoperative pain intensity and differences in analgesic requirements in women influenced by factors such as age, presence of chronic pain, and hormonal status [2, 3].",
+   "bottom_line_he": "Biological sex is a factor that can significantly influence anesthetic pharmacology, physiological response, and perioperative outcomes.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43206761/",
+   "video": [
+    "Systematic review · BMC anesthesiology",
+    "The literature suggests that sex differences may influence the requirements and response to anesthetic agents, pain perception, and…",
+    "A systematic review of the literature was conducted to examine the influence of gender and sex on anesthetic…",
+    "Several studies have reported greater postoperative pain intensity and differences in analgesic requirements in women influenced by factors such as age, presence…",
+    "Biological sex is a factor that can significantly influence anesthetic pharmacology, physiological response, and perioperative outcomes."
+   ],
+   "slides": [
+    {
+     "label": "Systematic review",
+     "text": "Biological sex and gender related differences in pharmacological requirements, physiological response and perioperative outcomes: current evidence and clinical implications."
+    },
+    {
+     "label": "Aim",
+     "text": "The literature suggests that sex differences may influence the requirements and response to anesthetic agents, pain perception, and postoperative recovery, highlighting the need for anesthetic practice tailored to patients' needs."
+    },
+    {
+     "label": "Methods",
+     "text": "A systematic review of the literature was conducted to examine the influence of gender and sex on anesthetic pharmacology and postoperative outcomes. A search was conducted in PubMed/MEDLINE, EMBASE, Cochrane Library and SCOPUS databases using the terms \"gender perspective\", \"gender identity\", \"sex\", \"anesthesia\", and \"anesthesia…"
+    },
+    {
+     "label": "Results",
+     "text": "Differences in perioperative outcomes associated with sex were reported. Several studies have reported greater postoperative pain intensity and differences in analgesic requirements in women influenced by factors such as age, presence of chronic pain, and hormonal status [2, 3]."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Biological sex is a factor that can significantly influence anesthetic pharmacology, physiological response, and perioperative outcomes. These findings support the need to move toward an individualized anesthetic approach that considers specific variables linked to sex to optimize patient safety and clinical outcomes [1-5]."
+    },
+    {
+     "label": "Source",
+     "text": "BMC anesthesiology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43206761"
+    }
+   ],
+   "viz": {
+    "level": 1,
+    "methods": {
+     "studies": 1355,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
    }
   },
   {
@@ -340,111 +336,124 @@
    }
   },
   {
-   "type": "Review",
-   "journal": "Journal of gastrointestinal cancer",
+   "type": "Original study",
+   "journal": "Revista espanola de anestesiologia y reanimacion",
    "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Integrated Management with Oral Nutritional Supplements and Resistance Exercise for Non-Perioperative Gastric Cancer Patients with Coexisting Malnutrition and Sarcopenia: An Evidence Summary.",
-   "summary_he": "This study aims to systematically synthesize the evidence on the combined use of oral nutritional supplements (ONS) and resistance exercise (RE) for the management of coexisting malnutrition and sarcopenia in non-perioperative gastric cancer (GC) patients, with the goal of developing a standardized clinical protocol. Guided by the PIPOST framework, this study defined: Population-adult GC patients with malnutrition, sarcopenia, or the co-occurrence of both conditions (coexisting malnutrition and sarcopenia); Intervention-ONS + RE; Practitioners-multidisciplinary teams; Outcomes-nutritional/muscle metrics, clinical endpoints, cost-effectiveness; Settings-hospitals, communities, homes; Evidence types-guidelines, systematic reviews, RCTs, expert consensus, etc. A total of 56 articles were analyzed, comprising 10 guidelines, 19 expert consensus statements, 12 systematic reviews, 6 randomized controlled trials, 5 diagnostic studies, 2 quasi-experimental studies, and 2 cohort studies. 98 evidence statements were synthesized across six domains: Screening, Assessment, and Diagnosis; Decision on…",
-   "bottom_line_he": "This evidence summary indicates that ONS combined with RE is an evidence-supported core intervention for non-perioperative GC patients with coexisting malnutrition and sarcopenia; however, the supporting evidence derives predominantly from short-term studies, and several recommendations-particularly the monitoring intervals (Evidence 92-98)-rest…",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43203414/",
+   "title_he": "Ultrasonography versus anatomical landmark palpation for spinal anaesthesia in obese pregnant women undergoing caesarean delivery: A prospective comparative study.",
+   "summary_he": "Identifying the puncture site by anatomical landmark palpation can be challenging in pregnant women with obesity. A prospective comparative study was performed in 100 pregnant women with a body mass index ≥ 30 kg/m22 undergoing caesarean section under spinal anaesthesia. The ultrasonography group had a higher first-attempt puncture success rate (56 vs. 20%; RR, 2.45; 95% CI, 1.39-4.30; p < 0.001), fewer puncture attempts and needle redirections (p < 0.001), fewer rescue interventions (12 vs. 32%; p = 0.016), and a lower incidence of paraesthesia…",
+   "bottom_line_he": "Ultrasonography was associated with a higher first-attempt puncture success rate, fewer puncture attempts and needle redirections, and fewer rescue interventions, together with a lower incidence of paraesthesia and vascular puncture.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43216685/",
    "video": [
-    "Review · Journal of gastrointestinal cancer",
-    "This study aims to systematically synthesize the evidence on the combined use of oral nutritional supplements (ONS) and…",
-    "Guided by the PIPOST framework, this study defined: Population-adult GC patients with malnutrition, sarcopenia, or the co-occurrence of…",
-    "A total of 56 articles were analyzed, comprising 10 guidelines, 19 expert consensus statements, 12 systematic reviews, 6 randomized controlled trials, 5…",
-    "This evidence summary indicates that ONS combined with RE is an evidence-supported core intervention for non-perioperative GC patients with coexisting malnutrition and…"
+    "Original study · Revista espanola de anestesiologia y reanimacion",
+    "Ultrasonography has been proposed as a technique to facilitate neuraxial access.",
+    "A prospective comparative study was performed in 100 pregnant women with a body mass index ≥ 30 kg/m22…",
+    "The ultrasonography group had a higher first-attempt puncture success rate (56 vs. 20%; RR, 2.45; 95% CI, 1.39-4.30; p < 0.001), fewer…",
+    "Ultrasonography was associated with a higher first-attempt puncture success rate, fewer puncture attempts and needle redirections, and fewer rescue interventions, together with…"
    ],
    "slides": [
     {
-     "label": "Review",
-     "text": "Integrated Management with Oral Nutritional Supplements and Resistance Exercise for Non-Perioperative Gastric Cancer Patients with Coexisting Malnutrition and Sarcopenia: An Evidence Summary."
+     "label": "Original study",
+     "text": "Ultrasonography versus anatomical landmark palpation for spinal anaesthesia in obese pregnant women undergoing caesarean delivery: A prospective comparative study."
     },
     {
      "label": "Aim",
-     "text": "This study aims to systematically synthesize the evidence on the combined use of oral nutritional supplements (ONS) and resistance exercise (RE) for the management of coexisting malnutrition and sarcopenia in non-perioperative gastric cancer (GC) patients, with the goal of developing…"
+     "text": "Ultrasonography has been proposed as a technique to facilitate neuraxial access."
     },
     {
      "label": "Methods",
-     "text": "Guided by the PIPOST framework, this study defined: Population-adult GC patients with malnutrition, sarcopenia, or the co-occurrence of both conditions (coexisting malnutrition and sarcopenia); Intervention-ONS + RE; Practitioners-multidisciplinary teams; Outcomes-nutritional/muscle metrics, clinical endpoints, cost-effectiveness; Settings-hospitals, communities, homes; Evidence types-guidelines, systematic reviews, RCTs, expert consensus, etc.…"
+     "text": "A prospective comparative study was performed in 100 pregnant women with a body mass index ≥ 30 kg/m22 undergoing caesarean section under spinal anaesthesia. Two groups were compared: ultrasonography (n = 50) and anatomical landmark palpation (n = 50)."
     },
     {
      "label": "Results",
-     "text": "A total of 56 articles were analyzed, comprising 10 guidelines, 19 expert consensus statements, 12 systematic reviews, 6 randomized controlled trials, 5 diagnostic studies, 2 quasi-experimental studies, and 2 cohort studies. 98 evidence statements were synthesized across six domains: Screening, Assessment, and Diagnosis; Decision on ONS and RE Initiation Based…"
+     "text": "The ultrasonography group had a higher first-attempt puncture success rate (56 vs. 20%; RR, 2.45; 95% CI, 1.39-4.30; p < 0.001), fewer puncture attempts and needle redirections (p < 0.001), fewer rescue interventions (12 vs. 32%; p = 0.016), and a lower incidence of paraesthesia (2 vs. 16%; p =…"
     },
     {
      "label": "Conclusion",
-     "text": "This evidence summary indicates that ONS combined with RE is an evidence-supported core intervention for non-perioperative GC patients with coexisting malnutrition and sarcopenia; however, the supporting evidence derives predominantly from short-term studies, and several recommendations-particularly the monitoring intervals (Evidence 92-98)-rest on expert consensus, while direct…"
+     "text": "Ultrasonography was associated with a higher first-attempt puncture success rate, fewer puncture attempts and needle redirections, and fewer rescue interventions, together with a lower incidence of paraesthesia and vascular puncture. Although ultrasonography was associated with longer total procedure and localization times, it was also associated…"
     },
     {
      "label": "Source",
-     "text": "Journal of gastrointestinal cancer · Dec 2026\npubmed.ncbi.nlm.nih.gov/43203414"
+     "text": "Revista espanola de anestesiologia y reanimacion · Dec 2026\npubmed.ncbi.nlm.nih.gov/43216685"
     }
    ],
    "viz": {
     "level": 4,
     "methods": {
-     "studies": 5450,
-     "n": null,
-     "rct": false
+     "studies": null,
+     "n": 50,
+     "rct": false,
+     "arms": [
+      "Ultrasonography",
+      "anatomical landmark palpation"
+     ]
     },
-    "res": {},
+    "res": {
+     "effect": {
+      "kind": "RR",
+      "est": 2.45,
+      "lo": 1.39,
+      "hi": 4.3
+     }
+    },
     "verdict": "positive"
    }
   },
   {
-   "type": "Review",
-   "journal": "Cureus",
-   "date": "Nov 2026",
+   "type": "Original study",
+   "journal": "BMC oral health",
+   "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Burden and Predictors of Perioperative Sepsis After Trauma and Emergency Surgery.",
-   "summary_he": "Sepsis is a leading cause of morbidity and death after major trauma and emergency surgery, but estimates of its prevalence and determinants are scattered across heterogeneous settings. This systematic review followed PRISMA 2020 and included 15 observational studies, of which 11 were included in the formal synthesis (adult trauma or surgical populations reporting sepsis arising after injury or surgery) and four as contextual evidence. In the formal synthesis, reported sepsis prevalence ranged from 0.1% after elective thyroidectomy to 10.2% in ICU-admitted polytrauma patients; in surgical ICU patients, severe sepsis was 6.6%, and septic shock was 12.7%.",
-   "bottom_line_he": "Evidence specific to trauma patients undergoing emergency surgery is limited and should be addressed by prospective studies using Sepsis-3 criteria.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43214995/",
+   "title_he": "Evaluation of the effect of computer-controlled Starpen automatic injection device versus traditional syringe on pain perception during nerve block anesthesia and extraction of mandibular primary molars: a randomized controlled trial.",
+   "summary_he": "Local anesthesia facilitates comfortable dental treatment; however, injection pain is a major contributor to anxiety and fear in pediatric patients. The study included 66 healthy children aged 6-8 years who required the extraction of mandibular primary molars. Pain scores measured by the Wong-Baker scale were significantly lower in the StarPen group during both injection (1.33 ± 1.71 vs. 5.15 ± 3.57; p < 0.0001) and extraction (1.82 ± 1.76 vs. 4.55 ± 3.33; p = 0.0004).",
+   "bottom_line_he": "The StarPen device was associated with lower pain perception than the conventional syringe during inferior alveolar nerve block injections and mandibular primary molar extractions.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43212517/",
    "video": [
-    "Review · Cureus",
-    "Sepsis is a leading cause of morbidity and death after major trauma and emergency surgery, but estimates of…",
-    "This systematic review followed PRISMA 2020 and included 15 observational studies, of which 11 were included in the…",
-    "In the formal synthesis, reported sepsis prevalence ranged from 0.1% after elective thyroidectomy to 10.2% in ICU-admitted polytrauma patients; in surgical ICU…",
-    "Evidence specific to trauma patients undergoing emergency surgery is limited and should be addressed by prospective studies using Sepsis-3 criteria."
+    "Original study · BMC oral health",
+    "Accordingly, this study aims to evaluate the effect of the computer-controlled StarPen device versus the traditional syringe on…",
+    "The study included 66 healthy children aged 6-8 years who required the extraction of mandibular primary molars.",
+    "Pain scores measured by the Wong-Baker scale were significantly lower in the StarPen group during both injection (1.33 ± 1.71 vs. 5.15…",
+    "The StarPen device was associated with lower pain perception than the conventional syringe during inferior alveolar nerve block injections and mandibular primary…"
    ],
    "slides": [
     {
-     "label": "Review",
-     "text": "Burden and Predictors of Perioperative Sepsis After Trauma and Emergency Surgery."
+     "label": "Original study",
+     "text": "Evaluation of the effect of computer-controlled Starpen automatic injection device versus traditional syringe on pain perception during nerve block anesthesia and extraction of mandibular primary molars: a randomized controlled trial."
     },
     {
      "label": "Aim",
-     "text": "Sepsis is a leading cause of morbidity and death after major trauma and emergency surgery, but estimates of its prevalence and determinants are scattered across heterogeneous settings."
+     "text": "Accordingly, this study aims to evaluate the effect of the computer-controlled StarPen device versus the traditional syringe on pain perception during inferior alveolar nerve block anesthesia and mandibular primary molar extraction."
     },
     {
      "label": "Methods",
-     "text": "This systematic review followed PRISMA 2020 and included 15 observational studies, of which 11 were included in the formal synthesis (adult trauma or surgical populations reporting sepsis arising after injury or surgery) and four as contextual evidence."
+     "text": "The study included 66 healthy children aged 6-8 years who required the extraction of mandibular primary molars. They were randomly allocated into two equal groups."
     },
     {
      "label": "Results",
-     "text": "In the formal synthesis, reported sepsis prevalence ranged from 0.1% after elective thyroidectomy to 10.2% in ICU-admitted polytrauma patients; in surgical ICU patients, severe sepsis was 6.6%, and septic shock was 12.7%. Among septic polytrauma patients, in-hospital mortality was 16.2%-22.0%, and sepsis after appendectomy was associated with 26.77-fold higher odds…"
+     "text": "Pain scores measured by the Wong-Baker scale were significantly lower in the StarPen group during both injection (1.33 ± 1.71 vs. 5.15 ± 3.57; p < 0.0001) and extraction (1.82 ± 1.76 vs. 4.55 ± 3.33; p = 0.0004). Similarly, FLACC scores were significantly reduced in the StarPen group during…"
     },
     {
      "label": "Conclusion",
-     "text": "Evidence specific to trauma patients undergoing emergency surgery is limited and should be addressed by prospective studies using Sepsis-3 criteria."
+     "text": "The StarPen device was associated with lower pain perception than the conventional syringe during inferior alveolar nerve block injections and mandibular primary molar extractions. Therefore, computer-controlled anesthetic delivery systems may improve pain control and cooperation during pediatric dental procedures."
     },
     {
      "label": "Source",
-     "text": "Cureus · Nov 2026\npubmed.ncbi.nlm.nih.gov/43214995"
+     "text": "BMC oral health · Dec 2026\npubmed.ncbi.nlm.nih.gov/43212517"
     }
    ],
    "viz": {
     "level": 4,
     "methods": {
-     "studies": 15,
+     "studies": null,
      "n": null,
-     "rct": false
+     "rct": false,
+     "arms": [
+      "computer-controlled Starpen automatic in",
+      "traditional syringe"
+     ]
     },
-    "res": {
-     "big": "0.1%"
-    },
-    "verdict": "caution"
+    "res": {},
+    "verdict": "positive"
    }
   }
  ]
