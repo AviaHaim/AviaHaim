@@ -1,217 +1,113 @@
 {
- "at": "2026-12-21T08:53:09.591Z",
+ "at": "2026-12-22T08:47:53.226Z",
  "field": "הרדמה",
  "items": [
   {
    "type": "Meta-analysis",
-   "journal": "Medicine",
+   "journal": "Journal of the American Heart Association",
    "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Multimedia interventions for perioperative anxiety: A systematic review and meta-analysis.",
-   "summary_he": "The perioperative period is a time of heightened anxiety for many patients. Randomized controlled trials were identified through searches of PubMed, Embase, and the Cochrane Library from inception to March 31st, 2023. Fifteen studies included 1283 adults and 576 pediatric patients.",
-   "bottom_line_he": "Multimedia-based educational videos may reduce anxiety scores in adults before anesthesia, although the clinical importance of the pooled differences remains uncertain.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43210594/",
+   "title_he": "Perioperative and Intermediate-Term Survival Outcomes of Minimally Invasive Versus Sternotomy-Based Left Ventricular Assist Device Implantation: A Time-to-Event Meta-Analysis.",
+   "summary_he": "Sternum-sparing left ventricular assist device (LVAD) implantation is increasingly adopted, but evidence has focused on short-term outcomes. Electronic databases were searched for comparative studies of THORAC-LVAD versus STERN-LVAD. Twenty-two studies comprising 4119 patients were included (44% THORAC-LVAD).",
+   "bottom_line_he": "THORAC-LVAD provides 2-year survival comparable to STERN-LVAD with lower rates of right ventricular failure and reexploration for bleeding, supporting the role of minimally invasive LVAD implantation in appropriately selected patients.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43218218/",
    "video": [
-    "Meta-analysis · Medicine",
-    "The purpose of this systematic review and meta-analysis was to summarize the effects of multimedia interventions on perioperative…",
-    "Randomized controlled trials were identified through searches of PubMed, Embase, and the Cochrane Library from inception to March…",
-    "Fifteen studies included 1283 adults and 576 pediatric patients.",
-    "Multimedia-based educational videos may reduce anxiety scores in adults before anesthesia, although the clinical importance of the pooled differences remains uncertain."
+    "Meta-analysis · Journal of the American Heart Association",
+    "We compared thoracotomy-based LVAD (THORAC-LVAD) with sternotomy-based LVAD (STERN-LVAD), incorporating reconstructed survival data and device-specific analyses.",
+    "Electronic databases were searched for comparative studies of THORAC-LVAD versus STERN-LVAD.",
+    "Twenty-two studies comprising 4119 patients were included (44% THORAC-LVAD).",
+    "THORAC-LVAD provides 2-year survival comparable to STERN-LVAD with lower rates of right ventricular failure and reexploration for bleeding, supporting the role of…"
    ],
    "slides": [
     {
      "label": "Meta-analysis",
-     "text": "Multimedia interventions for perioperative anxiety: A systematic review and meta-analysis."
+     "text": "Perioperative and Intermediate-Term Survival Outcomes of Minimally Invasive Versus Sternotomy-Based Left Ventricular Assist Device Implantation: A Time-to-Event Meta-Analysis."
     },
     {
      "label": "Aim",
-     "text": "The purpose of this systematic review and meta-analysis was to summarize the effects of multimedia interventions on perioperative anxiety in patients receiving anesthesia."
+     "text": "We compared thoracotomy-based LVAD (THORAC-LVAD) with sternotomy-based LVAD (STERN-LVAD), incorporating reconstructed survival data and device-specific analyses."
     },
     {
      "label": "Methods",
-     "text": "Randomized controlled trials were identified through searches of PubMed, Embase, and the Cochrane Library from inception to March 31st, 2023. Random-effects meta-analyses were conducted separately by patient population, anxiety assessment instrument, and assessment time point."
+     "text": "Electronic databases were searched for comparative studies of THORAC-LVAD versus STERN-LVAD. Kaplan-Meier curves were digitized to reconstruct individual patient data for time-to-event analysis."
     },
     {
      "label": "Results",
-     "text": "Fifteen studies included 1283 adults and 576 pediatric patients. No statistically significant difference was observed in pediatric anxiety scores in the waiting or holding area (2 trials, WMD=-10.08, 95%CI - 20.75 to 0.59, P = .06, I2 = 77%)."
+     "text": "Twenty-two studies comprising 4119 patients were included (44% THORAC-LVAD). Reconstructed Kaplan-Meier analysis of 7 studies (2910 patients) showed comparable 2-year survival (hazard ratio, 0.87 [95% CI, 0.70-1.07]; P=0.200), consistent with study-level analysis."
     },
     {
      "label": "Conclusion",
-     "text": "Multimedia-based educational videos may reduce anxiety scores in adults before anesthesia, although the clinical importance of the pooled differences remains uncertain. Evidence for pediatric patients in the waiting or holding area and before anesthesia remains inconclusive."
+     "text": "THORAC-LVAD provides 2-year survival comparable to STERN-LVAD with lower rates of right ventricular failure and reexploration for bleeding, supporting the role of minimally invasive LVAD implantation in appropriately selected patients."
     },
     {
      "label": "Source",
-     "text": "Medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43210594"
+     "text": "Journal of the American Heart Association · Dec 2026\npubmed.ncbi.nlm.nih.gov/43218218"
     }
    ],
    "viz": {
     "level": 1,
     "methods": {
-     "studies": 2,
-     "n": 1283,
-     "rct": false
+     "studies": 7,
+     "n": 4119,
+     "rct": false,
+     "arms": [
+      "Minimally Invasive",
+      "Sternotomy-Based Left Ventricular Assist"
+     ]
     },
     "res": {
-     "big": "77%"
+     "big": "44%"
     },
-    "verdict": "caution"
-   }
-  },
-  {
-   "type": "Systematic review",
-   "journal": "Journal of orthopaedic surgery and research",
-   "date": "Sep 2026",
-   "title_en": "",
-   "title_he": "Balancing neurological safety and patient psychology in percutaneous endoscopic lumbar discectomy: a comparison of three anesthetic modalities.",
-   "summary_he": "Percutaneous endoscopic lumbar discectomy (PELD) is standard for lumbar disc herniation, but the optimal anesthesia-local (LA), general (GA), or epidural (EA)-remains controversial. Six databases were comprehensively searched up to June 1, 2026, strictly for randomized controlled trials (RCTs) comparing LA, GA, and EA in PELD. Seventeen RCTs comprising 1682 patients were included.",
-   "bottom_line_he": "Based on current indirect evidence, EA appears to provide a highly favorable balance for PELD, offering potential advantages in perioperative analgesia, accelerated functional recovery, and psychological protection.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43207039/",
-   "video": [
-    "Systematic review · Journal of orthopaedic surgery and research",
-    "This network meta-analysis systematically evaluated their comparative efficacy, safety, and patient-reported psychological outcomes.",
-    "Six databases were comprehensively searched up to June 1, 2026, strictly for randomized controlled trials (RCTs) comparing LA,…",
-    "Seventeen RCTs comprising 1682 patients were included.",
-    "Based on current indirect evidence, EA appears to provide a highly favorable balance for PELD, offering potential advantages in perioperative analgesia, accelerated…"
-   ],
-   "slides": [
-    {
-     "label": "Systematic review",
-     "text": "Balancing neurological safety and patient psychology in percutaneous endoscopic lumbar discectomy: a comparison of three anesthetic modalities."
-    },
-    {
-     "label": "Aim",
-     "text": "This network meta-analysis systematically evaluated their comparative efficacy, safety, and patient-reported psychological outcomes."
-    },
-    {
-     "label": "Methods",
-     "text": "Six databases were comprehensively searched up to June 1, 2026, strictly for randomized controlled trials (RCTs) comparing LA, GA, and EA in PELD. Key endpoints included functional recovery (ODI), pain (VAS), operative time, complications, and positive anesthesia experience."
-    },
-    {
-     "label": "Results",
-     "text": "Seventeen RCTs comprising 1682 patients were included. The network geometry lacked a closed loop, relying on indirect comparisons between GA and EA."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Based on current indirect evidence, EA appears to provide a highly favorable balance for PELD, offering potential advantages in perioperative analgesia, accelerated functional recovery, and psychological protection. While LA remains the gold standard for high-risk cases requiring neurological feedback, it requires rigorous multimodal analgesic management…"
-    },
-    {
-     "label": "Source",
-     "text": "Journal of orthopaedic surgery and research · Sep 2026\npubmed.ncbi.nlm.nih.gov/43207039"
-    }
-   ],
-   "viz": {
-    "level": 1,
-    "methods": {
-     "studies": null,
-     "n": 1682,
-     "rct": false
-    },
-    "res": {
-     "big": "98.4%"
-    },
-    "verdict": "caution"
-   }
-  },
-  {
-   "type": "Systematic review",
-   "journal": "Frontiers in nutrition",
-   "date": "12 2026",
-   "title_en": "",
-   "title_he": "Best evidence summary of perioperative nutritional management in pediatric liver transplant patients.",
-   "summary_he": "Pediatric end-stage liver disease (ESLD) is associated with high mortality, and liver transplantation is its only curative therapy. Following the \"6S\" evidence-based resource retrieval model, we systematically searched international and domestic clinical decision support systems, guideline databases, professional association/government websites, and academic databases for relevant literature. A total of 10 documents were included: 3 clinical practice guidelines, 4 expert consensuses, 1 evidence summary, and 2 cohort studies.",
-   "bottom_line_he": "This study consolidates the best available evidence for perioperative nutritional management in pediatric liver trans-plant patients, offering a scientific basis for healthcare professionals to deliver standardized nutritional care and patient/family education.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43207747/",
-   "video": [
-    "Systematic review · Frontiers in nutrition",
-    "Existing research on perioperative nutritional management is scattered with inconsistent conclusions and lacks targeted guidelines, so this study…",
-    "Following the \"6S\" evidence-based resource retrieval model, we systematically searched international and domestic clinical decision support systems, guideline…",
-    "A total of 10 documents were included: 3 clinical practice guidelines, 4 expert consensuses, 1 evidence summary, and 2 cohort studies.",
-    "This study consolidates the best available evidence for perioperative nutritional management in pediatric liver trans-plant patients, offering a scientific basis for healthcare…"
-   ],
-   "slides": [
-    {
-     "label": "Systematic review",
-     "text": "Best evidence summary of perioperative nutritional management in pediatric liver transplant patients."
-    },
-    {
-     "label": "Aim",
-     "text": "Existing research on perioperative nutritional management is scattered with inconsistent conclusions and lacks targeted guidelines, so this study summarizes the best available evidence to address this gap."
-    },
-    {
-     "label": "Methods",
-     "text": "Following the \"6S\" evidence-based resource retrieval model, we systematically searched international and domestic clinical decision support systems, guideline databases, professional association/government websites, and academic databases for relevant literature. Eligible document types included clinical practice guidelines, evidence summaries, expert consensuses, systematic reviews/meta-analyses, and original studies focusing…"
-    },
-    {
-     "label": "Results",
-     "text": "A total of 10 documents were included: 3 clinical practice guidelines, 4 expert consensuses, 1 evidence summary, and 2 cohort studies. Twenty-five pieces of best evidence were synthesized across six core domains: establishment of a multi-disciplinary team, nutritional screening and assessment, preoperative nutritional management, intraoperative nutritional management, postoperative nutritional management,…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "This study consolidates the best available evidence for perioperative nutritional management in pediatric liver trans-plant patients, offering a scientific basis for healthcare professionals to deliver standardized nutritional care and patient/family education. Clinicians should integrate this evidence into practice, with full consideration of clinical context and…"
-    },
-    {
-     "label": "Source",
-     "text": "Frontiers in nutrition · 12 2026\npubmed.ncbi.nlm.nih.gov/43207747"
-    }
-   ],
-   "viz": {
-    "level": 1,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
     "verdict": "positive"
    }
   },
   {
-   "type": "Systematic review",
-   "journal": "BMC anesthesiology",
-   "date": "Sep 2026",
+   "type": "Meta-analysis",
+   "journal": "Journal of robotic surgery",
+   "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Biological sex and gender related differences in pharmacological requirements, physiological response and perioperative outcomes: current evidence and clinical implications.",
-   "summary_he": "Psychosocial factors related to biological sex and gender are recognized as relevant determinants of perioperative outcomes [1]. A systematic review of the literature was conducted to examine the influence of gender and sex on anesthetic pharmacology and postoperative outcomes. Several studies have reported greater postoperative pain intensity and differences in analgesic requirements in women influenced by factors such as age, presence of chronic pain, and hormonal status [2, 3].",
-   "bottom_line_he": "Biological sex is a factor that can significantly influence anesthetic pharmacology, physiological response, and perioperative outcomes.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43206761/",
+   "title_he": "Concomitant tricuspid valve intervention during minimally invasive mitral valve surgery, including robotic approaches: a systematic review and meta-analysis of perioperative outcomes.",
+   "summary_he": "The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were searched for comparative adult cohorts. The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were searched for comparative adult cohorts. In matched comparisons, cardiopulmonary bypass time increased by 24.47 min (95% CI 11.69-37.24), cross-clamp time by 15.13 min (4.14-26.12), and hospital stay by 1.45 days (0.11-2.79).",
+   "bottom_line_he": "The independent effect of tricuspid intervention and differences by surgical access could not be established.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43218684/",
    "video": [
-    "Systematic review · BMC anesthesiology",
-    "The literature suggests that sex differences may influence the requirements and response to anesthetic agents, pain perception, and…",
-    "A systematic review of the literature was conducted to examine the influence of gender and sex on anesthetic…",
-    "Several studies have reported greater postoperative pain intensity and differences in analgesic requirements in women influenced by factors such as age, presence…",
-    "Biological sex is a factor that can significantly influence anesthetic pharmacology, physiological response, and perioperative outcomes."
+    "Meta-analysis · Journal of robotic surgery",
+    "The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were…",
+    "The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were…",
+    "In matched comparisons, cardiopulmonary bypass time increased by 24.47 min (95% CI 11.69-37.24), cross-clamp time by 15.13 min (4.14-26.12), and hospital stay…",
+    "The independent effect of tricuspid intervention and differences by surgical access could not be established."
    ],
    "slides": [
     {
-     "label": "Systematic review",
-     "text": "Biological sex and gender related differences in pharmacological requirements, physiological response and perioperative outcomes: current evidence and clinical implications."
+     "label": "Meta-analysis",
+     "text": "Concomitant tricuspid valve intervention during minimally invasive mitral valve surgery, including robotic approaches: a systematic review and meta-analysis of perioperative outcomes."
     },
     {
      "label": "Aim",
-     "text": "The literature suggests that sex differences may influence the requirements and response to anesthetic agents, pain perception, and postoperative recovery, highlighting the need for anesthetic practice tailored to patients' needs."
+     "text": "The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were searched for comparative adult cohorts."
     },
     {
      "label": "Methods",
-     "text": "A systematic review of the literature was conducted to examine the influence of gender and sex on anesthetic pharmacology and postoperative outcomes. A search was conducted in PubMed/MEDLINE, EMBASE, Cochrane Library and SCOPUS databases using the terms \"gender perspective\", \"gender identity\", \"sex\", \"anesthesia\", and \"anesthesia…"
+     "text": "The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were searched for comparative adult cohorts. Propensity-score-matched comparisons were pooled using REML random-effects models with modified Hartung-Knapp intervals; all-cohort and Mantel-Haenszel common-effect analyses assessed robustness.Of 3,612 records, 13…"
     },
     {
      "label": "Results",
-     "text": "Differences in perioperative outcomes associated with sex were reported. Several studies have reported greater postoperative pain intensity and differences in analgesic requirements in women influenced by factors such as age, presence of chronic pain, and hormonal status [2, 3]."
+     "text": "In matched comparisons, cardiopulmonary bypass time increased by 24.47 min (95% CI 11.69-37.24), cross-clamp time by 15.13 min (4.14-26.12), and hospital stay by 1.45 days (0.11-2.79). Intensive care stay remained uncertain (mean difference 14.91 h, - 4.47-34.29)."
     },
     {
      "label": "Conclusion",
-     "text": "Biological sex is a factor that can significantly influence anesthetic pharmacology, physiological response, and perioperative outcomes. These findings support the need to move toward an individualized anesthetic approach that considers specific variables linked to sex to optimize patient safety and clinical outcomes [1-5]."
+     "text": "The independent effect of tricuspid intervention and differences by surgical access could not be established."
     },
     {
      "label": "Source",
-     "text": "BMC anesthesiology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43206761"
+     "text": "Journal of robotic surgery · Dec 2026\npubmed.ncbi.nlm.nih.gov/43218684"
     }
    ],
    "viz": {
     "level": 1,
     "methods": {
-     "studies": 1355,
-     "n": null,
+     "studies": null,
+     "n": 15538,
      "rct": false
     },
     "res": {},
@@ -220,55 +116,163 @@
   },
   {
    "type": "Randomized trial",
-   "journal": "BMC anesthesiology",
-   "date": "Sep 2026",
+   "journal": "Medical science monitor : international medical journal of experimental and clinical research",
+   "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Comparison of adding magnesium sulfate versus dexmedetomidine to intrathecal bupivacaine in patients undergoing total knee arthroplasty: a randomized double-blind clinical trial.",
-   "summary_he": "Total knee arthroplasty is frequently associated with substantial postoperative pain, and spinal anesthesia with intrathecal bupivacaine is commonly used to provide effective perioperative analgesia. In this prospective, double-blind, randomized trial, 90 patients undergoing total knee arthroplasty were allocated to receive intrathecal bupivacaine alone or combined with either 10 µg dexmedetomidine or 100 mg magnesium sulfate. Block onset was fastest and analgesia duration was longest in the dexmedetomidine group, followed by the magnesium sulfate group and then the control group (P < 0.001).",
-   "bottom_line_he": "Adding dexmedetomidine to intrathecal bupivacaine for total knee arthroplasty provides superior anesthesia and analgesia compared to magnesium sulfate or bupivacaine alone.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43206716/",
+   "title_he": "Awake Interscalene Block Associated With Altered Perioperative Biomarker Responses and Lower Wound-Related Symptom Burden After Open Rotator Cuff Repair.",
+   "summary_he": "BACKGROUND This exploratory randomized trial evaluated whether awake interscalene brachial plexus block (ISB) is associated with lower wound-related symptom burden and altered perioperative biomarker responses compared with general anesthesia (GA) in patients undergoing open rotator cuff repair. BACKGROUND This exploratory randomized trial evaluated whether awake interscalene brachial plexus block (ISB) is associated with lower wound-related symptom burden and altered perioperative biomarker responses compared with general anesthesia (GA) in patients undergoing open rotator cuff repair. The primary outcome was the Toronto Symptom Assessment System for Wounds (TSAS-W) score on postoperative days 5 and 14.",
+   "bottom_line_he": "These findings are hypothesis-generating and require confirmation in adequately powered studies using validated postoperative outcome measures.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43212731/",
    "video": [
-    "Randomized trial · BMC anesthesiology",
-    "This study aimed to compare the effects of adding magnesium sulfate versus dexmedetomidine to intrathecal bupivacaine in patients…",
-    "In this prospective, double-blind, randomized trial, 90 patients undergoing total knee arthroplasty were allocated to receive intrathecal bupivacaine…",
-    "Block onset was fastest and analgesia duration was longest in the dexmedetomidine group, followed by the magnesium sulfate group and then the…",
-    "Adding dexmedetomidine to intrathecal bupivacaine for total knee arthroplasty provides superior anesthesia and analgesia compared to magnesium sulfate or bupivacaine alone."
+    "Randomized trial · Medical science monitor : international medical journal of experimental and clinical research",
+    "BACKGROUND This exploratory randomized trial evaluated whether awake interscalene brachial plexus block (ISB) is associated with lower wound-related…",
+    "BACKGROUND This exploratory randomized trial evaluated whether awake interscalene brachial plexus block (ISB) is associated with lower wound-related…",
+    "The primary outcome was the Toronto Symptom Assessment System for Wounds (TSAS-W) score on postoperative days 5 and 14.",
+    "These findings are hypothesis-generating and require confirmation in adequately powered studies using validated postoperative outcome measures."
    ],
    "slides": [
     {
      "label": "Randomized trial",
-     "text": "Comparison of adding magnesium sulfate versus dexmedetomidine to intrathecal bupivacaine in patients undergoing total knee arthroplasty: a randomized double-blind clinical trial."
+     "text": "Awake Interscalene Block Associated With Altered Perioperative Biomarker Responses and Lower Wound-Related Symptom Burden After Open Rotator Cuff Repair."
     },
     {
      "label": "Aim",
-     "text": "This study aimed to compare the effects of adding magnesium sulfate versus dexmedetomidine to intrathecal bupivacaine in patients undergoing total knee arthroplasty."
+     "text": "BACKGROUND This exploratory randomized trial evaluated whether awake interscalene brachial plexus block (ISB) is associated with lower wound-related symptom burden and altered perioperative biomarker responses compared with general anesthesia (GA) in patients undergoing open rotator cuff repair."
     },
     {
      "label": "Methods",
-     "text": "In this prospective, double-blind, randomized trial, 90 patients undergoing total knee arthroplasty were allocated to receive intrathecal bupivacaine alone or combined with either 10 µg dexmedetomidine or 100 mg magnesium sulfate. The study evaluated sensory and motor block profiles, intraoperative hemodynamics, and postoperative recovery metrics,…"
+     "text": "BACKGROUND This exploratory randomized trial evaluated whether awake interscalene brachial plexus block (ISB) is associated with lower wound-related symptom burden and altered perioperative biomarker responses compared with general anesthesia (GA) in patients undergoing open rotator cuff repair. MATERIAL AND METHODS Thirty-four patients were randomized to…"
     },
     {
      "label": "Results",
-     "text": "Block onset was fastest and analgesia duration was longest in the dexmedetomidine group, followed by the magnesium sulfate group and then the control group (P < 0.001). Postoperative VAS scores and 24-hour diclofenac consumption were lowest in the dexmedetomidine group, intermediate in the magnesium sulfate group, and highest in the…"
+     "text": "The primary outcome was the Toronto Symptom Assessment System for Wounds (TSAS-W) score on postoperative days 5 and 14. RESULTS TSAS-W scores were lower in the ISB group on postoperative day 5 (median 44 vs 60, P=0.001) and day 14 (median 32 vs 54, P=0.004)."
     },
     {
      "label": "Conclusion",
-     "text": "Adding dexmedetomidine to intrathecal bupivacaine for total knee arthroplasty provides superior anesthesia and analgesia compared to magnesium sulfate or bupivacaine alone. Dexmedetomidine significantly accelerates block onset, extends pain-free intervals, and reduces postoperative analgesic consumption without increasing adverse events."
+     "text": "These findings are hypothesis-generating and require confirmation in adequately powered studies using validated postoperative outcome measures."
     },
     {
      "label": "Source",
-     "text": "BMC anesthesiology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43206716"
+     "text": "Medical science monitor : international medical journal of experimental and clinical research · Dec 2026\npubmed.ncbi.nlm.nih.gov/43212731"
     }
    ],
    "viz": {
     "level": 2,
     "methods": {
      "studies": null,
-     "n": 90,
+     "n": 17,
+     "rct": true
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Randomized trial",
+   "journal": "Clinics in orthopedic surgery",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Minimum Effective Volume of Ropivacaine for Ultrasound-Guided Transmuscular Quadratus Lumborum Block in Total Hip Arthroplasty: A Randomized Clinical Trial.",
+   "summary_he": "Patients undergoing total hip arthroplasty (THA) often experience moderate to severe acute pain. This randomized study was based on a sequential design (biased coin up-and-down), and the volume of ropivacaine determined for a patient depended on the previous patient's response. In the analysis of 51 patients, the MEV90, MEV95, and MEV99 of ropivacaine were evaluated to be 28.81 mL (95% CI, 27.90-30.03), 29.45 mL (95% CI, 28.70-30.49), and 30.69 mL (95% CI, 28.95-30.90).",
+   "bottom_line_he": "Our trial suggests that 0.33% ropivacaine in 28.81 mL can provide a successful transmuscular QLB in 90% of THA patients.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43214118/",
+   "video": [
+    "Randomized trial · Clinics in orthopedic surgery",
+    "This trial aimed to explore the minimum effective volume in 90% of patients (MEV90) of 0.33% ropivacaine for…",
+    "This randomized study was based on a sequential design (biased coin up-and-down), and the volume of ropivacaine determined…",
+    "In the analysis of 51 patients, the MEV90, MEV95, and MEV99 of ropivacaine were evaluated to be 28.81 mL (95% CI, 27.90-30.03),…",
+    "Our trial suggests that 0.33% ropivacaine in 28.81 mL can provide a successful transmuscular QLB in 90% of THA patients."
+   ],
+   "slides": [
+    {
+     "label": "Randomized trial",
+     "text": "Minimum Effective Volume of Ropivacaine for Ultrasound-Guided Transmuscular Quadratus Lumborum Block in Total Hip Arthroplasty: A Randomized Clinical Trial."
+    },
+    {
+     "label": "Aim",
+     "text": "This trial aimed to explore the minimum effective volume in 90% of patients (MEV90) of 0.33% ropivacaine for transmuscular quadratus lumborum block (QLB) for THA patients."
+    },
+    {
+     "label": "Methods",
+     "text": "This randomized study was based on a sequential design (biased coin up-and-down), and the volume of ropivacaine determined for a patient depended on the previous patient's response. If the block in the previous patient failed, the volume for the next one would be increased by…"
+    },
+    {
+     "label": "Results",
+     "text": "In the analysis of 51 patients, the MEV90, MEV95, and MEV99 of ropivacaine were evaluated to be 28.81 mL (95% CI, 27.90-30.03), 29.45 mL (95% CI, 28.70-30.49), and 30.69 mL (95% CI, 28.95-30.90). A concentration of 0.33% ropivacaine with a volume of 28.81 mL can provide a successful block in…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "Our trial suggests that 0.33% ropivacaine in 28.81 mL can provide a successful transmuscular QLB in 90% of THA patients. This provides quantitative evidence and guidance for precise clinical medication, optimization of perioperative analgesia, reduction of postoperative analgesic dosage, minimization of adverse reactions associated with…"
+    },
+    {
+     "label": "Source",
+     "text": "Clinics in orthopedic surgery · Dec 2026\npubmed.ncbi.nlm.nih.gov/43214118"
+    }
+   ],
+   "viz": {
+    "level": 2,
+    "methods": {
+     "studies": null,
+     "n": 51,
+     "rct": true
+    },
+    "res": {
+     "big": "0.33%"
+    },
+    "verdict": "caution"
+   }
+  },
+  {
+   "type": "Randomized trial",
+   "journal": "BMC oral health",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Evaluation of the effect of computer-controlled Starpen automatic injection device versus traditional syringe on pain perception during nerve block anesthesia and extraction of mandibular primary molars: a randomized controlled trial.",
+   "summary_he": "Local anesthesia facilitates comfortable dental treatment; however, injection pain is a major contributor to anxiety and fear in pediatric patients. The study included 66 healthy children aged 6-8 years who required the extraction of mandibular primary molars. Pain scores measured by the Wong-Baker scale were significantly lower in the StarPen group during both injection (1.33 ± 1.71 vs. 5.15 ± 3.57; p < 0.0001) and extraction (1.82 ± 1.76 vs. 4.55 ± 3.33; p = 0.0004).",
+   "bottom_line_he": "The StarPen device was associated with lower pain perception than the conventional syringe during inferior alveolar nerve block injections and mandibular primary molar extractions.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43212517/",
+   "video": [
+    "Randomized trial · BMC oral health",
+    "Accordingly, this study aims to evaluate the effect of the computer-controlled StarPen device versus the traditional syringe on…",
+    "The study included 66 healthy children aged 6-8 years who required the extraction of mandibular primary molars.",
+    "Pain scores measured by the Wong-Baker scale were significantly lower in the StarPen group during both injection (1.33 ± 1.71 vs. 5.15…",
+    "The StarPen device was associated with lower pain perception than the conventional syringe during inferior alveolar nerve block injections and mandibular primary…"
+   ],
+   "slides": [
+    {
+     "label": "Randomized trial",
+     "text": "Evaluation of the effect of computer-controlled Starpen automatic injection device versus traditional syringe on pain perception during nerve block anesthesia and extraction of mandibular primary molars: a randomized controlled trial."
+    },
+    {
+     "label": "Aim",
+     "text": "Accordingly, this study aims to evaluate the effect of the computer-controlled StarPen device versus the traditional syringe on pain perception during inferior alveolar nerve block anesthesia and mandibular primary molar extraction."
+    },
+    {
+     "label": "Methods",
+     "text": "The study included 66 healthy children aged 6-8 years who required the extraction of mandibular primary molars. They were randomly allocated into two equal groups."
+    },
+    {
+     "label": "Results",
+     "text": "Pain scores measured by the Wong-Baker scale were significantly lower in the StarPen group during both injection (1.33 ± 1.71 vs. 5.15 ± 3.57; p < 0.0001) and extraction (1.82 ± 1.76 vs. 4.55 ± 3.33; p = 0.0004). Similarly, FLACC scores were significantly reduced in the StarPen group during…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "The StarPen device was associated with lower pain perception than the conventional syringe during inferior alveolar nerve block injections and mandibular primary molar extractions. Therefore, computer-controlled anesthetic delivery systems may improve pain control and cooperation during pediatric dental procedures."
+    },
+    {
+     "label": "Source",
+     "text": "BMC oral health · Dec 2026\npubmed.ncbi.nlm.nih.gov/43212517"
+    }
+   ],
+   "viz": {
+    "level": 2,
+    "methods": {
+     "studies": null,
+     "n": null,
      "rct": true,
      "arms": [
-      "adding magnesium sulfate",
-      "dexmedetomidine to"
+      "computer-controlled Starpen automatic in",
+      "traditional syringe"
      ]
     },
     "res": {},
@@ -277,62 +281,60 @@
   },
   {
    "type": "Original study",
-   "journal": "BMC anesthesiology",
-   "date": "Sep 2026",
+   "journal": "Journal of the American Heart Association",
+   "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Anesthesia-related fear in adult surgical patients: prevalence, severity, and predictors in a multicenter cross-sectional study.",
-   "summary_he": "Anesthesia-related fear (ARF) is a clinically meaningful but poorly understood issue that can affect how patients do before, during, and after surgery. Between December 2023 and February 2024, we conducted a cross-sectional study at two teaching hospitals in Tehran (Modarres and Imam Hossein). Of 550 patients approached, 426 completed the study (response rate 90.7%).",
-   "bottom_line_he": "ARF is common among Iranian surgical patients.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43206714/",
+   "title_he": "Urgent Coronary Artery Bypass Grafting in Acute Coronary Syndromes: Impact of P2Y12 Choice and Intraoperative Hemoadsorption on Perioperative Bleeding: Propensity Score-Matched Analysis of Real-World Data.",
+   "summary_he": "Patients with acute coronary syndrome on dual antiplatelet therapy requiring urgent coronary artery bypass grafting experience high rates of bleeding. Patients with acute coronary syndrome on dual antiplatelet therapy requiring urgent coronary artery bypass grafting were included. Group 1 included 153 patients from the international STAR (Safe and Timely Antithrombotic Removal) registry, and group 2 included 820 patients from a German multicenter surgical registry.",
+   "bottom_line_he": "In this analysis of patients with acute coronary syndrome on dual antiplatelet therapy requiring urgent coronary artery bypass grafting, there was significantly less Bleeding Academic Research Consortium grade 4 bleeding in group 1 compared with group 2.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43218220/",
    "video": [
-    "Original study · BMC anesthesiology",
-    "This study looked at how common ARF is among adults having elective surgery in Iran and what factors…",
-    "Between December 2023 and February 2024, we conducted a cross-sectional study at two teaching hospitals in Tehran (Modarres…",
-    "Of 550 patients approached, 426 completed the study (response rate 90.7%).",
-    "ARF is common among Iranian surgical patients."
+    "Original study · Journal of the American Heart Association",
+    "This analysis evaluates whether the use of the reversibly binding P2Y12 inhibitor ticagrelor, which can be removed during…",
+    "Patients with acute coronary syndrome on dual antiplatelet therapy requiring urgent coronary artery bypass grafting were included.",
+    "Group 1 included 153 patients from the international STAR (Safe and Timely Antithrombotic Removal) registry, and group 2 included 820 patients from…",
+    "In this analysis of patients with acute coronary syndrome on dual antiplatelet therapy requiring urgent coronary artery bypass grafting, there was significantly…"
    ],
    "slides": [
     {
      "label": "Original study",
-     "text": "Anesthesia-related fear in adult surgical patients: prevalence, severity, and predictors in a multicenter cross-sectional study."
+     "text": "Urgent Coronary Artery Bypass Grafting in Acute Coronary Syndromes: Impact of P2Y12 Choice and Intraoperative Hemoadsorption on Perioperative Bleeding: Propensity Score-Matched Analysis of Real-World Data."
     },
     {
      "label": "Aim",
-     "text": "This study looked at how common ARF is among adults having elective surgery in Iran and what factors predict it."
+     "text": "This analysis evaluates whether the use of the reversibly binding P2Y12 inhibitor ticagrelor, which can be removed during coronary artery bypass grafting by a hemoadsorption device (Device) is associated with less bleeding than the use of clopidogrel with no Device."
     },
     {
      "label": "Methods",
-     "text": "Between December 2023 and February 2024, we conducted a cross-sectional study at two teaching hospitals in Tehran (Modarres and Imam Hossein). We enrolled 426 patients aged 18 or older who were scheduled for elective surgery."
+     "text": "Patients with acute coronary syndrome on dual antiplatelet therapy requiring urgent coronary artery bypass grafting were included. Bleeding was assessed according to P2Y12 inhibitor choice and use of hemoadsorption between 2 groups (group1: ticagrelor plus Device and group 2: clopidogrel without Device), both groups with…"
     },
     {
      "label": "Results",
-     "text": "Of 550 patients approached, 426 completed the study (response rate 90.7%). The average age was 45.3 ± 15.2 years; 54.7% were female."
+     "text": "Group 1 included 153 patients from the international STAR (Safe and Timely Antithrombotic Removal) registry, and group 2 included 820 patients from a German multicenter surgical registry. After propensity score matching (1:3 ratio; 144 versus 432 patients), Bleeding Academic Research Consortium grade 4 was significantly lower in group 1 (16.7%…"
     },
     {
      "label": "Conclusion",
-     "text": "ARF is common among Iranian surgical patients. Higher anxiety scores, poorer physical status, being female, and being younger all independently predicted more severe fear."
+     "text": "In this analysis of patients with acute coronary syndrome on dual antiplatelet therapy requiring urgent coronary artery bypass grafting, there was significantly less Bleeding Academic Research Consortium grade 4 bleeding in group 1 compared with group 2. These observational findings warrant confirmation in prospective studies."
     },
     {
      "label": "Source",
-     "text": "BMC anesthesiology · Sep 2026\npubmed.ncbi.nlm.nih.gov/43206714"
+     "text": "Journal of the American Heart Association · Dec 2026\npubmed.ncbi.nlm.nih.gov/43218220"
     }
    ],
    "viz": {
-    "level": 4,
+    "level": 3,
     "methods": {
      "studies": null,
-     "n": 426,
+     "n": 153,
      "rct": false
     },
     "res": {
-     "effect": {
-      "kind": "OR",
-      "est": 1.14,
-      "lo": 1.1,
-      "hi": 1.19
-     }
+     "bars": [
+      16.7,
+      32.4
+     ]
     },
-    "verdict": "positive"
+    "verdict": "caution"
    }
   },
   {
@@ -391,51 +393,61 @@
    }
   },
   {
-   "type": "Review",
-   "journal": "British journal of anaesthesia",
-   "date": "Dec 2026",
+   "type": "Original study",
+   "journal": "Brain & spine",
+   "date": "11 2027",
    "title_en": "",
-   "title_he": "Paediatric anaesthesia and developmental neurotoxicity: emerging mechanistic frameworks and human-relevant cerebral organoid models.",
-   "summary_he": "General anaesthesia is essential for many lifesaving and quality-of-life-improving procedures in neonates, infants, and children. Across species, early-life exposure to commonly used anaesthetics has been associated with neuronal apoptosis, impaired neurogenesis, altered dendritic and synaptic development, and later cognitive and behavioural abnormalities.",
-   "bottom_line_he": "These findings support an emerging mechanistic framework centred on epigenetic remodelling, mitochondrial dysfunction, tau phosphorylation, and neuroinflammation, which appear to interact and reinforce one another during brain maturation.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43212210/",
+   "title_he": "Perioperative nimodipine and its effect on facial and cochlear nerve function after vestibular schwannoma surgery.",
+   "summary_he": "Despite advances in microsurgery, vestibular schwannoma resection still carries a substantial risk of hearing loss and facial palsy. This single-center retrospective cohort study included 99 consecutive patients treated between 2022 and 2024. Baseline demographic and tumor characteristics were comparable between the nimodipine (n = 47) and control (n = 52) groups.",
+   "bottom_line_he": "Perioperative nimodipine did not improve hearing preservation or facial nerve outcomes following vestibular schwannoma surgery, including in exploratory subgroup analyses.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43219490/",
    "video": [
-    "Review · British journal of anaesthesia",
-    "General anaesthesia is essential for many lifesaving and quality-of-life-improving procedures in neonates, infants, and children.",
-    "Across species, early-life exposure to commonly used anaesthetics has been associated with neuronal apoptosis, impaired neurogenesis, altered dendritic and synaptic development, and…",
-    "These findings support an emerging mechanistic framework centred on epigenetic remodelling, mitochondrial dysfunction, tau phosphorylation, and neuroinflammation, which appear to interact and…"
+    "Original study · Brain & spine",
+    "Nimodipine, a selective L-type calcium-channel blocker with vasodilatory and neuroprotective properties, has been proposed to protect cranial nerves…",
+    "This single-center retrospective cohort study included 99 consecutive patients treated between 2022 and 2024.",
+    "Baseline demographic and tumor characteristics were comparable between the nimodipine (n = 47) and control (n = 52) groups.",
+    "Perioperative nimodipine did not improve hearing preservation or facial nerve outcomes following vestibular schwannoma surgery, including in exploratory subgroup analyses."
    ],
    "slides": [
     {
-     "label": "Review",
-     "text": "Paediatric anaesthesia and developmental neurotoxicity: emerging mechanistic frameworks and human-relevant cerebral organoid models."
+     "label": "Original study",
+     "text": "Perioperative nimodipine and its effect on facial and cochlear nerve function after vestibular schwannoma surgery."
     },
     {
      "label": "Aim",
-     "text": "General anaesthesia is essential for many lifesaving and quality-of-life-improving procedures in neonates, infants, and children."
+     "text": "Nimodipine, a selective L-type calcium-channel blocker with vasodilatory and neuroprotective properties, has been proposed to protect cranial nerves during neurosurgical procedures."
+    },
+    {
+     "label": "Methods",
+     "text": "This single-center retrospective cohort study included 99 consecutive patients treated between 2022 and 2024. Nimodipine infusion was initiated on the day of surgery and continued postoperatively according to a standardized protocol."
     },
     {
      "label": "Results",
-     "text": "Across species, early-life exposure to commonly used anaesthetics has been associated with neuronal apoptosis, impaired neurogenesis, altered dendritic and synaptic development, and later cognitive and behavioural abnormalities."
+     "text": "Baseline demographic and tumor characteristics were comparable between the nimodipine (n = 47) and control (n = 52) groups. Hypotension occurred in 16 patients (30.2%), and 6 (11.3%) required norepinephrine support; no other adverse events were observed."
     },
     {
      "label": "Conclusion",
-     "text": "These findings support an emerging mechanistic framework centred on epigenetic remodelling, mitochondrial dysfunction, tau phosphorylation, and neuroinflammation, which appear to interact and reinforce one another during brain maturation. A major challenge is determining how well these mechanisms apply to the developing human brain."
+     "text": "Perioperative nimodipine did not improve hearing preservation or facial nerve outcomes following vestibular schwannoma surgery, including in exploratory subgroup analyses. Given the observed risk of hypotension requiring vasopressor support, these findings do not support routine perioperative nimodipine administration for cranial nerve protection."
     },
     {
      "label": "Source",
-     "text": "British journal of anaesthesia · Dec 2026\npubmed.ncbi.nlm.nih.gov/43212210"
+     "text": "Brain & spine · 11 2027\npubmed.ncbi.nlm.nih.gov/43219490"
     }
    ],
    "viz": {
     "level": 4,
     "methods": {
      "studies": null,
-     "n": null,
+     "n": 99,
      "rct": false
     },
-    "res": {},
-    "verdict": "positive"
+    "res": {
+     "bars": [
+      40.4,
+      38.5
+     ]
+    },
+    "verdict": "neutral"
    }
   }
  ]

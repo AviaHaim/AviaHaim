@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T08:53:09.591Z",
+ "at": "2026-12-22T08:47:53.226Z",
  "fields": [
   {
    "id": "anesthesia",
@@ -7,57 +7,61 @@
    "count": 8,
    "top": {
     "type": "Meta-analysis",
-    "journal": "Medicine",
+    "journal": "Journal of the American Heart Association",
     "date": "Dec 2026",
     "title_en": "",
-    "title_he": "Multimedia interventions for perioperative anxiety: A systematic review and meta-analysis.",
-    "summary_he": "The perioperative period is a time of heightened anxiety for many patients. Randomized controlled trials were identified through searches of PubMed, Embase, and the Cochrane Library from inception to March 31st, 2023. Fifteen studies included 1283 adults and 576 pediatric patients.",
-    "bottom_line_he": "Multimedia-based educational videos may reduce anxiety scores in adults before anesthesia, although the clinical importance of the pooled differences remains uncertain.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43210594/",
+    "title_he": "Perioperative and Intermediate-Term Survival Outcomes of Minimally Invasive Versus Sternotomy-Based Left Ventricular Assist Device Implantation: A Time-to-Event Meta-Analysis.",
+    "summary_he": "Sternum-sparing left ventricular assist device (LVAD) implantation is increasingly adopted, but evidence has focused on short-term outcomes. Electronic databases were searched for comparative studies of THORAC-LVAD versus STERN-LVAD. Twenty-two studies comprising 4119 patients were included (44% THORAC-LVAD).",
+    "bottom_line_he": "THORAC-LVAD provides 2-year survival comparable to STERN-LVAD with lower rates of right ventricular failure and reexploration for bleeding, supporting the role of minimally invasive LVAD implantation in appropriately selected patients.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43218218/",
     "video": [
-     "Meta-analysis · Medicine",
-     "The purpose of this systematic review and meta-analysis was to summarize the effects of multimedia interventions on perioperative…",
-     "Randomized controlled trials were identified through searches of PubMed, Embase, and the Cochrane Library from inception to March…",
-     "Fifteen studies included 1283 adults and 576 pediatric patients.",
-     "Multimedia-based educational videos may reduce anxiety scores in adults before anesthesia, although the clinical importance of the pooled differences remains uncertain."
+     "Meta-analysis · Journal of the American Heart Association",
+     "We compared thoracotomy-based LVAD (THORAC-LVAD) with sternotomy-based LVAD (STERN-LVAD), incorporating reconstructed survival data and device-specific analyses.",
+     "Electronic databases were searched for comparative studies of THORAC-LVAD versus STERN-LVAD.",
+     "Twenty-two studies comprising 4119 patients were included (44% THORAC-LVAD).",
+     "THORAC-LVAD provides 2-year survival comparable to STERN-LVAD with lower rates of right ventricular failure and reexploration for bleeding, supporting the role of…"
     ],
     "slides": [
      {
       "label": "Meta-analysis",
-      "text": "Multimedia interventions for perioperative anxiety: A systematic review and meta-analysis."
+      "text": "Perioperative and Intermediate-Term Survival Outcomes of Minimally Invasive Versus Sternotomy-Based Left Ventricular Assist Device Implantation: A Time-to-Event Meta-Analysis."
      },
      {
       "label": "Aim",
-      "text": "The purpose of this systematic review and meta-analysis was to summarize the effects of multimedia interventions on perioperative anxiety in patients receiving anesthesia."
+      "text": "We compared thoracotomy-based LVAD (THORAC-LVAD) with sternotomy-based LVAD (STERN-LVAD), incorporating reconstructed survival data and device-specific analyses."
      },
      {
       "label": "Methods",
-      "text": "Randomized controlled trials were identified through searches of PubMed, Embase, and the Cochrane Library from inception to March 31st, 2023. Random-effects meta-analyses were conducted separately by patient population, anxiety assessment instrument, and assessment time point."
+      "text": "Electronic databases were searched for comparative studies of THORAC-LVAD versus STERN-LVAD. Kaplan-Meier curves were digitized to reconstruct individual patient data for time-to-event analysis."
      },
      {
       "label": "Results",
-      "text": "Fifteen studies included 1283 adults and 576 pediatric patients. No statistically significant difference was observed in pediatric anxiety scores in the waiting or holding area (2 trials, WMD=-10.08, 95%CI - 20.75 to 0.59, P = .06, I2 = 77%)."
+      "text": "Twenty-two studies comprising 4119 patients were included (44% THORAC-LVAD). Reconstructed Kaplan-Meier analysis of 7 studies (2910 patients) showed comparable 2-year survival (hazard ratio, 0.87 [95% CI, 0.70-1.07]; P=0.200), consistent with study-level analysis."
      },
      {
       "label": "Conclusion",
-      "text": "Multimedia-based educational videos may reduce anxiety scores in adults before anesthesia, although the clinical importance of the pooled differences remains uncertain. Evidence for pediatric patients in the waiting or holding area and before anesthesia remains inconclusive."
+      "text": "THORAC-LVAD provides 2-year survival comparable to STERN-LVAD with lower rates of right ventricular failure and reexploration for bleeding, supporting the role of minimally invasive LVAD implantation in appropriately selected patients."
      },
      {
       "label": "Source",
-      "text": "Medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43210594"
+      "text": "Journal of the American Heart Association · Dec 2026\npubmed.ncbi.nlm.nih.gov/43218218"
      }
     ],
     "viz": {
      "level": 1,
      "methods": {
-      "studies": 2,
-      "n": 1283,
-      "rct": false
+      "studies": 7,
+      "n": 4119,
+      "rct": false,
+      "arms": [
+       "Minimally Invasive",
+       "Sternotomy-Based Left Ventricular Assist"
+      ]
      },
      "res": {
-      "big": "77%"
+      "big": "44%"
      },
-     "verdict": "caution"
+     "verdict": "positive"
     }
    }
   }
