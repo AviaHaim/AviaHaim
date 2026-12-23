@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T08:47:53.226Z",
+ "at": "2026-12-23T08:48:30.946Z",
  "field": "הרדמה",
  "items": [
   {
@@ -115,53 +115,117 @@
    }
   },
   {
-   "type": "Randomized trial",
-   "journal": "Medical science monitor : international medical journal of experimental and clinical research",
+   "type": "Meta-analysis",
+   "journal": "Pain physician",
    "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Awake Interscalene Block Associated With Altered Perioperative Biomarker Responses and Lower Wound-Related Symptom Burden After Open Rotator Cuff Repair.",
-   "summary_he": "BACKGROUND This exploratory randomized trial evaluated whether awake interscalene brachial plexus block (ISB) is associated with lower wound-related symptom burden and altered perioperative biomarker responses compared with general anesthesia (GA) in patients undergoing open rotator cuff repair. BACKGROUND This exploratory randomized trial evaluated whether awake interscalene brachial plexus block (ISB) is associated with lower wound-related symptom burden and altered perioperative biomarker responses compared with general anesthesia (GA) in patients undergoing open rotator cuff repair. The primary outcome was the Toronto Symptom Assessment System for Wounds (TSAS-W) score on postoperative days 5 and 14.",
-   "bottom_line_he": "These findings are hypothesis-generating and require confirmation in adequately powered studies using validated postoperative outcome measures.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43212731/",
+   "title_he": "Early Interventional Treatments for the Prevention of Postherpetic Neuralgia: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+   "summary_he": "Postherpetic neuralgia (PHN) is the most debilitating complication of herpes zoster (HZ), yet pharmacological treatment of established PHN remains inadequate. Systematic review and meta-analysis of randomized controlled trials. Twenty-two randomized reports of separate trials described 2,617 randomized or initially assigned participants; pooled estimates used the arm-level outcome denominators reported by each trial.",
+   "bottom_line_he": "Early intervention may reduce confirmed PHN risk, but the quantitative evidence is driven mainly by nerve-block trials.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43226385/",
    "video": [
-    "Randomized trial · Medical science monitor : international medical journal of experimental and clinical research",
-    "BACKGROUND This exploratory randomized trial evaluated whether awake interscalene brachial plexus block (ISB) is associated with lower wound-related…",
-    "BACKGROUND This exploratory randomized trial evaluated whether awake interscalene brachial plexus block (ISB) is associated with lower wound-related…",
-    "The primary outcome was the Toronto Symptom Assessment System for Wounds (TSAS-W) score on postoperative days 5 and 14.",
-    "These findings are hypothesis-generating and require confirmation in adequately powered studies using validated postoperative outcome measures."
+    "Meta-analysis · Pain physician",
+    "However, trials differ in treatment, timing, PHN definition, and procedural risk.",
+    "Systematic review and meta-analysis of randomized controlled trials.",
+    "Twenty-two randomized reports of separate trials described 2,617 randomized or initially assigned participants; pooled estimates used the arm-level outcome denominators reported by…",
+    "Early intervention may reduce confirmed PHN risk, but the quantitative evidence is driven mainly by nerve-block trials."
+   ],
+   "slides": [
+    {
+     "label": "Meta-analysis",
+     "text": "Early Interventional Treatments for the Prevention of Postherpetic Neuralgia: A Systematic Review and Meta-Analysis of Randomized Controlled Trials."
+    },
+    {
+     "label": "Aim",
+     "text": "However, trials differ in treatment, timing, PHN definition, and procedural risk."
+    },
+    {
+     "label": "Methods",
+     "text": "Systematic review and meta-analysis of randomized controlled trials."
+    },
+    {
+     "label": "Results",
+     "text": "Twenty-two randomized reports of separate trials described 2,617 randomized or initially assigned participants; pooled estimates used the arm-level outcome denominators reported by each trial. The main modality-specific nerve-block analysis included 6 trials and 1,042 participants (risk ratio [RR], 0.53; 95% confidence interval [CI], 0.32-0.89; I² = 52.6%)."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Early intervention may reduce confirmed PHN risk, but the quantitative evidence is driven mainly by nerve-block trials. Evidence for PRF and SCS is insufficient for routine preventive recommendation."
+    },
+    {
+     "label": "Source",
+     "text": "Pain physician · Dec 2026\npubmed.ncbi.nlm.nih.gov/43226385"
+    }
+   ],
+   "viz": {
+    "level": 1,
+    "methods": {
+     "studies": 6,
+     "n": 1042,
+     "rct": false
+    },
+    "res": {
+     "effect": {
+      "kind": "RR",
+      "est": 0.56,
+      "lo": 0.42,
+      "hi": 0.75
+     }
+    },
+    "verdict": "caution"
+   }
+  },
+  {
+   "type": "Randomized trial",
+   "journal": "BMC anesthesiology",
+   "date": "Oct 2026",
+   "title_en": "",
+   "title_he": "Oliceridine versus sufentanil for anesthesia induction in strabismus surgery: a randomized double-blind non-inferiority trial.",
+   "summary_he": "To compare efficacy of oliceridine versus sufentanil given during general‑anesthesia induction in patients undergoing strabismus‑correction surgery. 288 patients scheduled for elective strabismus correction under general anesthesia were enrolled. The incidence of cough during anesthesia induction in Group A was significantly lower than that in Group S (P 0.05).",
+   "bottom_line_he": "Oliceridine 0.08 mg/kg was non-inferior to sufentanil 0.4 μg/kg in providing intraoperative analgesia for patients undergoing strabismus correction surgery.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224187/",
+   "video": [
+    "Randomized trial · BMC anesthesiology",
+    "To compare efficacy of oliceridine versus sufentanil given during general‑anesthesia induction in patients undergoing strabismus‑correction surgery.",
+    "288 patients scheduled for elective strabismus correction under general anesthesia were enrolled.",
+    "The incidence of cough during anesthesia induction in Group A was significantly lower than that in Group S (P 0.05).",
+    "Oliceridine 0.08 mg/kg was non-inferior to sufentanil 0.4 μg/kg in providing intraoperative analgesia for patients undergoing strabismus correction surgery."
    ],
    "slides": [
     {
      "label": "Randomized trial",
-     "text": "Awake Interscalene Block Associated With Altered Perioperative Biomarker Responses and Lower Wound-Related Symptom Burden After Open Rotator Cuff Repair."
+     "text": "Oliceridine versus sufentanil for anesthesia induction in strabismus surgery: a randomized double-blind non-inferiority trial."
     },
     {
      "label": "Aim",
-     "text": "BACKGROUND This exploratory randomized trial evaluated whether awake interscalene brachial plexus block (ISB) is associated with lower wound-related symptom burden and altered perioperative biomarker responses compared with general anesthesia (GA) in patients undergoing open rotator cuff repair."
+     "text": "To compare efficacy of oliceridine versus sufentanil given during general‑anesthesia induction in patients undergoing strabismus‑correction surgery."
     },
     {
      "label": "Methods",
-     "text": "BACKGROUND This exploratory randomized trial evaluated whether awake interscalene brachial plexus block (ISB) is associated with lower wound-related symptom burden and altered perioperative biomarker responses compared with general anesthesia (GA) in patients undergoing open rotator cuff repair. MATERIAL AND METHODS Thirty-four patients were randomized to…"
+     "text": "288 patients scheduled for elective strabismus correction under general anesthesia were enrolled. Inclusion criteria had no age or sex restrictions, with ASA Ⅰ‑Ⅱ."
     },
     {
      "label": "Results",
-     "text": "The primary outcome was the Toronto Symptom Assessment System for Wounds (TSAS-W) score on postoperative days 5 and 14. RESULTS TSAS-W scores were lower in the ISB group on postoperative day 5 (median 44 vs 60, P=0.001) and day 14 (median 32 vs 54, P=0.004)."
+     "text": "There was no significant difference in the rate of adequate intraoperative analgesia between the two groups, and the non-inferiority of oliceridine was verified. The incidence of cough during anesthesia induction in Group A was significantly lower than that in Group S (P 0.05)."
     },
     {
      "label": "Conclusion",
-     "text": "These findings are hypothesis-generating and require confirmation in adequately powered studies using validated postoperative outcome measures."
+     "text": "Oliceridine 0.08 mg/kg was non-inferior to sufentanil 0.4 μg/kg in providing intraoperative analgesia for patients undergoing strabismus correction surgery. Compared with sufentanil, oliceridine was associated with a lower incidence of cough during induction and shorter emergence and extubation times."
     },
     {
      "label": "Source",
-     "text": "Medical science monitor : international medical journal of experimental and clinical research · Dec 2026\npubmed.ncbi.nlm.nih.gov/43212731"
+     "text": "BMC anesthesiology · Oct 2026\npubmed.ncbi.nlm.nih.gov/43224187"
     }
    ],
    "viz": {
     "level": 2,
     "methods": {
      "studies": null,
-     "n": 17,
-     "rct": true
+     "n": 288,
+     "rct": true,
+     "arms": [
+      "Oliceridine",
+      "sufentanil"
+     ]
     },
     "res": {},
     "verdict": "positive"
@@ -224,230 +288,174 @@
   },
   {
    "type": "Randomized trial",
-   "journal": "BMC oral health",
-   "date": "Dec 2026",
+   "journal": "BMC medical education",
+   "date": "Oct 2026",
    "title_en": "",
-   "title_he": "Evaluation of the effect of computer-controlled Starpen automatic injection device versus traditional syringe on pain perception during nerve block anesthesia and extraction of mandibular primary molars: a randomized controlled trial.",
-   "summary_he": "Local anesthesia facilitates comfortable dental treatment; however, injection pain is a major contributor to anxiety and fear in pediatric patients. The study included 66 healthy children aged 6-8 years who required the extraction of mandibular primary molars. Pain scores measured by the Wong-Baker scale were significantly lower in the StarPen group during both injection (1.33 ± 1.71 vs. 5.15 ± 3.57; p < 0.0001) and extraction (1.82 ± 1.76 vs. 4.55 ± 3.33; p = 0.0004).",
-   "bottom_line_he": "The StarPen device was associated with lower pain perception than the conventional syringe during inferior alveolar nerve block injections and mandibular primary molar extractions.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43212517/",
+   "title_he": "Six-month retention of surgical versus percutaneous cricothyroidotomy skills: a randomized crossover study in critical care residents.",
+   "summary_he": "Emergency cricothyroidotomy is the definitive rescue technique in \"cannot intubate, cannot oxygenate\" (CICO) situations. This prospective, randomized, crossover study involved first-year anesthesiology and emergency medical residents. Thirty-one residents (79%) completed both sessions, with 29 (94%) successfully performing at least one technique.",
+   "bottom_line_he": "Retention of surgical and percutaneous cricothyroidotomy skills at six months was not different, but both showed marked performance decay, emphasizing the need for more frequent retraining.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224406/",
    "video": [
-    "Randomized trial · BMC oral health",
-    "Accordingly, this study aims to evaluate the effect of the computer-controlled StarPen device versus the traditional syringe on…",
-    "The study included 66 healthy children aged 6-8 years who required the extraction of mandibular primary molars.",
-    "Pain scores measured by the Wong-Baker scale were significantly lower in the StarPen group during both injection (1.33 ± 1.71 vs. 5.15…",
-    "The StarPen device was associated with lower pain perception than the conventional syringe during inferior alveolar nerve block injections and mandibular primary…"
+    "Randomized trial · BMC medical education",
+    "This study aimed to compare six-month retention of surgical and percutaneous cricothyroidotomy skills among critical care residents after…",
+    "This prospective, randomized, crossover study involved first-year anesthesiology and emergency medical residents.",
+    "Thirty-one residents (79%) completed both sessions, with 29 (94%) successfully performing at least one technique.",
+    "Retention of surgical and percutaneous cricothyroidotomy skills at six months was not different, but both showed marked performance decay, emphasizing the need…"
    ],
    "slides": [
     {
      "label": "Randomized trial",
-     "text": "Evaluation of the effect of computer-controlled Starpen automatic injection device versus traditional syringe on pain perception during nerve block anesthesia and extraction of mandibular primary molars: a randomized controlled trial."
+     "text": "Six-month retention of surgical versus percutaneous cricothyroidotomy skills: a randomized crossover study in critical care residents."
     },
     {
      "label": "Aim",
-     "text": "Accordingly, this study aims to evaluate the effect of the computer-controlled StarPen device versus the traditional syringe on pain perception during inferior alveolar nerve block anesthesia and mandibular primary molar extraction."
+     "text": "This study aimed to compare six-month retention of surgical and percutaneous cricothyroidotomy skills among critical care residents after simulation-based training."
     },
     {
      "label": "Methods",
-     "text": "The study included 66 healthy children aged 6-8 years who required the extraction of mandibular primary molars. They were randomly allocated into two equal groups."
+     "text": "This prospective, randomized, crossover study involved first-year anesthesiology and emergency medical residents. The study was conducted in two sessions separated by a six-month interval."
     },
     {
      "label": "Results",
-     "text": "Pain scores measured by the Wong-Baker scale were significantly lower in the StarPen group during both injection (1.33 ± 1.71 vs. 5.15 ± 3.57; p < 0.0001) and extraction (1.82 ± 1.76 vs. 4.55 ± 3.33; p = 0.0004). Similarly, FLACC scores were significantly reduced in the StarPen group during…"
+     "text": "Thirty-one residents (79%) completed both sessions, with 29 (94%) successfully performing at least one technique. The retention index showed no significant difference between surgical and percutaneous cricothyroidotomy (0.93 vs. 1.03; p = 0.92)."
     },
     {
      "label": "Conclusion",
-     "text": "The StarPen device was associated with lower pain perception than the conventional syringe during inferior alveolar nerve block injections and mandibular primary molar extractions. Therefore, computer-controlled anesthetic delivery systems may improve pain control and cooperation during pediatric dental procedures."
+     "text": "Retention of surgical and percutaneous cricothyroidotomy skills at six months was not different, but both showed marked performance decay, emphasizing the need for more frequent retraining. The secondary outcomes showed superior speed, confidence, and procedural understanding with the surgical approach, which may support its preferential…"
     },
     {
      "label": "Source",
-     "text": "BMC oral health · Dec 2026\npubmed.ncbi.nlm.nih.gov/43212517"
+     "text": "BMC medical education · Oct 2026\npubmed.ncbi.nlm.nih.gov/43224406"
     }
    ],
    "viz": {
     "level": 2,
     "methods": {
      "studies": null,
-     "n": null,
+     "n": 1,
      "rct": true,
      "arms": [
-      "computer-controlled Starpen automatic in",
-      "traditional syringe"
+      "surgical",
+      "percutaneous cricothyroidotomy skills"
      ]
     },
-    "res": {},
+    "res": {
+     "big": "79%"
+    },
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Randomized trial",
+   "journal": "Drug design, development and therapy",
+   "date": "12 2026",
+   "title_en": "",
+   "title_he": "Comparison of Different Doses of Mivacurium During Anesthesia Induction for Laryngeal Mask Airway Insertion in Hysteroscopic Surgery: A Single-Center, Prospective, Single-Blind Randomized Controlled Trial.",
+   "summary_he": "To compare the metabolism of different doses of mivacurium and their effects on laryngeal mask airway (LMA) insertion conditions during hysteroscopic surgery, and to compare patient benefits. A total of 198 patients undergoing hysteroscopy were randomly assigned to the low-dose mivacurium group (group L, 0.07 mg/kg, ×1.0 ED95), the medium-dose mivacurium group (group M, 0.14 mg/kg, ×2.0 ED95), and the high-dose mivacurium group (group H, 0.21mg/kg, ×3.0 ED95). Fewer patients in group L had complete mouth opening (59.1% vs 89.4% vs 80.3%, p < 0.001).",
+   "bottom_line_he": "Anesthesia induction with medium and high doses of mivacurium provided more favorable LMA insertion conditions than the low dose, but the high dose was associated with a higher incidence of rash.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43225644/",
+   "video": [
+    "Randomized trial · Drug design, development and therapy",
+    "To compare the metabolism of different doses of mivacurium and their effects on laryngeal mask airway (LMA) insertion…",
+    "A total of 198 patients undergoing hysteroscopy were randomly assigned to the low-dose mivacurium group (group L, 0.07…",
+    "Fewer patients in group L had complete mouth opening (59.1% vs 89.4% vs 80.3%, p < 0.001).",
+    "Anesthesia induction with medium and high doses of mivacurium provided more favorable LMA insertion conditions than the low dose, but the high…"
+   ],
+   "slides": [
+    {
+     "label": "Randomized trial",
+     "text": "Comparison of Different Doses of Mivacurium During Anesthesia Induction for Laryngeal Mask Airway Insertion in Hysteroscopic Surgery: A Single-Center, Prospective, Single-Blind Randomized Controlled Trial."
+    },
+    {
+     "label": "Aim",
+     "text": "To compare the metabolism of different doses of mivacurium and their effects on laryngeal mask airway (LMA) insertion conditions during hysteroscopic surgery, and to compare patient benefits."
+    },
+    {
+     "label": "Methods",
+     "text": "A total of 198 patients undergoing hysteroscopy were randomly assigned to the low-dose mivacurium group (group L, 0.07 mg/kg, ×1.0 ED95), the medium-dose mivacurium group (group M, 0.14 mg/kg, ×2.0 ED95), and the high-dose mivacurium group (group H, 0.21mg/kg, ×3.0 ED95). The primary outcome was…"
+    },
+    {
+     "label": "Results",
+     "text": "There were no significant differences in RI. Fewer patients in group L had complete mouth opening (59.1% vs 89.4% vs 80.3%, p < 0.001)."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Anesthesia induction with medium and high doses of mivacurium provided more favorable LMA insertion conditions than the low dose, but the high dose was associated with a higher incidence of rash."
+    },
+    {
+     "label": "Source",
+     "text": "Drug design, development and therapy · 12 2026\npubmed.ncbi.nlm.nih.gov/43225644"
+    }
+   ],
+   "viz": {
+    "level": 2,
+    "methods": {
+     "studies": null,
+     "n": 198,
+     "rct": true
+    },
+    "res": {
+     "bars": [
+      59.1,
+      89.4
+     ]
+    },
     "verdict": "positive"
    }
   },
   {
    "type": "Original study",
-   "journal": "Journal of the American Heart Association",
-   "date": "Dec 2026",
+   "journal": "Acta anaesthesiologica Scandinavica",
+   "date": "Feb 2027",
    "title_en": "",
-   "title_he": "Urgent Coronary Artery Bypass Grafting in Acute Coronary Syndromes: Impact of P2Y12 Choice and Intraoperative Hemoadsorption on Perioperative Bleeding: Propensity Score-Matched Analysis of Real-World Data.",
-   "summary_he": "Patients with acute coronary syndrome on dual antiplatelet therapy requiring urgent coronary artery bypass grafting experience high rates of bleeding. Patients with acute coronary syndrome on dual antiplatelet therapy requiring urgent coronary artery bypass grafting were included. Group 1 included 153 patients from the international STAR (Safe and Timely Antithrombotic Removal) registry, and group 2 included 820 patients from a German multicenter surgical registry.",
-   "bottom_line_he": "In this analysis of patients with acute coronary syndrome on dual antiplatelet therapy requiring urgent coronary artery bypass grafting, there was significantly less Bleeding Academic Research Consortium grade 4 bleeding in group 1 compared with group 2.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43218220/",
+   "title_he": "Perioperative Anaesthesiologic Care of Endometriosis Patients Undergoing Intra-Abdominal Surgery: A Nordic Survey Study.",
+   "summary_he": "Endometriosis is a chronic inflammatory condition that is associated with longstanding pain and frequently requires surgical intervention. Anaesthesiologists from high-volume Nordic endometriosis centres were invited to complete a 24-question survey (primarily multiple-choice, with additional free text), collecting information on professional profile, intended perioperative anaesthesia and pain management of patients with endometriosis, and interest in participating in future endometriosis-related research projects. Eleven centres participated, to which 164 invitations were sent, yielding a 55% response rate (90 respondents).",
+   "bottom_line_he": "Current perioperative pain management strategies for endometriosis patients vary widely across the Nordic countries, likely reflecting the lack of guidelines.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43225078/",
    "video": [
-    "Original study · Journal of the American Heart Association",
-    "This analysis evaluates whether the use of the reversibly binding P2Y12 inhibitor ticagrelor, which can be removed during…",
-    "Patients with acute coronary syndrome on dual antiplatelet therapy requiring urgent coronary artery bypass grafting were included.",
-    "Group 1 included 153 patients from the international STAR (Safe and Timely Antithrombotic Removal) registry, and group 2 included 820 patients from…",
-    "In this analysis of patients with acute coronary syndrome on dual antiplatelet therapy requiring urgent coronary artery bypass grafting, there was significantly…"
+    "Original study · Acta anaesthesiologica Scandinavica",
+    "This survey aimed to characterise current perioperative management practices for patients undergoing intra-abdominal surgery for endometriosis across high-volume…",
+    "Anaesthesiologists from high-volume Nordic endometriosis centres were invited to complete a 24-question survey (primarily multiple-choice, with additional free…",
+    "Eleven centres participated, to which 164 invitations were sent, yielding a 55% response rate (90 respondents).",
+    "Current perioperative pain management strategies for endometriosis patients vary widely across the Nordic countries, likely reflecting the lack of guidelines."
    ],
    "slides": [
     {
      "label": "Original study",
-     "text": "Urgent Coronary Artery Bypass Grafting in Acute Coronary Syndromes: Impact of P2Y12 Choice and Intraoperative Hemoadsorption on Perioperative Bleeding: Propensity Score-Matched Analysis of Real-World Data."
+     "text": "Perioperative Anaesthesiologic Care of Endometriosis Patients Undergoing Intra-Abdominal Surgery: A Nordic Survey Study."
     },
     {
      "label": "Aim",
-     "text": "This analysis evaluates whether the use of the reversibly binding P2Y12 inhibitor ticagrelor, which can be removed during coronary artery bypass grafting by a hemoadsorption device (Device) is associated with less bleeding than the use of clopidogrel with no Device."
+     "text": "This survey aimed to characterise current perioperative management practices for patients undergoing intra-abdominal surgery for endometriosis across high-volume centres in the Nordic countries."
     },
     {
      "label": "Methods",
-     "text": "Patients with acute coronary syndrome on dual antiplatelet therapy requiring urgent coronary artery bypass grafting were included. Bleeding was assessed according to P2Y12 inhibitor choice and use of hemoadsorption between 2 groups (group1: ticagrelor plus Device and group 2: clopidogrel without Device), both groups with…"
+     "text": "Anaesthesiologists from high-volume Nordic endometriosis centres were invited to complete a 24-question survey (primarily multiple-choice, with additional free text), collecting information on professional profile, intended perioperative anaesthesia and pain management of patients with endometriosis, and interest in participating in future endometriosis-related research projects. Data were…"
     },
     {
      "label": "Results",
-     "text": "Group 1 included 153 patients from the international STAR (Safe and Timely Antithrombotic Removal) registry, and group 2 included 820 patients from a German multicenter surgical registry. After propensity score matching (1:3 ratio; 144 versus 432 patients), Bleeding Academic Research Consortium grade 4 was significantly lower in group 1 (16.7%…"
+     "text": "Eleven centres participated, to which 164 invitations were sent, yielding a 55% response rate (90 respondents). Nearly half reported spending over 40% of their clinical time caring for gynaecological patients."
     },
     {
      "label": "Conclusion",
-     "text": "In this analysis of patients with acute coronary syndrome on dual antiplatelet therapy requiring urgent coronary artery bypass grafting, there was significantly less Bleeding Academic Research Consortium grade 4 bleeding in group 1 compared with group 2. These observational findings warrant confirmation in prospective studies."
+     "text": "Current perioperative pain management strategies for endometriosis patients vary widely across the Nordic countries, likely reflecting the lack of guidelines. Notably, clinicians expressed strong interest in participating in future research projects to improve care."
     },
     {
      "label": "Source",
-     "text": "Journal of the American Heart Association · Dec 2026\npubmed.ncbi.nlm.nih.gov/43218220"
-    }
-   ],
-   "viz": {
-    "level": 3,
-    "methods": {
-     "studies": null,
-     "n": 153,
-     "rct": false
-    },
-    "res": {
-     "bars": [
-      16.7,
-      32.4
-     ]
-    },
-    "verdict": "caution"
-   }
-  },
-  {
-   "type": "Review",
-   "journal": "Cureus",
-   "date": "Nov 2026",
-   "title_en": "",
-   "title_he": "Burden and Predictors of Perioperative Sepsis After Trauma and Emergency Surgery.",
-   "summary_he": "Sepsis is a leading cause of morbidity and death after major trauma and emergency surgery, but estimates of its prevalence and determinants are scattered across heterogeneous settings. This systematic review followed PRISMA 2020 and included 15 observational studies, of which 11 were included in the formal synthesis (adult trauma or surgical populations reporting sepsis arising after injury or surgery) and four as contextual evidence. In the formal synthesis, reported sepsis prevalence ranged from 0.1% after elective thyroidectomy to 10.2% in ICU-admitted polytrauma patients; in surgical ICU patients, severe sepsis was 6.6%, and septic shock was 12.7%.",
-   "bottom_line_he": "Evidence specific to trauma patients undergoing emergency surgery is limited and should be addressed by prospective studies using Sepsis-3 criteria.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43214995/",
-   "video": [
-    "Review · Cureus",
-    "Sepsis is a leading cause of morbidity and death after major trauma and emergency surgery, but estimates of…",
-    "This systematic review followed PRISMA 2020 and included 15 observational studies, of which 11 were included in the…",
-    "In the formal synthesis, reported sepsis prevalence ranged from 0.1% after elective thyroidectomy to 10.2% in ICU-admitted polytrauma patients; in surgical ICU…",
-    "Evidence specific to trauma patients undergoing emergency surgery is limited and should be addressed by prospective studies using Sepsis-3 criteria."
-   ],
-   "slides": [
-    {
-     "label": "Review",
-     "text": "Burden and Predictors of Perioperative Sepsis After Trauma and Emergency Surgery."
-    },
-    {
-     "label": "Aim",
-     "text": "Sepsis is a leading cause of morbidity and death after major trauma and emergency surgery, but estimates of its prevalence and determinants are scattered across heterogeneous settings."
-    },
-    {
-     "label": "Methods",
-     "text": "This systematic review followed PRISMA 2020 and included 15 observational studies, of which 11 were included in the formal synthesis (adult trauma or surgical populations reporting sepsis arising after injury or surgery) and four as contextual evidence."
-    },
-    {
-     "label": "Results",
-     "text": "In the formal synthesis, reported sepsis prevalence ranged from 0.1% after elective thyroidectomy to 10.2% in ICU-admitted polytrauma patients; in surgical ICU patients, severe sepsis was 6.6%, and septic shock was 12.7%. Among septic polytrauma patients, in-hospital mortality was 16.2%-22.0%, and sepsis after appendectomy was associated with 26.77-fold higher odds…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "Evidence specific to trauma patients undergoing emergency surgery is limited and should be addressed by prospective studies using Sepsis-3 criteria."
-    },
-    {
-     "label": "Source",
-     "text": "Cureus · Nov 2026\npubmed.ncbi.nlm.nih.gov/43214995"
+     "text": "Acta anaesthesiologica Scandinavica · Feb 2027\npubmed.ncbi.nlm.nih.gov/43225078"
     }
    ],
    "viz": {
     "level": 4,
     "methods": {
-     "studies": 15,
+     "studies": null,
      "n": null,
      "rct": false
     },
     "res": {
-     "big": "0.1%"
+     "big": "55%"
     },
-    "verdict": "caution"
-   }
-  },
-  {
-   "type": "Original study",
-   "journal": "Brain & spine",
-   "date": "11 2027",
-   "title_en": "",
-   "title_he": "Perioperative nimodipine and its effect on facial and cochlear nerve function after vestibular schwannoma surgery.",
-   "summary_he": "Despite advances in microsurgery, vestibular schwannoma resection still carries a substantial risk of hearing loss and facial palsy. This single-center retrospective cohort study included 99 consecutive patients treated between 2022 and 2024. Baseline demographic and tumor characteristics were comparable between the nimodipine (n = 47) and control (n = 52) groups.",
-   "bottom_line_he": "Perioperative nimodipine did not improve hearing preservation or facial nerve outcomes following vestibular schwannoma surgery, including in exploratory subgroup analyses.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43219490/",
-   "video": [
-    "Original study · Brain & spine",
-    "Nimodipine, a selective L-type calcium-channel blocker with vasodilatory and neuroprotective properties, has been proposed to protect cranial nerves…",
-    "This single-center retrospective cohort study included 99 consecutive patients treated between 2022 and 2024.",
-    "Baseline demographic and tumor characteristics were comparable between the nimodipine (n = 47) and control (n = 52) groups.",
-    "Perioperative nimodipine did not improve hearing preservation or facial nerve outcomes following vestibular schwannoma surgery, including in exploratory subgroup analyses."
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Perioperative nimodipine and its effect on facial and cochlear nerve function after vestibular schwannoma surgery."
-    },
-    {
-     "label": "Aim",
-     "text": "Nimodipine, a selective L-type calcium-channel blocker with vasodilatory and neuroprotective properties, has been proposed to protect cranial nerves during neurosurgical procedures."
-    },
-    {
-     "label": "Methods",
-     "text": "This single-center retrospective cohort study included 99 consecutive patients treated between 2022 and 2024. Nimodipine infusion was initiated on the day of surgery and continued postoperatively according to a standardized protocol."
-    },
-    {
-     "label": "Results",
-     "text": "Baseline demographic and tumor characteristics were comparable between the nimodipine (n = 47) and control (n = 52) groups. Hypotension occurred in 16 patients (30.2%), and 6 (11.3%) required norepinephrine support; no other adverse events were observed."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Perioperative nimodipine did not improve hearing preservation or facial nerve outcomes following vestibular schwannoma surgery, including in exploratory subgroup analyses. Given the observed risk of hypotension requiring vasopressor support, these findings do not support routine perioperative nimodipine administration for cranial nerve protection."
-    },
-    {
-     "label": "Source",
-     "text": "Brain & spine · 11 2027\npubmed.ncbi.nlm.nih.gov/43219490"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": 99,
-     "rct": false
-    },
-    "res": {
-     "bars": [
-      40.4,
-      38.5
-     ]
-    },
-    "verdict": "neutral"
+    "verdict": "positive"
    }
   }
  ]
