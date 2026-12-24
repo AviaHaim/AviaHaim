@@ -1,66 +1,7 @@
 {
- "at": "2026-12-23T08:48:30.946Z",
+ "at": "2026-12-24T08:50:17.219Z",
  "field": "הרדמה",
  "items": [
-  {
-   "type": "Meta-analysis",
-   "journal": "Journal of the American Heart Association",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Perioperative and Intermediate-Term Survival Outcomes of Minimally Invasive Versus Sternotomy-Based Left Ventricular Assist Device Implantation: A Time-to-Event Meta-Analysis.",
-   "summary_he": "Sternum-sparing left ventricular assist device (LVAD) implantation is increasingly adopted, but evidence has focused on short-term outcomes. Electronic databases were searched for comparative studies of THORAC-LVAD versus STERN-LVAD. Twenty-two studies comprising 4119 patients were included (44% THORAC-LVAD).",
-   "bottom_line_he": "THORAC-LVAD provides 2-year survival comparable to STERN-LVAD with lower rates of right ventricular failure and reexploration for bleeding, supporting the role of minimally invasive LVAD implantation in appropriately selected patients.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43218218/",
-   "video": [
-    "Meta-analysis · Journal of the American Heart Association",
-    "We compared thoracotomy-based LVAD (THORAC-LVAD) with sternotomy-based LVAD (STERN-LVAD), incorporating reconstructed survival data and device-specific analyses.",
-    "Electronic databases were searched for comparative studies of THORAC-LVAD versus STERN-LVAD.",
-    "Twenty-two studies comprising 4119 patients were included (44% THORAC-LVAD).",
-    "THORAC-LVAD provides 2-year survival comparable to STERN-LVAD with lower rates of right ventricular failure and reexploration for bleeding, supporting the role of…"
-   ],
-   "slides": [
-    {
-     "label": "Meta-analysis",
-     "text": "Perioperative and Intermediate-Term Survival Outcomes of Minimally Invasive Versus Sternotomy-Based Left Ventricular Assist Device Implantation: A Time-to-Event Meta-Analysis."
-    },
-    {
-     "label": "Aim",
-     "text": "We compared thoracotomy-based LVAD (THORAC-LVAD) with sternotomy-based LVAD (STERN-LVAD), incorporating reconstructed survival data and device-specific analyses."
-    },
-    {
-     "label": "Methods",
-     "text": "Electronic databases were searched for comparative studies of THORAC-LVAD versus STERN-LVAD. Kaplan-Meier curves were digitized to reconstruct individual patient data for time-to-event analysis."
-    },
-    {
-     "label": "Results",
-     "text": "Twenty-two studies comprising 4119 patients were included (44% THORAC-LVAD). Reconstructed Kaplan-Meier analysis of 7 studies (2910 patients) showed comparable 2-year survival (hazard ratio, 0.87 [95% CI, 0.70-1.07]; P=0.200), consistent with study-level analysis."
-    },
-    {
-     "label": "Conclusion",
-     "text": "THORAC-LVAD provides 2-year survival comparable to STERN-LVAD with lower rates of right ventricular failure and reexploration for bleeding, supporting the role of minimally invasive LVAD implantation in appropriately selected patients."
-    },
-    {
-     "label": "Source",
-     "text": "Journal of the American Heart Association · Dec 2026\npubmed.ncbi.nlm.nih.gov/43218218"
-    }
-   ],
-   "viz": {
-    "level": 1,
-    "methods": {
-     "studies": 7,
-     "n": 4119,
-     "rct": false,
-     "arms": [
-      "Minimally Invasive",
-      "Sternotomy-Based Left Ventricular Assist"
-     ]
-    },
-    "res": {
-     "big": "44%"
-    },
-    "verdict": "positive"
-   }
-  },
   {
    "type": "Meta-analysis",
    "journal": "Journal of robotic surgery",
@@ -175,6 +116,66 @@
    }
   },
   {
+   "type": "Systematic review",
+   "journal": "BMC geriatrics",
+   "date": "Oct 2026",
+   "title_en": "",
+   "title_he": "Perioperative pharmacological prophylaxis of postoperative delirium after major orthopedic surgery in older adults: a systematic review and network meta-analysis of randomized controlled trials.",
+   "summary_he": "Postoperative delirium (POD) is a common and serious complication after major orthopedic surgery in older adults. We systematically searched four electronic databases for randomized controlled trials (RCTs) evaluating perioperative pharmacological strategies relevant to postoperative delirium (POD) or postoperative cognitive outcomes in patients aged ≥ 60 years undergoing major orthopedic surgery. Eighteen RCTs (4,132 participants) were included in the systematic review.",
+   "bottom_line_he": "Dexmedetomidine is supported by the largest and most precise body of randomized evidence for POD prophylaxis after major orthopedic surgery, although certainty remains moderate and the network is sparse.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43229056/",
+   "video": [
+    "Systematic review · BMC geriatrics",
+    "We conducted a network meta-analysis (NMA) to compare these strategies and to assess the certainty of the resulting…",
+    "We systematically searched four electronic databases for randomized controlled trials (RCTs) evaluating perioperative pharmacological strategies relevant to postoperative…",
+    "Eighteen RCTs (4,132 participants) were included in the systematic review.",
+    "Dexmedetomidine is supported by the largest and most precise body of randomized evidence for POD prophylaxis after major orthopedic surgery, although certainty…"
+   ],
+   "slides": [
+    {
+     "label": "Systematic review",
+     "text": "Perioperative pharmacological prophylaxis of postoperative delirium after major orthopedic surgery in older adults: a systematic review and network meta-analysis of randomized controlled trials."
+    },
+    {
+     "label": "Aim",
+     "text": "We conducted a network meta-analysis (NMA) to compare these strategies and to assess the certainty of the resulting evidence."
+    },
+    {
+     "label": "Methods",
+     "text": "We systematically searched four electronic databases for randomized controlled trials (RCTs) evaluating perioperative pharmacological strategies relevant to postoperative delirium (POD) or postoperative cognitive outcomes in patients aged ≥ 60 years undergoing major orthopedic surgery. For the primary quantitative POD analysis, delirium had to be ascertained…"
+    },
+    {
+     "label": "Results",
+     "text": "Eighteen RCTs (4,132 participants) were included in the systematic review. Thirteen trials (3,466 participants) formed the primary POD network, which contained 9 treatment nodes and no independent closed loops."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Dexmedetomidine is supported by the largest and most precise body of randomized evidence for POD prophylaxis after major orthopedic surgery, although certainty remains moderate and the network is sparse. Several other interventions show potentially beneficial estimates, but some are based on single small trials."
+    },
+    {
+     "label": "Source",
+     "text": "BMC geriatrics · Oct 2026\npubmed.ncbi.nlm.nih.gov/43229056"
+    }
+   ],
+   "viz": {
+    "level": 1,
+    "methods": {
+     "studies": null,
+     "n": 4132,
+     "rct": false
+    },
+    "res": {
+     "effect": {
+      "kind": "OR",
+      "est": 0.21,
+      "lo": 0.09,
+      "hi": 0.51
+     }
+    },
+    "verdict": "positive"
+   }
+  },
+  {
    "type": "Randomized trial",
    "journal": "BMC anesthesiology",
    "date": "Oct 2026",
@@ -228,120 +229,6 @@
      ]
     },
     "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Randomized trial",
-   "journal": "Clinics in orthopedic surgery",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Minimum Effective Volume of Ropivacaine for Ultrasound-Guided Transmuscular Quadratus Lumborum Block in Total Hip Arthroplasty: A Randomized Clinical Trial.",
-   "summary_he": "Patients undergoing total hip arthroplasty (THA) often experience moderate to severe acute pain. This randomized study was based on a sequential design (biased coin up-and-down), and the volume of ropivacaine determined for a patient depended on the previous patient's response. In the analysis of 51 patients, the MEV90, MEV95, and MEV99 of ropivacaine were evaluated to be 28.81 mL (95% CI, 27.90-30.03), 29.45 mL (95% CI, 28.70-30.49), and 30.69 mL (95% CI, 28.95-30.90).",
-   "bottom_line_he": "Our trial suggests that 0.33% ropivacaine in 28.81 mL can provide a successful transmuscular QLB in 90% of THA patients.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43214118/",
-   "video": [
-    "Randomized trial · Clinics in orthopedic surgery",
-    "This trial aimed to explore the minimum effective volume in 90% of patients (MEV90) of 0.33% ropivacaine for…",
-    "This randomized study was based on a sequential design (biased coin up-and-down), and the volume of ropivacaine determined…",
-    "In the analysis of 51 patients, the MEV90, MEV95, and MEV99 of ropivacaine were evaluated to be 28.81 mL (95% CI, 27.90-30.03),…",
-    "Our trial suggests that 0.33% ropivacaine in 28.81 mL can provide a successful transmuscular QLB in 90% of THA patients."
-   ],
-   "slides": [
-    {
-     "label": "Randomized trial",
-     "text": "Minimum Effective Volume of Ropivacaine for Ultrasound-Guided Transmuscular Quadratus Lumborum Block in Total Hip Arthroplasty: A Randomized Clinical Trial."
-    },
-    {
-     "label": "Aim",
-     "text": "This trial aimed to explore the minimum effective volume in 90% of patients (MEV90) of 0.33% ropivacaine for transmuscular quadratus lumborum block (QLB) for THA patients."
-    },
-    {
-     "label": "Methods",
-     "text": "This randomized study was based on a sequential design (biased coin up-and-down), and the volume of ropivacaine determined for a patient depended on the previous patient's response. If the block in the previous patient failed, the volume for the next one would be increased by…"
-    },
-    {
-     "label": "Results",
-     "text": "In the analysis of 51 patients, the MEV90, MEV95, and MEV99 of ropivacaine were evaluated to be 28.81 mL (95% CI, 27.90-30.03), 29.45 mL (95% CI, 28.70-30.49), and 30.69 mL (95% CI, 28.95-30.90). A concentration of 0.33% ropivacaine with a volume of 28.81 mL can provide a successful block in…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "Our trial suggests that 0.33% ropivacaine in 28.81 mL can provide a successful transmuscular QLB in 90% of THA patients. This provides quantitative evidence and guidance for precise clinical medication, optimization of perioperative analgesia, reduction of postoperative analgesic dosage, minimization of adverse reactions associated with…"
-    },
-    {
-     "label": "Source",
-     "text": "Clinics in orthopedic surgery · Dec 2026\npubmed.ncbi.nlm.nih.gov/43214118"
-    }
-   ],
-   "viz": {
-    "level": 2,
-    "methods": {
-     "studies": null,
-     "n": 51,
-     "rct": true
-    },
-    "res": {
-     "big": "0.33%"
-    },
-    "verdict": "caution"
-   }
-  },
-  {
-   "type": "Randomized trial",
-   "journal": "BMC medical education",
-   "date": "Oct 2026",
-   "title_en": "",
-   "title_he": "Six-month retention of surgical versus percutaneous cricothyroidotomy skills: a randomized crossover study in critical care residents.",
-   "summary_he": "Emergency cricothyroidotomy is the definitive rescue technique in \"cannot intubate, cannot oxygenate\" (CICO) situations. This prospective, randomized, crossover study involved first-year anesthesiology and emergency medical residents. Thirty-one residents (79%) completed both sessions, with 29 (94%) successfully performing at least one technique.",
-   "bottom_line_he": "Retention of surgical and percutaneous cricothyroidotomy skills at six months was not different, but both showed marked performance decay, emphasizing the need for more frequent retraining.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43224406/",
-   "video": [
-    "Randomized trial · BMC medical education",
-    "This study aimed to compare six-month retention of surgical and percutaneous cricothyroidotomy skills among critical care residents after…",
-    "This prospective, randomized, crossover study involved first-year anesthesiology and emergency medical residents.",
-    "Thirty-one residents (79%) completed both sessions, with 29 (94%) successfully performing at least one technique.",
-    "Retention of surgical and percutaneous cricothyroidotomy skills at six months was not different, but both showed marked performance decay, emphasizing the need…"
-   ],
-   "slides": [
-    {
-     "label": "Randomized trial",
-     "text": "Six-month retention of surgical versus percutaneous cricothyroidotomy skills: a randomized crossover study in critical care residents."
-    },
-    {
-     "label": "Aim",
-     "text": "This study aimed to compare six-month retention of surgical and percutaneous cricothyroidotomy skills among critical care residents after simulation-based training."
-    },
-    {
-     "label": "Methods",
-     "text": "This prospective, randomized, crossover study involved first-year anesthesiology and emergency medical residents. The study was conducted in two sessions separated by a six-month interval."
-    },
-    {
-     "label": "Results",
-     "text": "Thirty-one residents (79%) completed both sessions, with 29 (94%) successfully performing at least one technique. The retention index showed no significant difference between surgical and percutaneous cricothyroidotomy (0.93 vs. 1.03; p = 0.92)."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Retention of surgical and percutaneous cricothyroidotomy skills at six months was not different, but both showed marked performance decay, emphasizing the need for more frequent retraining. The secondary outcomes showed superior speed, confidence, and procedural understanding with the surgical approach, which may support its preferential…"
-    },
-    {
-     "label": "Source",
-     "text": "BMC medical education · Oct 2026\npubmed.ncbi.nlm.nih.gov/43224406"
-    }
-   ],
-   "viz": {
-    "level": 2,
-    "methods": {
-     "studies": null,
-     "n": 1,
-     "rct": true,
-     "arms": [
-      "surgical",
-      "percutaneous cricothyroidotomy skills"
-     ]
-    },
-    "res": {
-     "big": "79%"
-    },
     "verdict": "positive"
    }
   },
@@ -404,6 +291,65 @@
    }
   },
   {
+   "type": "Randomized trial",
+   "journal": "BMC medical education",
+   "date": "Oct 2026",
+   "title_en": "",
+   "title_he": "Six-month retention of surgical versus percutaneous cricothyroidotomy skills: a randomized crossover study in critical care residents.",
+   "summary_he": "Emergency cricothyroidotomy is the definitive rescue technique in \"cannot intubate, cannot oxygenate\" (CICO) situations. This prospective, randomized, crossover study involved first-year anesthesiology and emergency medical residents. Thirty-one residents (79%) completed both sessions, with 29 (94%) successfully performing at least one technique.",
+   "bottom_line_he": "Retention of surgical and percutaneous cricothyroidotomy skills at six months was not different, but both showed marked performance decay, emphasizing the need for more frequent retraining.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224406/",
+   "video": [
+    "Randomized trial · BMC medical education",
+    "This study aimed to compare six-month retention of surgical and percutaneous cricothyroidotomy skills among critical care residents after…",
+    "This prospective, randomized, crossover study involved first-year anesthesiology and emergency medical residents.",
+    "Thirty-one residents (79%) completed both sessions, with 29 (94%) successfully performing at least one technique.",
+    "Retention of surgical and percutaneous cricothyroidotomy skills at six months was not different, but both showed marked performance decay, emphasizing the need…"
+   ],
+   "slides": [
+    {
+     "label": "Randomized trial",
+     "text": "Six-month retention of surgical versus percutaneous cricothyroidotomy skills: a randomized crossover study in critical care residents."
+    },
+    {
+     "label": "Aim",
+     "text": "This study aimed to compare six-month retention of surgical and percutaneous cricothyroidotomy skills among critical care residents after simulation-based training."
+    },
+    {
+     "label": "Methods",
+     "text": "This prospective, randomized, crossover study involved first-year anesthesiology and emergency medical residents. The study was conducted in two sessions separated by a six-month interval."
+    },
+    {
+     "label": "Results",
+     "text": "Thirty-one residents (79%) completed both sessions, with 29 (94%) successfully performing at least one technique. The retention index showed no significant difference between surgical and percutaneous cricothyroidotomy (0.93 vs. 1.03; p = 0.92)."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Retention of surgical and percutaneous cricothyroidotomy skills at six months was not different, but both showed marked performance decay, emphasizing the need for more frequent retraining. The secondary outcomes showed superior speed, confidence, and procedural understanding with the surgical approach, which may support its preferential…"
+    },
+    {
+     "label": "Source",
+     "text": "BMC medical education · Oct 2026\npubmed.ncbi.nlm.nih.gov/43224406"
+    }
+   ],
+   "viz": {
+    "level": 2,
+    "methods": {
+     "studies": null,
+     "n": 1,
+     "rct": true,
+     "arms": [
+      "surgical",
+      "percutaneous cricothyroidotomy skills"
+     ]
+    },
+    "res": {
+     "big": "79%"
+    },
+    "verdict": "positive"
+   }
+  },
+  {
    "type": "Original study",
    "journal": "Acta anaesthesiologica Scandinavica",
    "date": "Feb 2027",
@@ -455,6 +401,59 @@
     "res": {
      "big": "55%"
     },
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "Anaesthesia reports",
+   "date": "12 2026",
+   "title_en": "",
+   "title_he": "Remimazolam, propofol and sevoflurane anaesthesia for quality of recovery after video-assisted thoracoscopic lung resection: protocol for a three-arm randomised trial.",
+   "summary_he": "This trial aims to determine whether remimazolam-based and propofol-based anaesthesia improve quality of recovery compared with sevoflurane-based anaesthesia after video-assisted thoracoscopic lung resection and whether remimazolam is non-inferior to propofol. In this single-centre, three-arm, randomised, patient and assessor-blinded trial, 210 adults will be allocated (1:1:1) to remimazolam, propofol or sevoflurane-based anaesthesia. The primary outcome is the 15-item Quality of Recovery score at 24 hours after surgery.",
+   "bottom_line_he": "Trial registration: Chinese Clinical Trial Registry (ChiCTR2600131359).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230185/",
+   "video": [
+    "Original study · Anaesthesia reports",
+    "This trial aims to determine whether remimazolam-based and propofol-based anaesthesia improve quality of recovery compared with sevoflurane-based anaesthesia…",
+    "In this single-centre, three-arm, randomised, patient and assessor-blinded trial, 210 adults will be allocated (1:1:1) to remimazolam, propofol…",
+    "The primary outcome is the 15-item Quality of Recovery score at 24 hours after surgery.",
+    "Trial registration: Chinese Clinical Trial Registry (ChiCTR2600131359)."
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Remimazolam, propofol and sevoflurane anaesthesia for quality of recovery after video-assisted thoracoscopic lung resection: protocol for a three-arm randomised trial."
+    },
+    {
+     "label": "Aim",
+     "text": "This trial aims to determine whether remimazolam-based and propofol-based anaesthesia improve quality of recovery compared with sevoflurane-based anaesthesia after video-assisted thoracoscopic lung resection and whether remimazolam is non-inferior to propofol."
+    },
+    {
+     "label": "Methods",
+     "text": "In this single-centre, three-arm, randomised, patient and assessor-blinded trial, 210 adults will be allocated (1:1:1) to remimazolam, propofol or sevoflurane-based anaesthesia."
+    },
+    {
+     "label": "Results",
+     "text": "The primary outcome is the 15-item Quality of Recovery score at 24 hours after surgery. Secondary outcomes include recovery quality at 48 and 72 hours, postoperative pain and opioid consumption within 48 hours, postoperative nausea and vomiting, intra-operative hypotension and bradycardia, extubation time, recovery area and hospital lengths of stay…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "Trial registration: Chinese Clinical Trial Registry (ChiCTR2600131359)."
+    },
+    {
+     "label": "Source",
+     "text": "Anaesthesia reports · 12 2026\npubmed.ncbi.nlm.nih.gov/43230185"
+    }
+   ],
+   "viz": {
+    "level": 3,
+    "methods": {
+     "studies": null,
+     "n": 210,
+     "rct": false
+    },
+    "res": {},
     "verdict": "positive"
    }
   }

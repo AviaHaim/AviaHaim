@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T08:48:30.946Z",
+ "at": "2026-12-24T08:50:17.219Z",
  "fields": [
   {
    "id": "anesthesia",
@@ -7,60 +7,54 @@
    "count": 8,
    "top": {
     "type": "Meta-analysis",
-    "journal": "Journal of the American Heart Association",
+    "journal": "Journal of robotic surgery",
     "date": "Dec 2026",
     "title_en": "",
-    "title_he": "Perioperative and Intermediate-Term Survival Outcomes of Minimally Invasive Versus Sternotomy-Based Left Ventricular Assist Device Implantation: A Time-to-Event Meta-Analysis.",
-    "summary_he": "Sternum-sparing left ventricular assist device (LVAD) implantation is increasingly adopted, but evidence has focused on short-term outcomes. Electronic databases were searched for comparative studies of THORAC-LVAD versus STERN-LVAD. Twenty-two studies comprising 4119 patients were included (44% THORAC-LVAD).",
-    "bottom_line_he": "THORAC-LVAD provides 2-year survival comparable to STERN-LVAD with lower rates of right ventricular failure and reexploration for bleeding, supporting the role of minimally invasive LVAD implantation in appropriately selected patients.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43218218/",
+    "title_he": "Concomitant tricuspid valve intervention during minimally invasive mitral valve surgery, including robotic approaches: a systematic review and meta-analysis of perioperative outcomes.",
+    "summary_he": "The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were searched for comparative adult cohorts. The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were searched for comparative adult cohorts. In matched comparisons, cardiopulmonary bypass time increased by 24.47 min (95% CI 11.69-37.24), cross-clamp time by 15.13 min (4.14-26.12), and hospital stay by 1.45 days (0.11-2.79).",
+    "bottom_line_he": "The independent effect of tricuspid intervention and differences by surgical access could not be established.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43218684/",
     "video": [
-     "Meta-analysis · Journal of the American Heart Association",
-     "We compared thoracotomy-based LVAD (THORAC-LVAD) with sternotomy-based LVAD (STERN-LVAD), incorporating reconstructed survival data and device-specific analyses.",
-     "Electronic databases were searched for comparative studies of THORAC-LVAD versus STERN-LVAD.",
-     "Twenty-two studies comprising 4119 patients were included (44% THORAC-LVAD).",
-     "THORAC-LVAD provides 2-year survival comparable to STERN-LVAD with lower rates of right ventricular failure and reexploration for bleeding, supporting the role of…"
+     "Meta-analysis · Journal of robotic surgery",
+     "The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were…",
+     "The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were…",
+     "In matched comparisons, cardiopulmonary bypass time increased by 24.47 min (95% CI 11.69-37.24), cross-clamp time by 15.13 min (4.14-26.12), and hospital stay…",
+     "The independent effect of tricuspid intervention and differences by surgical access could not be established."
     ],
     "slides": [
      {
       "label": "Meta-analysis",
-      "text": "Perioperative and Intermediate-Term Survival Outcomes of Minimally Invasive Versus Sternotomy-Based Left Ventricular Assist Device Implantation: A Time-to-Event Meta-Analysis."
+      "text": "Concomitant tricuspid valve intervention during minimally invasive mitral valve surgery, including robotic approaches: a systematic review and meta-analysis of perioperative outcomes."
      },
      {
       "label": "Aim",
-      "text": "We compared thoracotomy-based LVAD (THORAC-LVAD) with sternotomy-based LVAD (STERN-LVAD), incorporating reconstructed survival data and device-specific analyses."
+      "text": "The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were searched for comparative adult cohorts."
      },
      {
       "label": "Methods",
-      "text": "Electronic databases were searched for comparative studies of THORAC-LVAD versus STERN-LVAD. Kaplan-Meier curves were digitized to reconstruct individual patient data for time-to-event analysis."
+      "text": "The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were searched for comparative adult cohorts. Propensity-score-matched comparisons were pooled using REML random-effects models with modified Hartung-Knapp intervals; all-cohort and Mantel-Haenszel common-effect analyses assessed robustness.Of 3,612 records, 13…"
      },
      {
       "label": "Results",
-      "text": "Twenty-two studies comprising 4119 patients were included (44% THORAC-LVAD). Reconstructed Kaplan-Meier analysis of 7 studies (2910 patients) showed comparable 2-year survival (hazard ratio, 0.87 [95% CI, 0.70-1.07]; P=0.200), consistent with study-level analysis."
+      "text": "In matched comparisons, cardiopulmonary bypass time increased by 24.47 min (95% CI 11.69-37.24), cross-clamp time by 15.13 min (4.14-26.12), and hospital stay by 1.45 days (0.11-2.79). Intensive care stay remained uncertain (mean difference 14.91 h, - 4.47-34.29)."
      },
      {
       "label": "Conclusion",
-      "text": "THORAC-LVAD provides 2-year survival comparable to STERN-LVAD with lower rates of right ventricular failure and reexploration for bleeding, supporting the role of minimally invasive LVAD implantation in appropriately selected patients."
+      "text": "The independent effect of tricuspid intervention and differences by surgical access could not be established."
      },
      {
       "label": "Source",
-      "text": "Journal of the American Heart Association · Dec 2026\npubmed.ncbi.nlm.nih.gov/43218218"
+      "text": "Journal of robotic surgery · Dec 2026\npubmed.ncbi.nlm.nih.gov/43218684"
      }
     ],
     "viz": {
      "level": 1,
      "methods": {
-      "studies": 7,
-      "n": 4119,
-      "rct": false,
-      "arms": [
-       "Minimally Invasive",
-       "Sternotomy-Based Left Ventricular Assist"
-      ]
+      "studies": null,
+      "n": 15538,
+      "rct": false
      },
-     "res": {
-      "big": "44%"
-     },
+     "res": {},
      "verdict": "positive"
     }
    }
