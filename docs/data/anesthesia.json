@@ -1,120 +1,7 @@
 {
- "at": "2026-12-24T08:50:17.219Z",
+ "at": "2026-12-25T08:47:43.545Z",
  "field": "הרדמה",
  "items": [
-  {
-   "type": "Meta-analysis",
-   "journal": "Journal of robotic surgery",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Concomitant tricuspid valve intervention during minimally invasive mitral valve surgery, including robotic approaches: a systematic review and meta-analysis of perioperative outcomes.",
-   "summary_he": "The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were searched for comparative adult cohorts. The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were searched for comparative adult cohorts. In matched comparisons, cardiopulmonary bypass time increased by 24.47 min (95% CI 11.69-37.24), cross-clamp time by 15.13 min (4.14-26.12), and hospital stay by 1.45 days (0.11-2.79).",
-   "bottom_line_he": "The independent effect of tricuspid intervention and differences by surgical access could not be established.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43218684/",
-   "video": [
-    "Meta-analysis · Journal of robotic surgery",
-    "The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were…",
-    "The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were…",
-    "In matched comparisons, cardiopulmonary bypass time increased by 24.47 min (95% CI 11.69-37.24), cross-clamp time by 15.13 min (4.14-26.12), and hospital stay…",
-    "The independent effect of tricuspid intervention and differences by surgical access could not be established."
-   ],
-   "slides": [
-    {
-     "label": "Meta-analysis",
-     "text": "Concomitant tricuspid valve intervention during minimally invasive mitral valve surgery, including robotic approaches: a systematic review and meta-analysis of perioperative outcomes."
-    },
-    {
-     "label": "Aim",
-     "text": "The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were searched for comparative adult cohorts."
-    },
-    {
-     "label": "Methods",
-     "text": "The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were searched for comparative adult cohorts. Propensity-score-matched comparisons were pooled using REML random-effects models with modified Hartung-Knapp intervals; all-cohort and Mantel-Haenszel common-effect analyses assessed robustness.Of 3,612 records, 13…"
-    },
-    {
-     "label": "Results",
-     "text": "In matched comparisons, cardiopulmonary bypass time increased by 24.47 min (95% CI 11.69-37.24), cross-clamp time by 15.13 min (4.14-26.12), and hospital stay by 1.45 days (0.11-2.79). Intensive care stay remained uncertain (mean difference 14.91 h, - 4.47-34.29)."
-    },
-    {
-     "label": "Conclusion",
-     "text": "The independent effect of tricuspid intervention and differences by surgical access could not be established."
-    },
-    {
-     "label": "Source",
-     "text": "Journal of robotic surgery · Dec 2026\npubmed.ncbi.nlm.nih.gov/43218684"
-    }
-   ],
-   "viz": {
-    "level": 1,
-    "methods": {
-     "studies": null,
-     "n": 15538,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Meta-analysis",
-   "journal": "Pain physician",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Early Interventional Treatments for the Prevention of Postherpetic Neuralgia: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
-   "summary_he": "Postherpetic neuralgia (PHN) is the most debilitating complication of herpes zoster (HZ), yet pharmacological treatment of established PHN remains inadequate. Systematic review and meta-analysis of randomized controlled trials. Twenty-two randomized reports of separate trials described 2,617 randomized or initially assigned participants; pooled estimates used the arm-level outcome denominators reported by each trial.",
-   "bottom_line_he": "Early intervention may reduce confirmed PHN risk, but the quantitative evidence is driven mainly by nerve-block trials.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43226385/",
-   "video": [
-    "Meta-analysis · Pain physician",
-    "However, trials differ in treatment, timing, PHN definition, and procedural risk.",
-    "Systematic review and meta-analysis of randomized controlled trials.",
-    "Twenty-two randomized reports of separate trials described 2,617 randomized or initially assigned participants; pooled estimates used the arm-level outcome denominators reported by…",
-    "Early intervention may reduce confirmed PHN risk, but the quantitative evidence is driven mainly by nerve-block trials."
-   ],
-   "slides": [
-    {
-     "label": "Meta-analysis",
-     "text": "Early Interventional Treatments for the Prevention of Postherpetic Neuralgia: A Systematic Review and Meta-Analysis of Randomized Controlled Trials."
-    },
-    {
-     "label": "Aim",
-     "text": "However, trials differ in treatment, timing, PHN definition, and procedural risk."
-    },
-    {
-     "label": "Methods",
-     "text": "Systematic review and meta-analysis of randomized controlled trials."
-    },
-    {
-     "label": "Results",
-     "text": "Twenty-two randomized reports of separate trials described 2,617 randomized or initially assigned participants; pooled estimates used the arm-level outcome denominators reported by each trial. The main modality-specific nerve-block analysis included 6 trials and 1,042 participants (risk ratio [RR], 0.53; 95% confidence interval [CI], 0.32-0.89; I² = 52.6%)."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Early intervention may reduce confirmed PHN risk, but the quantitative evidence is driven mainly by nerve-block trials. Evidence for PRF and SCS is insufficient for routine preventive recommendation."
-    },
-    {
-     "label": "Source",
-     "text": "Pain physician · Dec 2026\npubmed.ncbi.nlm.nih.gov/43226385"
-    }
-   ],
-   "viz": {
-    "level": 1,
-    "methods": {
-     "studies": 6,
-     "n": 1042,
-     "rct": false
-    },
-    "res": {
-     "effect": {
-      "kind": "RR",
-      "est": 0.56,
-      "lo": 0.42,
-      "hi": 0.75
-     }
-    },
-    "verdict": "caution"
-   }
-  },
   {
    "type": "Systematic review",
    "journal": "BMC geriatrics",
@@ -177,6 +64,54 @@
   },
   {
    "type": "Randomized trial",
+   "journal": "BMC veterinary research",
+   "date": "Oct 2026",
+   "title_en": "",
+   "title_he": "Effect of lidocaine pharmacopuncture and lidocaine constant rate infusion on perioperative analgesia and interleukin levels in dogs undergoing ovariohysterectomy.",
+   "summary_he": "Administration of lidocaine at acupuncture points has been shown to reduce analgesic requirements and cytokine levels in human surgical patients. Cardiopulmonary variables, isoflurane requirements, interleukin levels, pain, and sedation scores did not differ among groups, while perioperative analgesic requirements were lower in the LAP than in SAL group (p = 0.049).",
+   "bottom_line_he": "Lidocaine pharmacopuncture resulted in lower analgesic requirements than other treatments, with a significant difference only compared with saline CRI, and was associated with lower IL-6 levels 24 h after surgery than preoperative values.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43229178/",
+   "video": [
+    "Randomized trial · BMC veterinary research",
+    "Data were analyzed using Fisher's exact test, Wilcoxon and Friedman tests (p < 0.05).",
+    "Cardiopulmonary variables, isoflurane requirements, interleukin levels, pain, and sedation scores did not differ among groups, while perioperative analgesic requirements were lower in…",
+    "Lidocaine pharmacopuncture resulted in lower analgesic requirements than other treatments, with a significant difference only compared with saline CRI, and was associated…"
+   ],
+   "slides": [
+    {
+     "label": "Randomized trial",
+     "text": "Effect of lidocaine pharmacopuncture and lidocaine constant rate infusion on perioperative analgesia and interleukin levels in dogs undergoing ovariohysterectomy."
+    },
+    {
+     "label": "Aim",
+     "text": "Data were analyzed using Fisher's exact test, Wilcoxon and Friedman tests (p < 0.05)."
+    },
+    {
+     "label": "Results",
+     "text": "Cardiopulmonary variables, isoflurane requirements, interleukin levels, pain, and sedation scores did not differ among groups, while perioperative analgesic requirements were lower in the LAP than in SAL group (p = 0.049). Analgesic intervention was required in 1/9 dogs in the LAP group (fentanyl and methadone, n = 1), 5/9 in…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "Lidocaine pharmacopuncture resulted in lower analgesic requirements than other treatments, with a significant difference only compared with saline CRI, and was associated with lower IL-6 levels 24 h after surgery than preoperative values."
+    },
+    {
+     "label": "Source",
+     "text": "BMC veterinary research · Oct 2026\npubmed.ncbi.nlm.nih.gov/43229178"
+    }
+   ],
+   "viz": {
+    "level": 2,
+    "methods": {
+     "studies": null,
+     "n": 9,
+     "rct": true
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Randomized trial",
    "journal": "BMC anesthesiology",
    "date": "Oct 2026",
    "title_en": "",
@@ -229,123 +164,6 @@
      ]
     },
     "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Randomized trial",
-   "journal": "Drug design, development and therapy",
-   "date": "12 2026",
-   "title_en": "",
-   "title_he": "Comparison of Different Doses of Mivacurium During Anesthesia Induction for Laryngeal Mask Airway Insertion in Hysteroscopic Surgery: A Single-Center, Prospective, Single-Blind Randomized Controlled Trial.",
-   "summary_he": "To compare the metabolism of different doses of mivacurium and their effects on laryngeal mask airway (LMA) insertion conditions during hysteroscopic surgery, and to compare patient benefits. A total of 198 patients undergoing hysteroscopy were randomly assigned to the low-dose mivacurium group (group L, 0.07 mg/kg, ×1.0 ED95), the medium-dose mivacurium group (group M, 0.14 mg/kg, ×2.0 ED95), and the high-dose mivacurium group (group H, 0.21mg/kg, ×3.0 ED95). Fewer patients in group L had complete mouth opening (59.1% vs 89.4% vs 80.3%, p < 0.001).",
-   "bottom_line_he": "Anesthesia induction with medium and high doses of mivacurium provided more favorable LMA insertion conditions than the low dose, but the high dose was associated with a higher incidence of rash.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43225644/",
-   "video": [
-    "Randomized trial · Drug design, development and therapy",
-    "To compare the metabolism of different doses of mivacurium and their effects on laryngeal mask airway (LMA) insertion…",
-    "A total of 198 patients undergoing hysteroscopy were randomly assigned to the low-dose mivacurium group (group L, 0.07…",
-    "Fewer patients in group L had complete mouth opening (59.1% vs 89.4% vs 80.3%, p < 0.001).",
-    "Anesthesia induction with medium and high doses of mivacurium provided more favorable LMA insertion conditions than the low dose, but the high…"
-   ],
-   "slides": [
-    {
-     "label": "Randomized trial",
-     "text": "Comparison of Different Doses of Mivacurium During Anesthesia Induction for Laryngeal Mask Airway Insertion in Hysteroscopic Surgery: A Single-Center, Prospective, Single-Blind Randomized Controlled Trial."
-    },
-    {
-     "label": "Aim",
-     "text": "To compare the metabolism of different doses of mivacurium and their effects on laryngeal mask airway (LMA) insertion conditions during hysteroscopic surgery, and to compare patient benefits."
-    },
-    {
-     "label": "Methods",
-     "text": "A total of 198 patients undergoing hysteroscopy were randomly assigned to the low-dose mivacurium group (group L, 0.07 mg/kg, ×1.0 ED95), the medium-dose mivacurium group (group M, 0.14 mg/kg, ×2.0 ED95), and the high-dose mivacurium group (group H, 0.21mg/kg, ×3.0 ED95). The primary outcome was…"
-    },
-    {
-     "label": "Results",
-     "text": "There were no significant differences in RI. Fewer patients in group L had complete mouth opening (59.1% vs 89.4% vs 80.3%, p < 0.001)."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Anesthesia induction with medium and high doses of mivacurium provided more favorable LMA insertion conditions than the low dose, but the high dose was associated with a higher incidence of rash."
-    },
-    {
-     "label": "Source",
-     "text": "Drug design, development and therapy · 12 2026\npubmed.ncbi.nlm.nih.gov/43225644"
-    }
-   ],
-   "viz": {
-    "level": 2,
-    "methods": {
-     "studies": null,
-     "n": 198,
-     "rct": true
-    },
-    "res": {
-     "bars": [
-      59.1,
-      89.4
-     ]
-    },
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Randomized trial",
-   "journal": "BMC medical education",
-   "date": "Oct 2026",
-   "title_en": "",
-   "title_he": "Six-month retention of surgical versus percutaneous cricothyroidotomy skills: a randomized crossover study in critical care residents.",
-   "summary_he": "Emergency cricothyroidotomy is the definitive rescue technique in \"cannot intubate, cannot oxygenate\" (CICO) situations. This prospective, randomized, crossover study involved first-year anesthesiology and emergency medical residents. Thirty-one residents (79%) completed both sessions, with 29 (94%) successfully performing at least one technique.",
-   "bottom_line_he": "Retention of surgical and percutaneous cricothyroidotomy skills at six months was not different, but both showed marked performance decay, emphasizing the need for more frequent retraining.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43224406/",
-   "video": [
-    "Randomized trial · BMC medical education",
-    "This study aimed to compare six-month retention of surgical and percutaneous cricothyroidotomy skills among critical care residents after…",
-    "This prospective, randomized, crossover study involved first-year anesthesiology and emergency medical residents.",
-    "Thirty-one residents (79%) completed both sessions, with 29 (94%) successfully performing at least one technique.",
-    "Retention of surgical and percutaneous cricothyroidotomy skills at six months was not different, but both showed marked performance decay, emphasizing the need…"
-   ],
-   "slides": [
-    {
-     "label": "Randomized trial",
-     "text": "Six-month retention of surgical versus percutaneous cricothyroidotomy skills: a randomized crossover study in critical care residents."
-    },
-    {
-     "label": "Aim",
-     "text": "This study aimed to compare six-month retention of surgical and percutaneous cricothyroidotomy skills among critical care residents after simulation-based training."
-    },
-    {
-     "label": "Methods",
-     "text": "This prospective, randomized, crossover study involved first-year anesthesiology and emergency medical residents. The study was conducted in two sessions separated by a six-month interval."
-    },
-    {
-     "label": "Results",
-     "text": "Thirty-one residents (79%) completed both sessions, with 29 (94%) successfully performing at least one technique. The retention index showed no significant difference between surgical and percutaneous cricothyroidotomy (0.93 vs. 1.03; p = 0.92)."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Retention of surgical and percutaneous cricothyroidotomy skills at six months was not different, but both showed marked performance decay, emphasizing the need for more frequent retraining. The secondary outcomes showed superior speed, confidence, and procedural understanding with the surgical approach, which may support its preferential…"
-    },
-    {
-     "label": "Source",
-     "text": "BMC medical education · Oct 2026\npubmed.ncbi.nlm.nih.gov/43224406"
-    }
-   ],
-   "viz": {
-    "level": 2,
-    "methods": {
-     "studies": null,
-     "n": 1,
-     "rct": true,
-     "arms": [
-      "surgical",
-      "percutaneous cricothyroidotomy skills"
-     ]
-    },
-    "res": {
-     "big": "79%"
-    },
     "verdict": "positive"
    }
   },
@@ -451,6 +269,155 @@
     "methods": {
      "studies": null,
      "n": 210,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "[Expert consensus on perioperative management of chronic constipation (2026 edition)].",
+   "summary_he": "Surgery is one of the important treatment modalities for chronic constipation, and perioperative management is a key link in ensuring the outcome of surgical treatment. The Chinese Expert Consensus on Perioperative Management of Chronic Constipation (2021 edition), published 5 years ago, has played a positive role in promoting the standardized perioperative management of chronic constipation.",
+   "bottom_line_he": "It aims to provide constipation surgeons with scientific perioperative management strategies for chronic constipation, so as to reduce surgical complications and further improve surgical diagnosis and treatment of chronic constipation in China. 手术是慢性便秘的重要治疗手段之一，围手术期管理则是保障手术治疗效果的关键环节。5年前发布的《慢性便秘围手术期处理中国专家共识（2021版）》对慢性便秘围手术期规范化管理起到了积极的推动作用。近年来，随着便秘基础研究与临床研究的不断深入，特别是罗马Ⅴ标准的发布，慢性便秘的诊断概念与临床评估框架得到了更新。为此，中国医师协会肛肠医师分会组织国内便秘领域专家，以循证依据为基础，系统检索并整理了现有相关文献与指南，对2021版共识的部分内容进行了讨论与修订。本共识依据GRADE系统对证据质量进行评估及推荐强度分级，并纳入了罗马Ⅴ便秘诊断、围手术期排便管理、骶神经调控植入术及肠菌移植等相关内容，共形成25条推荐意见，旨在为便秘外科医师提供科学的慢性便秘围手术期管理方案，以期减少手术并发症，进一步提高我国慢性便秘的外科诊疗水平。.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43235621/",
+   "video": [
+    "Original study · Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
+    "Surgery is one of the important treatment modalities for chronic constipation, and perioperative management is a key link…",
+    "The Chinese Expert Consensus on Perioperative Management of Chronic Constipation (2021 edition), published 5 years ago, has played a positive role in…",
+    "It aims to provide constipation surgeons with scientific perioperative management strategies for chronic constipation, so as to reduce surgical complications and further…"
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "[Expert consensus on perioperative management of chronic constipation (2026 edition)]."
+    },
+    {
+     "label": "Aim",
+     "text": "Surgery is one of the important treatment modalities for chronic constipation, and perioperative management is a key link in ensuring the outcome of surgical treatment."
+    },
+    {
+     "label": "Results",
+     "text": "The Chinese Expert Consensus on Perioperative Management of Chronic Constipation (2021 edition), published 5 years ago, has played a positive role in promoting the standardized perioperative management of chronic constipation. To this end, Chinese Medical Doctor Association Anorectal Physicians Branch organized domestic experts in the field of constipation to systematically…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "It aims to provide constipation surgeons with scientific perioperative management strategies for chronic constipation, so as to reduce surgical complications and further improve surgical diagnosis and treatment of chronic constipation in China. 手术是慢性便秘的重要治疗手段之一，围手术期管理则是保障手术治疗效果的关键环节。5年前发布的《慢性便秘围手术期处理中国专家共识（2021版）》对慢性便秘围手术期规范化管理起到了积极的推动作用。近年来，随着便秘基础研究与临床研究的不断深入，特别是罗马Ⅴ标准的发布，慢性便秘的诊断概念与临床评估框架得到了更新。为此，中国医师协会肛肠医师分会组织国内便秘领域专家，以循证依据为基础，系统检索并整理了现有相关文献与指南，对2021版共识的部分内容进行了讨论与修订。本共识依据GRADE系统对证据质量进行评估及推荐强度分级，并纳入了罗马Ⅴ便秘诊断、围手术期排便管理、骶神经调控植入术及肠菌移植等相关内容，共形成25条推荐意见，旨在为便秘外科医师提供科学的慢性便秘围手术期管理方案，以期减少手术并发症，进一步提高我国慢性便秘的外科诊疗水平。."
+    },
+    {
+     "label": "Source",
+     "text": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery · Dec 2026\npubmed.ncbi.nlm.nih.gov/43235621"
+    }
+   ],
+   "viz": {
+    "level": 0,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "Veterinary anaesthesia and analgesia",
+   "date": "Nov 2026",
+   "title_en": "",
+   "title_he": "Subcutaneous and intramuscular ketamine-medetomidine anaesthesia in cats.",
+   "summary_he": "The primary objective was to compare characteristics of intramuscular (IM) and subcutaneous (SC) ketamine-medetomidine injection in cats. Prospective randomised crossover trial. Time to loss of limb withdrawal was 4.2 ± 1.9 minutes for IM and 6.2 ± 2.9 minutes for SC (p < 0.001).",
+   "bottom_line_he": "SC injection of ketamine-medetomidine provides a clinically comparable time to loss of limb withdrawal to that with the same dose administered IM.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43233633/",
+   "video": [
+    "Original study · Veterinary anaesthesia and analgesia",
+    "A secondary objective was to determine if mechanical threshold (MT) testing could be used as an adjunctive tool…",
+    "Prospective randomised crossover trial.",
+    "Time to loss of limb withdrawal was 4.2 ± 1.9 minutes for IM and 6.2 ± 2.9 minutes for SC (p <…",
+    "SC injection of ketamine-medetomidine provides a clinically comparable time to loss of limb withdrawal to that with the same dose administered IM."
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Subcutaneous and intramuscular ketamine-medetomidine anaesthesia in cats."
+    },
+    {
+     "label": "Aim",
+     "text": "A secondary objective was to determine if mechanical threshold (MT) testing could be used as an adjunctive tool to aid with anaesthetic depth monitoring."
+    },
+    {
+     "label": "Methods",
+     "text": "Prospective randomised crossover trial."
+    },
+    {
+     "label": "Results",
+     "text": "Time to loss of limb withdrawal was 4.2 ± 1.9 minutes for IM and 6.2 ± 2.9 minutes for SC (p < 0.001). Preanaesthetic MT forces were 5.8 ± 3 N."
+    },
+    {
+     "label": "Conclusion",
+     "text": "SC injection of ketamine-medetomidine provides a clinically comparable time to loss of limb withdrawal to that with the same dose administered IM. MTs can be used as an objective tool to simulate a noxious mechanical stimulus to aid in anaesthetic depth monitoring."
+    },
+    {
+     "label": "Source",
+     "text": "Veterinary anaesthesia and analgesia · Nov 2026\npubmed.ncbi.nlm.nih.gov/43233633"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Review",
+   "journal": "Current opinion in anaesthesiology",
+   "date": "Feb 2027",
+   "title_en": "",
+   "title_he": "Is it time for a dedicated thoracic anesthesiology fellowship?",
+   "summary_he": "Thoracic surgical training has evolved into accredited residency and fellowship pathways, while training in thoracic anesthesiology has lagged. The Adult Cardiothoracic Anesthesiology fellowship includes thoracic training but requires only 15 noncardiac thoracic cases.",
+   "bottom_line_he": "A standardized curriculum built upon existing non-ACGME thoracic anesthesiology fellowship programs would provide a foundational pathway toward formal recognition of expertise in thoracic anesthesiology.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237346/",
+   "video": [
+    "Review · Current opinion in anaesthesiology",
+    "Yet, in the USA, thoracic anesthesiology lacks standardized governance, nationally defined training requirements, and an Accreditation Council for…",
+    "The Adult Cardiothoracic Anesthesiology fellowship includes thoracic training but requires only 15 noncardiac thoracic cases.",
+    "A standardized curriculum built upon existing non-ACGME thoracic anesthesiology fellowship programs would provide a foundational pathway toward formal recognition of expertise in…"
+   ],
+   "slides": [
+    {
+     "label": "Review",
+     "text": "Is it time for a dedicated thoracic anesthesiology fellowship?"
+    },
+    {
+     "label": "Aim",
+     "text": "Yet, in the USA, thoracic anesthesiology lacks standardized governance, nationally defined training requirements, and an Accreditation Council for Graduate Medical Education (ACGME)-accredited fellowship pathway."
+    },
+    {
+     "label": "Results",
+     "text": "The Adult Cardiothoracic Anesthesiology fellowship includes thoracic training but requires only 15 noncardiac thoracic cases. Residency provides exposure to, but not mastery of, lung isolation techniques, one-lung ventilation, management of mediastinal masses, tracheal surgery, lung transplantation, and extracorporeal support."
+    },
+    {
+     "label": "Conclusion",
+     "text": "A standardized curriculum built upon existing non-ACGME thoracic anesthesiology fellowship programs would provide a foundational pathway toward formal recognition of expertise in thoracic anesthesiology."
+    },
+    {
+     "label": "Source",
+     "text": "Current opinion in anaesthesiology · Feb 2027\npubmed.ncbi.nlm.nih.gov/43237346"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
      "rct": false
     },
     "res": {},

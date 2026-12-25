@@ -1,60 +1,67 @@
 {
- "at": "2026-12-24T08:50:17.219Z",
+ "at": "2026-12-25T08:47:43.545Z",
  "fields": [
   {
    "id": "anesthesia",
    "he": "הרדמה",
    "count": 8,
    "top": {
-    "type": "Meta-analysis",
-    "journal": "Journal of robotic surgery",
-    "date": "Dec 2026",
+    "type": "Systematic review",
+    "journal": "BMC geriatrics",
+    "date": "Oct 2026",
     "title_en": "",
-    "title_he": "Concomitant tricuspid valve intervention during minimally invasive mitral valve surgery, including robotic approaches: a systematic review and meta-analysis of perioperative outcomes.",
-    "summary_he": "The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were searched for comparative adult cohorts. The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were searched for comparative adult cohorts. In matched comparisons, cardiopulmonary bypass time increased by 24.47 min (95% CI 11.69-37.24), cross-clamp time by 15.13 min (4.14-26.12), and hospital stay by 1.45 days (0.11-2.79).",
-    "bottom_line_he": "The independent effect of tricuspid intervention and differences by surgical access could not be established.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43218684/",
+    "title_he": "Perioperative pharmacological prophylaxis of postoperative delirium after major orthopedic surgery in older adults: a systematic review and network meta-analysis of randomized controlled trials.",
+    "summary_he": "Postoperative delirium (POD) is a common and serious complication after major orthopedic surgery in older adults. We systematically searched four electronic databases for randomized controlled trials (RCTs) evaluating perioperative pharmacological strategies relevant to postoperative delirium (POD) or postoperative cognitive outcomes in patients aged ≥ 60 years undergoing major orthopedic surgery. Eighteen RCTs (4,132 participants) were included in the systematic review.",
+    "bottom_line_he": "Dexmedetomidine is supported by the largest and most precise body of randomized evidence for POD prophylaxis after major orthopedic surgery, although certainty remains moderate and the network is sparse.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229056/",
     "video": [
-     "Meta-analysis · Journal of robotic surgery",
-     "The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were…",
-     "The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were…",
-     "In matched comparisons, cardiopulmonary bypass time increased by 24.47 min (95% CI 11.69-37.24), cross-clamp time by 15.13 min (4.14-26.12), and hospital stay…",
-     "The independent effect of tricuspid intervention and differences by surgical access could not be established."
+     "Systematic review · BMC geriatrics",
+     "We conducted a network meta-analysis (NMA) to compare these strategies and to assess the certainty of the resulting…",
+     "We systematically searched four electronic databases for randomized controlled trials (RCTs) evaluating perioperative pharmacological strategies relevant to postoperative…",
+     "Eighteen RCTs (4,132 participants) were included in the systematic review.",
+     "Dexmedetomidine is supported by the largest and most precise body of randomized evidence for POD prophylaxis after major orthopedic surgery, although certainty…"
     ],
     "slides": [
      {
-      "label": "Meta-analysis",
-      "text": "Concomitant tricuspid valve intervention during minimally invasive mitral valve surgery, including robotic approaches: a systematic review and meta-analysis of perioperative outcomes."
+      "label": "Systematic review",
+      "text": "Perioperative pharmacological prophylaxis of postoperative delirium after major orthopedic surgery in older adults: a systematic review and network meta-analysis of randomized controlled trials."
      },
      {
       "label": "Aim",
-      "text": "The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were searched for comparative adult cohorts."
+      "text": "We conducted a network meta-analysis (NMA) to compare these strategies and to assess the certainty of the resulting evidence."
      },
      {
       "label": "Methods",
-      "text": "The perioperative implications of concomitant tricuspid intervention during minimally invasive or robotic mitral surgery remain uncertain.Seven sources were searched for comparative adult cohorts. Propensity-score-matched comparisons were pooled using REML random-effects models with modified Hartung-Knapp intervals; all-cohort and Mantel-Haenszel common-effect analyses assessed robustness.Of 3,612 records, 13…"
+      "text": "We systematically searched four electronic databases for randomized controlled trials (RCTs) evaluating perioperative pharmacological strategies relevant to postoperative delirium (POD) or postoperative cognitive outcomes in patients aged ≥ 60 years undergoing major orthopedic surgery. For the primary quantitative POD analysis, delirium had to be ascertained…"
      },
      {
       "label": "Results",
-      "text": "In matched comparisons, cardiopulmonary bypass time increased by 24.47 min (95% CI 11.69-37.24), cross-clamp time by 15.13 min (4.14-26.12), and hospital stay by 1.45 days (0.11-2.79). Intensive care stay remained uncertain (mean difference 14.91 h, - 4.47-34.29)."
+      "text": "Eighteen RCTs (4,132 participants) were included in the systematic review. Thirteen trials (3,466 participants) formed the primary POD network, which contained 9 treatment nodes and no independent closed loops."
      },
      {
       "label": "Conclusion",
-      "text": "The independent effect of tricuspid intervention and differences by surgical access could not be established."
+      "text": "Dexmedetomidine is supported by the largest and most precise body of randomized evidence for POD prophylaxis after major orthopedic surgery, although certainty remains moderate and the network is sparse. Several other interventions show potentially beneficial estimates, but some are based on single small trials."
      },
      {
       "label": "Source",
-      "text": "Journal of robotic surgery · Dec 2026\npubmed.ncbi.nlm.nih.gov/43218684"
+      "text": "BMC geriatrics · Oct 2026\npubmed.ncbi.nlm.nih.gov/43229056"
      }
     ],
     "viz": {
      "level": 1,
      "methods": {
       "studies": null,
-      "n": 15538,
+      "n": 4132,
       "rct": false
      },
-     "res": {},
+     "res": {
+      "effect": {
+       "kind": "OR",
+       "est": 0.21,
+       "lo": 0.09,
+       "hi": 0.51
+      }
+     },
      "verdict": "positive"
     }
    }
