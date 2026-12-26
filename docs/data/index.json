@@ -1,68 +1,72 @@
 {
- "at": "2026-12-25T08:47:43.545Z",
+ "at": "2026-12-26T08:36:43.243Z",
  "fields": [
   {
    "id": "anesthesia",
    "he": "הרדמה",
    "count": 8,
    "top": {
-    "type": "Systematic review",
-    "journal": "BMC geriatrics",
+    "type": "Meta-analysis",
+    "journal": "BMC anesthesiology",
     "date": "Oct 2026",
     "title_en": "",
-    "title_he": "Perioperative pharmacological prophylaxis of postoperative delirium after major orthopedic surgery in older adults: a systematic review and network meta-analysis of randomized controlled trials.",
-    "summary_he": "Postoperative delirium (POD) is a common and serious complication after major orthopedic surgery in older adults. We systematically searched four electronic databases for randomized controlled trials (RCTs) evaluating perioperative pharmacological strategies relevant to postoperative delirium (POD) or postoperative cognitive outcomes in patients aged ≥ 60 years undergoing major orthopedic surgery. Eighteen RCTs (4,132 participants) were included in the systematic review.",
-    "bottom_line_he": "Dexmedetomidine is supported by the largest and most precise body of randomized evidence for POD prophylaxis after major orthopedic surgery, although certainty remains moderate and the network is sparse.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43229056/",
+    "title_he": "Low- vs. standard-dose rocuronium for tracheal intubation with remifentanil: a systematic review and meta-analysis.",
+    "summary_he": "Optimal intubating conditions are achieved using standard doses of neuromuscular blocking agents, but these may prolong neuromuscular blockade, which is undesirable in selected clinical scenarios. We searched MEDLINE, Embase, Scopus, CINAHL, the Cochrane Library, and Google Scholar from inception to April 23, 2026, for randomized controlled trials. Ten studies involving 842 participants were included, of which nine contributed to the meta-analyses.",
+    "bottom_line_he": "Evidence remains very uncertain regarding the effect of low-dose rocuronium compared with standard-dose rocuronium in adults and the effect of low-dose rocuronium compared with no neuromuscular blockade in pediatric patients.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235296/",
     "video": [
-     "Systematic review · BMC geriatrics",
-     "We conducted a network meta-analysis (NMA) to compare these strategies and to assess the certainty of the resulting…",
-     "We systematically searched four electronic databases for randomized controlled trials (RCTs) evaluating perioperative pharmacological strategies relevant to postoperative…",
-     "Eighteen RCTs (4,132 participants) were included in the systematic review.",
-     "Dexmedetomidine is supported by the largest and most precise body of randomized evidence for POD prophylaxis after major orthopedic surgery, although certainty…"
+     "Meta-analysis · BMC anesthesiology",
+     "This systematic review and meta-analysis compared low-dose rocuronium (≤ 0.45 mg·kg⁻¹) combined with remifentanil versus standard-dose rocuronium (defined…",
+     "We searched MEDLINE, Embase, Scopus, CINAHL, the Cochrane Library, and Google Scholar from inception to April 23, 2026,…",
+     "Ten studies involving 842 participants were included, of which nine contributed to the meta-analyses.",
+     "Evidence remains very uncertain regarding the effect of low-dose rocuronium compared with standard-dose rocuronium in adults and the effect of low-dose rocuronium…"
     ],
     "slides": [
      {
-      "label": "Systematic review",
-      "text": "Perioperative pharmacological prophylaxis of postoperative delirium after major orthopedic surgery in older adults: a systematic review and network meta-analysis of randomized controlled trials."
+      "label": "Meta-analysis",
+      "text": "Low- vs. standard-dose rocuronium for tracheal intubation with remifentanil: a systematic review and meta-analysis."
      },
      {
       "label": "Aim",
-      "text": "We conducted a network meta-analysis (NMA) to compare these strategies and to assess the certainty of the resulting evidence."
+      "text": "This systematic review and meta-analysis compared low-dose rocuronium (≤ 0.45 mg·kg⁻¹) combined with remifentanil versus standard-dose rocuronium (defined for this review as ≥ 0.6 mg·kg⁻¹), succinylcholine, or no neuromuscular blockade (NMB) in adult and pediatric patients undergoing tracheal intubation."
      },
      {
       "label": "Methods",
-      "text": "We systematically searched four electronic databases for randomized controlled trials (RCTs) evaluating perioperative pharmacological strategies relevant to postoperative delirium (POD) or postoperative cognitive outcomes in patients aged ≥ 60 years undergoing major orthopedic surgery. For the primary quantitative POD analysis, delirium had to be ascertained…"
+      "text": "We searched MEDLINE, Embase, Scopus, CINAHL, the Cochrane Library, and Google Scholar from inception to April 23, 2026, for randomized controlled trials. Eligible studies enrolled patients of any age with ASA physical status I-II who underwent general anesthesia with tracheal intubation for surgery."
      },
      {
       "label": "Results",
-      "text": "Eighteen RCTs (4,132 participants) were included in the systematic review. Thirteen trials (3,466 participants) formed the primary POD network, which contained 9 treatment nodes and no independent closed loops."
+      "text": "Ten studies involving 842 participants were included, of which nine contributed to the meta-analyses. In adults, the evidence was very uncertain about the effect of low-dose compared with standard-dose rocuronium on intubating conditions (RR = 0.74, 95% CI [0.40-1.37]; very low-certainty evidence)."
      },
      {
       "label": "Conclusion",
-      "text": "Dexmedetomidine is supported by the largest and most precise body of randomized evidence for POD prophylaxis after major orthopedic surgery, although certainty remains moderate and the network is sparse. Several other interventions show potentially beneficial estimates, but some are based on single small trials."
+      "text": "Evidence remains very uncertain regarding the effect of low-dose rocuronium compared with standard-dose rocuronium in adults and the effect of low-dose rocuronium compared with no neuromuscular blockade in pediatric patients. However, moderate-certainty evidence indicates that low-dose rocuronium combined with remifentanil likely improves acceptable intubating conditions…"
      },
      {
       "label": "Source",
-      "text": "BMC geriatrics · Oct 2026\npubmed.ncbi.nlm.nih.gov/43229056"
+      "text": "BMC anesthesiology · Oct 2026\npubmed.ncbi.nlm.nih.gov/43235296"
      }
     ],
     "viz": {
      "level": 1,
      "methods": {
       "studies": null,
-      "n": 4132,
-      "rct": false
+      "n": 842,
+      "rct": false,
+      "arms": [
+       "Low-",
+       "standard-dose rocuronium"
+      ]
      },
      "res": {
       "effect": {
-       "kind": "OR",
-       "est": 0.21,
-       "lo": 0.09,
-       "hi": 0.51
+       "kind": "RR",
+       "est": 0.74,
+       "lo": 0.4,
+       "hi": 1.37
       }
      },
-     "verdict": "positive"
+     "verdict": "caution"
     }
    }
   }

@@ -1,7 +1,71 @@
 {
- "at": "2026-12-25T08:47:43.545Z",
+ "at": "2026-12-26T08:36:43.243Z",
  "field": "הרדמה",
  "items": [
+  {
+   "type": "Meta-analysis",
+   "journal": "BMC anesthesiology",
+   "date": "Oct 2026",
+   "title_en": "",
+   "title_he": "Low- vs. standard-dose rocuronium for tracheal intubation with remifentanil: a systematic review and meta-analysis.",
+   "summary_he": "Optimal intubating conditions are achieved using standard doses of neuromuscular blocking agents, but these may prolong neuromuscular blockade, which is undesirable in selected clinical scenarios. We searched MEDLINE, Embase, Scopus, CINAHL, the Cochrane Library, and Google Scholar from inception to April 23, 2026, for randomized controlled trials. Ten studies involving 842 participants were included, of which nine contributed to the meta-analyses.",
+   "bottom_line_he": "Evidence remains very uncertain regarding the effect of low-dose rocuronium compared with standard-dose rocuronium in adults and the effect of low-dose rocuronium compared with no neuromuscular blockade in pediatric patients.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43235296/",
+   "video": [
+    "Meta-analysis · BMC anesthesiology",
+    "This systematic review and meta-analysis compared low-dose rocuronium (≤ 0.45 mg·kg⁻¹) combined with remifentanil versus standard-dose rocuronium (defined…",
+    "We searched MEDLINE, Embase, Scopus, CINAHL, the Cochrane Library, and Google Scholar from inception to April 23, 2026,…",
+    "Ten studies involving 842 participants were included, of which nine contributed to the meta-analyses.",
+    "Evidence remains very uncertain regarding the effect of low-dose rocuronium compared with standard-dose rocuronium in adults and the effect of low-dose rocuronium…"
+   ],
+   "slides": [
+    {
+     "label": "Meta-analysis",
+     "text": "Low- vs. standard-dose rocuronium for tracheal intubation with remifentanil: a systematic review and meta-analysis."
+    },
+    {
+     "label": "Aim",
+     "text": "This systematic review and meta-analysis compared low-dose rocuronium (≤ 0.45 mg·kg⁻¹) combined with remifentanil versus standard-dose rocuronium (defined for this review as ≥ 0.6 mg·kg⁻¹), succinylcholine, or no neuromuscular blockade (NMB) in adult and pediatric patients undergoing tracheal intubation."
+    },
+    {
+     "label": "Methods",
+     "text": "We searched MEDLINE, Embase, Scopus, CINAHL, the Cochrane Library, and Google Scholar from inception to April 23, 2026, for randomized controlled trials. Eligible studies enrolled patients of any age with ASA physical status I-II who underwent general anesthesia with tracheal intubation for surgery."
+    },
+    {
+     "label": "Results",
+     "text": "Ten studies involving 842 participants were included, of which nine contributed to the meta-analyses. In adults, the evidence was very uncertain about the effect of low-dose compared with standard-dose rocuronium on intubating conditions (RR = 0.74, 95% CI [0.40-1.37]; very low-certainty evidence)."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Evidence remains very uncertain regarding the effect of low-dose rocuronium compared with standard-dose rocuronium in adults and the effect of low-dose rocuronium compared with no neuromuscular blockade in pediatric patients. However, moderate-certainty evidence indicates that low-dose rocuronium combined with remifentanil likely improves acceptable intubating conditions…"
+    },
+    {
+     "label": "Source",
+     "text": "BMC anesthesiology · Oct 2026\npubmed.ncbi.nlm.nih.gov/43235296"
+    }
+   ],
+   "viz": {
+    "level": 1,
+    "methods": {
+     "studies": null,
+     "n": 842,
+     "rct": false,
+     "arms": [
+      "Low-",
+      "standard-dose rocuronium"
+     ]
+    },
+    "res": {
+     "effect": {
+      "kind": "RR",
+      "est": 0.74,
+      "lo": 0.4,
+      "hi": 1.37
+     }
+    },
+    "verdict": "caution"
+   }
+  },
   {
    "type": "Systematic review",
    "journal": "BMC geriatrics",
@@ -113,112 +177,53 @@
   {
    "type": "Randomized trial",
    "journal": "BMC anesthesiology",
-   "date": "Oct 2026",
+   "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Oliceridine versus sufentanil for anesthesia induction in strabismus surgery: a randomized double-blind non-inferiority trial.",
-   "summary_he": "To compare efficacy of oliceridine versus sufentanil given during general‑anesthesia induction in patients undergoing strabismus‑correction surgery. 288 patients scheduled for elective strabismus correction under general anesthesia were enrolled. The incidence of cough during anesthesia induction in Group A was significantly lower than that in Group S (P 0.05).",
-   "bottom_line_he": "Oliceridine 0.08 mg/kg was non-inferior to sufentanil 0.4 μg/kg in providing intraoperative analgesia for patients undergoing strabismus correction surgery.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43224187/",
+   "title_he": "A randomized trial comparing Ambu AuraGain, LarySeal Pro LMA, and I-gel in pediatric airway management for day-case surgery under controlled ventilation.",
+   "summary_he": "Supraglottic airway devices (SGADs) are increasingly preferred over endotracheal intubation in paediatric day-case surgery; however, direct comparative evidence across second-generation devices under controlled ventilation remains limited. Oropharyngeal leak pressure (OLP) was established as the primary endpoint for this single-blind, randomized, three-arm trial, wherein 165 children (aged 2-9 years) underwent random allocation into three SGAD arms of 55 participants each. OLP was highest in Group III (I-gel: 26.4 ± 2.81 cm H2O), followed by Group I (Ambu AuraGain: 24.2 ± 2.95 cm H2O), then Group II (LarySeal Pro: 21.2 ± 2.62 cm H2O) (P < 0.001).",
+   "bottom_line_he": "All three supraglottic airway devices were safe and effective in paediatric day-case surgery.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43235283/",
    "video": [
     "Randomized trial · BMC anesthesiology",
-    "To compare efficacy of oliceridine versus sufentanil given during general‑anesthesia induction in patients undergoing strabismus‑correction surgery.",
-    "288 patients scheduled for elective strabismus correction under general anesthesia were enrolled.",
-    "The incidence of cough during anesthesia induction in Group A was significantly lower than that in Group S (P 0.05).",
-    "Oliceridine 0.08 mg/kg was non-inferior to sufentanil 0.4 μg/kg in providing intraoperative analgesia for patients undergoing strabismus correction surgery."
+    "A comparative assessment of the clinical functionality exhibited by the Ambu® AuraGain™, the LarySeal Pro® LMA, and the…",
+    "Oropharyngeal leak pressure (OLP) was established as the primary endpoint for this single-blind, randomized, three-arm trial, wherein 165…",
+    "OLP was highest in Group III (I-gel: 26.4 ± 2.81 cm H2O), followed by Group I (Ambu AuraGain: 24.2 ± 2.95 cm…",
+    "All three supraglottic airway devices were safe and effective in paediatric day-case surgery."
    ],
    "slides": [
     {
      "label": "Randomized trial",
-     "text": "Oliceridine versus sufentanil for anesthesia induction in strabismus surgery: a randomized double-blind non-inferiority trial."
+     "text": "A randomized trial comparing Ambu AuraGain, LarySeal Pro LMA, and I-gel in pediatric airway management for day-case surgery under controlled ventilation."
     },
     {
      "label": "Aim",
-     "text": "To compare efficacy of oliceridine versus sufentanil given during general‑anesthesia induction in patients undergoing strabismus‑correction surgery."
+     "text": "A comparative assessment of the clinical functionality exhibited by the Ambu® AuraGain™, the LarySeal Pro® LMA, and the I-gel™ during scheduled ambulatory paediatric surgeries constituted the primary aim of this research."
     },
     {
      "label": "Methods",
-     "text": "288 patients scheduled for elective strabismus correction under general anesthesia were enrolled. Inclusion criteria had no age or sex restrictions, with ASA Ⅰ‑Ⅱ."
+     "text": "Oropharyngeal leak pressure (OLP) was established as the primary endpoint for this single-blind, randomized, three-arm trial, wherein 165 children (aged 2-9 years) underwent random allocation into three SGAD arms of 55 participants each. The Ambu® AuraGain™, LarySeal Pro® LMA, and I-gel™ were deployed in Groups…"
     },
     {
      "label": "Results",
-     "text": "There was no significant difference in the rate of adequate intraoperative analgesia between the two groups, and the non-inferiority of oliceridine was verified. The incidence of cough during anesthesia induction in Group A was significantly lower than that in Group S (P 0.05)."
+     "text": "OLP was highest in Group III (I-gel: 26.4 ± 2.81 cm H2O), followed by Group I (Ambu AuraGain: 24.2 ± 2.95 cm H2O), then Group II (LarySeal Pro: 21.2 ± 2.62 cm H2O) (P < 0.001). Peak airway pressure was lowest in Group I (14 ± 2.33 cm H2O), followed…"
     },
     {
      "label": "Conclusion",
-     "text": "Oliceridine 0.08 mg/kg was non-inferior to sufentanil 0.4 μg/kg in providing intraoperative analgesia for patients undergoing strabismus correction surgery. Compared with sufentanil, oliceridine was associated with a lower incidence of cough during induction and shorter emergence and extubation times."
+     "text": "All three supraglottic airway devices were safe and effective in paediatric day-case surgery. The I-gel offered the best airway seal and fastest insertion but was associated with greater gastric insufflation."
     },
     {
      "label": "Source",
-     "text": "BMC anesthesiology · Oct 2026\npubmed.ncbi.nlm.nih.gov/43224187"
+     "text": "BMC anesthesiology · Dec 2026\npubmed.ncbi.nlm.nih.gov/43235283"
     }
    ],
    "viz": {
     "level": 2,
     "methods": {
      "studies": null,
-     "n": 288,
-     "rct": true,
-     "arms": [
-      "Oliceridine",
-      "sufentanil"
-     ]
+     "n": 165,
+     "rct": true
     },
     "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Original study",
-   "journal": "Acta anaesthesiologica Scandinavica",
-   "date": "Feb 2027",
-   "title_en": "",
-   "title_he": "Perioperative Anaesthesiologic Care of Endometriosis Patients Undergoing Intra-Abdominal Surgery: A Nordic Survey Study.",
-   "summary_he": "Endometriosis is a chronic inflammatory condition that is associated with longstanding pain and frequently requires surgical intervention. Anaesthesiologists from high-volume Nordic endometriosis centres were invited to complete a 24-question survey (primarily multiple-choice, with additional free text), collecting information on professional profile, intended perioperative anaesthesia and pain management of patients with endometriosis, and interest in participating in future endometriosis-related research projects. Eleven centres participated, to which 164 invitations were sent, yielding a 55% response rate (90 respondents).",
-   "bottom_line_he": "Current perioperative pain management strategies for endometriosis patients vary widely across the Nordic countries, likely reflecting the lack of guidelines.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43225078/",
-   "video": [
-    "Original study · Acta anaesthesiologica Scandinavica",
-    "This survey aimed to characterise current perioperative management practices for patients undergoing intra-abdominal surgery for endometriosis across high-volume…",
-    "Anaesthesiologists from high-volume Nordic endometriosis centres were invited to complete a 24-question survey (primarily multiple-choice, with additional free…",
-    "Eleven centres participated, to which 164 invitations were sent, yielding a 55% response rate (90 respondents).",
-    "Current perioperative pain management strategies for endometriosis patients vary widely across the Nordic countries, likely reflecting the lack of guidelines."
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Perioperative Anaesthesiologic Care of Endometriosis Patients Undergoing Intra-Abdominal Surgery: A Nordic Survey Study."
-    },
-    {
-     "label": "Aim",
-     "text": "This survey aimed to characterise current perioperative management practices for patients undergoing intra-abdominal surgery for endometriosis across high-volume centres in the Nordic countries."
-    },
-    {
-     "label": "Methods",
-     "text": "Anaesthesiologists from high-volume Nordic endometriosis centres were invited to complete a 24-question survey (primarily multiple-choice, with additional free text), collecting information on professional profile, intended perioperative anaesthesia and pain management of patients with endometriosis, and interest in participating in future endometriosis-related research projects. Data were…"
-    },
-    {
-     "label": "Results",
-     "text": "Eleven centres participated, to which 164 invitations were sent, yielding a 55% response rate (90 respondents). Nearly half reported spending over 40% of their clinical time caring for gynaecological patients."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Current perioperative pain management strategies for endometriosis patients vary widely across the Nordic countries, likely reflecting the lack of guidelines. Notably, clinicians expressed strong interest in participating in future research projects to improve care."
-    },
-    {
-     "label": "Source",
-     "text": "Acta anaesthesiologica Scandinavica · Feb 2027\npubmed.ncbi.nlm.nih.gov/43225078"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {
-     "big": "55%"
-    },
     "verdict": "positive"
    }
   },
@@ -276,107 +281,6 @@
    }
   },
   {
-   "type": "Original study",
-   "journal": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "[Expert consensus on perioperative management of chronic constipation (2026 edition)].",
-   "summary_he": "Surgery is one of the important treatment modalities for chronic constipation, and perioperative management is a key link in ensuring the outcome of surgical treatment. The Chinese Expert Consensus on Perioperative Management of Chronic Constipation (2021 edition), published 5 years ago, has played a positive role in promoting the standardized perioperative management of chronic constipation.",
-   "bottom_line_he": "It aims to provide constipation surgeons with scientific perioperative management strategies for chronic constipation, so as to reduce surgical complications and further improve surgical diagnosis and treatment of chronic constipation in China. 手术是慢性便秘的重要治疗手段之一，围手术期管理则是保障手术治疗效果的关键环节。5年前发布的《慢性便秘围手术期处理中国专家共识（2021版）》对慢性便秘围手术期规范化管理起到了积极的推动作用。近年来，随着便秘基础研究与临床研究的不断深入，特别是罗马Ⅴ标准的发布，慢性便秘的诊断概念与临床评估框架得到了更新。为此，中国医师协会肛肠医师分会组织国内便秘领域专家，以循证依据为基础，系统检索并整理了现有相关文献与指南，对2021版共识的部分内容进行了讨论与修订。本共识依据GRADE系统对证据质量进行评估及推荐强度分级，并纳入了罗马Ⅴ便秘诊断、围手术期排便管理、骶神经调控植入术及肠菌移植等相关内容，共形成25条推荐意见，旨在为便秘外科医师提供科学的慢性便秘围手术期管理方案，以期减少手术并发症，进一步提高我国慢性便秘的外科诊疗水平。.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43235621/",
-   "video": [
-    "Original study · Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
-    "Surgery is one of the important treatment modalities for chronic constipation, and perioperative management is a key link…",
-    "The Chinese Expert Consensus on Perioperative Management of Chronic Constipation (2021 edition), published 5 years ago, has played a positive role in…",
-    "It aims to provide constipation surgeons with scientific perioperative management strategies for chronic constipation, so as to reduce surgical complications and further…"
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "[Expert consensus on perioperative management of chronic constipation (2026 edition)]."
-    },
-    {
-     "label": "Aim",
-     "text": "Surgery is one of the important treatment modalities for chronic constipation, and perioperative management is a key link in ensuring the outcome of surgical treatment."
-    },
-    {
-     "label": "Results",
-     "text": "The Chinese Expert Consensus on Perioperative Management of Chronic Constipation (2021 edition), published 5 years ago, has played a positive role in promoting the standardized perioperative management of chronic constipation. To this end, Chinese Medical Doctor Association Anorectal Physicians Branch organized domestic experts in the field of constipation to systematically…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "It aims to provide constipation surgeons with scientific perioperative management strategies for chronic constipation, so as to reduce surgical complications and further improve surgical diagnosis and treatment of chronic constipation in China. 手术是慢性便秘的重要治疗手段之一，围手术期管理则是保障手术治疗效果的关键环节。5年前发布的《慢性便秘围手术期处理中国专家共识（2021版）》对慢性便秘围手术期规范化管理起到了积极的推动作用。近年来，随着便秘基础研究与临床研究的不断深入，特别是罗马Ⅴ标准的发布，慢性便秘的诊断概念与临床评估框架得到了更新。为此，中国医师协会肛肠医师分会组织国内便秘领域专家，以循证依据为基础，系统检索并整理了现有相关文献与指南，对2021版共识的部分内容进行了讨论与修订。本共识依据GRADE系统对证据质量进行评估及推荐强度分级，并纳入了罗马Ⅴ便秘诊断、围手术期排便管理、骶神经调控植入术及肠菌移植等相关内容，共形成25条推荐意见，旨在为便秘外科医师提供科学的慢性便秘围手术期管理方案，以期减少手术并发症，进一步提高我国慢性便秘的外科诊疗水平。."
-    },
-    {
-     "label": "Source",
-     "text": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery · Dec 2026\npubmed.ncbi.nlm.nih.gov/43235621"
-    }
-   ],
-   "viz": {
-    "level": 0,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Original study",
-   "journal": "Veterinary anaesthesia and analgesia",
-   "date": "Nov 2026",
-   "title_en": "",
-   "title_he": "Subcutaneous and intramuscular ketamine-medetomidine anaesthesia in cats.",
-   "summary_he": "The primary objective was to compare characteristics of intramuscular (IM) and subcutaneous (SC) ketamine-medetomidine injection in cats. Prospective randomised crossover trial. Time to loss of limb withdrawal was 4.2 ± 1.9 minutes for IM and 6.2 ± 2.9 minutes for SC (p < 0.001).",
-   "bottom_line_he": "SC injection of ketamine-medetomidine provides a clinically comparable time to loss of limb withdrawal to that with the same dose administered IM.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43233633/",
-   "video": [
-    "Original study · Veterinary anaesthesia and analgesia",
-    "A secondary objective was to determine if mechanical threshold (MT) testing could be used as an adjunctive tool…",
-    "Prospective randomised crossover trial.",
-    "Time to loss of limb withdrawal was 4.2 ± 1.9 minutes for IM and 6.2 ± 2.9 minutes for SC (p <…",
-    "SC injection of ketamine-medetomidine provides a clinically comparable time to loss of limb withdrawal to that with the same dose administered IM."
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Subcutaneous and intramuscular ketamine-medetomidine anaesthesia in cats."
-    },
-    {
-     "label": "Aim",
-     "text": "A secondary objective was to determine if mechanical threshold (MT) testing could be used as an adjunctive tool to aid with anaesthetic depth monitoring."
-    },
-    {
-     "label": "Methods",
-     "text": "Prospective randomised crossover trial."
-    },
-    {
-     "label": "Results",
-     "text": "Time to loss of limb withdrawal was 4.2 ± 1.9 minutes for IM and 6.2 ± 2.9 minutes for SC (p < 0.001). Preanaesthetic MT forces were 5.8 ± 3 N."
-    },
-    {
-     "label": "Conclusion",
-     "text": "SC injection of ketamine-medetomidine provides a clinically comparable time to loss of limb withdrawal to that with the same dose administered IM. MTs can be used as an objective tool to simulate a noxious mechanical stimulus to aid in anaesthetic depth monitoring."
-    },
-    {
-     "label": "Source",
-     "text": "Veterinary anaesthesia and analgesia · Nov 2026\npubmed.ncbi.nlm.nih.gov/43233633"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
    "type": "Review",
    "journal": "Current opinion in anaesthesiology",
    "date": "Feb 2027",
@@ -411,6 +315,107 @@
     {
      "label": "Source",
      "text": "Current opinion in anaesthesiology · Feb 2027\npubmed.ncbi.nlm.nih.gov/43237346"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Review",
+   "journal": "Asian journal of anesthesiology",
+   "date": "Dec 2025",
+   "title_en": "",
+   "title_he": "Glucagon-Like Peptide-1 Receptor Agonists and Anesthesia Management Across Patient Demographics: An Updated Narrative Review.",
+   "summary_he": "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) have transformed the management of type 2 diabetes mellitus and obesity, with cardiovascular and renal benefits. This updated narrative review synthesizes evidence (January 2020-August 2026) on how GLP-1 RAs influence anesthesia management across patient demographics and perioperative outcomes.",
+   "bottom_line_he": "Early trial data support either holding a single dose or a 24-hour clear-liquid diet before upper endoscopy; adequately powered trials are needed to refine withholding intervals, validate POCUS-guided algorithms, and clarify subgroup-specific risk.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43235565/",
+   "video": [
+    "Review · Asian journal of anesthesiology",
+    "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) have transformed the management of type 2 diabetes mellitus and obesity, with…",
+    "This updated narrative review synthesizes evidence (January 2020-August 2026) on how GLP-1 RAs influence anesthesia management across patient demographics and perioperative outcomes.",
+    "Early trial data support either holding a single dose or a 24-hour clear-liquid diet before upper endoscopy; adequately powered trials are needed…"
+   ],
+   "slides": [
+    {
+     "label": "Review",
+     "text": "Glucagon-Like Peptide-1 Receptor Agonists and Anesthesia Management Across Patient Demographics: An Updated Narrative Review."
+    },
+    {
+     "label": "Aim",
+     "text": "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) have transformed the management of type 2 diabetes mellitus and obesity, with cardiovascular and renal benefits."
+    },
+    {
+     "label": "Results",
+     "text": "This updated narrative review synthesizes evidence (January 2020-August 2026) on how GLP-1 RAs influence anesthesia management across patient demographics and perioperative outcomes. We examine the pharmacodynamic basis of delayed gastric emptying, the relationship between increased residual gastric content (RGC) and pulmonary aspiration, perioperative glycemic control, and the modulating influence of…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "Early trial data support either holding a single dose or a 24-hour clear-liquid diet before upper endoscopy; adequately powered trials are needed to refine withholding intervals, validate POCUS-guided algorithms, and clarify subgroup-specific risk."
+    },
+    {
+     "label": "Source",
+     "text": "Asian journal of anesthesiology · Dec 2025\npubmed.ncbi.nlm.nih.gov/43235565"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "Asian journal of anesthesiology",
+   "date": "Dec 2025",
+   "title_en": "",
+   "title_he": "Anesthetic Management for Ex Situ Lung Autotransplantation (the Oto Procedure) for Central Lung Cancer: A Report of Two Cases.",
+   "summary_he": "Lung autotransplantation after pneumonectomy with back-table double-sleeve resection and reimplantation-the Oto procedure-is a lung-sparing alternative to pneumonectomy for selected patients with advanced central lung cancer unsuitable for sleeve resection. Key considerations included assessment of tolerance for prolonged one-lung ventilation, contingency planning for extracorporeal support, lung isolation, transesophageal echocardiography and cardiac output monitoring, cerebral oximetry, quantitative neuromuscular monitoring, management of mediastinal manipulation-induced hemodynamic instability, echocardiographic de-airing before graft reperfusion, and thoracic epidural-based multimodal analgesia. We describe the anesthetic management of two patients who underwent the Oto procedure after neoadjuvant immunochemotherapy at a non-lung-transplantation center.",
+   "bottom_line_he": "These cases support the feasibility of performing the Oto procedure without routine prophylactic extracorporeal support in carefully selected patients when comprehensive monitoring and immediate rescue support are available.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43235567/",
+   "video": [
+    "Original study · Asian journal of anesthesiology",
+    "We describe the anesthetic management of two patients who underwent the Oto procedure after neoadjuvant immunochemotherapy at a…",
+    "Key considerations included assessment of tolerance for prolonged one-lung ventilation, contingency planning for extracorporeal support, lung isolation, transesophageal…",
+    "We describe the anesthetic management of two patients who underwent the Oto procedure after neoadjuvant immunochemotherapy at a non-lung-transplantation center.",
+    "These cases support the feasibility of performing the Oto procedure without routine prophylactic extracorporeal support in carefully selected patients when comprehensive monitoring…"
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Anesthetic Management for Ex Situ Lung Autotransplantation (the Oto Procedure) for Central Lung Cancer: A Report of Two Cases."
+    },
+    {
+     "label": "Aim",
+     "text": "We describe the anesthetic management of two patients who underwent the Oto procedure after neoadjuvant immunochemotherapy at a non-lung-transplantation center."
+    },
+    {
+     "label": "Methods",
+     "text": "Key considerations included assessment of tolerance for prolonged one-lung ventilation, contingency planning for extracorporeal support, lung isolation, transesophageal echocardiography and cardiac output monitoring, cerebral oximetry, quantitative neuromuscular monitoring, management of mediastinal manipulation-induced hemodynamic instability, echocardiographic de-airing before graft reperfusion, and thoracic epidural-based multimodal analgesia."
+    },
+    {
+     "label": "Results",
+     "text": "We describe the anesthetic management of two patients who underwent the Oto procedure after neoadjuvant immunochemotherapy at a non-lung-transplantation center. Key considerations included assessment of tolerance for prolonged one-lung ventilation, contingency planning for extracorporeal support, lung isolation, transesophageal echocardiography and cardiac output monitoring, cerebral oximetry, quantitative neuromuscular monitoring, management of…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "These cases support the feasibility of performing the Oto procedure without routine prophylactic extracorporeal support in carefully selected patients when comprehensive monitoring and immediate rescue support are available."
+    },
+    {
+     "label": "Source",
+     "text": "Asian journal of anesthesiology · Dec 2025\npubmed.ncbi.nlm.nih.gov/43235567"
     }
    ],
    "viz": {
