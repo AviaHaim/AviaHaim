@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T08:36:43.243Z",
+ "at": "2026-12-27T08:37:58.926Z",
  "field": "הרדמה",
  "items": [
   {
@@ -67,114 +67,6 @@
    }
   },
   {
-   "type": "Systematic review",
-   "journal": "BMC geriatrics",
-   "date": "Oct 2026",
-   "title_en": "",
-   "title_he": "Perioperative pharmacological prophylaxis of postoperative delirium after major orthopedic surgery in older adults: a systematic review and network meta-analysis of randomized controlled trials.",
-   "summary_he": "Postoperative delirium (POD) is a common and serious complication after major orthopedic surgery in older adults. We systematically searched four electronic databases for randomized controlled trials (RCTs) evaluating perioperative pharmacological strategies relevant to postoperative delirium (POD) or postoperative cognitive outcomes in patients aged ≥ 60 years undergoing major orthopedic surgery. Eighteen RCTs (4,132 participants) were included in the systematic review.",
-   "bottom_line_he": "Dexmedetomidine is supported by the largest and most precise body of randomized evidence for POD prophylaxis after major orthopedic surgery, although certainty remains moderate and the network is sparse.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43229056/",
-   "video": [
-    "Systematic review · BMC geriatrics",
-    "We conducted a network meta-analysis (NMA) to compare these strategies and to assess the certainty of the resulting…",
-    "We systematically searched four electronic databases for randomized controlled trials (RCTs) evaluating perioperative pharmacological strategies relevant to postoperative…",
-    "Eighteen RCTs (4,132 participants) were included in the systematic review.",
-    "Dexmedetomidine is supported by the largest and most precise body of randomized evidence for POD prophylaxis after major orthopedic surgery, although certainty…"
-   ],
-   "slides": [
-    {
-     "label": "Systematic review",
-     "text": "Perioperative pharmacological prophylaxis of postoperative delirium after major orthopedic surgery in older adults: a systematic review and network meta-analysis of randomized controlled trials."
-    },
-    {
-     "label": "Aim",
-     "text": "We conducted a network meta-analysis (NMA) to compare these strategies and to assess the certainty of the resulting evidence."
-    },
-    {
-     "label": "Methods",
-     "text": "We systematically searched four electronic databases for randomized controlled trials (RCTs) evaluating perioperative pharmacological strategies relevant to postoperative delirium (POD) or postoperative cognitive outcomes in patients aged ≥ 60 years undergoing major orthopedic surgery. For the primary quantitative POD analysis, delirium had to be ascertained…"
-    },
-    {
-     "label": "Results",
-     "text": "Eighteen RCTs (4,132 participants) were included in the systematic review. Thirteen trials (3,466 participants) formed the primary POD network, which contained 9 treatment nodes and no independent closed loops."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Dexmedetomidine is supported by the largest and most precise body of randomized evidence for POD prophylaxis after major orthopedic surgery, although certainty remains moderate and the network is sparse. Several other interventions show potentially beneficial estimates, but some are based on single small trials."
-    },
-    {
-     "label": "Source",
-     "text": "BMC geriatrics · Oct 2026\npubmed.ncbi.nlm.nih.gov/43229056"
-    }
-   ],
-   "viz": {
-    "level": 1,
-    "methods": {
-     "studies": null,
-     "n": 4132,
-     "rct": false
-    },
-    "res": {
-     "effect": {
-      "kind": "OR",
-      "est": 0.21,
-      "lo": 0.09,
-      "hi": 0.51
-     }
-    },
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Randomized trial",
-   "journal": "BMC veterinary research",
-   "date": "Oct 2026",
-   "title_en": "",
-   "title_he": "Effect of lidocaine pharmacopuncture and lidocaine constant rate infusion on perioperative analgesia and interleukin levels in dogs undergoing ovariohysterectomy.",
-   "summary_he": "Administration of lidocaine at acupuncture points has been shown to reduce analgesic requirements and cytokine levels in human surgical patients. Cardiopulmonary variables, isoflurane requirements, interleukin levels, pain, and sedation scores did not differ among groups, while perioperative analgesic requirements were lower in the LAP than in SAL group (p = 0.049).",
-   "bottom_line_he": "Lidocaine pharmacopuncture resulted in lower analgesic requirements than other treatments, with a significant difference only compared with saline CRI, and was associated with lower IL-6 levels 24 h after surgery than preoperative values.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43229178/",
-   "video": [
-    "Randomized trial · BMC veterinary research",
-    "Data were analyzed using Fisher's exact test, Wilcoxon and Friedman tests (p < 0.05).",
-    "Cardiopulmonary variables, isoflurane requirements, interleukin levels, pain, and sedation scores did not differ among groups, while perioperative analgesic requirements were lower in…",
-    "Lidocaine pharmacopuncture resulted in lower analgesic requirements than other treatments, with a significant difference only compared with saline CRI, and was associated…"
-   ],
-   "slides": [
-    {
-     "label": "Randomized trial",
-     "text": "Effect of lidocaine pharmacopuncture and lidocaine constant rate infusion on perioperative analgesia and interleukin levels in dogs undergoing ovariohysterectomy."
-    },
-    {
-     "label": "Aim",
-     "text": "Data were analyzed using Fisher's exact test, Wilcoxon and Friedman tests (p < 0.05)."
-    },
-    {
-     "label": "Results",
-     "text": "Cardiopulmonary variables, isoflurane requirements, interleukin levels, pain, and sedation scores did not differ among groups, while perioperative analgesic requirements were lower in the LAP than in SAL group (p = 0.049). Analgesic intervention was required in 1/9 dogs in the LAP group (fentanyl and methadone, n = 1), 5/9 in…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "Lidocaine pharmacopuncture resulted in lower analgesic requirements than other treatments, with a significant difference only compared with saline CRI, and was associated with lower IL-6 levels 24 h after surgery than preoperative values."
-    },
-    {
-     "label": "Source",
-     "text": "BMC veterinary research · Oct 2026\npubmed.ncbi.nlm.nih.gov/43229178"
-    }
-   ],
-   "viz": {
-    "level": 2,
-    "methods": {
-     "studies": null,
-     "n": 9,
-     "rct": true
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
    "type": "Randomized trial",
    "journal": "BMC anesthesiology",
    "date": "Dec 2026",
@@ -229,55 +121,60 @@
   },
   {
    "type": "Original study",
-   "journal": "Anaesthesia reports",
-   "date": "12 2026",
+   "journal": "Current oncology (Toronto, Ont.)",
+   "date": "Nov 2026",
    "title_en": "",
-   "title_he": "Remimazolam, propofol and sevoflurane anaesthesia for quality of recovery after video-assisted thoracoscopic lung resection: protocol for a three-arm randomised trial.",
-   "summary_he": "This trial aims to determine whether remimazolam-based and propofol-based anaesthesia improve quality of recovery compared with sevoflurane-based anaesthesia after video-assisted thoracoscopic lung resection and whether remimazolam is non-inferior to propofol. In this single-centre, three-arm, randomised, patient and assessor-blinded trial, 210 adults will be allocated (1:1:1) to remimazolam, propofol or sevoflurane-based anaesthesia. The primary outcome is the 15-item Quality of Recovery score at 24 hours after surgery.",
-   "bottom_line_he": "Trial registration: Chinese Clinical Trial Registry (ChiCTR2600131359).",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43230185/",
+   "title_he": "Sex Differences in Perioperative and Survival Outcomes After Resection of Stage IV Colorectal Cancer: A Two-Centre Cohort Study.",
+   "summary_he": "Whether sex-related differences in presentation and perioperative management are accompanied by differences in overall survival (OS) after primary resection of Stage IV colorectal cancer remains uncertain. Methods: We analysed 412 patients (208 males, 204 females) treated at two Melbourne hospitals (2010-2022), using Kaplan-Meier analysis and a primary pooled Cox model adjusted for age, ASA class, and tumour site. Results: Females more often had colon primaries (83.5% vs. 72.5%; p = 0.008) and, in unadjusted comparisons, fewer surgical complications (14.8% vs. 24.6%; p = 0.012), although any-complication rates were similar (26.0% vs. 29.0%; p = 0.495).",
+   "bottom_line_he": "The findings do not establish equivalence or causality.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43238012/",
    "video": [
-    "Original study · Anaesthesia reports",
-    "This trial aims to determine whether remimazolam-based and propofol-based anaesthesia improve quality of recovery compared with sevoflurane-based anaesthesia…",
-    "In this single-centre, three-arm, randomised, patient and assessor-blinded trial, 210 adults will be allocated (1:1:1) to remimazolam, propofol…",
-    "The primary outcome is the 15-item Quality of Recovery score at 24 hours after surgery.",
-    "Trial registration: Chinese Clinical Trial Registry (ChiCTR2600131359)."
+    "Original study · Current oncology (Toronto, Ont.)",
+    "Whether sex-related differences in presentation and perioperative management are accompanied by differences in overall survival (OS) after primary…",
+    "Methods: We analysed 412 patients (208 males, 204 females) treated at two Melbourne hospitals (2010-2022), using Kaplan-Meier analysis…",
+    "Results: Females more often had colon primaries (83.5% vs. 72.5%; p = 0.008) and, in unadjusted comparisons, fewer surgical complications (14.8% vs.…",
+    "The findings do not establish equivalence or causality."
    ],
    "slides": [
     {
      "label": "Original study",
-     "text": "Remimazolam, propofol and sevoflurane anaesthesia for quality of recovery after video-assisted thoracoscopic lung resection: protocol for a three-arm randomised trial."
+     "text": "Sex Differences in Perioperative and Survival Outcomes After Resection of Stage IV Colorectal Cancer: A Two-Centre Cohort Study."
     },
     {
      "label": "Aim",
-     "text": "This trial aims to determine whether remimazolam-based and propofol-based anaesthesia improve quality of recovery compared with sevoflurane-based anaesthesia after video-assisted thoracoscopic lung resection and whether remimazolam is non-inferior to propofol."
+     "text": "Whether sex-related differences in presentation and perioperative management are accompanied by differences in overall survival (OS) after primary resection of Stage IV colorectal cancer remains uncertain."
     },
     {
      "label": "Methods",
-     "text": "In this single-centre, three-arm, randomised, patient and assessor-blinded trial, 210 adults will be allocated (1:1:1) to remimazolam, propofol or sevoflurane-based anaesthesia."
+     "text": "Methods: We analysed 412 patients (208 males, 204 females) treated at two Melbourne hospitals (2010-2022), using Kaplan-Meier analysis and a primary pooled Cox model adjusted for age, ASA class, and tumour site."
     },
     {
      "label": "Results",
-     "text": "The primary outcome is the 15-item Quality of Recovery score at 24 hours after surgery. Secondary outcomes include recovery quality at 48 and 72 hours, postoperative pain and opioid consumption within 48 hours, postoperative nausea and vomiting, intra-operative hypotension and bradycardia, extubation time, recovery area and hospital lengths of stay…"
+     "text": "Results: Females more often had colon primaries (83.5% vs. 72.5%; p = 0.008) and, in unadjusted comparisons, fewer surgical complications (14.8% vs. 24.6%; p = 0.012), although any-complication rates were similar (26.0% vs. 29.0%; p = 0.495). Stoma formation was more frequent in males (41.3% vs. 28.6%; p = 0.007)."
     },
     {
      "label": "Conclusion",
-     "text": "Trial registration: Chinese Clinical Trial Registry (ChiCTR2600131359)."
+     "text": "The findings do not establish equivalence or causality."
     },
     {
      "label": "Source",
-     "text": "Anaesthesia reports · 12 2026\npubmed.ncbi.nlm.nih.gov/43230185"
+     "text": "Current oncology (Toronto, Ont.) · Nov 2026\npubmed.ncbi.nlm.nih.gov/43238012"
     }
    ],
    "viz": {
-    "level": 3,
+    "level": 4,
     "methods": {
      "studies": null,
-     "n": 210,
+     "n": 412,
      "rct": false
     },
-    "res": {},
-    "verdict": "positive"
+    "res": {
+     "bars": [
+      83.5,
+      72.5
+     ]
+    },
+    "verdict": "caution"
    }
   },
   {
@@ -315,6 +212,59 @@
     {
      "label": "Source",
      "text": "Current opinion in anaesthesiology · Feb 2027\npubmed.ncbi.nlm.nih.gov/43237346"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "Asian journal of anesthesiology",
+   "date": "Dec 2025",
+   "title_en": "",
+   "title_he": "Anesthetic Management for Ex Situ Lung Autotransplantation (the Oto Procedure) for Central Lung Cancer: A Report of Two Cases.",
+   "summary_he": "Lung autotransplantation after pneumonectomy with back-table double-sleeve resection and reimplantation-the Oto procedure-is a lung-sparing alternative to pneumonectomy for selected patients with advanced central lung cancer unsuitable for sleeve resection. Key considerations included assessment of tolerance for prolonged one-lung ventilation, contingency planning for extracorporeal support, lung isolation, transesophageal echocardiography and cardiac output monitoring, cerebral oximetry, quantitative neuromuscular monitoring, management of mediastinal manipulation-induced hemodynamic instability, echocardiographic de-airing before graft reperfusion, and thoracic epidural-based multimodal analgesia. We describe the anesthetic management of two patients who underwent the Oto procedure after neoadjuvant immunochemotherapy at a non-lung-transplantation center.",
+   "bottom_line_he": "These cases support the feasibility of performing the Oto procedure without routine prophylactic extracorporeal support in carefully selected patients when comprehensive monitoring and immediate rescue support are available.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43235567/",
+   "video": [
+    "Original study · Asian journal of anesthesiology",
+    "We describe the anesthetic management of two patients who underwent the Oto procedure after neoadjuvant immunochemotherapy at a…",
+    "Key considerations included assessment of tolerance for prolonged one-lung ventilation, contingency planning for extracorporeal support, lung isolation, transesophageal…",
+    "We describe the anesthetic management of two patients who underwent the Oto procedure after neoadjuvant immunochemotherapy at a non-lung-transplantation center.",
+    "These cases support the feasibility of performing the Oto procedure without routine prophylactic extracorporeal support in carefully selected patients when comprehensive monitoring…"
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Anesthetic Management for Ex Situ Lung Autotransplantation (the Oto Procedure) for Central Lung Cancer: A Report of Two Cases."
+    },
+    {
+     "label": "Aim",
+     "text": "We describe the anesthetic management of two patients who underwent the Oto procedure after neoadjuvant immunochemotherapy at a non-lung-transplantation center."
+    },
+    {
+     "label": "Methods",
+     "text": "Key considerations included assessment of tolerance for prolonged one-lung ventilation, contingency planning for extracorporeal support, lung isolation, transesophageal echocardiography and cardiac output monitoring, cerebral oximetry, quantitative neuromuscular monitoring, management of mediastinal manipulation-induced hemodynamic instability, echocardiographic de-airing before graft reperfusion, and thoracic epidural-based multimodal analgesia."
+    },
+    {
+     "label": "Results",
+     "text": "We describe the anesthetic management of two patients who underwent the Oto procedure after neoadjuvant immunochemotherapy at a non-lung-transplantation center. Key considerations included assessment of tolerance for prolonged one-lung ventilation, contingency planning for extracorporeal support, lung isolation, transesophageal echocardiography and cardiac output monitoring, cerebral oximetry, quantitative neuromuscular monitoring, management of…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "These cases support the feasibility of performing the Oto procedure without routine prophylactic extracorporeal support in carefully selected patients when comprehensive monitoring and immediate rescue support are available."
+    },
+    {
+     "label": "Source",
+     "text": "Asian journal of anesthesiology · Dec 2025\npubmed.ncbi.nlm.nih.gov/43235567"
     }
    ],
    "viz": {
@@ -378,44 +328,87 @@
   },
   {
    "type": "Original study",
-   "journal": "Asian journal of anesthesiology",
-   "date": "Dec 2025",
+   "journal": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
+   "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Anesthetic Management for Ex Situ Lung Autotransplantation (the Oto Procedure) for Central Lung Cancer: A Report of Two Cases.",
-   "summary_he": "Lung autotransplantation after pneumonectomy with back-table double-sleeve resection and reimplantation-the Oto procedure-is a lung-sparing alternative to pneumonectomy for selected patients with advanced central lung cancer unsuitable for sleeve resection. Key considerations included assessment of tolerance for prolonged one-lung ventilation, contingency planning for extracorporeal support, lung isolation, transesophageal echocardiography and cardiac output monitoring, cerebral oximetry, quantitative neuromuscular monitoring, management of mediastinal manipulation-induced hemodynamic instability, echocardiographic de-airing before graft reperfusion, and thoracic epidural-based multimodal analgesia. We describe the anesthetic management of two patients who underwent the Oto procedure after neoadjuvant immunochemotherapy at a non-lung-transplantation center.",
-   "bottom_line_he": "These cases support the feasibility of performing the Oto procedure without routine prophylactic extracorporeal support in carefully selected patients when comprehensive monitoring and immediate rescue support are available.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43235567/",
+   "title_he": "[Expert consensus on perioperative management of chronic constipation (2026 edition)].",
+   "summary_he": "Surgery is one of the important treatment modalities for chronic constipation, and perioperative management is a key link in ensuring the outcome of surgical treatment. The Chinese Expert Consensus on Perioperative Management of Chronic Constipation (2021 edition), published 5 years ago, has played a positive role in promoting the standardized perioperative management of chronic constipation.",
+   "bottom_line_he": "It aims to provide constipation surgeons with scientific perioperative management strategies for chronic constipation, so as to reduce surgical complications and further improve surgical diagnosis and treatment of chronic constipation in China. 手术是慢性便秘的重要治疗手段之一，围手术期管理则是保障手术治疗效果的关键环节。5年前发布的《慢性便秘围手术期处理中国专家共识（2021版）》对慢性便秘围手术期规范化管理起到了积极的推动作用。近年来，随着便秘基础研究与临床研究的不断深入，特别是罗马Ⅴ标准的发布，慢性便秘的诊断概念与临床评估框架得到了更新。为此，中国医师协会肛肠医师分会组织国内便秘领域专家，以循证依据为基础，系统检索并整理了现有相关文献与指南，对2021版共识的部分内容进行了讨论与修订。本共识依据GRADE系统对证据质量进行评估及推荐强度分级，并纳入了罗马Ⅴ便秘诊断、围手术期排便管理、骶神经调控植入术及肠菌移植等相关内容，共形成25条推荐意见，旨在为便秘外科医师提供科学的慢性便秘围手术期管理方案，以期减少手术并发症，进一步提高我国慢性便秘的外科诊疗水平。.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43235621/",
    "video": [
-    "Original study · Asian journal of anesthesiology",
-    "We describe the anesthetic management of two patients who underwent the Oto procedure after neoadjuvant immunochemotherapy at a…",
-    "Key considerations included assessment of tolerance for prolonged one-lung ventilation, contingency planning for extracorporeal support, lung isolation, transesophageal…",
-    "We describe the anesthetic management of two patients who underwent the Oto procedure after neoadjuvant immunochemotherapy at a non-lung-transplantation center.",
-    "These cases support the feasibility of performing the Oto procedure without routine prophylactic extracorporeal support in carefully selected patients when comprehensive monitoring…"
+    "Original study · Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
+    "Surgery is one of the important treatment modalities for chronic constipation, and perioperative management is a key link…",
+    "The Chinese Expert Consensus on Perioperative Management of Chronic Constipation (2021 edition), published 5 years ago, has played a positive role in…",
+    "It aims to provide constipation surgeons with scientific perioperative management strategies for chronic constipation, so as to reduce surgical complications and further…"
    ],
    "slides": [
     {
      "label": "Original study",
-     "text": "Anesthetic Management for Ex Situ Lung Autotransplantation (the Oto Procedure) for Central Lung Cancer: A Report of Two Cases."
+     "text": "[Expert consensus on perioperative management of chronic constipation (2026 edition)]."
     },
     {
      "label": "Aim",
-     "text": "We describe the anesthetic management of two patients who underwent the Oto procedure after neoadjuvant immunochemotherapy at a non-lung-transplantation center."
-    },
-    {
-     "label": "Methods",
-     "text": "Key considerations included assessment of tolerance for prolonged one-lung ventilation, contingency planning for extracorporeal support, lung isolation, transesophageal echocardiography and cardiac output monitoring, cerebral oximetry, quantitative neuromuscular monitoring, management of mediastinal manipulation-induced hemodynamic instability, echocardiographic de-airing before graft reperfusion, and thoracic epidural-based multimodal analgesia."
+     "text": "Surgery is one of the important treatment modalities for chronic constipation, and perioperative management is a key link in ensuring the outcome of surgical treatment."
     },
     {
      "label": "Results",
-     "text": "We describe the anesthetic management of two patients who underwent the Oto procedure after neoadjuvant immunochemotherapy at a non-lung-transplantation center. Key considerations included assessment of tolerance for prolonged one-lung ventilation, contingency planning for extracorporeal support, lung isolation, transesophageal echocardiography and cardiac output monitoring, cerebral oximetry, quantitative neuromuscular monitoring, management of…"
+     "text": "The Chinese Expert Consensus on Perioperative Management of Chronic Constipation (2021 edition), published 5 years ago, has played a positive role in promoting the standardized perioperative management of chronic constipation. To this end, Chinese Medical Doctor Association Anorectal Physicians Branch organized domestic experts in the field of constipation to systematically…"
     },
     {
      "label": "Conclusion",
-     "text": "These cases support the feasibility of performing the Oto procedure without routine prophylactic extracorporeal support in carefully selected patients when comprehensive monitoring and immediate rescue support are available."
+     "text": "It aims to provide constipation surgeons with scientific perioperative management strategies for chronic constipation, so as to reduce surgical complications and further improve surgical diagnosis and treatment of chronic constipation in China. 手术是慢性便秘的重要治疗手段之一，围手术期管理则是保障手术治疗效果的关键环节。5年前发布的《慢性便秘围手术期处理中国专家共识（2021版）》对慢性便秘围手术期规范化管理起到了积极的推动作用。近年来，随着便秘基础研究与临床研究的不断深入，特别是罗马Ⅴ标准的发布，慢性便秘的诊断概念与临床评估框架得到了更新。为此，中国医师协会肛肠医师分会组织国内便秘领域专家，以循证依据为基础，系统检索并整理了现有相关文献与指南，对2021版共识的部分内容进行了讨论与修订。本共识依据GRADE系统对证据质量进行评估及推荐强度分级，并纳入了罗马Ⅴ便秘诊断、围手术期排便管理、骶神经调控植入术及肠菌移植等相关内容，共形成25条推荐意见，旨在为便秘外科医师提供科学的慢性便秘围手术期管理方案，以期减少手术并发症，进一步提高我国慢性便秘的外科诊疗水平。."
     },
     {
      "label": "Source",
-     "text": "Asian journal of anesthesiology · Dec 2025\npubmed.ncbi.nlm.nih.gov/43235567"
+     "text": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery · Dec 2026\npubmed.ncbi.nlm.nih.gov/43235621"
+    }
+   ],
+   "viz": {
+    "level": 0,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Review",
+   "journal": "Pathophysiology : the official journal of the International Society for Pathophysiology",
+   "date": "Nov 2026",
+   "title_en": "",
+   "title_he": "Anesthetic and Sedative Effects on Echocardiographic Parameters in Rat Models of Cardiomyopathy: A Critical Review.",
+   "summary_he": "Cardiomyopathies represent a heterogeneous group of diseases that lead to functional and structural impairment of the myocardium, frequently culminating in heart failure. However, the interpretation of echocardiographic findings in experimental animals can be significantly biased by the effects of anesthesia primarily on the autonomic nervous system and cardiac contractility.",
+   "bottom_line_he": "Here we discuss the bias introduced by the use of sedatives/anesthetics when performing echocardiography in different rat models of experimental cardiomyopathy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43239332/",
+   "video": [
+    "Review · Pathophysiology : the official journal of the International Society for Pathophysiology",
+    "Cardiomyopathies represent a heterogeneous group of diseases that lead to functional and structural impairment of the myocardium, frequently…",
+    "However, the interpretation of echocardiographic findings in experimental animals can be significantly biased by the effects of anesthesia primarily on the autonomic…",
+    "Here we discuss the bias introduced by the use of sedatives/anesthetics when performing echocardiography in different rat models of experimental cardiomyopathy."
+   ],
+   "slides": [
+    {
+     "label": "Review",
+     "text": "Anesthetic and Sedative Effects on Echocardiographic Parameters in Rat Models of Cardiomyopathy: A Critical Review."
+    },
+    {
+     "label": "Aim",
+     "text": "Cardiomyopathies represent a heterogeneous group of diseases that lead to functional and structural impairment of the myocardium, frequently culminating in heart failure."
+    },
+    {
+     "label": "Results",
+     "text": "However, the interpretation of echocardiographic findings in experimental animals can be significantly biased by the effects of anesthesia primarily on the autonomic nervous system and cardiac contractility."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Here we discuss the bias introduced by the use of sedatives/anesthetics when performing echocardiography in different rat models of experimental cardiomyopathy."
+    },
+    {
+     "label": "Source",
+     "text": "Pathophysiology : the official journal of the International Society for Pathophysiology · Nov 2026\npubmed.ncbi.nlm.nih.gov/43239332"
     }
    ],
    "viz": {
