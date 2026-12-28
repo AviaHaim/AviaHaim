@@ -1,72 +1,72 @@
 {
- "at": "2026-12-27T08:37:58.926Z",
+ "at": "2026-12-28T08:22:14.888Z",
  "fields": [
   {
    "id": "anesthesia",
    "he": "הרדמה",
    "count": 8,
    "top": {
-    "type": "Meta-analysis",
-    "journal": "BMC anesthesiology",
-    "date": "Oct 2026",
+    "type": "Randomized trial",
+    "journal": "Acta anaesthesiologica Scandinavica",
+    "date": "Feb 2027",
     "title_en": "",
-    "title_he": "Low- vs. standard-dose rocuronium for tracheal intubation with remifentanil: a systematic review and meta-analysis.",
-    "summary_he": "Optimal intubating conditions are achieved using standard doses of neuromuscular blocking agents, but these may prolong neuromuscular blockade, which is undesirable in selected clinical scenarios. We searched MEDLINE, Embase, Scopus, CINAHL, the Cochrane Library, and Google Scholar from inception to April 23, 2026, for randomized controlled trials. Ten studies involving 842 participants were included, of which nine contributed to the meta-analyses.",
-    "bottom_line_he": "Evidence remains very uncertain regarding the effect of low-dose rocuronium compared with standard-dose rocuronium in adults and the effect of low-dose rocuronium compared with no neuromuscular blockade in pediatric patients.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43235296/",
+    "title_he": "Height-Based Versus Actual Body Weight-Based Selection of Laryngeal Mask Airway Size in Children Undergoing Ophthalmic Surgery: A Prospective Randomized Controlled Study.",
+    "summary_he": "Optimal laryngeal mask airway (LMA) size selection in children remains controversial. Children aged 2-7 years undergoing elective ophthalmic surgery with planned Ambu Aura-i use were randomly assigned to a height-based sizing group or a conventional weight-based sizing group. A total of 137 children were included (68 intervention, 69 control).",
+    "bottom_line_he": "A height-based LMA sizing strategy was associated with improved bronchoscopic positioning compared with conventional actual body weight-based sizing in children undergoing ophthalmic surgery.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43243771/",
     "video": [
-     "Meta-analysis · BMC anesthesiology",
-     "This systematic review and meta-analysis compared low-dose rocuronium (≤ 0.45 mg·kg⁻¹) combined with remifentanil versus standard-dose rocuronium (defined…",
-     "We searched MEDLINE, Embase, Scopus, CINAHL, the Cochrane Library, and Google Scholar from inception to April 23, 2026,…",
-     "Ten studies involving 842 participants were included, of which nine contributed to the meta-analyses.",
-     "Evidence remains very uncertain regarding the effect of low-dose rocuronium compared with standard-dose rocuronium in adults and the effect of low-dose rocuronium…"
+     "Randomized trial · Acta anaesthesiologica Scandinavica",
+     "This prospective randomized controlled study compared a height-based LMA sizing strategy using a height-matched, sex-specific P50 reference weight…",
+     "Children aged 2-7 years undergoing elective ophthalmic surgery with planned Ambu Aura-i use were randomly assigned to a…",
+     "A total of 137 children were included (68 intervention, 69 control).",
+     "A height-based LMA sizing strategy was associated with improved bronchoscopic positioning compared with conventional actual body weight-based sizing in children undergoing ophthalmic…"
     ],
     "slides": [
      {
-      "label": "Meta-analysis",
-      "text": "Low- vs. standard-dose rocuronium for tracheal intubation with remifentanil: a systematic review and meta-analysis."
+      "label": "Randomized trial",
+      "text": "Height-Based Versus Actual Body Weight-Based Selection of Laryngeal Mask Airway Size in Children Undergoing Ophthalmic Surgery: A Prospective Randomized Controlled Study."
      },
      {
       "label": "Aim",
-      "text": "This systematic review and meta-analysis compared low-dose rocuronium (≤ 0.45 mg·kg⁻¹) combined with remifentanil versus standard-dose rocuronium (defined for this review as ≥ 0.6 mg·kg⁻¹), succinylcholine, or no neuromuscular blockade (NMB) in adult and pediatric patients undergoing tracheal intubation."
+      "text": "This prospective randomized controlled study compared a height-based LMA sizing strategy using a height-matched, sex-specific P50 reference weight with conventional actual body weight-based sizing in children undergoing ophthalmic surgery."
      },
      {
       "label": "Methods",
-      "text": "We searched MEDLINE, Embase, Scopus, CINAHL, the Cochrane Library, and Google Scholar from inception to April 23, 2026, for randomized controlled trials. Eligible studies enrolled patients of any age with ASA physical status I-II who underwent general anesthesia with tracheal intubation for surgery."
+      "text": "Children aged 2-7 years undergoing elective ophthalmic surgery with planned Ambu Aura-i use were randomly assigned to a height-based sizing group or a conventional weight-based sizing group. The primary outcome was ideal bronchoscopic position (Grade 1)."
      },
      {
       "label": "Results",
-      "text": "Ten studies involving 842 participants were included, of which nine contributed to the meta-analyses. In adults, the evidence was very uncertain about the effect of low-dose compared with standard-dose rocuronium on intubating conditions (RR = 0.74, 95% CI [0.40-1.37]; very low-certainty evidence)."
+      "text": "A total of 137 children were included (68 intervention, 69 control). The intervention group showed a higher rate of ideal bronchoscopic position than the control group (63.2% vs. 43.5%, p = 0.032)."
      },
      {
       "label": "Conclusion",
-      "text": "Evidence remains very uncertain regarding the effect of low-dose rocuronium compared with standard-dose rocuronium in adults and the effect of low-dose rocuronium compared with no neuromuscular blockade in pediatric patients. However, moderate-certainty evidence indicates that low-dose rocuronium combined with remifentanil likely improves acceptable intubating conditions…"
+      "text": "A height-based LMA sizing strategy was associated with improved bronchoscopic positioning compared with conventional actual body weight-based sizing in children undergoing ophthalmic surgery. Improvement in routine ventilation or airway morbidity was not demonstrated."
      },
      {
       "label": "Source",
-      "text": "BMC anesthesiology · Oct 2026\npubmed.ncbi.nlm.nih.gov/43235296"
+      "text": "Acta anaesthesiologica Scandinavica · Feb 2027\npubmed.ncbi.nlm.nih.gov/43243771"
      }
     ],
     "viz": {
-     "level": 1,
+     "level": 2,
      "methods": {
       "studies": null,
-      "n": 842,
-      "rct": false,
-      "arms": [
-       "Low-",
-       "standard-dose rocuronium"
-      ]
+      "n": 137,
+      "rct": true
      },
      "res": {
+      "bars": [
+       63.2,
+       43.5
+      ],
       "effect": {
-       "kind": "RR",
-       "est": 0.74,
-       "lo": 0.4,
-       "hi": 1.37
+       "kind": "OR",
+       "est": 2.24,
+       "lo": 1.13,
+       "hi": 4.47
       }
      },
-     "verdict": "caution"
+     "verdict": "positive"
     }
    }
   }

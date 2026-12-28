@@ -1,270 +1,223 @@
 {
- "at": "2026-12-27T08:37:58.926Z",
+ "at": "2026-12-28T08:22:14.888Z",
  "field": "הרדמה",
  "items": [
   {
-   "type": "Meta-analysis",
-   "journal": "BMC anesthesiology",
-   "date": "Oct 2026",
-   "title_en": "",
-   "title_he": "Low- vs. standard-dose rocuronium for tracheal intubation with remifentanil: a systematic review and meta-analysis.",
-   "summary_he": "Optimal intubating conditions are achieved using standard doses of neuromuscular blocking agents, but these may prolong neuromuscular blockade, which is undesirable in selected clinical scenarios. We searched MEDLINE, Embase, Scopus, CINAHL, the Cochrane Library, and Google Scholar from inception to April 23, 2026, for randomized controlled trials. Ten studies involving 842 participants were included, of which nine contributed to the meta-analyses.",
-   "bottom_line_he": "Evidence remains very uncertain regarding the effect of low-dose rocuronium compared with standard-dose rocuronium in adults and the effect of low-dose rocuronium compared with no neuromuscular blockade in pediatric patients.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43235296/",
-   "video": [
-    "Meta-analysis · BMC anesthesiology",
-    "This systematic review and meta-analysis compared low-dose rocuronium (≤ 0.45 mg·kg⁻¹) combined with remifentanil versus standard-dose rocuronium (defined…",
-    "We searched MEDLINE, Embase, Scopus, CINAHL, the Cochrane Library, and Google Scholar from inception to April 23, 2026,…",
-    "Ten studies involving 842 participants were included, of which nine contributed to the meta-analyses.",
-    "Evidence remains very uncertain regarding the effect of low-dose rocuronium compared with standard-dose rocuronium in adults and the effect of low-dose rocuronium…"
-   ],
-   "slides": [
-    {
-     "label": "Meta-analysis",
-     "text": "Low- vs. standard-dose rocuronium for tracheal intubation with remifentanil: a systematic review and meta-analysis."
-    },
-    {
-     "label": "Aim",
-     "text": "This systematic review and meta-analysis compared low-dose rocuronium (≤ 0.45 mg·kg⁻¹) combined with remifentanil versus standard-dose rocuronium (defined for this review as ≥ 0.6 mg·kg⁻¹), succinylcholine, or no neuromuscular blockade (NMB) in adult and pediatric patients undergoing tracheal intubation."
-    },
-    {
-     "label": "Methods",
-     "text": "We searched MEDLINE, Embase, Scopus, CINAHL, the Cochrane Library, and Google Scholar from inception to April 23, 2026, for randomized controlled trials. Eligible studies enrolled patients of any age with ASA physical status I-II who underwent general anesthesia with tracheal intubation for surgery."
-    },
-    {
-     "label": "Results",
-     "text": "Ten studies involving 842 participants were included, of which nine contributed to the meta-analyses. In adults, the evidence was very uncertain about the effect of low-dose compared with standard-dose rocuronium on intubating conditions (RR = 0.74, 95% CI [0.40-1.37]; very low-certainty evidence)."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Evidence remains very uncertain regarding the effect of low-dose rocuronium compared with standard-dose rocuronium in adults and the effect of low-dose rocuronium compared with no neuromuscular blockade in pediatric patients. However, moderate-certainty evidence indicates that low-dose rocuronium combined with remifentanil likely improves acceptable intubating conditions…"
-    },
-    {
-     "label": "Source",
-     "text": "BMC anesthesiology · Oct 2026\npubmed.ncbi.nlm.nih.gov/43235296"
-    }
-   ],
-   "viz": {
-    "level": 1,
-    "methods": {
-     "studies": null,
-     "n": 842,
-     "rct": false,
-     "arms": [
-      "Low-",
-      "standard-dose rocuronium"
-     ]
-    },
-    "res": {
-     "effect": {
-      "kind": "RR",
-      "est": 0.74,
-      "lo": 0.4,
-      "hi": 1.37
-     }
-    },
-    "verdict": "caution"
-   }
-  },
-  {
    "type": "Randomized trial",
-   "journal": "BMC anesthesiology",
-   "date": "Dec 2026",
+   "journal": "Acta anaesthesiologica Scandinavica",
+   "date": "Feb 2027",
    "title_en": "",
-   "title_he": "A randomized trial comparing Ambu AuraGain, LarySeal Pro LMA, and I-gel in pediatric airway management for day-case surgery under controlled ventilation.",
-   "summary_he": "Supraglottic airway devices (SGADs) are increasingly preferred over endotracheal intubation in paediatric day-case surgery; however, direct comparative evidence across second-generation devices under controlled ventilation remains limited. Oropharyngeal leak pressure (OLP) was established as the primary endpoint for this single-blind, randomized, three-arm trial, wherein 165 children (aged 2-9 years) underwent random allocation into three SGAD arms of 55 participants each. OLP was highest in Group III (I-gel: 26.4 ± 2.81 cm H2O), followed by Group I (Ambu AuraGain: 24.2 ± 2.95 cm H2O), then Group II (LarySeal Pro: 21.2 ± 2.62 cm H2O) (P < 0.001).",
-   "bottom_line_he": "All three supraglottic airway devices were safe and effective in paediatric day-case surgery.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43235283/",
+   "title_he": "Height-Based Versus Actual Body Weight-Based Selection of Laryngeal Mask Airway Size in Children Undergoing Ophthalmic Surgery: A Prospective Randomized Controlled Study.",
+   "summary_he": "Optimal laryngeal mask airway (LMA) size selection in children remains controversial. Children aged 2-7 years undergoing elective ophthalmic surgery with planned Ambu Aura-i use were randomly assigned to a height-based sizing group or a conventional weight-based sizing group. A total of 137 children were included (68 intervention, 69 control).",
+   "bottom_line_he": "A height-based LMA sizing strategy was associated with improved bronchoscopic positioning compared with conventional actual body weight-based sizing in children undergoing ophthalmic surgery.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43243771/",
    "video": [
-    "Randomized trial · BMC anesthesiology",
-    "A comparative assessment of the clinical functionality exhibited by the Ambu® AuraGain™, the LarySeal Pro® LMA, and the…",
-    "Oropharyngeal leak pressure (OLP) was established as the primary endpoint for this single-blind, randomized, three-arm trial, wherein 165…",
-    "OLP was highest in Group III (I-gel: 26.4 ± 2.81 cm H2O), followed by Group I (Ambu AuraGain: 24.2 ± 2.95 cm…",
-    "All three supraglottic airway devices were safe and effective in paediatric day-case surgery."
+    "Randomized trial · Acta anaesthesiologica Scandinavica",
+    "This prospective randomized controlled study compared a height-based LMA sizing strategy using a height-matched, sex-specific P50 reference weight…",
+    "Children aged 2-7 years undergoing elective ophthalmic surgery with planned Ambu Aura-i use were randomly assigned to a…",
+    "A total of 137 children were included (68 intervention, 69 control).",
+    "A height-based LMA sizing strategy was associated with improved bronchoscopic positioning compared with conventional actual body weight-based sizing in children undergoing ophthalmic…"
    ],
    "slides": [
     {
      "label": "Randomized trial",
-     "text": "A randomized trial comparing Ambu AuraGain, LarySeal Pro LMA, and I-gel in pediatric airway management for day-case surgery under controlled ventilation."
+     "text": "Height-Based Versus Actual Body Weight-Based Selection of Laryngeal Mask Airway Size in Children Undergoing Ophthalmic Surgery: A Prospective Randomized Controlled Study."
     },
     {
      "label": "Aim",
-     "text": "A comparative assessment of the clinical functionality exhibited by the Ambu® AuraGain™, the LarySeal Pro® LMA, and the I-gel™ during scheduled ambulatory paediatric surgeries constituted the primary aim of this research."
+     "text": "This prospective randomized controlled study compared a height-based LMA sizing strategy using a height-matched, sex-specific P50 reference weight with conventional actual body weight-based sizing in children undergoing ophthalmic surgery."
     },
     {
      "label": "Methods",
-     "text": "Oropharyngeal leak pressure (OLP) was established as the primary endpoint for this single-blind, randomized, three-arm trial, wherein 165 children (aged 2-9 years) underwent random allocation into three SGAD arms of 55 participants each. The Ambu® AuraGain™, LarySeal Pro® LMA, and I-gel™ were deployed in Groups…"
+     "text": "Children aged 2-7 years undergoing elective ophthalmic surgery with planned Ambu Aura-i use were randomly assigned to a height-based sizing group or a conventional weight-based sizing group. The primary outcome was ideal bronchoscopic position (Grade 1)."
     },
     {
      "label": "Results",
-     "text": "OLP was highest in Group III (I-gel: 26.4 ± 2.81 cm H2O), followed by Group I (Ambu AuraGain: 24.2 ± 2.95 cm H2O), then Group II (LarySeal Pro: 21.2 ± 2.62 cm H2O) (P < 0.001). Peak airway pressure was lowest in Group I (14 ± 2.33 cm H2O), followed…"
+     "text": "A total of 137 children were included (68 intervention, 69 control). The intervention group showed a higher rate of ideal bronchoscopic position than the control group (63.2% vs. 43.5%, p = 0.032)."
     },
     {
      "label": "Conclusion",
-     "text": "All three supraglottic airway devices were safe and effective in paediatric day-case surgery. The I-gel offered the best airway seal and fastest insertion but was associated with greater gastric insufflation."
+     "text": "A height-based LMA sizing strategy was associated with improved bronchoscopic positioning compared with conventional actual body weight-based sizing in children undergoing ophthalmic surgery. Improvement in routine ventilation or airway morbidity was not demonstrated."
     },
     {
      "label": "Source",
-     "text": "BMC anesthesiology · Dec 2026\npubmed.ncbi.nlm.nih.gov/43235283"
+     "text": "Acta anaesthesiologica Scandinavica · Feb 2027\npubmed.ncbi.nlm.nih.gov/43243771"
     }
    ],
    "viz": {
     "level": 2,
     "methods": {
      "studies": null,
-     "n": 165,
+     "n": 137,
      "rct": true
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Original study",
-   "journal": "Current oncology (Toronto, Ont.)",
-   "date": "Nov 2026",
-   "title_en": "",
-   "title_he": "Sex Differences in Perioperative and Survival Outcomes After Resection of Stage IV Colorectal Cancer: A Two-Centre Cohort Study.",
-   "summary_he": "Whether sex-related differences in presentation and perioperative management are accompanied by differences in overall survival (OS) after primary resection of Stage IV colorectal cancer remains uncertain. Methods: We analysed 412 patients (208 males, 204 females) treated at two Melbourne hospitals (2010-2022), using Kaplan-Meier analysis and a primary pooled Cox model adjusted for age, ASA class, and tumour site. Results: Females more often had colon primaries (83.5% vs. 72.5%; p = 0.008) and, in unadjusted comparisons, fewer surgical complications (14.8% vs. 24.6%; p = 0.012), although any-complication rates were similar (26.0% vs. 29.0%; p = 0.495).",
-   "bottom_line_he": "The findings do not establish equivalence or causality.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43238012/",
-   "video": [
-    "Original study · Current oncology (Toronto, Ont.)",
-    "Whether sex-related differences in presentation and perioperative management are accompanied by differences in overall survival (OS) after primary…",
-    "Methods: We analysed 412 patients (208 males, 204 females) treated at two Melbourne hospitals (2010-2022), using Kaplan-Meier analysis…",
-    "Results: Females more often had colon primaries (83.5% vs. 72.5%; p = 0.008) and, in unadjusted comparisons, fewer surgical complications (14.8% vs.…",
-    "The findings do not establish equivalence or causality."
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Sex Differences in Perioperative and Survival Outcomes After Resection of Stage IV Colorectal Cancer: A Two-Centre Cohort Study."
-    },
-    {
-     "label": "Aim",
-     "text": "Whether sex-related differences in presentation and perioperative management are accompanied by differences in overall survival (OS) after primary resection of Stage IV colorectal cancer remains uncertain."
-    },
-    {
-     "label": "Methods",
-     "text": "Methods: We analysed 412 patients (208 males, 204 females) treated at two Melbourne hospitals (2010-2022), using Kaplan-Meier analysis and a primary pooled Cox model adjusted for age, ASA class, and tumour site."
-    },
-    {
-     "label": "Results",
-     "text": "Results: Females more often had colon primaries (83.5% vs. 72.5%; p = 0.008) and, in unadjusted comparisons, fewer surgical complications (14.8% vs. 24.6%; p = 0.012), although any-complication rates were similar (26.0% vs. 29.0%; p = 0.495). Stoma formation was more frequent in males (41.3% vs. 28.6%; p = 0.007)."
-    },
-    {
-     "label": "Conclusion",
-     "text": "The findings do not establish equivalence or causality."
-    },
-    {
-     "label": "Source",
-     "text": "Current oncology (Toronto, Ont.) · Nov 2026\npubmed.ncbi.nlm.nih.gov/43238012"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": 412,
-     "rct": false
     },
     "res": {
      "bars": [
-      83.5,
-      72.5
-     ]
+      63.2,
+      43.5
+     ],
+     "effect": {
+      "kind": "OR",
+      "est": 2.24,
+      "lo": 1.13,
+      "hi": 4.47
+     }
     },
-    "verdict": "caution"
-   }
-  },
-  {
-   "type": "Review",
-   "journal": "Current opinion in anaesthesiology",
-   "date": "Feb 2027",
-   "title_en": "",
-   "title_he": "Is it time for a dedicated thoracic anesthesiology fellowship?",
-   "summary_he": "Thoracic surgical training has evolved into accredited residency and fellowship pathways, while training in thoracic anesthesiology has lagged. The Adult Cardiothoracic Anesthesiology fellowship includes thoracic training but requires only 15 noncardiac thoracic cases.",
-   "bottom_line_he": "A standardized curriculum built upon existing non-ACGME thoracic anesthesiology fellowship programs would provide a foundational pathway toward formal recognition of expertise in thoracic anesthesiology.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43237346/",
-   "video": [
-    "Review · Current opinion in anaesthesiology",
-    "Yet, in the USA, thoracic anesthesiology lacks standardized governance, nationally defined training requirements, and an Accreditation Council for…",
-    "The Adult Cardiothoracic Anesthesiology fellowship includes thoracic training but requires only 15 noncardiac thoracic cases.",
-    "A standardized curriculum built upon existing non-ACGME thoracic anesthesiology fellowship programs would provide a foundational pathway toward formal recognition of expertise in…"
-   ],
-   "slides": [
-    {
-     "label": "Review",
-     "text": "Is it time for a dedicated thoracic anesthesiology fellowship?"
-    },
-    {
-     "label": "Aim",
-     "text": "Yet, in the USA, thoracic anesthesiology lacks standardized governance, nationally defined training requirements, and an Accreditation Council for Graduate Medical Education (ACGME)-accredited fellowship pathway."
-    },
-    {
-     "label": "Results",
-     "text": "The Adult Cardiothoracic Anesthesiology fellowship includes thoracic training but requires only 15 noncardiac thoracic cases. Residency provides exposure to, but not mastery of, lung isolation techniques, one-lung ventilation, management of mediastinal masses, tracheal surgery, lung transplantation, and extracorporeal support."
-    },
-    {
-     "label": "Conclusion",
-     "text": "A standardized curriculum built upon existing non-ACGME thoracic anesthesiology fellowship programs would provide a foundational pathway toward formal recognition of expertise in thoracic anesthesiology."
-    },
-    {
-     "label": "Source",
-     "text": "Current opinion in anaesthesiology · Feb 2027\npubmed.ncbi.nlm.nih.gov/43237346"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
     "verdict": "positive"
    }
   },
   {
    "type": "Original study",
-   "journal": "Asian journal of anesthesiology",
-   "date": "Dec 2025",
+   "journal": "Journal of cardiothoracic and vascular anesthesia",
+   "date": "Nov 2026",
    "title_en": "",
-   "title_he": "Anesthetic Management for Ex Situ Lung Autotransplantation (the Oto Procedure) for Central Lung Cancer: A Report of Two Cases.",
-   "summary_he": "Lung autotransplantation after pneumonectomy with back-table double-sleeve resection and reimplantation-the Oto procedure-is a lung-sparing alternative to pneumonectomy for selected patients with advanced central lung cancer unsuitable for sleeve resection. Key considerations included assessment of tolerance for prolonged one-lung ventilation, contingency planning for extracorporeal support, lung isolation, transesophageal echocardiography and cardiac output monitoring, cerebral oximetry, quantitative neuromuscular monitoring, management of mediastinal manipulation-induced hemodynamic instability, echocardiographic de-airing before graft reperfusion, and thoracic epidural-based multimodal analgesia. We describe the anesthetic management of two patients who underwent the Oto procedure after neoadjuvant immunochemotherapy at a non-lung-transplantation center.",
-   "bottom_line_he": "These cases support the feasibility of performing the Oto procedure without routine prophylactic extracorporeal support in carefully selected patients when comprehensive monitoring and immediate rescue support are available.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43235567/",
+   "title_he": "Inhalational Versus Intravenous Anesthesia for Adult Heart Valve Surgery: An Updated Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+   "summary_he": "To compare the effects of inhalational anesthetics and propofol-based total intravenous anesthesia on clinical outcomes in adult patients undergoing heart valve surgery. Systematic review and meta-analysis of randomized controlled trials. Fourteen randomized controlled trials comprising 1,838 patients were included.",
+   "bottom_line_he": "In adult patients undergoing heart-valve surgery, inhalational anesthetics and propofol-based total intravenous anesthesia were associated with comparable mortality, perioperative complications, myocardial injury biomarkers, and resource utilization.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43242011/",
    "video": [
-    "Original study · Asian journal of anesthesiology",
-    "We describe the anesthetic management of two patients who underwent the Oto procedure after neoadjuvant immunochemotherapy at a…",
-    "Key considerations included assessment of tolerance for prolonged one-lung ventilation, contingency planning for extracorporeal support, lung isolation, transesophageal…",
-    "We describe the anesthetic management of two patients who underwent the Oto procedure after neoadjuvant immunochemotherapy at a non-lung-transplantation center.",
-    "These cases support the feasibility of performing the Oto procedure without routine prophylactic extracorporeal support in carefully selected patients when comprehensive monitoring…"
+    "Original study · Journal of cardiothoracic and vascular anesthesia",
+    "To compare the effects of inhalational anesthetics and propofol-based total intravenous anesthesia on clinical outcomes in adult patients…",
+    "Systematic review and meta-analysis of randomized controlled trials.",
+    "Fourteen randomized controlled trials comprising 1,838 patients were included.",
+    "In adult patients undergoing heart-valve surgery, inhalational anesthetics and propofol-based total intravenous anesthesia were associated with comparable mortality, perioperative complications, myocardial injury…"
    ],
    "slides": [
     {
      "label": "Original study",
-     "text": "Anesthetic Management for Ex Situ Lung Autotransplantation (the Oto Procedure) for Central Lung Cancer: A Report of Two Cases."
+     "text": "Inhalational Versus Intravenous Anesthesia for Adult Heart Valve Surgery: An Updated Systematic Review and Meta-Analysis of Randomized Controlled Trials."
     },
     {
      "label": "Aim",
-     "text": "We describe the anesthetic management of two patients who underwent the Oto procedure after neoadjuvant immunochemotherapy at a non-lung-transplantation center."
+     "text": "To compare the effects of inhalational anesthetics and propofol-based total intravenous anesthesia on clinical outcomes in adult patients undergoing heart valve surgery."
     },
     {
      "label": "Methods",
-     "text": "Key considerations included assessment of tolerance for prolonged one-lung ventilation, contingency planning for extracorporeal support, lung isolation, transesophageal echocardiography and cardiac output monitoring, cerebral oximetry, quantitative neuromuscular monitoring, management of mediastinal manipulation-induced hemodynamic instability, echocardiographic de-airing before graft reperfusion, and thoracic epidural-based multimodal analgesia."
+     "text": "Systematic review and meta-analysis of randomized controlled trials."
     },
     {
      "label": "Results",
-     "text": "We describe the anesthetic management of two patients who underwent the Oto procedure after neoadjuvant immunochemotherapy at a non-lung-transplantation center. Key considerations included assessment of tolerance for prolonged one-lung ventilation, contingency planning for extracorporeal support, lung isolation, transesophageal echocardiography and cardiac output monitoring, cerebral oximetry, quantitative neuromuscular monitoring, management of…"
+     "text": "The primary outcome was all-cause mortality. Secondary outcomes included supraventricular tachyarrhythmias, myocardial injury biomarkers, duration of mechanical ventilation, and intensive care unit (ICU) and hospital length of stay (LOS)."
     },
     {
      "label": "Conclusion",
-     "text": "These cases support the feasibility of performing the Oto procedure without routine prophylactic extracorporeal support in carefully selected patients when comprehensive monitoring and immediate rescue support are available."
+     "text": "In adult patients undergoing heart-valve surgery, inhalational anesthetics and propofol-based total intravenous anesthesia were associated with comparable mortality, perioperative complications, myocardial injury biomarkers, and resource utilization. Current evidence supports clinical equivalence between these anesthetic strategies."
     },
     {
      "label": "Source",
-     "text": "Asian journal of anesthesiology · Dec 2025\npubmed.ncbi.nlm.nih.gov/43235567"
+     "text": "Journal of cardiothoracic and vascular anesthesia · Nov 2026\npubmed.ncbi.nlm.nih.gov/43242011"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": 1838,
+     "rct": false,
+     "arms": [
+      "Inhalational",
+      "Intravenous Anesthesia"
+     ]
+    },
+    "res": {
+     "effect": {
+      "kind": "RR",
+      "est": 0.93,
+      "lo": 0.54,
+      "hi": 1.59
+     }
+    },
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Review",
+   "journal": "Journal of shoulder and elbow surgery",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Clinical Efficacy and Safety of Perioperative Corticosteroid Injections in Rotator Cuff Repair: A Meta-Analysis Stratified by Injection Timing.",
+   "summary_he": "To comprehensively compare clinical outcomes and evaluate the effects of preoperative, intraoperative and postoperative corticosteroid injections (CIs) in rotator cuff repair (RCR). Medline (PubMed), Embase, and Web of Science were searched from inception to April 2026. Neither ASES (6 studies) nor Constant (8 studies) scores differed significantly between the CI and control (RCR alone) groups, and subgroup analyses by injection timing revealed no significant differences.",
+   "bottom_line_he": "Perioperative administration of CIs combined with RCR cannot improve overall shoulder function or joint ROM, and it does not alter the risk of tendon retear.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43243145/",
+   "video": [
+    "Review · Journal of shoulder and elbow surgery",
+    "To comprehensively compare clinical outcomes and evaluate the effects of preoperative, intraoperative and postoperative corticosteroid injections (CIs) in…",
+    "Medline (PubMed), Embase, and Web of Science were searched from inception to April 2026.",
+    "Neither ASES (6 studies) nor Constant (8 studies) scores differed significantly between the CI and control (RCR alone) groups, and subgroup analyses…",
+    "Perioperative administration of CIs combined with RCR cannot improve overall shoulder function or joint ROM, and it does not alter the risk…"
+   ],
+   "slides": [
+    {
+     "label": "Review",
+     "text": "Clinical Efficacy and Safety of Perioperative Corticosteroid Injections in Rotator Cuff Repair: A Meta-Analysis Stratified by Injection Timing."
+    },
+    {
+     "label": "Aim",
+     "text": "To comprehensively compare clinical outcomes and evaluate the effects of preoperative, intraoperative and postoperative corticosteroid injections (CIs) in rotator cuff repair (RCR)."
+    },
+    {
+     "label": "Methods",
+     "text": "Medline (PubMed), Embase, and Web of Science were searched from inception to April 2026. Two independent reviewers extracted data."
+    },
+    {
+     "label": "Results",
+     "text": "Thirteen trials were included. Neither ASES (6 studies) nor Constant (8 studies) scores differed significantly between the CI and control (RCR alone) groups, and subgroup analyses by injection timing revealed no significant differences."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Perioperative administration of CIs combined with RCR cannot improve overall shoulder function or joint ROM, and it does not alter the risk of tendon retear. Only postoperative CIs effectively relieve postoperative pain, while intraoperative CIs demonstrate no obvious analgesic effect."
+    },
+    {
+     "label": "Source",
+     "text": "Journal of shoulder and elbow surgery · Dec 2026\npubmed.ncbi.nlm.nih.gov/43243145"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": 6,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "Anaesthesia and intensive care",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Perioperative point-of-care ultrasound: A survey of Australian anaesthetists' attitudes and utilisation.",
+   "summary_he": "Point-of-care ultrasound in anaesthesia is an area of growing evidence and interest, with the Australian and New Zealand College of Anaesthetists recently publishing guidelines on perioperative point-of-care ultrasound use. Most respondents wanted to use ultrasound more often (76%) and identified lack of training and confidence as significant barriers to use.",
+   "bottom_line_he": "Respondents reported significant interest in further training (93%) and thought point-of-care ultrasound should be mandatory during Australian and New Zealand College of Anaesthetists training (86%).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43242258/",
+   "video": [
+    "Original study · Anaesthesia and intensive care",
+    "Point-of-care ultrasound use varied by procedural or diagnostic indication; for example, 90% of respondents always or mostly use…",
+    "Most respondents wanted to use ultrasound more often (76%) and identified lack of training and confidence as significant barriers to use.",
+    "Respondents reported significant interest in further training (93%) and thought point-of-care ultrasound should be mandatory during Australian and New Zealand College of…"
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Perioperative point-of-care ultrasound: A survey of Australian anaesthetists' attitudes and utilisation."
+    },
+    {
+     "label": "Aim",
+     "text": "Point-of-care ultrasound use varied by procedural or diagnostic indication; for example, 90% of respondents always or mostly use ultrasound for central venous catheter insertion, but 88% never or rarely perform gastric ultrasound in patients with potential residual gastric contents."
+    },
+    {
+     "label": "Results",
+     "text": "Most respondents wanted to use ultrasound more often (76%) and identified lack of training and confidence as significant barriers to use."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Respondents reported significant interest in further training (93%) and thought point-of-care ultrasound should be mandatory during Australian and New Zealand College of Anaesthetists training (86%). This survey demonstrates that Australian anaesthetists view perioperative point-of-care ultrasound as valuable."
+    },
+    {
+     "label": "Source",
+     "text": "Anaesthesia and intensive care · Dec 2026\npubmed.ncbi.nlm.nih.gov/43242258"
     }
    ],
    "viz": {
@@ -274,45 +227,52 @@
      "n": null,
      "rct": false
     },
-    "res": {},
+    "res": {
+     "big": "76%"
+    },
     "verdict": "positive"
    }
   },
   {
-   "type": "Review",
-   "journal": "Asian journal of anesthesiology",
-   "date": "Dec 2025",
+   "type": "Original study",
+   "journal": "Journal of medical primatology",
+   "date": "Feb 2027",
    "title_en": "",
-   "title_he": "Glucagon-Like Peptide-1 Receptor Agonists and Anesthesia Management Across Patient Demographics: An Updated Narrative Review.",
-   "summary_he": "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) have transformed the management of type 2 diabetes mellitus and obesity, with cardiovascular and renal benefits. This updated narrative review synthesizes evidence (January 2020-August 2026) on how GLP-1 RAs influence anesthesia management across patient demographics and perioperative outcomes.",
-   "bottom_line_he": "Early trial data support either holding a single dose or a 24-hour clear-liquid diet before upper endoscopy; adequately powered trials are needed to refine withholding intervals, validate POCUS-guided algorithms, and clarify subgroup-specific risk.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43235565/",
+   "title_he": "Evaluation of a Ketamine-Medetomidine Anesthetic Induction Protocol With Isoflurane Maintenance in Yucatán Black Howler Monkeys (Alouatta pigra) in Professional Care.",
+   "summary_he": "Of the Neotropical Primates, the howler monkeys (Alouatta spp.), with over 20 species and subspecies, are the genus with the broadest geographical distribution range throughout the Americas. Parameters monitored included induction and recovery times as well as basic physiologic parameters, CBC, routine chemistries, and clotting times. This study leveraged the opportunity to examine 13 Yucatan howler monkeys (Alouatta pigra) in professional care for routine physical exams by implementing a standardized ketamine and medetomidine induction anesthetic protocol subsequently maintained with isoflurane (KM-I).",
+   "bottom_line_he": "The use of the KM-I anesthetic protocol in Yucatán black howler monkeys was effective in providing a swift induction and stable anesthetic plane for the duration of these diagnostic studies.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43244083/",
    "video": [
-    "Review · Asian journal of anesthesiology",
-    "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) have transformed the management of type 2 diabetes mellitus and obesity, with…",
-    "This updated narrative review synthesizes evidence (January 2020-August 2026) on how GLP-1 RAs influence anesthesia management across patient demographics and perioperative outcomes.",
-    "Early trial data support either holding a single dose or a 24-hour clear-liquid diet before upper endoscopy; adequately powered trials are needed…"
+    "Original study · Journal of medical primatology",
+    "This study leveraged the opportunity to examine 13 Yucatan howler monkeys (Alouatta pigra) in professional care for routine…",
+    "Parameters monitored included induction and recovery times as well as basic physiologic parameters, CBC, routine chemistries, and clotting…",
+    "This study leveraged the opportunity to examine 13 Yucatan howler monkeys (Alouatta pigra) in professional care for routine physical exams by implementing…",
+    "The use of the KM-I anesthetic protocol in Yucatán black howler monkeys was effective in providing a swift induction and stable anesthetic…"
    ],
    "slides": [
     {
-     "label": "Review",
-     "text": "Glucagon-Like Peptide-1 Receptor Agonists and Anesthesia Management Across Patient Demographics: An Updated Narrative Review."
+     "label": "Original study",
+     "text": "Evaluation of a Ketamine-Medetomidine Anesthetic Induction Protocol With Isoflurane Maintenance in Yucatán Black Howler Monkeys (Alouatta pigra) in Professional Care."
     },
     {
      "label": "Aim",
-     "text": "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) have transformed the management of type 2 diabetes mellitus and obesity, with cardiovascular and renal benefits."
+     "text": "This study leveraged the opportunity to examine 13 Yucatan howler monkeys (Alouatta pigra) in professional care for routine physical exams by implementing a standardized ketamine and medetomidine induction anesthetic protocol subsequently maintained with isoflurane (KM-I)."
+    },
+    {
+     "label": "Methods",
+     "text": "Parameters monitored included induction and recovery times as well as basic physiologic parameters, CBC, routine chemistries, and clotting times."
     },
     {
      "label": "Results",
-     "text": "This updated narrative review synthesizes evidence (January 2020-August 2026) on how GLP-1 RAs influence anesthesia management across patient demographics and perioperative outcomes. We examine the pharmacodynamic basis of delayed gastric emptying, the relationship between increased residual gastric content (RGC) and pulmonary aspiration, perioperative glycemic control, and the modulating influence of…"
+     "text": "Howler monkeys are threatened by anthropogenic challenges, and individuals managed under professional care can be an excellent source of baseline clinical data for the species. For both in situ and ex-situ projects requiring anesthesia, safe anesthetic protocols and physiological monitoring are an essential part of all comprehensive clinical health assessments."
     },
     {
      "label": "Conclusion",
-     "text": "Early trial data support either holding a single dose or a 24-hour clear-liquid diet before upper endoscopy; adequately powered trials are needed to refine withholding intervals, validate POCUS-guided algorithms, and clarify subgroup-specific risk."
+     "text": "The use of the KM-I anesthetic protocol in Yucatán black howler monkeys was effective in providing a swift induction and stable anesthetic plane for the duration of these diagnostic studies."
     },
     {
      "label": "Source",
-     "text": "Asian journal of anesthesiology · Dec 2025\npubmed.ncbi.nlm.nih.gov/43235565"
+     "text": "Journal of medical primatology · Feb 2027\npubmed.ncbi.nlm.nih.gov/43244083"
     }
    ],
    "viz": {
@@ -328,43 +288,43 @@
   },
   {
    "type": "Original study",
-   "journal": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
+   "journal": "Pain management",
    "date": "Dec 2026",
    "title_en": "",
-   "title_he": "[Expert consensus on perioperative management of chronic constipation (2026 edition)].",
-   "summary_he": "Surgery is one of the important treatment modalities for chronic constipation, and perioperative management is a key link in ensuring the outcome of surgical treatment. The Chinese Expert Consensus on Perioperative Management of Chronic Constipation (2021 edition), published 5 years ago, has played a positive role in promoting the standardized perioperative management of chronic constipation.",
-   "bottom_line_he": "It aims to provide constipation surgeons with scientific perioperative management strategies for chronic constipation, so as to reduce surgical complications and further improve surgical diagnosis and treatment of chronic constipation in China. 手术是慢性便秘的重要治疗手段之一，围手术期管理则是保障手术治疗效果的关键环节。5年前发布的《慢性便秘围手术期处理中国专家共识（2021版）》对慢性便秘围手术期规范化管理起到了积极的推动作用。近年来，随着便秘基础研究与临床研究的不断深入，特别是罗马Ⅴ标准的发布，慢性便秘的诊断概念与临床评估框架得到了更新。为此，中国医师协会肛肠医师分会组织国内便秘领域专家，以循证依据为基础，系统检索并整理了现有相关文献与指南，对2021版共识的部分内容进行了讨论与修订。本共识依据GRADE系统对证据质量进行评估及推荐强度分级，并纳入了罗马Ⅴ便秘诊断、围手术期排便管理、骶神经调控植入术及肠菌移植等相关内容，共形成25条推荐意见，旨在为便秘外科医师提供科学的慢性便秘围手术期管理方案，以期减少手术并发症，进一步提高我国慢性便秘的外科诊疗水平。.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43235621/",
+   "title_he": "Making acupuncture implementable in anesthesia: a pragmatic perspective on integration.",
+   "summary_he": "Growing evidence and the expansion of integrative health programs across academic medical centers and federal health systems support the use of acupuncture across perioperative care as well as in nonoperative inpatient services and outpatient chronic pain management. Despite this momentum, acupuncture's integration into anesthesia workflows remains inconsistent, non-standardized, and difficult to evaluate.",
+   "bottom_line_he": "Future approaches with these principles can make acupuncture more consistently available to patients who would benefit from it.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43242311/",
    "video": [
-    "Original study · Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
-    "Surgery is one of the important treatment modalities for chronic constipation, and perioperative management is a key link…",
-    "The Chinese Expert Consensus on Perioperative Management of Chronic Constipation (2021 edition), published 5 years ago, has played a positive role in…",
-    "It aims to provide constipation surgeons with scientific perioperative management strategies for chronic constipation, so as to reduce surgical complications and further…"
+    "Original study · Pain management",
+    "Growing evidence and the expansion of integrative health programs across academic medical centers and federal health systems support…",
+    "Despite this momentum, acupuncture's integration into anesthesia workflows remains inconsistent, non-standardized, and difficult to evaluate.",
+    "Future approaches with these principles can make acupuncture more consistently available to patients who would benefit from it."
    ],
    "slides": [
     {
      "label": "Original study",
-     "text": "[Expert consensus on perioperative management of chronic constipation (2026 edition)]."
+     "text": "Making acupuncture implementable in anesthesia: a pragmatic perspective on integration."
     },
     {
      "label": "Aim",
-     "text": "Surgery is one of the important treatment modalities for chronic constipation, and perioperative management is a key link in ensuring the outcome of surgical treatment."
+     "text": "Growing evidence and the expansion of integrative health programs across academic medical centers and federal health systems support the use of acupuncture across perioperative care as well as in nonoperative inpatient services and outpatient chronic pain management."
     },
     {
      "label": "Results",
-     "text": "The Chinese Expert Consensus on Perioperative Management of Chronic Constipation (2021 edition), published 5 years ago, has played a positive role in promoting the standardized perioperative management of chronic constipation. To this end, Chinese Medical Doctor Association Anorectal Physicians Branch organized domestic experts in the field of constipation to systematically…"
+     "text": "Despite this momentum, acupuncture's integration into anesthesia workflows remains inconsistent, non-standardized, and difficult to evaluate. We argue that this gap reflects an implementation problem driven by workflow friction, unclear training pathways, measurement variability, and financial uncertainty, rather than a lack of interest or disbelief in the science."
     },
     {
      "label": "Conclusion",
-     "text": "It aims to provide constipation surgeons with scientific perioperative management strategies for chronic constipation, so as to reduce surgical complications and further improve surgical diagnosis and treatment of chronic constipation in China. 手术是慢性便秘的重要治疗手段之一，围手术期管理则是保障手术治疗效果的关键环节。5年前发布的《慢性便秘围手术期处理中国专家共识（2021版）》对慢性便秘围手术期规范化管理起到了积极的推动作用。近年来，随着便秘基础研究与临床研究的不断深入，特别是罗马Ⅴ标准的发布，慢性便秘的诊断概念与临床评估框架得到了更新。为此，中国医师协会肛肠医师分会组织国内便秘领域专家，以循证依据为基础，系统检索并整理了现有相关文献与指南，对2021版共识的部分内容进行了讨论与修订。本共识依据GRADE系统对证据质量进行评估及推荐强度分级，并纳入了罗马Ⅴ便秘诊断、围手术期排便管理、骶神经调控植入术及肠菌移植等相关内容，共形成25条推荐意见，旨在为便秘外科医师提供科学的慢性便秘围手术期管理方案，以期减少手术并发症，进一步提高我国慢性便秘的外科诊疗水平。."
+     "text": "Future approaches with these principles can make acupuncture more consistently available to patients who would benefit from it."
     },
     {
      "label": "Source",
-     "text": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery · Dec 2026\npubmed.ncbi.nlm.nih.gov/43235621"
+     "text": "Pain management · Dec 2026\npubmed.ncbi.nlm.nih.gov/43242311"
     }
    ],
    "viz": {
-    "level": 0,
+    "level": 4,
     "methods": {
      "studies": null,
      "n": null,
@@ -375,47 +335,105 @@
    }
   },
   {
-   "type": "Review",
-   "journal": "Pathophysiology : the official journal of the International Society for Pathophysiology",
-   "date": "Nov 2026",
+   "type": "Original study",
+   "journal": "Nan fang yi ke da xue xue bao = Journal of Southern Medical University",
+   "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Anesthetic and Sedative Effects on Echocardiographic Parameters in Rat Models of Cardiomyopathy: A Critical Review.",
-   "summary_he": "Cardiomyopathies represent a heterogeneous group of diseases that lead to functional and structural impairment of the myocardium, frequently culminating in heart failure. However, the interpretation of echocardiographic findings in experimental animals can be significantly biased by the effects of anesthesia primarily on the autonomic nervous system and cardiac contractility.",
-   "bottom_line_he": "Here we discuss the bias introduced by the use of sedatives/anesthetics when performing echocardiography in different rat models of experimental cardiomyopathy.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43239332/",
+   "title_he": "[Comparison of machine learning models for predicting risks of perioperative red blood cell transfusion in patients undergoing cardiac surgery].",
+   "summary_he": "To develop and validate a risk prediction model for perioperative red blood cell transfusion in patients undergoing cardiac surgery based on real-world multidimensional preoperative variables. A total of 5497 adult patients who underwent surgery in the Department of Valvular and Coronary Heart Disease Surgery at Guangdong Provincial People's Hospital between January 2022 and April 2026 were retrospectively included. LASSO regression selected 15 predictive features.",
+   "bottom_line_he": "The ET model has a relatively high comprehensive performance for distinguishing the risk of allogeneic blood transfusion in patients undergoing cardiac surgery, and can better identify low-risk patients for blood transfusion under time series verification.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43241404/",
    "video": [
-    "Review · Pathophysiology : the official journal of the International Society for Pathophysiology",
-    "Cardiomyopathies represent a heterogeneous group of diseases that lead to functional and structural impairment of the myocardium, frequently…",
-    "However, the interpretation of echocardiographic findings in experimental animals can be significantly biased by the effects of anesthesia primarily on the autonomic…",
-    "Here we discuss the bias introduced by the use of sedatives/anesthetics when performing echocardiography in different rat models of experimental cardiomyopathy."
+    "Original study · Nan fang yi ke da xue xue bao = Journal of Southern Medical University",
+    "To develop and validate a risk prediction model for perioperative red blood cell transfusion in patients undergoing cardiac…",
+    "A total of 5497 adult patients who underwent surgery in the Department of Valvular and Coronary Heart Disease…",
+    "LASSO regression selected 15 predictive features.",
+    "The ET model has a relatively high comprehensive performance for distinguishing the risk of allogeneic blood transfusion in patients undergoing cardiac surgery,…"
    ],
    "slides": [
     {
-     "label": "Review",
-     "text": "Anesthetic and Sedative Effects on Echocardiographic Parameters in Rat Models of Cardiomyopathy: A Critical Review."
+     "label": "Original study",
+     "text": "[Comparison of machine learning models for predicting risks of perioperative red blood cell transfusion in patients undergoing cardiac surgery]."
     },
     {
      "label": "Aim",
-     "text": "Cardiomyopathies represent a heterogeneous group of diseases that lead to functional and structural impairment of the myocardium, frequently culminating in heart failure."
+     "text": "To develop and validate a risk prediction model for perioperative red blood cell transfusion in patients undergoing cardiac surgery based on real-world multidimensional preoperative variables."
+    },
+    {
+     "label": "Methods",
+     "text": "A total of 5497 adult patients who underwent surgery in the Department of Valvular and Coronary Heart Disease Surgery at Guangdong Provincial People's Hospital between January 2022 and April 2026 were retrospectively included. The primary outcome was intraoperative transfusion of ≥1 unit of allogeneic red…"
     },
     {
      "label": "Results",
-     "text": "However, the interpretation of echocardiographic findings in experimental animals can be significantly biased by the effects of anesthesia primarily on the autonomic nervous system and cardiac contractility."
+     "text": "LASSO regression selected 15 predictive features. In the validation set, the ET model showed better performance (AUC=0.772, 95% CI: 0.729-0.815) with only minor difference in performance between the training and validation sets."
     },
     {
      "label": "Conclusion",
-     "text": "Here we discuss the bias introduced by the use of sedatives/anesthetics when performing echocardiography in different rat models of experimental cardiomyopathy."
+     "text": "The ET model has a relatively high comprehensive performance for distinguishing the risk of allogeneic blood transfusion in patients undergoing cardiac surgery, and can better identify low-risk patients for blood transfusion under time series verification."
     },
     {
      "label": "Source",
-     "text": "Pathophysiology : the official journal of the International Society for Pathophysiology · Nov 2026\npubmed.ncbi.nlm.nih.gov/43239332"
+     "text": "Nan fang yi ke da xue xue bao = Journal of Southern Medical University · Dec 2026\npubmed.ncbi.nlm.nih.gov/43241404"
+    }
+   ],
+   "viz": {
+    "level": 3,
+    "methods": {
+     "studies": null,
+     "n": 5497,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "Annals of African medicine",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Effects of Intravenous Magnesium Sulfate on Anesthetic Requirement and Postoperative Analgesia in Patients Undergoing Craniotomy: A Prospective Randomized Double-blind Study.",
+   "summary_he": "Craniotomy requires precise anesthetic management to maintain hemodynamic stability, ensure adequate cerebral perfusion, and allow early neurological assessment. This prospective, randomized, double-blind study included 60 American Society of Anesthesiologists I-II patients aged 18-60 years undergoing elective craniotomy. Magnesium significantly reduced propofol induction dose (124.9 ± 5.59 mg vs. 139.33 ± 17.49 mg; P = 0.011) and total consumption (497.3 ± 61.57 mg vs. 660.4 ± 65.31 mg; P < 0.001).",
+   "bottom_line_he": "Intravenous magnesium is a safe and effective anesthetic adjuvant in craniotomy, reducing anesthetic requirement, improving hemodynamic stability, and enhancing early postoperative analgesia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43242168/",
+   "video": [
+    "Original study · Annals of African medicine",
+    "Magnesium, due to its N-methyl-D-aspartate receptor antagonism and calcium channel-blocking properties, may serve as an effective anesthetic adjuvant.",
+    "This prospective, randomized, double-blind study included 60 American Society of Anesthesiologists I-II patients aged 18-60 years undergoing elective…",
+    "Magnesium significantly reduced propofol induction dose (124.9 ± 5.59 mg vs. 139.33 ± 17.49 mg; P = 0.011) and total consumption (497.3…",
+    "Intravenous magnesium is a safe and effective anesthetic adjuvant in craniotomy, reducing anesthetic requirement, improving hemodynamic stability, and enhancing early postoperative analgesia."
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Effects of Intravenous Magnesium Sulfate on Anesthetic Requirement and Postoperative Analgesia in Patients Undergoing Craniotomy: A Prospective Randomized Double-blind Study."
+    },
+    {
+     "label": "Aim",
+     "text": "Magnesium, due to its N-methyl-D-aspartate receptor antagonism and calcium channel-blocking properties, may serve as an effective anesthetic adjuvant."
+    },
+    {
+     "label": "Methods",
+     "text": "This prospective, randomized, double-blind study included 60 American Society of Anesthesiologists I-II patients aged 18-60 years undergoing elective craniotomy. Patients were allocated into two groups: Group A (magnesium, n = 30) received a loading dose of 30 mg/kg followed by an infusion of 10 mg/kg/h,…"
+    },
+    {
+     "label": "Results",
+     "text": "Magnesium significantly reduced propofol induction dose (124.9 ± 5.59 mg vs. 139.33 ± 17.49 mg; P = 0.011) and total consumption (497.3 ± 61.57 mg vs. 660.4 ± 65.31 mg; P < 0.001). Intraoperative heart rate and blood pressure were significantly lower (P < 0.001)."
+    },
+    {
+     "label": "Conclusion",
+     "text": "Intravenous magnesium is a safe and effective anesthetic adjuvant in craniotomy, reducing anesthetic requirement, improving hemodynamic stability, and enhancing early postoperative analgesia."
+    },
+    {
+     "label": "Source",
+     "text": "Annals of African medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43242168"
     }
    ],
    "viz": {
     "level": 4,
     "methods": {
      "studies": null,
-     "n": null,
+     "n": 30,
      "rct": false
     },
     "res": {},
