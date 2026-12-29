@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T08:55:12.347Z",
+ "at": "2026-12-29T08:02:01.883Z",
  "fields": [
   {
    "id": "anesthesia",
@@ -7,66 +7,57 @@
    "count": 8,
    "top": {
     "type": "Randomized trial",
-    "journal": "Acta anaesthesiologica Scandinavica",
-    "date": "Feb 2027",
+    "journal": "Drug design, development and therapy",
+    "date": "12 2026",
     "title_en": "",
-    "title_he": "Height-Based Versus Actual Body Weight-Based Selection of Laryngeal Mask Airway Size in Children Undergoing Ophthalmic Surgery: A Prospective Randomized Controlled Study.",
-    "summary_he": "Optimal laryngeal mask airway (LMA) size selection in children remains controversial. Children aged 2-7 years undergoing elective ophthalmic surgery with planned Ambu Aura-i use were randomly assigned to a height-based sizing group or a conventional weight-based sizing group. A total of 137 children were included (68 intervention, 69 control).",
-    "bottom_line_he": "A height-based LMA sizing strategy was associated with improved bronchoscopic positioning compared with conventional actual body weight-based sizing in children undergoing ophthalmic surgery.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43243771/",
+    "title_he": "Hemidiaphragmatic Paresis After Modified Superior Trunk Block versus Interscalene Brachial Plexus Block Using Liposomal Bupivacaine: A Randomized Controlled Trial.",
+    "summary_he": "To compare hemidiaphragmatic paresis (HDP), diaphragmatic excursion, and postoperative analgesia after modified superior trunk block (mSTB) vs interscalene brachial plexus block (ISB) in patients undergoing arthroscopic rotator cuff repair. In this single-center randomized controlled trial, 80 patients were randomized to mSTB or ISB. Seventy-seven patients were analyzed (mSTB, n = 39 and ISB, n = 38).",
+    "bottom_line_he": "With the same liposomal bupivacaine concentration and volume, mSTB reduced HDP incidence and severity and preserved greater diaphragmatic excursion than ISB at 30 min after block.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43248689/",
     "video": [
-     "Randomized trial · Acta anaesthesiologica Scandinavica",
-     "This prospective randomized controlled study compared a height-based LMA sizing strategy using a height-matched, sex-specific P50 reference weight…",
-     "Children aged 2-7 years undergoing elective ophthalmic surgery with planned Ambu Aura-i use were randomly assigned to a…",
-     "A total of 137 children were included (68 intervention, 69 control).",
-     "A height-based LMA sizing strategy was associated with improved bronchoscopic positioning compared with conventional actual body weight-based sizing in children undergoing ophthalmic…"
+     "Randomized trial · Drug design, development and therapy",
+     "To compare hemidiaphragmatic paresis (HDP), diaphragmatic excursion, and postoperative analgesia after modified superior trunk block (mSTB) vs interscalene…",
+     "In this single-center randomized controlled trial, 80 patients were randomized to mSTB or ISB.",
+     "Seventy-seven patients were analyzed (mSTB, n = 39 and ISB, n = 38).",
+     "With the same liposomal bupivacaine concentration and volume, mSTB reduced HDP incidence and severity and preserved greater diaphragmatic excursion than ISB at…"
     ],
     "slides": [
      {
       "label": "Randomized trial",
-      "text": "Height-Based Versus Actual Body Weight-Based Selection of Laryngeal Mask Airway Size in Children Undergoing Ophthalmic Surgery: A Prospective Randomized Controlled Study."
+      "text": "Hemidiaphragmatic Paresis After Modified Superior Trunk Block versus Interscalene Brachial Plexus Block Using Liposomal Bupivacaine: A Randomized Controlled Trial."
      },
      {
       "label": "Aim",
-      "text": "This prospective randomized controlled study compared a height-based LMA sizing strategy using a height-matched, sex-specific P50 reference weight with conventional actual body weight-based sizing in children undergoing ophthalmic surgery."
+      "text": "To compare hemidiaphragmatic paresis (HDP), diaphragmatic excursion, and postoperative analgesia after modified superior trunk block (mSTB) vs interscalene brachial plexus block (ISB) in patients undergoing arthroscopic rotator cuff repair."
      },
      {
       "label": "Methods",
-      "text": "Children aged 2-7 years undergoing elective ophthalmic surgery with planned Ambu Aura-i use were randomly assigned to a height-based sizing group or a conventional weight-based sizing group. The primary outcome was ideal bronchoscopic position (Grade 1)."
+      "text": "In this single-center randomized controlled trial, 80 patients were randomized to mSTB or ISB. Both groups received 10 mL of 0.665% liposomal bupivacaine for the assigned block and 5 mL of the same solution for a supraclavicular nerve block before general anesthesia."
      },
      {
       "label": "Results",
-      "text": "A total of 137 children were included (68 intervention, 69 control). The intervention group showed a higher rate of ideal bronchoscopic position than the control group (63.2% vs. 43.5%, p = 0.032)."
+      "text": "Seventy-seven patients were analyzed (mSTB, n = 39 and ISB, n = 38). At 30 min, HDP occurred in 10/39 (25.6%) patients in the mSTB group and 24/38 (63.2%) in the ISB group (relative risk, 0.41 [95% CI, 0.23-0.73], P < 0.001), an absolute risk reduction of 37.5% points."
      },
      {
       "label": "Conclusion",
-      "text": "A height-based LMA sizing strategy was associated with improved bronchoscopic positioning compared with conventional actual body weight-based sizing in children undergoing ophthalmic surgery. Improvement in routine ventilation or airway morbidity was not demonstrated."
+      "text": "With the same liposomal bupivacaine concentration and volume, mSTB reduced HDP incidence and severity and preserved greater diaphragmatic excursion than ISB at 30 min after block. Postoperative analgesic outcomes did not differ significantly between groups."
      },
      {
       "label": "Source",
-      "text": "Acta anaesthesiologica Scandinavica · Feb 2027\npubmed.ncbi.nlm.nih.gov/43243771"
+      "text": "Drug design, development and therapy · 12 2026\npubmed.ncbi.nlm.nih.gov/43248689"
      }
     ],
     "viz": {
      "level": 2,
      "methods": {
       "studies": null,
-      "n": 137,
+      "n": 80,
       "rct": true
      },
      "res": {
-      "bars": [
-       63.2,
-       43.5
-      ],
-      "effect": {
-       "kind": "OR",
-       "est": 2.24,
-       "lo": 1.13,
-       "hi": 4.47
-      }
+      "big": "25.6%"
      },
-     "verdict": "positive"
+     "verdict": "neutral"
     }
    }
   }

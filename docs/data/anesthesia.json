@@ -1,7 +1,62 @@
 {
- "at": "2026-12-28T08:55:12.347Z",
+ "at": "2026-12-29T08:02:01.883Z",
  "field": "הרדמה",
  "items": [
+  {
+   "type": "Randomized trial",
+   "journal": "Drug design, development and therapy",
+   "date": "12 2026",
+   "title_en": "",
+   "title_he": "Hemidiaphragmatic Paresis After Modified Superior Trunk Block versus Interscalene Brachial Plexus Block Using Liposomal Bupivacaine: A Randomized Controlled Trial.",
+   "summary_he": "To compare hemidiaphragmatic paresis (HDP), diaphragmatic excursion, and postoperative analgesia after modified superior trunk block (mSTB) vs interscalene brachial plexus block (ISB) in patients undergoing arthroscopic rotator cuff repair. In this single-center randomized controlled trial, 80 patients were randomized to mSTB or ISB. Seventy-seven patients were analyzed (mSTB, n = 39 and ISB, n = 38).",
+   "bottom_line_he": "With the same liposomal bupivacaine concentration and volume, mSTB reduced HDP incidence and severity and preserved greater diaphragmatic excursion than ISB at 30 min after block.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43248689/",
+   "video": [
+    "Randomized trial · Drug design, development and therapy",
+    "To compare hemidiaphragmatic paresis (HDP), diaphragmatic excursion, and postoperative analgesia after modified superior trunk block (mSTB) vs interscalene…",
+    "In this single-center randomized controlled trial, 80 patients were randomized to mSTB or ISB.",
+    "Seventy-seven patients were analyzed (mSTB, n = 39 and ISB, n = 38).",
+    "With the same liposomal bupivacaine concentration and volume, mSTB reduced HDP incidence and severity and preserved greater diaphragmatic excursion than ISB at…"
+   ],
+   "slides": [
+    {
+     "label": "Randomized trial",
+     "text": "Hemidiaphragmatic Paresis After Modified Superior Trunk Block versus Interscalene Brachial Plexus Block Using Liposomal Bupivacaine: A Randomized Controlled Trial."
+    },
+    {
+     "label": "Aim",
+     "text": "To compare hemidiaphragmatic paresis (HDP), diaphragmatic excursion, and postoperative analgesia after modified superior trunk block (mSTB) vs interscalene brachial plexus block (ISB) in patients undergoing arthroscopic rotator cuff repair."
+    },
+    {
+     "label": "Methods",
+     "text": "In this single-center randomized controlled trial, 80 patients were randomized to mSTB or ISB. Both groups received 10 mL of 0.665% liposomal bupivacaine for the assigned block and 5 mL of the same solution for a supraclavicular nerve block before general anesthesia."
+    },
+    {
+     "label": "Results",
+     "text": "Seventy-seven patients were analyzed (mSTB, n = 39 and ISB, n = 38). At 30 min, HDP occurred in 10/39 (25.6%) patients in the mSTB group and 24/38 (63.2%) in the ISB group (relative risk, 0.41 [95% CI, 0.23-0.73], P < 0.001), an absolute risk reduction of 37.5% points."
+    },
+    {
+     "label": "Conclusion",
+     "text": "With the same liposomal bupivacaine concentration and volume, mSTB reduced HDP incidence and severity and preserved greater diaphragmatic excursion than ISB at 30 min after block. Postoperative analgesic outcomes did not differ significantly between groups."
+    },
+    {
+     "label": "Source",
+     "text": "Drug design, development and therapy · 12 2026\npubmed.ncbi.nlm.nih.gov/43248689"
+    }
+   ],
+   "viz": {
+    "level": 2,
+    "methods": {
+     "studies": null,
+     "n": 80,
+     "rct": true
+    },
+    "res": {
+     "big": "25.6%"
+    },
+    "verdict": "neutral"
+   }
+  },
   {
    "type": "Randomized trial",
    "journal": "Acta anaesthesiologica Scandinavica",
@@ -68,114 +123,166 @@
   },
   {
    "type": "Original study",
-   "journal": "Journal of cardiothoracic and vascular anesthesia",
-   "date": "Nov 2026",
+   "journal": "The Journal of international medical research",
+   "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Inhalational Versus Intravenous Anesthesia for Adult Heart Valve Surgery: An Updated Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
-   "summary_he": "To compare the effects of inhalational anesthetics and propofol-based total intravenous anesthesia on clinical outcomes in adult patients undergoing heart valve surgery. Systematic review and meta-analysis of randomized controlled trials. Fourteen randomized controlled trials comprising 1,838 patients were included.",
-   "bottom_line_he": "In adult patients undergoing heart-valve surgery, inhalational anesthetics and propofol-based total intravenous anesthesia were associated with comparable mortality, perioperative complications, myocardial injury biomarkers, and resource utilization.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43242011/",
+   "title_he": "The Imran Technique: A prospective quasi-experimental clinical trial of an alternative positioning method for spinal anaesthesia and lumbar puncture.",
+   "summary_he": "ObjectiveOptimal patient positioning facilitates successful spinal anaesthesia and lumbar puncture. This study evaluated a novel ergonomic positioning method, the Imran Technique, designed for resource-constrained settings compared with the conventional sitting position.MethodsA prospective, non-randomised, quasi-experimental study was conducted in the intensive care unit, Department of Anaesthesiology, POF Hospital, Wah Cantt, Pakistan. Patients were recruited from 5 to 19 March 2026.",
+   "bottom_line_he": "Because allocation was non-randomised and operator experience was imbalanced between groups, these findings should be interpreted cautiously and require confirmation in randomised, operator-balanced studies.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43244858/",
    "video": [
-    "Original study · Journal of cardiothoracic and vascular anesthesia",
-    "To compare the effects of inhalational anesthetics and propofol-based total intravenous anesthesia on clinical outcomes in adult patients…",
-    "Systematic review and meta-analysis of randomized controlled trials.",
-    "Fourteen randomized controlled trials comprising 1,838 patients were included.",
-    "In adult patients undergoing heart-valve surgery, inhalational anesthetics and propofol-based total intravenous anesthesia were associated with comparable mortality, perioperative complications, myocardial injury…"
+    "Original study · The Journal of international medical research",
+    "ObjectiveOptimal patient positioning facilitates successful spinal anaesthesia and lumbar puncture.",
+    "This study evaluated a novel ergonomic positioning method, the Imran Technique, designed for resource-constrained settings compared with the…",
+    "Patients were recruited from 5 to 19 March 2026.",
+    "Because allocation was non-randomised and operator experience was imbalanced between groups, these findings should be interpreted cautiously and require confirmation in randomised,…"
    ],
    "slides": [
     {
      "label": "Original study",
-     "text": "Inhalational Versus Intravenous Anesthesia for Adult Heart Valve Surgery: An Updated Systematic Review and Meta-Analysis of Randomized Controlled Trials."
+     "text": "The Imran Technique: A prospective quasi-experimental clinical trial of an alternative positioning method for spinal anaesthesia and lumbar puncture."
     },
     {
      "label": "Aim",
-     "text": "To compare the effects of inhalational anesthetics and propofol-based total intravenous anesthesia on clinical outcomes in adult patients undergoing heart valve surgery."
+     "text": "ObjectiveOptimal patient positioning facilitates successful spinal anaesthesia and lumbar puncture."
     },
     {
      "label": "Methods",
-     "text": "Systematic review and meta-analysis of randomized controlled trials."
+     "text": "This study evaluated a novel ergonomic positioning method, the Imran Technique, designed for resource-constrained settings compared with the conventional sitting position.MethodsA prospective, non-randomised, quasi-experimental study was conducted in the intensive care unit, Department of Anaesthesiology, POF Hospital, Wah Cantt, Pakistan. Secondary outcomes included total procedural…"
     },
     {
      "label": "Results",
-     "text": "The primary outcome was all-cause mortality. Secondary outcomes included supraventricular tachyarrhythmias, myocardial injury biomarkers, duration of mechanical ventilation, and intensive care unit (ICU) and hospital length of stay (LOS)."
+     "text": "Patients were recruited from 5 to 19 March 2026. A total of 200 adult intensive care unit patients undergoing spinal anaesthesia or lumbar puncture were consecutively allocated to the conventional sitting-position group (n = 100) or Imran Technique group (n = 100)."
     },
     {
      "label": "Conclusion",
-     "text": "In adult patients undergoing heart-valve surgery, inhalational anesthetics and propofol-based total intravenous anesthesia were associated with comparable mortality, perioperative complications, myocardial injury biomarkers, and resource utilization. Current evidence supports clinical equivalence between these anesthetic strategies."
+     "text": "Because allocation was non-randomised and operator experience was imbalanced between groups, these findings should be interpreted cautiously and require confirmation in randomised, operator-balanced studies."
     },
     {
      "label": "Source",
-     "text": "Journal of cardiothoracic and vascular anesthesia · Nov 2026\npubmed.ncbi.nlm.nih.gov/43242011"
+     "text": "The Journal of international medical research · Dec 2026\npubmed.ncbi.nlm.nih.gov/43244858"
     }
    ],
    "viz": {
-    "level": 4,
+    "level": 3,
     "methods": {
      "studies": null,
-     "n": 1838,
-     "rct": false,
-     "arms": [
-      "Inhalational",
-      "Intravenous Anesthesia"
-     ]
+     "n": 100,
+     "rct": false
     },
     "res": {
-     "effect": {
-      "kind": "RR",
-      "est": 0.93,
-      "lo": 0.54,
-      "hi": 1.59
-     }
+     "bars": [
+      86,
+      50
+     ]
+    },
+    "verdict": "caution"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "Frontiers in medicine",
+   "date": "12 2026",
+   "title_en": "",
+   "title_he": "Efficacy and safety of supraglottic oxygen therapy during flexible bronchoscopy under general anesthesia with spontaneous breathing: a prospective, randomized, controlled clinical trial.",
+   "summary_he": "This study evaluates the effectiveness and safety of supraglottic oxygen (SO) therapy versus conventional nasal oxygen during flexible bronchoscopy (FB) with spontaneous breathing under general anesthesia. In this prospective, randomized trial, 57 patients were randomly allocated to two groups: the supraglottic oxygen (SO) group and the nasal oxygen tube (NO) group, both receiving oxygen at 6 L/min. Compared with the NO group, the incidence of oxygen desaturation was significantly lower in the SO group (11/28 [39%] vs. 1/29 [3%]; relative risk 0.09, 95% CI 0.01-0.48; P < 0.001), and the incidence of subclinical respiratory depression was lower (46% vs. 21%, P =…",
+   "bottom_line_he": "In American Society of Anesthesiologists (ASA) class I-III patients undergoing FB under general anesthesia with preserved spontaneous breathing, SO therapy at 6 L/min was associated with a lower incidence of oxygen desaturation during the procedure than conventional nasal oxygen at…",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43247334/",
+   "video": [
+    "Original study · Frontiers in medicine",
+    "This study evaluates the effectiveness and safety of supraglottic oxygen (SO) therapy versus conventional nasal oxygen during flexible…",
+    "In this prospective, randomized trial, 57 patients were randomly allocated to two groups: the supraglottic oxygen (SO) group…",
+    "Compared with the NO group, the incidence of oxygen desaturation was significantly lower in the SO group (11/28 [39%] vs. 1/29 [3%];…",
+    "In American Society of Anesthesiologists (ASA) class I-III patients undergoing FB under general anesthesia with preserved spontaneous breathing, SO therapy at 6…"
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Efficacy and safety of supraglottic oxygen therapy during flexible bronchoscopy under general anesthesia with spontaneous breathing: a prospective, randomized, controlled clinical trial."
+    },
+    {
+     "label": "Aim",
+     "text": "This study evaluates the effectiveness and safety of supraglottic oxygen (SO) therapy versus conventional nasal oxygen during flexible bronchoscopy (FB) with spontaneous breathing under general anesthesia."
+    },
+    {
+     "label": "Methods",
+     "text": "In this prospective, randomized trial, 57 patients were randomly allocated to two groups: the supraglottic oxygen (SO) group and the nasal oxygen tube (NO) group, both receiving oxygen at 6 L/min. The primary outcome was the incidence of oxygen desaturation (75% ≤ SpO2 < 90%…"
+    },
+    {
+     "label": "Results",
+     "text": "Compared with the NO group, the incidence of oxygen desaturation was significantly lower in the SO group (11/28 [39%] vs. 1/29 [3%]; relative risk 0.09, 95% CI 0.01-0.48; P < 0.001), and the incidence of subclinical respiratory depression was lower (46% vs. 21%, P = 0.039). The number of patients…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "In American Society of Anesthesiologists (ASA) class I-III patients undergoing FB under general anesthesia with preserved spontaneous breathing, SO therapy at 6 L/min was associated with a lower incidence of oxygen desaturation during the procedure than conventional nasal oxygen at the same flow rate."
+    },
+    {
+     "label": "Source",
+     "text": "Frontiers in medicine · 12 2026\npubmed.ncbi.nlm.nih.gov/43247334"
+    }
+   ],
+   "viz": {
+    "level": 3,
+    "methods": {
+     "studies": null,
+     "n": 57,
+     "rct": false
+    },
+    "res": {
+     "bars": [
+      46,
+      21
+     ]
     },
     "verdict": "positive"
    }
   },
   {
    "type": "Review",
-   "journal": "Journal of shoulder and elbow surgery",
-   "date": "Dec 2026",
+   "journal": "Frontiers in medicine",
+   "date": "12 2026",
    "title_en": "",
-   "title_he": "Clinical Efficacy and Safety of Perioperative Corticosteroid Injections in Rotator Cuff Repair: A Meta-Analysis Stratified by Injection Timing.",
-   "summary_he": "To comprehensively compare clinical outcomes and evaluate the effects of preoperative, intraoperative and postoperative corticosteroid injections (CIs) in rotator cuff repair (RCR). Medline (PubMed), Embase, and Web of Science were searched from inception to April 2026. Neither ASES (6 studies) nor Constant (8 studies) scores differed significantly between the CI and control (RCR alone) groups, and subgroup analyses by injection timing revealed no significant differences.",
-   "bottom_line_he": "Perioperative administration of CIs combined with RCR cannot improve overall shoulder function or joint ROM, and it does not alter the risk of tendon retear.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43243145/",
+   "title_he": "The integration of artificial intelligence into anesthetic decision-making: a narrative review.",
+   "summary_he": "Artificial intelligence (AI) is progressively influencing anesthetic decision-making across the perioperative continuum. Evidence was identified through targeted PubMed searches (final search 15 October 2026), prioritizing randomized trials, validation studies, and systematic reviews; 100 references were selected for detailed discussion. Evidence was identified through targeted PubMed searches (final search 15 October 2026), prioritizing randomized trials, validation studies, and systematic reviews; 100 references were selected for detailed discussion.",
+   "bottom_line_he": "AI is best understood not as a replacement for anesthesiologists but as an augmenting layer of cognitive and technical support.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43247865/",
    "video": [
-    "Review · Journal of shoulder and elbow surgery",
-    "To comprehensively compare clinical outcomes and evaluate the effects of preoperative, intraoperative and postoperative corticosteroid injections (CIs) in…",
-    "Medline (PubMed), Embase, and Web of Science were searched from inception to April 2026.",
-    "Neither ASES (6 studies) nor Constant (8 studies) scores differed significantly between the CI and control (RCR alone) groups, and subgroup analyses…",
-    "Perioperative administration of CIs combined with RCR cannot improve overall shoulder function or joint ROM, and it does not alter the risk…"
+    "Review · Frontiers in medicine",
+    "This narrative review synthesizes current evidence on the integration of AI-operationally defined as machine learning, deep learning, computer…",
+    "Evidence was identified through targeted PubMed searches (final search 15 October 2026), prioritizing randomized trials, validation studies, and…",
+    "Evidence was identified through targeted PubMed searches (final search 15 October 2026), prioritizing randomized trials, validation studies, and systematic reviews; 100 references…",
+    "AI is best understood not as a replacement for anesthesiologists but as an augmenting layer of cognitive and technical support."
    ],
    "slides": [
     {
      "label": "Review",
-     "text": "Clinical Efficacy and Safety of Perioperative Corticosteroid Injections in Rotator Cuff Repair: A Meta-Analysis Stratified by Injection Timing."
+     "text": "The integration of artificial intelligence into anesthetic decision-making: a narrative review."
     },
     {
      "label": "Aim",
-     "text": "To comprehensively compare clinical outcomes and evaluate the effects of preoperative, intraoperative and postoperative corticosteroid injections (CIs) in rotator cuff repair (RCR)."
+     "text": "This narrative review synthesizes current evidence on the integration of AI-operationally defined as machine learning, deep learning, computer vision, and natural-language systems that learn from data-into anesthesia practice, alongside related enabling technologies such as classical closed-loop control and proprietary monitoring…"
     },
     {
      "label": "Methods",
-     "text": "Medline (PubMed), Embase, and Web of Science were searched from inception to April 2026. Two independent reviewers extracted data."
+     "text": "Evidence was identified through targeted PubMed searches (final search 15 October 2026), prioritizing randomized trials, validation studies, and systematic reviews; 100 references were selected for detailed discussion. Preoperatively, machine-learning models show higher discrimination than traditional risk scores in development and retrospective validation cohorts, computer-vision systems…"
     },
     {
      "label": "Results",
-     "text": "Thirteen trials were included. Neither ASES (6 studies) nor Constant (8 studies) scores differed significantly between the CI and control (RCR alone) groups, and subgroup analyses by injection timing revealed no significant differences."
+     "text": "This narrative review synthesizes current evidence on the integration of AI-operationally defined as machine learning, deep learning, computer vision, and natural-language systems that learn from data-into anesthesia practice, alongside related enabling technologies such as classical closed-loop control and proprietary monitoring indices. Evidence was identified through targeted PubMed searches (final search…"
     },
     {
      "label": "Conclusion",
-     "text": "Perioperative administration of CIs combined with RCR cannot improve overall shoulder function or joint ROM, and it does not alter the risk of tendon retear. Only postoperative CIs effectively relieve postoperative pain, while intraoperative CIs demonstrate no obvious analgesic effect."
+     "text": "AI is best understood not as a replacement for anesthesiologists but as an augmenting layer of cognitive and technical support."
     },
     {
      "label": "Source",
-     "text": "Journal of shoulder and elbow surgery · Dec 2026\npubmed.ncbi.nlm.nih.gov/43243145"
+     "text": "Frontiers in medicine · 12 2026\npubmed.ncbi.nlm.nih.gov/43247865"
     }
    ],
    "viz": {
     "level": 4,
     "methods": {
-     "studies": 6,
+     "studies": null,
      "n": null,
      "rct": false
     },
@@ -184,40 +291,40 @@
    }
   },
   {
-   "type": "Original study",
-   "journal": "Anaesthesia and intensive care",
-   "date": "Dec 2026",
+   "type": "Review",
+   "journal": "Frontiers in medicine",
+   "date": "12 2026",
    "title_en": "",
-   "title_he": "Perioperative point-of-care ultrasound: A survey of Australian anaesthetists' attitudes and utilisation.",
-   "summary_he": "Point-of-care ultrasound in anaesthesia is an area of growing evidence and interest, with the Australian and New Zealand College of Anaesthetists recently publishing guidelines on perioperative point-of-care ultrasound use. Most respondents wanted to use ultrasound more often (76%) and identified lack of training and confidence as significant barriers to use.",
-   "bottom_line_he": "Respondents reported significant interest in further training (93%) and thought point-of-care ultrasound should be mandatory during Australian and New Zealand College of Anaesthetists training (86%).",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43242258/",
+   "title_he": "Ultrasound-guided scalp nerve block for craniotomy: technical advances and perioperative outcomes.",
+   "summary_he": "Anaesthetic management for craniotomy requires effective analgesia and haemodynamic stability while allowing timely emergence for neurological assessment. Current evidence supports improved early postoperative analgesia and attenuation of haemodynamic responses to skull pin fixation and scalp incision.",
+   "bottom_line_he": "Scalp nerve block should be tailored to the surgical field and incorporated into multimodal analgesia, with attention to cumulative local anaesthetic exposure and concomitant sedation.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43249952/",
    "video": [
-    "Original study · Anaesthesia and intensive care",
-    "Point-of-care ultrasound use varied by procedural or diagnostic indication; for example, 90% of respondents always or mostly use…",
-    "Most respondents wanted to use ultrasound more often (76%) and identified lack of training and confidence as significant barriers to use.",
-    "Respondents reported significant interest in further training (93%) and thought point-of-care ultrasound should be mandatory during Australian and New Zealand College of…"
+    "Review · Frontiers in medicine",
+    "Anaesthetic management for craniotomy requires effective analgesia and haemodynamic stability while allowing timely emergence for neurological assessment.",
+    "Current evidence supports improved early postoperative analgesia and attenuation of haemodynamic responses to skull pin fixation and scalp incision.",
+    "Scalp nerve block should be tailored to the surgical field and incorporated into multimodal analgesia, with attention to cumulative local anaesthetic exposure…"
    ],
    "slides": [
     {
-     "label": "Original study",
-     "text": "Perioperative point-of-care ultrasound: A survey of Australian anaesthetists' attitudes and utilisation."
+     "label": "Review",
+     "text": "Ultrasound-guided scalp nerve block for craniotomy: technical advances and perioperative outcomes."
     },
     {
      "label": "Aim",
-     "text": "Point-of-care ultrasound use varied by procedural or diagnostic indication; for example, 90% of respondents always or mostly use ultrasound for central venous catheter insertion, but 88% never or rarely perform gastric ultrasound in patients with potential residual gastric contents."
+     "text": "Anaesthetic management for craniotomy requires effective analgesia and haemodynamic stability while allowing timely emergence for neurological assessment."
     },
     {
      "label": "Results",
-     "text": "Most respondents wanted to use ultrasound more often (76%) and identified lack of training and confidence as significant barriers to use."
+     "text": "Current evidence supports improved early postoperative analgesia and attenuation of haemodynamic responses to skull pin fixation and scalp incision. Opioid requirements may also be reduced, although the magnitude and duration of benefit vary with surgical approach, block timing, drug regimen, and background analgesia."
     },
     {
      "label": "Conclusion",
-     "text": "Respondents reported significant interest in further training (93%) and thought point-of-care ultrasound should be mandatory during Australian and New Zealand College of Anaesthetists training (86%). This survey demonstrates that Australian anaesthetists view perioperative point-of-care ultrasound as valuable."
+     "text": "Scalp nerve block should be tailored to the surgical field and incorporated into multimodal analgesia, with attention to cumulative local anaesthetic exposure and concomitant sedation. Future research should establish whether ultrasound guidance improves clinical outcomes and evaluate longer-term pain, patient-reported recovery, and safety."
     },
     {
      "label": "Source",
-     "text": "Anaesthesia and intensive care · Dec 2026\npubmed.ncbi.nlm.nih.gov/43242258"
+     "text": "Frontiers in medicine · 12 2026\npubmed.ncbi.nlm.nih.gov/43249952"
     }
    ],
    "viz": {
@@ -227,10 +334,56 @@
      "n": null,
      "rct": false
     },
-    "res": {
-     "big": "76%"
-    },
+    "res": {},
     "verdict": "positive"
+   }
+  },
+  {
+   "type": "Review",
+   "journal": "Frontiers in molecular neuroscience",
+   "date": "12 2026",
+   "title_en": "",
+   "title_he": "Microtubules under general anesthesia: beyond classical receptor mechanisms.",
+   "summary_he": "For more than 150 years, general anesthesia has been administered with remarkable precision and an excellent safety record, despite the mechanisms underlying its effects remaining incompletely understood. Receptor- and ion channel-mediated mechanisms are well-established contributors to anesthetic action; however, growing evidence suggests that neuronal microtubules may represent additional molecular targets.",
+   "bottom_line_he": "Receptor- and ion channel-mediated mechanisms are well-established contributors to anesthetic action; however, growing evidence suggests that neuronal microtubules may represent additional molecular targets.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43245839/",
+   "video": [
+    "Review · Frontiers in molecular neuroscience",
+    "For more than 150 years, general anesthesia has been administered with remarkable precision and an excellent safety record,…",
+    "Receptor- and ion channel-mediated mechanisms are well-established contributors to anesthetic action; however, growing evidence suggests that neuronal microtubules may represent additional molecular…",
+    "Receptor- and ion channel-mediated mechanisms are well-established contributors to anesthetic action; however, growing evidence suggests that neuronal microtubules may represent additional molecular…"
+   ],
+   "slides": [
+    {
+     "label": "Review",
+     "text": "Microtubules under general anesthesia: beyond classical receptor mechanisms."
+    },
+    {
+     "label": "Aim",
+     "text": "For more than 150 years, general anesthesia has been administered with remarkable precision and an excellent safety record, despite the mechanisms underlying its effects remaining incompletely understood."
+    },
+    {
+     "label": "Results",
+     "text": "Receptor- and ion channel-mediated mechanisms are well-established contributors to anesthetic action; however, growing evidence suggests that neuronal microtubules may represent additional molecular targets. Beyond their established roles in cytoskeletal organization, intracellular transport, and neuronal signaling, microtubules have been implicated in anesthetic action through experimental studies demonstrating anesthetic binding to tubulin,…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "Receptor- and ion channel-mediated mechanisms are well-established contributors to anesthetic action; however, growing evidence suggests that neuronal microtubules may represent additional molecular targets. Beyond their established roles in cytoskeletal organization, intracellular transport, and neuronal signaling, microtubules have been implicated in anesthetic action through experimental studies…"
+    },
+    {
+     "label": "Source",
+     "text": "Frontiers in molecular neuroscience · 12 2026\npubmed.ncbi.nlm.nih.gov/43245839"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "caution"
    }
   },
   {
@@ -280,160 +433,6 @@
     "methods": {
      "studies": null,
      "n": null,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Original study",
-   "journal": "Pain management",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Making acupuncture implementable in anesthesia: a pragmatic perspective on integration.",
-   "summary_he": "Growing evidence and the expansion of integrative health programs across academic medical centers and federal health systems support the use of acupuncture across perioperative care as well as in nonoperative inpatient services and outpatient chronic pain management. Despite this momentum, acupuncture's integration into anesthesia workflows remains inconsistent, non-standardized, and difficult to evaluate.",
-   "bottom_line_he": "Future approaches with these principles can make acupuncture more consistently available to patients who would benefit from it.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43242311/",
-   "video": [
-    "Original study · Pain management",
-    "Growing evidence and the expansion of integrative health programs across academic medical centers and federal health systems support…",
-    "Despite this momentum, acupuncture's integration into anesthesia workflows remains inconsistent, non-standardized, and difficult to evaluate.",
-    "Future approaches with these principles can make acupuncture more consistently available to patients who would benefit from it."
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Making acupuncture implementable in anesthesia: a pragmatic perspective on integration."
-    },
-    {
-     "label": "Aim",
-     "text": "Growing evidence and the expansion of integrative health programs across academic medical centers and federal health systems support the use of acupuncture across perioperative care as well as in nonoperative inpatient services and outpatient chronic pain management."
-    },
-    {
-     "label": "Results",
-     "text": "Despite this momentum, acupuncture's integration into anesthesia workflows remains inconsistent, non-standardized, and difficult to evaluate. We argue that this gap reflects an implementation problem driven by workflow friction, unclear training pathways, measurement variability, and financial uncertainty, rather than a lack of interest or disbelief in the science."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Future approaches with these principles can make acupuncture more consistently available to patients who would benefit from it."
-    },
-    {
-     "label": "Source",
-     "text": "Pain management · Dec 2026\npubmed.ncbi.nlm.nih.gov/43242311"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Original study",
-   "journal": "Nan fang yi ke da xue xue bao = Journal of Southern Medical University",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "[Comparison of machine learning models for predicting risks of perioperative red blood cell transfusion in patients undergoing cardiac surgery].",
-   "summary_he": "To develop and validate a risk prediction model for perioperative red blood cell transfusion in patients undergoing cardiac surgery based on real-world multidimensional preoperative variables. A total of 5497 adult patients who underwent surgery in the Department of Valvular and Coronary Heart Disease Surgery at Guangdong Provincial People's Hospital between January 2022 and April 2026 were retrospectively included. LASSO regression selected 15 predictive features.",
-   "bottom_line_he": "The ET model has a relatively high comprehensive performance for distinguishing the risk of allogeneic blood transfusion in patients undergoing cardiac surgery, and can better identify low-risk patients for blood transfusion under time series verification.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43241404/",
-   "video": [
-    "Original study · Nan fang yi ke da xue xue bao = Journal of Southern Medical University",
-    "To develop and validate a risk prediction model for perioperative red blood cell transfusion in patients undergoing cardiac…",
-    "A total of 5497 adult patients who underwent surgery in the Department of Valvular and Coronary Heart Disease…",
-    "LASSO regression selected 15 predictive features.",
-    "The ET model has a relatively high comprehensive performance for distinguishing the risk of allogeneic blood transfusion in patients undergoing cardiac surgery,…"
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "[Comparison of machine learning models for predicting risks of perioperative red blood cell transfusion in patients undergoing cardiac surgery]."
-    },
-    {
-     "label": "Aim",
-     "text": "To develop and validate a risk prediction model for perioperative red blood cell transfusion in patients undergoing cardiac surgery based on real-world multidimensional preoperative variables."
-    },
-    {
-     "label": "Methods",
-     "text": "A total of 5497 adult patients who underwent surgery in the Department of Valvular and Coronary Heart Disease Surgery at Guangdong Provincial People's Hospital between January 2022 and April 2026 were retrospectively included. The primary outcome was intraoperative transfusion of ≥1 unit of allogeneic red…"
-    },
-    {
-     "label": "Results",
-     "text": "LASSO regression selected 15 predictive features. In the validation set, the ET model showed better performance (AUC=0.772, 95% CI: 0.729-0.815) with only minor difference in performance between the training and validation sets."
-    },
-    {
-     "label": "Conclusion",
-     "text": "The ET model has a relatively high comprehensive performance for distinguishing the risk of allogeneic blood transfusion in patients undergoing cardiac surgery, and can better identify low-risk patients for blood transfusion under time series verification."
-    },
-    {
-     "label": "Source",
-     "text": "Nan fang yi ke da xue xue bao = Journal of Southern Medical University · Dec 2026\npubmed.ncbi.nlm.nih.gov/43241404"
-    }
-   ],
-   "viz": {
-    "level": 3,
-    "methods": {
-     "studies": null,
-     "n": 5497,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Original study",
-   "journal": "Annals of African medicine",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Effects of Intravenous Magnesium Sulfate on Anesthetic Requirement and Postoperative Analgesia in Patients Undergoing Craniotomy: A Prospective Randomized Double-blind Study.",
-   "summary_he": "Craniotomy requires precise anesthetic management to maintain hemodynamic stability, ensure adequate cerebral perfusion, and allow early neurological assessment. This prospective, randomized, double-blind study included 60 American Society of Anesthesiologists I-II patients aged 18-60 years undergoing elective craniotomy. Magnesium significantly reduced propofol induction dose (124.9 ± 5.59 mg vs. 139.33 ± 17.49 mg; P = 0.011) and total consumption (497.3 ± 61.57 mg vs. 660.4 ± 65.31 mg; P < 0.001).",
-   "bottom_line_he": "Intravenous magnesium is a safe and effective anesthetic adjuvant in craniotomy, reducing anesthetic requirement, improving hemodynamic stability, and enhancing early postoperative analgesia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43242168/",
-   "video": [
-    "Original study · Annals of African medicine",
-    "Magnesium, due to its N-methyl-D-aspartate receptor antagonism and calcium channel-blocking properties, may serve as an effective anesthetic adjuvant.",
-    "This prospective, randomized, double-blind study included 60 American Society of Anesthesiologists I-II patients aged 18-60 years undergoing elective…",
-    "Magnesium significantly reduced propofol induction dose (124.9 ± 5.59 mg vs. 139.33 ± 17.49 mg; P = 0.011) and total consumption (497.3…",
-    "Intravenous magnesium is a safe and effective anesthetic adjuvant in craniotomy, reducing anesthetic requirement, improving hemodynamic stability, and enhancing early postoperative analgesia."
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Effects of Intravenous Magnesium Sulfate on Anesthetic Requirement and Postoperative Analgesia in Patients Undergoing Craniotomy: A Prospective Randomized Double-blind Study."
-    },
-    {
-     "label": "Aim",
-     "text": "Magnesium, due to its N-methyl-D-aspartate receptor antagonism and calcium channel-blocking properties, may serve as an effective anesthetic adjuvant."
-    },
-    {
-     "label": "Methods",
-     "text": "This prospective, randomized, double-blind study included 60 American Society of Anesthesiologists I-II patients aged 18-60 years undergoing elective craniotomy. Patients were allocated into two groups: Group A (magnesium, n = 30) received a loading dose of 30 mg/kg followed by an infusion of 10 mg/kg/h,…"
-    },
-    {
-     "label": "Results",
-     "text": "Magnesium significantly reduced propofol induction dose (124.9 ± 5.59 mg vs. 139.33 ± 17.49 mg; P = 0.011) and total consumption (497.3 ± 61.57 mg vs. 660.4 ± 65.31 mg; P < 0.001). Intraoperative heart rate and blood pressure were significantly lower (P < 0.001)."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Intravenous magnesium is a safe and effective anesthetic adjuvant in craniotomy, reducing anesthetic requirement, improving hemodynamic stability, and enhancing early postoperative analgesia."
-    },
-    {
-     "label": "Source",
-     "text": "Annals of African medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43242168"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": 30,
      "rct": false
     },
     "res": {},
