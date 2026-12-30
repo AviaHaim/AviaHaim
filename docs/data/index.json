@@ -1,63 +1,61 @@
 {
- "at": "2026-12-29T08:48:54.803Z",
+ "at": "2026-12-30T08:48:42.173Z",
  "fields": [
   {
    "id": "anesthesia",
    "he": "הרדמה",
    "count": 8,
    "top": {
-    "type": "Randomized trial",
-    "journal": "Drug design, development and therapy",
-    "date": "12 2026",
+    "type": "Systematic review",
+    "journal": "Journal of the American Academy of Orthopaedic Surgeons. Global research & reviews",
+    "date": "Dec 2026",
     "title_en": "",
-    "title_he": "Hemidiaphragmatic Paresis After Modified Superior Trunk Block versus Interscalene Brachial Plexus Block Using Liposomal Bupivacaine: A Randomized Controlled Trial.",
-    "summary_he": "To compare hemidiaphragmatic paresis (HDP), diaphragmatic excursion, and postoperative analgesia after modified superior trunk block (mSTB) vs interscalene brachial plexus block (ISB) in patients undergoing arthroscopic rotator cuff repair. In this single-center randomized controlled trial, 80 patients were randomized to mSTB or ISB. Seventy-seven patients were analyzed (mSTB, n = 39 and ISB, n = 38).",
-    "bottom_line_he": "With the same liposomal bupivacaine concentration and volume, mSTB reduced HDP incidence and severity and preserved greater diaphragmatic excursion than ISB at 30 min after block.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43248689/",
+    "title_he": "Wide-Awake Local Anesthesia No Tourniquet in Foot and Ankle Surgery: A Systematic Review of Current Evidence.",
+    "summary_he": "Wide-awake local anesthesia no tourniquet (WALANT) uses lidocaine with epinephrine to enable surgery without general anesthesia or a tourniquet. A systematic search of PubMed, OVID Medline, and Embase on July 20, 2025, identified studies of WALANT in adult foot and ankle surgery. WALANT was associated with low intraoperative pain, postoperative pain comparable to non-WALANT anesthesia, low anxiety, and improved perioperative efficiency.",
+    "bottom_line_he": "WALANT may be feasible for carefully selected patients undergoing specific foot and ankle procedures.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43251093/",
     "video": [
-     "Randomized trial · Drug design, development and therapy",
-     "To compare hemidiaphragmatic paresis (HDP), diaphragmatic excursion, and postoperative analgesia after modified superior trunk block (mSTB) vs interscalene…",
-     "In this single-center randomized controlled trial, 80 patients were randomized to mSTB or ISB.",
-     "Seventy-seven patients were analyzed (mSTB, n = 39 and ISB, n = 38).",
-     "With the same liposomal bupivacaine concentration and volume, mSTB reduced HDP incidence and severity and preserved greater diaphragmatic excursion than ISB at…"
+     "Systematic review · Journal of the American Academy of Orthopaedic Surgeons. Global research & reviews",
+     "This review assesses its use in selected patients undergoing foot and ankle surgery.",
+     "A systematic search of PubMed, OVID Medline, and Embase on July 20, 2025, identified studies of WALANT in…",
+     "WALANT was associated with low intraoperative pain, postoperative pain comparable to non-WALANT anesthesia, low anxiety, and improved perioperative efficiency.",
+     "WALANT may be feasible for carefully selected patients undergoing specific foot and ankle procedures."
     ],
     "slides": [
      {
-      "label": "Randomized trial",
-      "text": "Hemidiaphragmatic Paresis After Modified Superior Trunk Block versus Interscalene Brachial Plexus Block Using Liposomal Bupivacaine: A Randomized Controlled Trial."
+      "label": "Systematic review",
+      "text": "Wide-Awake Local Anesthesia No Tourniquet in Foot and Ankle Surgery: A Systematic Review of Current Evidence."
      },
      {
       "label": "Aim",
-      "text": "To compare hemidiaphragmatic paresis (HDP), diaphragmatic excursion, and postoperative analgesia after modified superior trunk block (mSTB) vs interscalene brachial plexus block (ISB) in patients undergoing arthroscopic rotator cuff repair."
+      "text": "This review assesses its use in selected patients undergoing foot and ankle surgery."
      },
      {
       "label": "Methods",
-      "text": "In this single-center randomized controlled trial, 80 patients were randomized to mSTB or ISB. Both groups received 10 mL of 0.665% liposomal bupivacaine for the assigned block and 5 mL of the same solution for a supraclavicular nerve block before general anesthesia."
+      "text": "A systematic search of PubMed, OVID Medline, and Embase on July 20, 2025, identified studies of WALANT in adult foot and ankle surgery. Twelve studies, including four randomized trials and eight observational studies, involving 540 patients were included."
      },
      {
       "label": "Results",
-      "text": "Seventy-seven patients were analyzed (mSTB, n = 39 and ISB, n = 38). At 30 min, HDP occurred in 10/39 (25.6%) patients in the mSTB group and 24/38 (63.2%) in the ISB group (relative risk, 0.41 [95% CI, 0.23-0.73], P < 0.001), an absolute risk reduction of 37.5% points."
+      "text": "WALANT was associated with low intraoperative pain, postoperative pain comparable to non-WALANT anesthesia, low anxiety, and improved perioperative efficiency. No serious WALANT-related complications were reported, although rare adverse events cannot be excluded."
      },
      {
       "label": "Conclusion",
-      "text": "With the same liposomal bupivacaine concentration and volume, mSTB reduced HDP incidence and severity and preserved greater diaphragmatic excursion than ISB at 30 min after block. Postoperative analgesic outcomes did not differ significantly between groups."
+      "text": "WALANT may be feasible for carefully selected patients undergoing specific foot and ankle procedures. Broader use requires patient and procedure selection, consideration of anxiety and vascular status, and larger comparative trials."
      },
      {
       "label": "Source",
-      "text": "Drug design, development and therapy · 12 2026\npubmed.ncbi.nlm.nih.gov/43248689"
+      "text": "Journal of the American Academy of Orthopaedic Surgeons. Global research & reviews · Dec 2026\npubmed.ncbi.nlm.nih.gov/43251093"
      }
     ],
     "viz": {
-     "level": 2,
+     "level": 1,
      "methods": {
       "studies": null,
-      "n": 80,
-      "rct": true
+      "n": 540,
+      "rct": false
      },
-     "res": {
-      "big": "25.6%"
-     },
-     "verdict": "neutral"
+     "res": {},
+     "verdict": "positive"
     }
    }
   }

@@ -1,7 +1,60 @@
 {
- "at": "2026-12-29T08:48:54.803Z",
+ "at": "2026-12-30T08:48:42.173Z",
  "field": "הרדמה",
  "items": [
+  {
+   "type": "Systematic review",
+   "journal": "Journal of the American Academy of Orthopaedic Surgeons. Global research & reviews",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Wide-Awake Local Anesthesia No Tourniquet in Foot and Ankle Surgery: A Systematic Review of Current Evidence.",
+   "summary_he": "Wide-awake local anesthesia no tourniquet (WALANT) uses lidocaine with epinephrine to enable surgery without general anesthesia or a tourniquet. A systematic search of PubMed, OVID Medline, and Embase on July 20, 2025, identified studies of WALANT in adult foot and ankle surgery. WALANT was associated with low intraoperative pain, postoperative pain comparable to non-WALANT anesthesia, low anxiety, and improved perioperative efficiency.",
+   "bottom_line_he": "WALANT may be feasible for carefully selected patients undergoing specific foot and ankle procedures.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43251093/",
+   "video": [
+    "Systematic review · Journal of the American Academy of Orthopaedic Surgeons. Global research & reviews",
+    "This review assesses its use in selected patients undergoing foot and ankle surgery.",
+    "A systematic search of PubMed, OVID Medline, and Embase on July 20, 2025, identified studies of WALANT in…",
+    "WALANT was associated with low intraoperative pain, postoperative pain comparable to non-WALANT anesthesia, low anxiety, and improved perioperative efficiency.",
+    "WALANT may be feasible for carefully selected patients undergoing specific foot and ankle procedures."
+   ],
+   "slides": [
+    {
+     "label": "Systematic review",
+     "text": "Wide-Awake Local Anesthesia No Tourniquet in Foot and Ankle Surgery: A Systematic Review of Current Evidence."
+    },
+    {
+     "label": "Aim",
+     "text": "This review assesses its use in selected patients undergoing foot and ankle surgery."
+    },
+    {
+     "label": "Methods",
+     "text": "A systematic search of PubMed, OVID Medline, and Embase on July 20, 2025, identified studies of WALANT in adult foot and ankle surgery. Twelve studies, including four randomized trials and eight observational studies, involving 540 patients were included."
+    },
+    {
+     "label": "Results",
+     "text": "WALANT was associated with low intraoperative pain, postoperative pain comparable to non-WALANT anesthesia, low anxiety, and improved perioperative efficiency. No serious WALANT-related complications were reported, although rare adverse events cannot be excluded."
+    },
+    {
+     "label": "Conclusion",
+     "text": "WALANT may be feasible for carefully selected patients undergoing specific foot and ankle procedures. Broader use requires patient and procedure selection, consideration of anxiety and vascular status, and larger comparative trials."
+    },
+    {
+     "label": "Source",
+     "text": "Journal of the American Academy of Orthopaedic Surgeons. Global research & reviews · Dec 2026\npubmed.ncbi.nlm.nih.gov/43251093"
+    }
+   ],
+   "viz": {
+    "level": 1,
+    "methods": {
+     "studies": null,
+     "n": 540,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
   {
    "type": "Randomized trial",
    "journal": "Drug design, development and therapy",
@@ -59,124 +112,119 @@
   },
   {
    "type": "Randomized trial",
-   "journal": "Acta anaesthesiologica Scandinavica",
-   "date": "Feb 2027",
+   "journal": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
+   "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Height-Based Versus Actual Body Weight-Based Selection of Laryngeal Mask Airway Size in Children Undergoing Ophthalmic Surgery: A Prospective Randomized Controlled Study.",
-   "summary_he": "Optimal laryngeal mask airway (LMA) size selection in children remains controversial. Children aged 2-7 years undergoing elective ophthalmic surgery with planned Ambu Aura-i use were randomly assigned to a height-based sizing group or a conventional weight-based sizing group. A total of 137 children were included (68 intervention, 69 control).",
-   "bottom_line_he": "A height-based LMA sizing strategy was associated with improved bronchoscopic positioning compared with conventional actual body weight-based sizing in children undergoing ophthalmic surgery.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43243771/",
+   "title_he": "Effect of Ultrasound-Guided Hematoma Block Versus Intravenous Opioids for Pain Reduction in Patients With Clavicle Fracture: A Randomized Controlled Trial.",
+   "summary_he": "Ultrasound-guided hematoma block (UGHB) has shown promising results for pain management in clavicle fractures in the emergency department (ED), but comparative evidence with intravenous opioid (IVO) therapy remains limited. This pragmatic, open-label randomized controlled trial was conducted at a Level I trauma center in North India. At 30 min, 96% of patients in the UGHB group achieved a ≥ 50% reduction in both static and dynamic pain scores, compared to 23% and 3%, respectively, in the IVO group (p < 0.001).",
+   "bottom_line_he": "UGHB may be considered an effective opioid-sparing modality to provide optimal and rapid pain relief with minimal side effects in patients with isolated clavicle fracture.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43252786/",
    "video": [
-    "Randomized trial · Acta anaesthesiologica Scandinavica",
-    "This prospective randomized controlled study compared a height-based LMA sizing strategy using a height-matched, sex-specific P50 reference weight…",
-    "Children aged 2-7 years undergoing elective ophthalmic surgery with planned Ambu Aura-i use were randomly assigned to a…",
-    "A total of 137 children were included (68 intervention, 69 control).",
-    "A height-based LMA sizing strategy was associated with improved bronchoscopic positioning compared with conventional actual body weight-based sizing in children undergoing ophthalmic…"
+    "Randomized trial · Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
+    "This study aimed to compare the analgesic efficacy of UGHB with IVO in patients with acute clavicle fractures.",
+    "This pragmatic, open-label randomized controlled trial was conducted at a Level I trauma center in North India.",
+    "At 30 min, 96% of patients in the UGHB group achieved a ≥ 50% reduction in both static and dynamic pain scores,…",
+    "UGHB may be considered an effective opioid-sparing modality to provide optimal and rapid pain relief with minimal side effects in patients with…"
    ],
    "slides": [
     {
      "label": "Randomized trial",
-     "text": "Height-Based Versus Actual Body Weight-Based Selection of Laryngeal Mask Airway Size in Children Undergoing Ophthalmic Surgery: A Prospective Randomized Controlled Study."
+     "text": "Effect of Ultrasound-Guided Hematoma Block Versus Intravenous Opioids for Pain Reduction in Patients With Clavicle Fracture: A Randomized Controlled Trial."
     },
     {
      "label": "Aim",
-     "text": "This prospective randomized controlled study compared a height-based LMA sizing strategy using a height-matched, sex-specific P50 reference weight with conventional actual body weight-based sizing in children undergoing ophthalmic surgery."
+     "text": "This study aimed to compare the analgesic efficacy of UGHB with IVO in patients with acute clavicle fractures."
     },
     {
      "label": "Methods",
-     "text": "Children aged 2-7 years undergoing elective ophthalmic surgery with planned Ambu Aura-i use were randomly assigned to a height-based sizing group or a conventional weight-based sizing group. The primary outcome was ideal bronchoscopic position (Grade 1)."
+     "text": "This pragmatic, open-label randomized controlled trial was conducted at a Level I trauma center in North India. Sixty adult patients presenting with isolated clavicle fractures and a Defense and Veterans Pain Rating Scale (DVPRS) score ≥ 7 were randomized to receive either UGHB (5 mL…"
     },
     {
      "label": "Results",
-     "text": "A total of 137 children were included (68 intervention, 69 control). The intervention group showed a higher rate of ideal bronchoscopic position than the control group (63.2% vs. 43.5%, p = 0.032)."
+     "text": "At 30 min, 96% of patients in the UGHB group achieved a ≥ 50% reduction in both static and dynamic pain scores, compared to 23% and 3%, respectively, in the IVO group (p < 0.001). Rescue analgesia was required in 43.3% of patients in the IVO group versus 3.3% in…"
     },
     {
      "label": "Conclusion",
-     "text": "A height-based LMA sizing strategy was associated with improved bronchoscopic positioning compared with conventional actual body weight-based sizing in children undergoing ophthalmic surgery. Improvement in routine ventilation or airway morbidity was not demonstrated."
+     "text": "UGHB may be considered an effective opioid-sparing modality to provide optimal and rapid pain relief with minimal side effects in patients with isolated clavicle fracture. However, large-scale multicentric trials are needed to establish its safety profile and incorporation into routine multimodal analgesic strategies in the…"
     },
     {
      "label": "Source",
-     "text": "Acta anaesthesiologica Scandinavica · Feb 2027\npubmed.ncbi.nlm.nih.gov/43243771"
+     "text": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43252786"
     }
    ],
    "viz": {
     "level": 2,
     "methods": {
      "studies": null,
-     "n": 137,
-     "rct": true
+     "n": null,
+     "rct": true,
+     "arms": [
+      "Ultrasound-Guided Hematoma Block",
+      "Intravenous Opioids"
+     ]
     },
     "res": {
      "bars": [
-      63.2,
-      43.5
-     ],
-     "effect": {
-      "kind": "OR",
-      "est": 2.24,
-      "lo": 1.13,
-      "hi": 4.47
-     }
+      23,
+      3
+     ]
     },
     "verdict": "positive"
    }
   },
   {
    "type": "Original study",
-   "journal": "The Journal of international medical research",
-   "date": "Dec 2026",
+   "journal": "Annals of medicine",
+   "date": "Dec 2027",
    "title_en": "",
-   "title_he": "The Imran Technique: A prospective quasi-experimental clinical trial of an alternative positioning method for spinal anaesthesia and lumbar puncture.",
-   "summary_he": "ObjectiveOptimal patient positioning facilitates successful spinal anaesthesia and lumbar puncture. This study evaluated a novel ergonomic positioning method, the Imran Technique, designed for resource-constrained settings compared with the conventional sitting position.MethodsA prospective, non-randomised, quasi-experimental study was conducted in the intensive care unit, Department of Anaesthesiology, POF Hospital, Wah Cantt, Pakistan. Patients were recruited from 5 to 19 March 2026.",
-   "bottom_line_he": "Because allocation was non-randomised and operator experience was imbalanced between groups, these findings should be interpreted cautiously and require confirmation in randomised, operator-balanced studies.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43244858/",
+   "title_he": "Role ambiguity and perceived professional benefits profiles among anaesthesia nurses: a latent profile analysis.",
+   "summary_he": "Anaesthesia nurses face persistent occupational stressors including role ambiguity, blurred interprofessional boundaries, and high‑stakes decision‑making demands. A multicentre cross‑sectional survey was conducted among 372 anaesthesia nurses from 41 tertiary hospitals across 10 provinces in China between September and December 2025. Three distinct profiles were identified: the low role ambiguity-high perceived professional benefits profile (45.2%), the moderate profile (40.3%), and the high role ambiguity-low perceived professional benefits profile (14.5%).",
+   "bottom_line_he": "This study revealed significant heterogeneity in the co-occurrence of role ambiguity and perceived professional benefits among anaesthesia nurses, extending prior variable-centred research by delineating distinct profiles based on these two indicators.The findings highlight night-shift frequency as a potentially modifiable organizational…",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43253541/",
    "video": [
-    "Original study · The Journal of international medical research",
-    "ObjectiveOptimal patient positioning facilitates successful spinal anaesthesia and lumbar puncture.",
-    "This study evaluated a novel ergonomic positioning method, the Imran Technique, designed for resource-constrained settings compared with the…",
-    "Patients were recruited from 5 to 19 March 2026.",
-    "Because allocation was non-randomised and operator experience was imbalanced between groups, these findings should be interpreted cautiously and require confirmation in randomised,…"
+    "Original study · Annals of medicine",
+    "This study aimed to identify distinct profiles of anaesthesia nurses based on role ambiguity and perceived professional benefits,…",
+    "A multicentre cross‑sectional survey was conducted among 372 anaesthesia nurses from 41 tertiary hospitals across 10 provinces in…",
+    "Three distinct profiles were identified: the low role ambiguity-high perceived professional benefits profile (45.2%), the moderate profile (40.3%), and the high role…",
+    "This study revealed significant heterogeneity in the co-occurrence of role ambiguity and perceived professional benefits among anaesthesia nurses, extending prior variable-centred research…"
    ],
    "slides": [
     {
      "label": "Original study",
-     "text": "The Imran Technique: A prospective quasi-experimental clinical trial of an alternative positioning method for spinal anaesthesia and lumbar puncture."
+     "text": "Role ambiguity and perceived professional benefits profiles among anaesthesia nurses: a latent profile analysis."
     },
     {
      "label": "Aim",
-     "text": "ObjectiveOptimal patient positioning facilitates successful spinal anaesthesia and lumbar puncture."
+     "text": "This study aimed to identify distinct profiles of anaesthesia nurses based on role ambiguity and perceived professional benefits, to examine their sociodemographic and occupational correlates, and to validate the profiles against moral sensitivity as an external criterion."
     },
     {
      "label": "Methods",
-     "text": "This study evaluated a novel ergonomic positioning method, the Imran Technique, designed for resource-constrained settings compared with the conventional sitting position.MethodsA prospective, non-randomised, quasi-experimental study was conducted in the intensive care unit, Department of Anaesthesiology, POF Hospital, Wah Cantt, Pakistan. Secondary outcomes included total procedural…"
+     "text": "A multicentre cross‑sectional survey was conducted among 372 anaesthesia nurses from 41 tertiary hospitals across 10 provinces in China between September and December 2025. Latent profile analysis (LPA) was performed using the total scores of role ambiguity and perceived professional benefits as profile indicators."
     },
     {
      "label": "Results",
-     "text": "Patients were recruited from 5 to 19 March 2026. A total of 200 adult intensive care unit patients undergoing spinal anaesthesia or lumbar puncture were consecutively allocated to the conventional sitting-position group (n = 100) or Imran Technique group (n = 100)."
+     "text": "Three distinct profiles were identified: the low role ambiguity-high perceived professional benefits profile (45.2%), the moderate profile (40.3%), and the high role ambiguity-low perceived professional benefits profile (14.5%). The three profiles exhibited significant differences in moral sensitivity (F = 10.766, p 4 shifts per month: nurses without night shifts were…"
     },
     {
      "label": "Conclusion",
-     "text": "Because allocation was non-randomised and operator experience was imbalanced between groups, these findings should be interpreted cautiously and require confirmation in randomised, operator-balanced studies."
+     "text": "This study revealed significant heterogeneity in the co-occurrence of role ambiguity and perceived professional benefits among anaesthesia nurses, extending prior variable-centred research by delineating distinct profiles based on these two indicators.The findings highlight night-shift frequency as a potentially modifiable organizational factor and provide empirical evidence…"
     },
     {
      "label": "Source",
-     "text": "The Journal of international medical research · Dec 2026\npubmed.ncbi.nlm.nih.gov/43244858"
+     "text": "Annals of medicine · Dec 2027\npubmed.ncbi.nlm.nih.gov/43253541"
     }
    ],
    "viz": {
-    "level": 3,
+    "level": 4,
     "methods": {
      "studies": null,
-     "n": 100,
+     "n": null,
      "rct": false
     },
     "res": {
-     "bars": [
-      86,
-      50
-     ]
+     "big": "45.2%"
     },
-    "verdict": "caution"
+    "verdict": "positive"
    }
   },
   {
@@ -292,39 +340,44 @@
   },
   {
    "type": "Review",
-   "journal": "Frontiers in medicine",
-   "date": "12 2026",
+   "journal": "Journal of cardiothoracic and vascular anesthesia",
+   "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Ultrasound-guided scalp nerve block for craniotomy: technical advances and perioperative outcomes.",
-   "summary_he": "Anaesthetic management for craniotomy requires effective analgesia and haemodynamic stability while allowing timely emergence for neurological assessment. Current evidence supports improved early postoperative analgesia and attenuation of haemodynamic responses to skull pin fixation and scalp incision.",
-   "bottom_line_he": "Scalp nerve block should be tailored to the surgical field and incorporated into multimodal analgesia, with attention to cumulative local anaesthetic exposure and concomitant sedation.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43249952/",
+   "title_he": "Intraoperative Anesthetic Management and Hemodynamic Monitoring for the Personalized External Aortic Root Support (PEARS) Procedure: A Scoping Review.",
+   "summary_he": "The Personalized External Aortic Root Support (PEARS) procedure is a typically off-pump, valve-preserving surgical technique to stabilize the aortic root in selected patients with aortopathy that requires sustained severe hypotension. A MEDLINE, Embase, Web of Science, and Scopus search was performed from database inception to April 2026. Five publications reported systolic (50-70 mmHg) and 2 mean arterial pressure targets (40-60 mmHg).",
+   "bottom_line_he": "This profound lack of evidence restricts comments on best strategies and patient safety that need to be addressed in future prospective trials.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43251359/",
    "video": [
-    "Review · Frontiers in medicine",
-    "Anaesthetic management for craniotomy requires effective analgesia and haemodynamic stability while allowing timely emergence for neurological assessment.",
-    "Current evidence supports improved early postoperative analgesia and attenuation of haemodynamic responses to skull pin fixation and scalp incision.",
-    "Scalp nerve block should be tailored to the surgical field and incorporated into multimodal analgesia, with attention to cumulative local anaesthetic exposure…"
+    "Review · Journal of cardiothoracic and vascular anesthesia",
+    "This scoping review aimed to map reported anesthetic management strategies, hemodynamic targets, monitoring modalities, and perioperative outcomes in…",
+    "A MEDLINE, Embase, Web of Science, and Scopus search was performed from database inception to April 2026.",
+    "Five publications reported systolic (50-70 mmHg) and 2 mean arterial pressure targets (40-60 mmHg).",
+    "This profound lack of evidence restricts comments on best strategies and patient safety that need to be addressed in future prospective trials."
    ],
    "slides": [
     {
      "label": "Review",
-     "text": "Ultrasound-guided scalp nerve block for craniotomy: technical advances and perioperative outcomes."
+     "text": "Intraoperative Anesthetic Management and Hemodynamic Monitoring for the Personalized External Aortic Root Support (PEARS) Procedure: A Scoping Review."
     },
     {
      "label": "Aim",
-     "text": "Anaesthetic management for craniotomy requires effective analgesia and haemodynamic stability while allowing timely emergence for neurological assessment."
+     "text": "This scoping review aimed to map reported anesthetic management strategies, hemodynamic targets, monitoring modalities, and perioperative outcomes in patients undergoing isolated PEARS implantation."
+    },
+    {
+     "label": "Methods",
+     "text": "A MEDLINE, Embase, Web of Science, and Scopus search was performed from database inception to April 2026. Ten of 359 identified records met the inclusion criteria."
     },
     {
      "label": "Results",
-     "text": "Current evidence supports improved early postoperative analgesia and attenuation of haemodynamic responses to skull pin fixation and scalp incision. Opioid requirements may also be reduced, although the magnitude and duration of benefit vary with surgical approach, block timing, drug regimen, and background analgesia."
+     "text": "Five publications reported systolic (50-70 mmHg) and 2 mean arterial pressure targets (40-60 mmHg). Transesophageal echocardiography, 12-lead electroencephalography, transcranial Doppler, and cerebral oximetry were variably used or recommended."
     },
     {
      "label": "Conclusion",
-     "text": "Scalp nerve block should be tailored to the surgical field and incorporated into multimodal analgesia, with attention to cumulative local anaesthetic exposure and concomitant sedation. Future research should establish whether ultrasound guidance improves clinical outcomes and evaluate longer-term pain, patient-reported recovery, and safety."
+     "text": "This profound lack of evidence restricts comments on best strategies and patient safety that need to be addressed in future prospective trials."
     },
     {
      "label": "Source",
-     "text": "Frontiers in medicine · 12 2026\npubmed.ncbi.nlm.nih.gov/43249952"
+     "text": "Journal of cardiothoracic and vascular anesthesia · Dec 2026\npubmed.ncbi.nlm.nih.gov/43251359"
     }
    ],
    "viz": {
@@ -384,59 +437,6 @@
     },
     "res": {},
     "verdict": "caution"
-   }
-  },
-  {
-   "type": "Original study",
-   "journal": "Journal of medical primatology",
-   "date": "Feb 2027",
-   "title_en": "",
-   "title_he": "Evaluation of a Ketamine-Medetomidine Anesthetic Induction Protocol With Isoflurane Maintenance in Yucatán Black Howler Monkeys (Alouatta pigra) in Professional Care.",
-   "summary_he": "Of the Neotropical Primates, the howler monkeys (Alouatta spp.), with over 20 species and subspecies, are the genus with the broadest geographical distribution range throughout the Americas. Parameters monitored included induction and recovery times as well as basic physiologic parameters, CBC, routine chemistries, and clotting times. This study leveraged the opportunity to examine 13 Yucatan howler monkeys (Alouatta pigra) in professional care for routine physical exams by implementing a standardized ketamine and medetomidine induction anesthetic protocol subsequently maintained with isoflurane (KM-I).",
-   "bottom_line_he": "The use of the KM-I anesthetic protocol in Yucatán black howler monkeys was effective in providing a swift induction and stable anesthetic plane for the duration of these diagnostic studies.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43244083/",
-   "video": [
-    "Original study · Journal of medical primatology",
-    "This study leveraged the opportunity to examine 13 Yucatan howler monkeys (Alouatta pigra) in professional care for routine…",
-    "Parameters monitored included induction and recovery times as well as basic physiologic parameters, CBC, routine chemistries, and clotting…",
-    "This study leveraged the opportunity to examine 13 Yucatan howler monkeys (Alouatta pigra) in professional care for routine physical exams by implementing…",
-    "The use of the KM-I anesthetic protocol in Yucatán black howler monkeys was effective in providing a swift induction and stable anesthetic…"
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Evaluation of a Ketamine-Medetomidine Anesthetic Induction Protocol With Isoflurane Maintenance in Yucatán Black Howler Monkeys (Alouatta pigra) in Professional Care."
-    },
-    {
-     "label": "Aim",
-     "text": "This study leveraged the opportunity to examine 13 Yucatan howler monkeys (Alouatta pigra) in professional care for routine physical exams by implementing a standardized ketamine and medetomidine induction anesthetic protocol subsequently maintained with isoflurane (KM-I)."
-    },
-    {
-     "label": "Methods",
-     "text": "Parameters monitored included induction and recovery times as well as basic physiologic parameters, CBC, routine chemistries, and clotting times."
-    },
-    {
-     "label": "Results",
-     "text": "Howler monkeys are threatened by anthropogenic challenges, and individuals managed under professional care can be an excellent source of baseline clinical data for the species. For both in situ and ex-situ projects requiring anesthesia, safe anesthetic protocols and physiological monitoring are an essential part of all comprehensive clinical health assessments."
-    },
-    {
-     "label": "Conclusion",
-     "text": "The use of the KM-I anesthetic protocol in Yucatán black howler monkeys was effective in providing a swift induction and stable anesthetic plane for the duration of these diagnostic studies."
-    },
-    {
-     "label": "Source",
-     "text": "Journal of medical primatology · Feb 2027\npubmed.ncbi.nlm.nih.gov/43244083"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
    }
   }
  ]
