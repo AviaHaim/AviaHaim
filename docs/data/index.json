@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T08:48:42.173Z",
+ "at": "2026-12-31T08:47:12.395Z",
  "fields": [
   {
    "id": "anesthesia",
@@ -7,54 +7,61 @@
    "count": 8,
    "top": {
     "type": "Systematic review",
-    "journal": "Journal of the American Academy of Orthopaedic Surgeons. Global research & reviews",
-    "date": "Dec 2026",
+    "journal": "Frontiers in oncology",
+    "date": "12 2026",
     "title_en": "",
-    "title_he": "Wide-Awake Local Anesthesia No Tourniquet in Foot and Ankle Surgery: A Systematic Review of Current Evidence.",
-    "summary_he": "Wide-awake local anesthesia no tourniquet (WALANT) uses lidocaine with epinephrine to enable surgery without general anesthesia or a tourniquet. A systematic search of PubMed, OVID Medline, and Embase on July 20, 2025, identified studies of WALANT in adult foot and ankle surgery. WALANT was associated with low intraoperative pain, postoperative pain comparable to non-WALANT anesthesia, low anxiety, and improved perioperative efficiency.",
-    "bottom_line_he": "WALANT may be feasible for carefully selected patients undergoing specific foot and ankle procedures.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43251093/",
+    "title_he": "Perioperative transcutaneous electrical acupoint stimulation enhances gastrointestinal motility, immune function, and attenuates inflammation in laparoscopic colorectal cancer surgery: a meta-analysis.",
+    "summary_he": "Laparoscopic surgery for colorectal cancer (CRC) induces physiological stress impacting recovery. We searched PubMed, EMBASE, Cochrane CENTRAL, Web of Science, CNKI, and Wanfang databases (inception-November 2024) for randomized controlled trials (RCTs) comparing perioperative TEAS to sham/blank control in laparoscopic CRC resection patients. TEAS significantly elevated postoperative MTL (WMD = 25.39, 95% CI: 14.28 to 36.50, P<0.001) and GAS (WMD = 7.67, 95% CI: 5.04 to 10.31, P<0.001), but not CCK (WMD = 0.52, 95% CI: -3.64 to 4.69, P = 0.807).",
+    "bottom_line_he": "This meta-analysis followed PRISMA guidelines and was registered in PROSPERO (CRD420261474218). identifier CRD420261474218.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255510/",
     "video": [
-     "Systematic review · Journal of the American Academy of Orthopaedic Surgeons. Global research & reviews",
-     "This review assesses its use in selected patients undergoing foot and ankle surgery.",
-     "A systematic search of PubMed, OVID Medline, and Embase on July 20, 2025, identified studies of WALANT in…",
-     "WALANT was associated with low intraoperative pain, postoperative pain comparable to non-WALANT anesthesia, low anxiety, and improved perioperative efficiency.",
-     "WALANT may be feasible for carefully selected patients undergoing specific foot and ankle procedures."
+     "Systematic review · Frontiers in oncology",
+     "This meta-analysis followed PRISMA/Cochrane guidelines.",
+     "We searched PubMed, EMBASE, Cochrane CENTRAL, Web of Science, CNKI, and Wanfang databases (inception-November 2024) for randomized controlled…",
+     "TEAS significantly elevated postoperative MTL (WMD = 25.39, 95% CI: 14.28 to 36.50, P<0.001) and GAS (WMD = 7.67, 95% CI: 5.04…",
+     "This meta-analysis followed PRISMA guidelines and was registered in PROSPERO (CRD420261474218). identifier CRD420261474218."
     ],
     "slides": [
      {
       "label": "Systematic review",
-      "text": "Wide-Awake Local Anesthesia No Tourniquet in Foot and Ankle Surgery: A Systematic Review of Current Evidence."
+      "text": "Perioperative transcutaneous electrical acupoint stimulation enhances gastrointestinal motility, immune function, and attenuates inflammation in laparoscopic colorectal cancer surgery: a meta-analysis."
      },
      {
       "label": "Aim",
-      "text": "This review assesses its use in selected patients undergoing foot and ankle surgery."
+      "text": "This meta-analysis followed PRISMA/Cochrane guidelines."
      },
      {
       "label": "Methods",
-      "text": "A systematic search of PubMed, OVID Medline, and Embase on July 20, 2025, identified studies of WALANT in adult foot and ankle surgery. Twelve studies, including four randomized trials and eight observational studies, involving 540 patients were included."
+      "text": "We searched PubMed, EMBASE, Cochrane CENTRAL, Web of Science, CNKI, and Wanfang databases (inception-November 2024) for randomized controlled trials (RCTs) comparing perioperative TEAS to sham/blank control in laparoscopic CRC resection patients. Outcomes included gastrointestinal hormones (motilin (MTL), gastrin (GAS), cholecystokinin (CCK)), immune markers (CD3+, CD4+,…"
      },
      {
       "label": "Results",
-      "text": "WALANT was associated with low intraoperative pain, postoperative pain comparable to non-WALANT anesthesia, low anxiety, and improved perioperative efficiency. No serious WALANT-related complications were reported, although rare adverse events cannot be excluded."
+      "text": "TEAS significantly elevated postoperative MTL (WMD = 25.39, 95% CI: 14.28 to 36.50, P<0.001) and GAS (WMD = 7.67, 95% CI: 5.04 to 10.31, P<0.001), but not CCK (WMD = 0.52, 95% CI: -3.64 to 4.69, P = 0.807). TEAS increased CD3+ (WMD = 5.52, 95% CI: 4.32 to 6.73,…"
      },
      {
       "label": "Conclusion",
-      "text": "WALANT may be feasible for carefully selected patients undergoing specific foot and ankle procedures. Broader use requires patient and procedure selection, consideration of anxiety and vascular status, and larger comparative trials."
+      "text": "This meta-analysis followed PRISMA guidelines and was registered in PROSPERO (CRD420261474218). identifier CRD420261474218."
      },
      {
       "label": "Source",
-      "text": "Journal of the American Academy of Orthopaedic Surgeons. Global research & reviews · Dec 2026\npubmed.ncbi.nlm.nih.gov/43251093"
+      "text": "Frontiers in oncology · 12 2026\npubmed.ncbi.nlm.nih.gov/43255510"
      }
     ],
     "viz": {
      "level": 1,
      "methods": {
       "studies": null,
-      "n": 540,
+      "n": 938,
       "rct": false
      },
-     "res": {},
+     "res": {
+      "effect": {
+       "kind": "WMD",
+       "est": 25.39,
+       "lo": 14.28,
+       "hi": 36.5
+      }
+     },
      "verdict": "positive"
     }
    }

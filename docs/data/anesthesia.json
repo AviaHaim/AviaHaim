@@ -1,57 +1,64 @@
 {
- "at": "2026-12-30T08:48:42.173Z",
+ "at": "2026-12-31T08:47:12.395Z",
  "field": "הרדמה",
  "items": [
   {
    "type": "Systematic review",
-   "journal": "Journal of the American Academy of Orthopaedic Surgeons. Global research & reviews",
-   "date": "Dec 2026",
+   "journal": "Frontiers in oncology",
+   "date": "12 2026",
    "title_en": "",
-   "title_he": "Wide-Awake Local Anesthesia No Tourniquet in Foot and Ankle Surgery: A Systematic Review of Current Evidence.",
-   "summary_he": "Wide-awake local anesthesia no tourniquet (WALANT) uses lidocaine with epinephrine to enable surgery without general anesthesia or a tourniquet. A systematic search of PubMed, OVID Medline, and Embase on July 20, 2025, identified studies of WALANT in adult foot and ankle surgery. WALANT was associated with low intraoperative pain, postoperative pain comparable to non-WALANT anesthesia, low anxiety, and improved perioperative efficiency.",
-   "bottom_line_he": "WALANT may be feasible for carefully selected patients undergoing specific foot and ankle procedures.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43251093/",
+   "title_he": "Perioperative transcutaneous electrical acupoint stimulation enhances gastrointestinal motility, immune function, and attenuates inflammation in laparoscopic colorectal cancer surgery: a meta-analysis.",
+   "summary_he": "Laparoscopic surgery for colorectal cancer (CRC) induces physiological stress impacting recovery. We searched PubMed, EMBASE, Cochrane CENTRAL, Web of Science, CNKI, and Wanfang databases (inception-November 2024) for randomized controlled trials (RCTs) comparing perioperative TEAS to sham/blank control in laparoscopic CRC resection patients. TEAS significantly elevated postoperative MTL (WMD = 25.39, 95% CI: 14.28 to 36.50, P<0.001) and GAS (WMD = 7.67, 95% CI: 5.04 to 10.31, P<0.001), but not CCK (WMD = 0.52, 95% CI: -3.64 to 4.69, P = 0.807).",
+   "bottom_line_he": "This meta-analysis followed PRISMA guidelines and was registered in PROSPERO (CRD420261474218). identifier CRD420261474218.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43255510/",
    "video": [
-    "Systematic review · Journal of the American Academy of Orthopaedic Surgeons. Global research & reviews",
-    "This review assesses its use in selected patients undergoing foot and ankle surgery.",
-    "A systematic search of PubMed, OVID Medline, and Embase on July 20, 2025, identified studies of WALANT in…",
-    "WALANT was associated with low intraoperative pain, postoperative pain comparable to non-WALANT anesthesia, low anxiety, and improved perioperative efficiency.",
-    "WALANT may be feasible for carefully selected patients undergoing specific foot and ankle procedures."
+    "Systematic review · Frontiers in oncology",
+    "This meta-analysis followed PRISMA/Cochrane guidelines.",
+    "We searched PubMed, EMBASE, Cochrane CENTRAL, Web of Science, CNKI, and Wanfang databases (inception-November 2024) for randomized controlled…",
+    "TEAS significantly elevated postoperative MTL (WMD = 25.39, 95% CI: 14.28 to 36.50, P<0.001) and GAS (WMD = 7.67, 95% CI: 5.04…",
+    "This meta-analysis followed PRISMA guidelines and was registered in PROSPERO (CRD420261474218). identifier CRD420261474218."
    ],
    "slides": [
     {
      "label": "Systematic review",
-     "text": "Wide-Awake Local Anesthesia No Tourniquet in Foot and Ankle Surgery: A Systematic Review of Current Evidence."
+     "text": "Perioperative transcutaneous electrical acupoint stimulation enhances gastrointestinal motility, immune function, and attenuates inflammation in laparoscopic colorectal cancer surgery: a meta-analysis."
     },
     {
      "label": "Aim",
-     "text": "This review assesses its use in selected patients undergoing foot and ankle surgery."
+     "text": "This meta-analysis followed PRISMA/Cochrane guidelines."
     },
     {
      "label": "Methods",
-     "text": "A systematic search of PubMed, OVID Medline, and Embase on July 20, 2025, identified studies of WALANT in adult foot and ankle surgery. Twelve studies, including four randomized trials and eight observational studies, involving 540 patients were included."
+     "text": "We searched PubMed, EMBASE, Cochrane CENTRAL, Web of Science, CNKI, and Wanfang databases (inception-November 2024) for randomized controlled trials (RCTs) comparing perioperative TEAS to sham/blank control in laparoscopic CRC resection patients. Outcomes included gastrointestinal hormones (motilin (MTL), gastrin (GAS), cholecystokinin (CCK)), immune markers (CD3+, CD4+,…"
     },
     {
      "label": "Results",
-     "text": "WALANT was associated with low intraoperative pain, postoperative pain comparable to non-WALANT anesthesia, low anxiety, and improved perioperative efficiency. No serious WALANT-related complications were reported, although rare adverse events cannot be excluded."
+     "text": "TEAS significantly elevated postoperative MTL (WMD = 25.39, 95% CI: 14.28 to 36.50, P<0.001) and GAS (WMD = 7.67, 95% CI: 5.04 to 10.31, P<0.001), but not CCK (WMD = 0.52, 95% CI: -3.64 to 4.69, P = 0.807). TEAS increased CD3+ (WMD = 5.52, 95% CI: 4.32 to 6.73,…"
     },
     {
      "label": "Conclusion",
-     "text": "WALANT may be feasible for carefully selected patients undergoing specific foot and ankle procedures. Broader use requires patient and procedure selection, consideration of anxiety and vascular status, and larger comparative trials."
+     "text": "This meta-analysis followed PRISMA guidelines and was registered in PROSPERO (CRD420261474218). identifier CRD420261474218."
     },
     {
      "label": "Source",
-     "text": "Journal of the American Academy of Orthopaedic Surgeons. Global research & reviews · Dec 2026\npubmed.ncbi.nlm.nih.gov/43251093"
+     "text": "Frontiers in oncology · 12 2026\npubmed.ncbi.nlm.nih.gov/43255510"
     }
    ],
    "viz": {
     "level": 1,
     "methods": {
      "studies": null,
-     "n": 540,
+     "n": 938,
      "rct": false
     },
-    "res": {},
+    "res": {
+     "effect": {
+      "kind": "WMD",
+      "est": 25.39,
+      "lo": 14.28,
+      "hi": 36.5
+     }
+    },
     "verdict": "positive"
    }
   },
@@ -111,68 +118,6 @@
    }
   },
   {
-   "type": "Randomized trial",
-   "journal": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Effect of Ultrasound-Guided Hematoma Block Versus Intravenous Opioids for Pain Reduction in Patients With Clavicle Fracture: A Randomized Controlled Trial.",
-   "summary_he": "Ultrasound-guided hematoma block (UGHB) has shown promising results for pain management in clavicle fractures in the emergency department (ED), but comparative evidence with intravenous opioid (IVO) therapy remains limited. This pragmatic, open-label randomized controlled trial was conducted at a Level I trauma center in North India. At 30 min, 96% of patients in the UGHB group achieved a ≥ 50% reduction in both static and dynamic pain scores, compared to 23% and 3%, respectively, in the IVO group (p < 0.001).",
-   "bottom_line_he": "UGHB may be considered an effective opioid-sparing modality to provide optimal and rapid pain relief with minimal side effects in patients with isolated clavicle fracture.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252786/",
-   "video": [
-    "Randomized trial · Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
-    "This study aimed to compare the analgesic efficacy of UGHB with IVO in patients with acute clavicle fractures.",
-    "This pragmatic, open-label randomized controlled trial was conducted at a Level I trauma center in North India.",
-    "At 30 min, 96% of patients in the UGHB group achieved a ≥ 50% reduction in both static and dynamic pain scores,…",
-    "UGHB may be considered an effective opioid-sparing modality to provide optimal and rapid pain relief with minimal side effects in patients with…"
-   ],
-   "slides": [
-    {
-     "label": "Randomized trial",
-     "text": "Effect of Ultrasound-Guided Hematoma Block Versus Intravenous Opioids for Pain Reduction in Patients With Clavicle Fracture: A Randomized Controlled Trial."
-    },
-    {
-     "label": "Aim",
-     "text": "This study aimed to compare the analgesic efficacy of UGHB with IVO in patients with acute clavicle fractures."
-    },
-    {
-     "label": "Methods",
-     "text": "This pragmatic, open-label randomized controlled trial was conducted at a Level I trauma center in North India. Sixty adult patients presenting with isolated clavicle fractures and a Defense and Veterans Pain Rating Scale (DVPRS) score ≥ 7 were randomized to receive either UGHB (5 mL…"
-    },
-    {
-     "label": "Results",
-     "text": "At 30 min, 96% of patients in the UGHB group achieved a ≥ 50% reduction in both static and dynamic pain scores, compared to 23% and 3%, respectively, in the IVO group (p < 0.001). Rescue analgesia was required in 43.3% of patients in the IVO group versus 3.3% in…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "UGHB may be considered an effective opioid-sparing modality to provide optimal and rapid pain relief with minimal side effects in patients with isolated clavicle fracture. However, large-scale multicentric trials are needed to establish its safety profile and incorporation into routine multimodal analgesic strategies in the…"
-    },
-    {
-     "label": "Source",
-     "text": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43252786"
-    }
-   ],
-   "viz": {
-    "level": 2,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": true,
-     "arms": [
-      "Ultrasound-Guided Hematoma Block",
-      "Intravenous Opioids"
-     ]
-    },
-    "res": {
-     "bars": [
-      23,
-      3
-     ]
-    },
-    "verdict": "positive"
-   }
-  },
-  {
    "type": "Original study",
    "journal": "Annals of medicine",
    "date": "Dec 2027",
@@ -224,117 +169,6 @@
     "res": {
      "big": "45.2%"
     },
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Original study",
-   "journal": "Frontiers in medicine",
-   "date": "12 2026",
-   "title_en": "",
-   "title_he": "Efficacy and safety of supraglottic oxygen therapy during flexible bronchoscopy under general anesthesia with spontaneous breathing: a prospective, randomized, controlled clinical trial.",
-   "summary_he": "This study evaluates the effectiveness and safety of supraglottic oxygen (SO) therapy versus conventional nasal oxygen during flexible bronchoscopy (FB) with spontaneous breathing under general anesthesia. In this prospective, randomized trial, 57 patients were randomly allocated to two groups: the supraglottic oxygen (SO) group and the nasal oxygen tube (NO) group, both receiving oxygen at 6 L/min. Compared with the NO group, the incidence of oxygen desaturation was significantly lower in the SO group (11/28 [39%] vs. 1/29 [3%]; relative risk 0.09, 95% CI 0.01-0.48; P < 0.001), and the incidence of subclinical respiratory depression was lower (46% vs. 21%, P =…",
-   "bottom_line_he": "In American Society of Anesthesiologists (ASA) class I-III patients undergoing FB under general anesthesia with preserved spontaneous breathing, SO therapy at 6 L/min was associated with a lower incidence of oxygen desaturation during the procedure than conventional nasal oxygen at…",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43247334/",
-   "video": [
-    "Original study · Frontiers in medicine",
-    "This study evaluates the effectiveness and safety of supraglottic oxygen (SO) therapy versus conventional nasal oxygen during flexible…",
-    "In this prospective, randomized trial, 57 patients were randomly allocated to two groups: the supraglottic oxygen (SO) group…",
-    "Compared with the NO group, the incidence of oxygen desaturation was significantly lower in the SO group (11/28 [39%] vs. 1/29 [3%];…",
-    "In American Society of Anesthesiologists (ASA) class I-III patients undergoing FB under general anesthesia with preserved spontaneous breathing, SO therapy at 6…"
-   ],
-   "slides": [
-    {
-     "label": "Original study",
-     "text": "Efficacy and safety of supraglottic oxygen therapy during flexible bronchoscopy under general anesthesia with spontaneous breathing: a prospective, randomized, controlled clinical trial."
-    },
-    {
-     "label": "Aim",
-     "text": "This study evaluates the effectiveness and safety of supraglottic oxygen (SO) therapy versus conventional nasal oxygen during flexible bronchoscopy (FB) with spontaneous breathing under general anesthesia."
-    },
-    {
-     "label": "Methods",
-     "text": "In this prospective, randomized trial, 57 patients were randomly allocated to two groups: the supraglottic oxygen (SO) group and the nasal oxygen tube (NO) group, both receiving oxygen at 6 L/min. The primary outcome was the incidence of oxygen desaturation (75% ≤ SpO2 < 90%…"
-    },
-    {
-     "label": "Results",
-     "text": "Compared with the NO group, the incidence of oxygen desaturation was significantly lower in the SO group (11/28 [39%] vs. 1/29 [3%]; relative risk 0.09, 95% CI 0.01-0.48; P < 0.001), and the incidence of subclinical respiratory depression was lower (46% vs. 21%, P = 0.039). The number of patients…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "In American Society of Anesthesiologists (ASA) class I-III patients undergoing FB under general anesthesia with preserved spontaneous breathing, SO therapy at 6 L/min was associated with a lower incidence of oxygen desaturation during the procedure than conventional nasal oxygen at the same flow rate."
-    },
-    {
-     "label": "Source",
-     "text": "Frontiers in medicine · 12 2026\npubmed.ncbi.nlm.nih.gov/43247334"
-    }
-   ],
-   "viz": {
-    "level": 3,
-    "methods": {
-     "studies": null,
-     "n": 57,
-     "rct": false
-    },
-    "res": {
-     "bars": [
-      46,
-      21
-     ]
-    },
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Review",
-   "journal": "Frontiers in medicine",
-   "date": "12 2026",
-   "title_en": "",
-   "title_he": "The integration of artificial intelligence into anesthetic decision-making: a narrative review.",
-   "summary_he": "Artificial intelligence (AI) is progressively influencing anesthetic decision-making across the perioperative continuum. Evidence was identified through targeted PubMed searches (final search 15 October 2026), prioritizing randomized trials, validation studies, and systematic reviews; 100 references were selected for detailed discussion. Evidence was identified through targeted PubMed searches (final search 15 October 2026), prioritizing randomized trials, validation studies, and systematic reviews; 100 references were selected for detailed discussion.",
-   "bottom_line_he": "AI is best understood not as a replacement for anesthesiologists but as an augmenting layer of cognitive and technical support.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43247865/",
-   "video": [
-    "Review · Frontiers in medicine",
-    "This narrative review synthesizes current evidence on the integration of AI-operationally defined as machine learning, deep learning, computer…",
-    "Evidence was identified through targeted PubMed searches (final search 15 October 2026), prioritizing randomized trials, validation studies, and…",
-    "Evidence was identified through targeted PubMed searches (final search 15 October 2026), prioritizing randomized trials, validation studies, and systematic reviews; 100 references…",
-    "AI is best understood not as a replacement for anesthesiologists but as an augmenting layer of cognitive and technical support."
-   ],
-   "slides": [
-    {
-     "label": "Review",
-     "text": "The integration of artificial intelligence into anesthetic decision-making: a narrative review."
-    },
-    {
-     "label": "Aim",
-     "text": "This narrative review synthesizes current evidence on the integration of AI-operationally defined as machine learning, deep learning, computer vision, and natural-language systems that learn from data-into anesthesia practice, alongside related enabling technologies such as classical closed-loop control and proprietary monitoring…"
-    },
-    {
-     "label": "Methods",
-     "text": "Evidence was identified through targeted PubMed searches (final search 15 October 2026), prioritizing randomized trials, validation studies, and systematic reviews; 100 references were selected for detailed discussion. Preoperatively, machine-learning models show higher discrimination than traditional risk scores in development and retrospective validation cohorts, computer-vision systems…"
-    },
-    {
-     "label": "Results",
-     "text": "This narrative review synthesizes current evidence on the integration of AI-operationally defined as machine learning, deep learning, computer vision, and natural-language systems that learn from data-into anesthesia practice, alongside related enabling technologies such as classical closed-loop control and proprietary monitoring indices. Evidence was identified through targeted PubMed searches (final search…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "AI is best understood not as a replacement for anesthesiologists but as an augmenting layer of cognitive and technical support."
-    },
-    {
-     "label": "Source",
-     "text": "Frontiers in medicine · 12 2026\npubmed.ncbi.nlm.nih.gov/43247865"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
     "verdict": "positive"
    }
   },
@@ -437,6 +271,155 @@
     },
     "res": {},
     "verdict": "caution"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "BMJ case reports",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Dreaming under anaesthesia: from induction to recall.",
+   "summary_he": "Intraoperative dreaming occurs. Patients may recall vivid, pleasant dreams on emergence from general anaesthesia (GA), although the phenomenon remains incompletely understood.We report the case of a middle-aged farmer who underwent surgical debridement for severe necrotising fasciitis under multimodal GA.",
+   "bottom_line_he": "We discuss how anaesthetic drugs and suggestions may shape dream content and hypothesise that pleasant dreaming may contribute to postoperative analgesia and anxiolysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43254399/",
+   "video": [
+    "Original study · BMJ case reports",
+    "Intraoperative dreaming occurs.",
+    "Patients may recall vivid, pleasant dreams on emergence from general anaesthesia (GA), although the phenomenon remains incompletely understood.We report the case of…",
+    "We discuss how anaesthetic drugs and suggestions may shape dream content and hypothesise that pleasant dreaming may contribute to postoperative analgesia and…"
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Dreaming under anaesthesia: from induction to recall."
+    },
+    {
+     "label": "Aim",
+     "text": "Intraoperative dreaming occurs."
+    },
+    {
+     "label": "Results",
+     "text": "Patients may recall vivid, pleasant dreams on emergence from general anaesthesia (GA), although the phenomenon remains incompletely understood.We report the case of a middle-aged farmer who underwent surgical debridement for severe necrotising fasciitis under multimodal GA. Before induction, he was invited to choose what he would like to dream about…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "We discuss how anaesthetic drugs and suggestions may shape dream content and hypothesise that pleasant dreaming may contribute to postoperative analgesia and anxiolysis."
+    },
+    {
+     "label": "Source",
+     "text": "BMJ case reports · Dec 2026\npubmed.ncbi.nlm.nih.gov/43254399"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "Case reports in anesthesiology",
+   "date": "12 2026",
+   "title_en": "",
+   "title_he": "Anesthetic Management of a Child With Co-Existing MDC1A and Beta-Thalassemia Major Undergoing Closed Reduction of a Femur Fracture: A Case Report.",
+   "summary_he": "Merosin-deficient congenital muscular dystrophy type 1A (MDC1A) is a severe progressive neuromuscular disorder caused by mutations in the LAMA2 gene, resulting in a total deficiency of the laminin-alpha2 chain of laminin-211. A 4-year-old boy weighing 13 kg, with a dual genetic diagnosis of MDC1A (homozygous c.1263delC mutation in exon 9 of the LAMA2 gene) and beta-thalassemia major, presented with an acute femur fracture following low-energy trauma.",
+   "bottom_line_he": "Because individual responses vary-especially in children with severe neuromuscular weakness-this report highlights a customized clinical approach rather than a universally applicable regimen.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43255938/",
+   "video": [
+    "Original study · Case reports in anesthesiology",
+    "Merosin-deficient congenital muscular dystrophy type 1A (MDC1A) is a severe progressive neuromuscular disorder caused by mutations in the…",
+    "A 4-year-old boy weighing 13 kg, with a dual genetic diagnosis of MDC1A (homozygous c.1263delC mutation in exon 9 of the LAMA2…",
+    "Because individual responses vary-especially in children with severe neuromuscular weakness-this report highlights a customized clinical approach rather than a universally applicable regimen."
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Anesthetic Management of a Child With Co-Existing MDC1A and Beta-Thalassemia Major Undergoing Closed Reduction of a Femur Fracture: A Case Report."
+    },
+    {
+     "label": "Aim",
+     "text": "Merosin-deficient congenital muscular dystrophy type 1A (MDC1A) is a severe progressive neuromuscular disorder caused by mutations in the LAMA2 gene, resulting in a total deficiency of the laminin-alpha2 chain of laminin-211."
+    },
+    {
+     "label": "Results",
+     "text": "A 4-year-old boy weighing 13 kg, with a dual genetic diagnosis of MDC1A (homozygous c.1263delC mutation in exon 9 of the LAMA2 gene) and beta-thalassemia major, presented with an acute femur fracture following low-energy trauma. To circumvent the high risks of volatile anesthetic-induced rhabdomyolysis, acute hyperkalemia, and the potential trauma…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "Because individual responses vary-especially in children with severe neuromuscular weakness-this report highlights a customized clinical approach rather than a universally applicable regimen."
+    },
+    {
+     "label": "Source",
+     "text": "Case reports in anesthesiology · 12 2026\npubmed.ncbi.nlm.nih.gov/43255938"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Review",
+   "journal": "Frontiers in medicine",
+   "date": "12 2026",
+   "title_en": "",
+   "title_he": "The integration of artificial intelligence into anesthetic decision-making: a narrative review.",
+   "summary_he": "Artificial intelligence (AI) is progressively influencing anesthetic decision-making across the perioperative continuum. Evidence was identified through targeted PubMed searches (final search 15 October 2026), prioritizing randomized trials, validation studies, and systematic reviews; 100 references were selected for detailed discussion. Evidence was identified through targeted PubMed searches (final search 15 October 2026), prioritizing randomized trials, validation studies, and systematic reviews; 100 references were selected for detailed discussion.",
+   "bottom_line_he": "AI is best understood not as a replacement for anesthesiologists but as an augmenting layer of cognitive and technical support.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43247865/",
+   "video": [
+    "Review · Frontiers in medicine",
+    "This narrative review synthesizes current evidence on the integration of AI-operationally defined as machine learning, deep learning, computer…",
+    "Evidence was identified through targeted PubMed searches (final search 15 October 2026), prioritizing randomized trials, validation studies, and…",
+    "Evidence was identified through targeted PubMed searches (final search 15 October 2026), prioritizing randomized trials, validation studies, and systematic reviews; 100 references…",
+    "AI is best understood not as a replacement for anesthesiologists but as an augmenting layer of cognitive and technical support."
+   ],
+   "slides": [
+    {
+     "label": "Review",
+     "text": "The integration of artificial intelligence into anesthetic decision-making: a narrative review."
+    },
+    {
+     "label": "Aim",
+     "text": "This narrative review synthesizes current evidence on the integration of AI-operationally defined as machine learning, deep learning, computer vision, and natural-language systems that learn from data-into anesthesia practice, alongside related enabling technologies such as classical closed-loop control and proprietary monitoring…"
+    },
+    {
+     "label": "Methods",
+     "text": "Evidence was identified through targeted PubMed searches (final search 15 October 2026), prioritizing randomized trials, validation studies, and systematic reviews; 100 references were selected for detailed discussion. Preoperatively, machine-learning models show higher discrimination than traditional risk scores in development and retrospective validation cohorts, computer-vision systems…"
+    },
+    {
+     "label": "Results",
+     "text": "This narrative review synthesizes current evidence on the integration of AI-operationally defined as machine learning, deep learning, computer vision, and natural-language systems that learn from data-into anesthesia practice, alongside related enabling technologies such as classical closed-loop control and proprietary monitoring indices. Evidence was identified through targeted PubMed searches (final search…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "AI is best understood not as a replacement for anesthesiologists but as an augmenting layer of cognitive and technical support."
+    },
+    {
+     "label": "Source",
+     "text": "Frontiers in medicine · 12 2026\npubmed.ncbi.nlm.nih.gov/43247865"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
    }
   }
  ]
