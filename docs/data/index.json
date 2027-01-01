@@ -1,67 +1,60 @@
 {
- "at": "2026-12-31T08:47:12.395Z",
+ "at": "2027-01-01T08:02:37.700Z",
  "fields": [
   {
    "id": "anesthesia",
    "he": "הרדמה",
    "count": 8,
    "top": {
-    "type": "Systematic review",
-    "journal": "Frontiers in oncology",
+    "type": "Randomized trial",
+    "journal": "PloS one",
     "date": "12 2026",
     "title_en": "",
-    "title_he": "Perioperative transcutaneous electrical acupoint stimulation enhances gastrointestinal motility, immune function, and attenuates inflammation in laparoscopic colorectal cancer surgery: a meta-analysis.",
-    "summary_he": "Laparoscopic surgery for colorectal cancer (CRC) induces physiological stress impacting recovery. We searched PubMed, EMBASE, Cochrane CENTRAL, Web of Science, CNKI, and Wanfang databases (inception-November 2024) for randomized controlled trials (RCTs) comparing perioperative TEAS to sham/blank control in laparoscopic CRC resection patients. TEAS significantly elevated postoperative MTL (WMD = 25.39, 95% CI: 14.28 to 36.50, P<0.001) and GAS (WMD = 7.67, 95% CI: 5.04 to 10.31, P<0.001), but not CCK (WMD = 0.52, 95% CI: -3.64 to 4.69, P = 0.807).",
-    "bottom_line_he": "This meta-analysis followed PRISMA guidelines and was registered in PROSPERO (CRD420261474218). identifier CRD420261474218.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43255510/",
+    "title_he": "Effects of opioid-free anaesthesia on postoperative delirium after gastrointestinal surgery in frail elderly patients: A study protocol for a single-centre, prospective, randomized controlled trial.",
+    "summary_he": "The incidence of postoperative delirium (POD) is high in frail elderly patients who have undergone gastrointestinal surgery, and POD significantly increases the risk of complications and medical burden. This study aims to investigate the effect of OFA on the occurrence of POD in frail elderly patients after gastrointestinal surgery.This single-centre, prospective, randomized controlled trial (RCT) is being conducted at the First Affiliated Hospital of Shandong First Medical University, China. A total of 174 frail elderly patients aged 65 years or older who plan to undergo elective gastrointestinal surgery (modified frailty index [mFI] ≥ 0.27) will be randomly assigned to either the OFA group (receiving dexmedetomidine, esmolol, and esketamine) or the opioid-based anaesthesia (OBA) group.",
+    "bottom_line_he": "The trial was registered with the Clinical Trial Registry (registration number: NCT07603596).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262510/",
     "video": [
-     "Systematic review · Frontiers in oncology",
-     "This meta-analysis followed PRISMA/Cochrane guidelines.",
-     "We searched PubMed, EMBASE, Cochrane CENTRAL, Web of Science, CNKI, and Wanfang databases (inception-November 2024) for randomized controlled…",
-     "TEAS significantly elevated postoperative MTL (WMD = 25.39, 95% CI: 14.28 to 36.50, P<0.001) and GAS (WMD = 7.67, 95% CI: 5.04…",
-     "This meta-analysis followed PRISMA guidelines and was registered in PROSPERO (CRD420261474218). identifier CRD420261474218."
+     "Randomized trial · PloS one",
+     "However, relevant studies focusing on frail elderly patients are still limited.",
+     "This study aims to investigate the effect of OFA on the occurrence of POD in frail elderly patients…",
+     "A total of 174 frail elderly patients aged 65 years or older who plan to undergo elective gastrointestinal surgery (modified frailty index…",
+     "The trial was registered with the Clinical Trial Registry (registration number: NCT07603596)."
     ],
     "slides": [
      {
-      "label": "Systematic review",
-      "text": "Perioperative transcutaneous electrical acupoint stimulation enhances gastrointestinal motility, immune function, and attenuates inflammation in laparoscopic colorectal cancer surgery: a meta-analysis."
+      "label": "Randomized trial",
+      "text": "Effects of opioid-free anaesthesia on postoperative delirium after gastrointestinal surgery in frail elderly patients: A study protocol for a single-centre, prospective, randomized controlled trial."
      },
      {
       "label": "Aim",
-      "text": "This meta-analysis followed PRISMA/Cochrane guidelines."
+      "text": "However, relevant studies focusing on frail elderly patients are still limited."
      },
      {
       "label": "Methods",
-      "text": "We searched PubMed, EMBASE, Cochrane CENTRAL, Web of Science, CNKI, and Wanfang databases (inception-November 2024) for randomized controlled trials (RCTs) comparing perioperative TEAS to sham/blank control in laparoscopic CRC resection patients. Outcomes included gastrointestinal hormones (motilin (MTL), gastrin (GAS), cholecystokinin (CCK)), immune markers (CD3+, CD4+,…"
+      "text": "This study aims to investigate the effect of OFA on the occurrence of POD in frail elderly patients after gastrointestinal surgery.This single-centre, prospective, randomized controlled trial (RCT) is being conducted at the First Affiliated Hospital of Shandong First Medical University, China. This study is a…"
      },
      {
       "label": "Results",
-      "text": "TEAS significantly elevated postoperative MTL (WMD = 25.39, 95% CI: 14.28 to 36.50, P<0.001) and GAS (WMD = 7.67, 95% CI: 5.04 to 10.31, P<0.001), but not CCK (WMD = 0.52, 95% CI: -3.64 to 4.69, P = 0.807). TEAS increased CD3+ (WMD = 5.52, 95% CI: 4.32 to 6.73,…"
+      "text": "A total of 174 frail elderly patients aged 65 years or older who plan to undergo elective gastrointestinal surgery (modified frailty index [mFI] ≥ 0.27) will be randomly assigned to either the OFA group (receiving dexmedetomidine, esmolol, and esketamine) or the opioid-based anaesthesia (OBA) group. The primary outcome is the…"
      },
      {
       "label": "Conclusion",
-      "text": "This meta-analysis followed PRISMA guidelines and was registered in PROSPERO (CRD420261474218). identifier CRD420261474218."
+      "text": "The trial was registered with the Clinical Trial Registry (registration number: NCT07603596)."
      },
      {
       "label": "Source",
-      "text": "Frontiers in oncology · 12 2026\npubmed.ncbi.nlm.nih.gov/43255510"
+      "text": "PloS one · 12 2026\npubmed.ncbi.nlm.nih.gov/43262510"
      }
     ],
     "viz": {
-     "level": 1,
+     "level": 2,
      "methods": {
       "studies": null,
-      "n": 938,
-      "rct": false
+      "n": null,
+      "rct": true
      },
-     "res": {
-      "effect": {
-       "kind": "WMD",
-       "est": 25.39,
-       "lo": 14.28,
-       "hi": 36.5
-      }
-     },
+     "res": {},
      "verdict": "positive"
     }
    }

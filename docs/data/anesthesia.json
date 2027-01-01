@@ -1,276 +1,235 @@
 {
- "at": "2026-12-31T08:47:12.395Z",
+ "at": "2027-01-01T08:02:37.700Z",
  "field": "הרדמה",
  "items": [
   {
-   "type": "Systematic review",
-   "journal": "Frontiers in oncology",
-   "date": "12 2026",
-   "title_en": "",
-   "title_he": "Perioperative transcutaneous electrical acupoint stimulation enhances gastrointestinal motility, immune function, and attenuates inflammation in laparoscopic colorectal cancer surgery: a meta-analysis.",
-   "summary_he": "Laparoscopic surgery for colorectal cancer (CRC) induces physiological stress impacting recovery. We searched PubMed, EMBASE, Cochrane CENTRAL, Web of Science, CNKI, and Wanfang databases (inception-November 2024) for randomized controlled trials (RCTs) comparing perioperative TEAS to sham/blank control in laparoscopic CRC resection patients. TEAS significantly elevated postoperative MTL (WMD = 25.39, 95% CI: 14.28 to 36.50, P<0.001) and GAS (WMD = 7.67, 95% CI: 5.04 to 10.31, P<0.001), but not CCK (WMD = 0.52, 95% CI: -3.64 to 4.69, P = 0.807).",
-   "bottom_line_he": "This meta-analysis followed PRISMA guidelines and was registered in PROSPERO (CRD420261474218). identifier CRD420261474218.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43255510/",
-   "video": [
-    "Systematic review · Frontiers in oncology",
-    "This meta-analysis followed PRISMA/Cochrane guidelines.",
-    "We searched PubMed, EMBASE, Cochrane CENTRAL, Web of Science, CNKI, and Wanfang databases (inception-November 2024) for randomized controlled…",
-    "TEAS significantly elevated postoperative MTL (WMD = 25.39, 95% CI: 14.28 to 36.50, P<0.001) and GAS (WMD = 7.67, 95% CI: 5.04…",
-    "This meta-analysis followed PRISMA guidelines and was registered in PROSPERO (CRD420261474218). identifier CRD420261474218."
-   ],
-   "slides": [
-    {
-     "label": "Systematic review",
-     "text": "Perioperative transcutaneous electrical acupoint stimulation enhances gastrointestinal motility, immune function, and attenuates inflammation in laparoscopic colorectal cancer surgery: a meta-analysis."
-    },
-    {
-     "label": "Aim",
-     "text": "This meta-analysis followed PRISMA/Cochrane guidelines."
-    },
-    {
-     "label": "Methods",
-     "text": "We searched PubMed, EMBASE, Cochrane CENTRAL, Web of Science, CNKI, and Wanfang databases (inception-November 2024) for randomized controlled trials (RCTs) comparing perioperative TEAS to sham/blank control in laparoscopic CRC resection patients. Outcomes included gastrointestinal hormones (motilin (MTL), gastrin (GAS), cholecystokinin (CCK)), immune markers (CD3+, CD4+,…"
-    },
-    {
-     "label": "Results",
-     "text": "TEAS significantly elevated postoperative MTL (WMD = 25.39, 95% CI: 14.28 to 36.50, P<0.001) and GAS (WMD = 7.67, 95% CI: 5.04 to 10.31, P<0.001), but not CCK (WMD = 0.52, 95% CI: -3.64 to 4.69, P = 0.807). TEAS increased CD3+ (WMD = 5.52, 95% CI: 4.32 to 6.73,…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "This meta-analysis followed PRISMA guidelines and was registered in PROSPERO (CRD420261474218). identifier CRD420261474218."
-    },
-    {
-     "label": "Source",
-     "text": "Frontiers in oncology · 12 2026\npubmed.ncbi.nlm.nih.gov/43255510"
-    }
-   ],
-   "viz": {
-    "level": 1,
-    "methods": {
-     "studies": null,
-     "n": 938,
-     "rct": false
-    },
-    "res": {
-     "effect": {
-      "kind": "WMD",
-      "est": 25.39,
-      "lo": 14.28,
-      "hi": 36.5
-     }
-    },
-    "verdict": "positive"
-   }
-  },
-  {
    "type": "Randomized trial",
-   "journal": "Drug design, development and therapy",
+   "journal": "PloS one",
    "date": "12 2026",
    "title_en": "",
-   "title_he": "Hemidiaphragmatic Paresis After Modified Superior Trunk Block versus Interscalene Brachial Plexus Block Using Liposomal Bupivacaine: A Randomized Controlled Trial.",
-   "summary_he": "To compare hemidiaphragmatic paresis (HDP), diaphragmatic excursion, and postoperative analgesia after modified superior trunk block (mSTB) vs interscalene brachial plexus block (ISB) in patients undergoing arthroscopic rotator cuff repair. In this single-center randomized controlled trial, 80 patients were randomized to mSTB or ISB. Seventy-seven patients were analyzed (mSTB, n = 39 and ISB, n = 38).",
-   "bottom_line_he": "With the same liposomal bupivacaine concentration and volume, mSTB reduced HDP incidence and severity and preserved greater diaphragmatic excursion than ISB at 30 min after block.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43248689/",
+   "title_he": "Effects of opioid-free anaesthesia on postoperative delirium after gastrointestinal surgery in frail elderly patients: A study protocol for a single-centre, prospective, randomized controlled trial.",
+   "summary_he": "The incidence of postoperative delirium (POD) is high in frail elderly patients who have undergone gastrointestinal surgery, and POD significantly increases the risk of complications and medical burden. This study aims to investigate the effect of OFA on the occurrence of POD in frail elderly patients after gastrointestinal surgery.This single-centre, prospective, randomized controlled trial (RCT) is being conducted at the First Affiliated Hospital of Shandong First Medical University, China. A total of 174 frail elderly patients aged 65 years or older who plan to undergo elective gastrointestinal surgery (modified frailty index [mFI] ≥ 0.27) will be randomly assigned to either the OFA group (receiving dexmedetomidine, esmolol, and esketamine) or the opioid-based anaesthesia (OBA) group.",
+   "bottom_line_he": "The trial was registered with the Clinical Trial Registry (registration number: NCT07603596).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43262510/",
    "video": [
-    "Randomized trial · Drug design, development and therapy",
-    "To compare hemidiaphragmatic paresis (HDP), diaphragmatic excursion, and postoperative analgesia after modified superior trunk block (mSTB) vs interscalene…",
-    "In this single-center randomized controlled trial, 80 patients were randomized to mSTB or ISB.",
-    "Seventy-seven patients were analyzed (mSTB, n = 39 and ISB, n = 38).",
-    "With the same liposomal bupivacaine concentration and volume, mSTB reduced HDP incidence and severity and preserved greater diaphragmatic excursion than ISB at…"
+    "Randomized trial · PloS one",
+    "However, relevant studies focusing on frail elderly patients are still limited.",
+    "This study aims to investigate the effect of OFA on the occurrence of POD in frail elderly patients…",
+    "A total of 174 frail elderly patients aged 65 years or older who plan to undergo elective gastrointestinal surgery (modified frailty index…",
+    "The trial was registered with the Clinical Trial Registry (registration number: NCT07603596)."
    ],
    "slides": [
     {
      "label": "Randomized trial",
-     "text": "Hemidiaphragmatic Paresis After Modified Superior Trunk Block versus Interscalene Brachial Plexus Block Using Liposomal Bupivacaine: A Randomized Controlled Trial."
+     "text": "Effects of opioid-free anaesthesia on postoperative delirium after gastrointestinal surgery in frail elderly patients: A study protocol for a single-centre, prospective, randomized controlled trial."
     },
     {
      "label": "Aim",
-     "text": "To compare hemidiaphragmatic paresis (HDP), diaphragmatic excursion, and postoperative analgesia after modified superior trunk block (mSTB) vs interscalene brachial plexus block (ISB) in patients undergoing arthroscopic rotator cuff repair."
+     "text": "However, relevant studies focusing on frail elderly patients are still limited."
     },
     {
      "label": "Methods",
-     "text": "In this single-center randomized controlled trial, 80 patients were randomized to mSTB or ISB. Both groups received 10 mL of 0.665% liposomal bupivacaine for the assigned block and 5 mL of the same solution for a supraclavicular nerve block before general anesthesia."
+     "text": "This study aims to investigate the effect of OFA on the occurrence of POD in frail elderly patients after gastrointestinal surgery.This single-centre, prospective, randomized controlled trial (RCT) is being conducted at the First Affiliated Hospital of Shandong First Medical University, China. This study is a…"
     },
     {
      "label": "Results",
-     "text": "Seventy-seven patients were analyzed (mSTB, n = 39 and ISB, n = 38). At 30 min, HDP occurred in 10/39 (25.6%) patients in the mSTB group and 24/38 (63.2%) in the ISB group (relative risk, 0.41 [95% CI, 0.23-0.73], P < 0.001), an absolute risk reduction of 37.5% points."
+     "text": "A total of 174 frail elderly patients aged 65 years or older who plan to undergo elective gastrointestinal surgery (modified frailty index [mFI] ≥ 0.27) will be randomly assigned to either the OFA group (receiving dexmedetomidine, esmolol, and esketamine) or the opioid-based anaesthesia (OBA) group. The primary outcome is the…"
     },
     {
      "label": "Conclusion",
-     "text": "With the same liposomal bupivacaine concentration and volume, mSTB reduced HDP incidence and severity and preserved greater diaphragmatic excursion than ISB at 30 min after block. Postoperative analgesic outcomes did not differ significantly between groups."
+     "text": "The trial was registered with the Clinical Trial Registry (registration number: NCT07603596)."
     },
     {
      "label": "Source",
-     "text": "Drug design, development and therapy · 12 2026\npubmed.ncbi.nlm.nih.gov/43248689"
+     "text": "PloS one · 12 2026\npubmed.ncbi.nlm.nih.gov/43262510"
     }
    ],
    "viz": {
     "level": 2,
     "methods": {
      "studies": null,
-     "n": 80,
+     "n": null,
      "rct": true
     },
-    "res": {
-     "big": "25.6%"
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Randomized trial",
+   "journal": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Effect of Ultrasound-Guided Hematoma Block Versus Intravenous Opioids for Pain Reduction in Patients With Clavicle Fracture: A Randomized Controlled Trial.",
+   "summary_he": "Ultrasound-guided hematoma block (UGHB) has shown promising results for pain management in clavicle fractures in the emergency department (ED), but comparative evidence with intravenous opioid (IVO) therapy remains limited. This pragmatic, open-label randomized controlled trial was conducted at a Level I trauma center in North India. At 30 min, 96% of patients in the UGHB group achieved a ≥ 50% reduction in both static and dynamic pain scores, compared to 23% and 3%, respectively, in the IVO group (p < 0.001).",
+   "bottom_line_he": "UGHB may be considered an effective opioid-sparing modality to provide optimal and rapid pain relief with minimal side effects in patients with isolated clavicle fracture.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43252786/",
+   "video": [
+    "Randomized trial · Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
+    "This study aimed to compare the analgesic efficacy of UGHB with IVO in patients with acute clavicle fractures.",
+    "This pragmatic, open-label randomized controlled trial was conducted at a Level I trauma center in North India.",
+    "At 30 min, 96% of patients in the UGHB group achieved a ≥ 50% reduction in both static and dynamic pain scores,…",
+    "UGHB may be considered an effective opioid-sparing modality to provide optimal and rapid pain relief with minimal side effects in patients with…"
+   ],
+   "slides": [
+    {
+     "label": "Randomized trial",
+     "text": "Effect of Ultrasound-Guided Hematoma Block Versus Intravenous Opioids for Pain Reduction in Patients With Clavicle Fracture: A Randomized Controlled Trial."
     },
-    "verdict": "neutral"
+    {
+     "label": "Aim",
+     "text": "This study aimed to compare the analgesic efficacy of UGHB with IVO in patients with acute clavicle fractures."
+    },
+    {
+     "label": "Methods",
+     "text": "This pragmatic, open-label randomized controlled trial was conducted at a Level I trauma center in North India. Sixty adult patients presenting with isolated clavicle fractures and a Defense and Veterans Pain Rating Scale (DVPRS) score ≥ 7 were randomized to receive either UGHB (5 mL…"
+    },
+    {
+     "label": "Results",
+     "text": "At 30 min, 96% of patients in the UGHB group achieved a ≥ 50% reduction in both static and dynamic pain scores, compared to 23% and 3%, respectively, in the IVO group (p < 0.001). Rescue analgesia was required in 43.3% of patients in the IVO group versus 3.3% in…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "UGHB may be considered an effective opioid-sparing modality to provide optimal and rapid pain relief with minimal side effects in patients with isolated clavicle fracture. However, large-scale multicentric trials are needed to establish its safety profile and incorporation into routine multimodal analgesic strategies in the…"
+    },
+    {
+     "label": "Source",
+     "text": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43252786"
+    }
+   ],
+   "viz": {
+    "level": 2,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": true,
+     "arms": [
+      "Ultrasound-Guided Hematoma Block",
+      "Intravenous Opioids"
+     ]
+    },
+    "res": {
+     "bars": [
+      23,
+      3
+     ]
+    },
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Randomized trial",
+   "journal": "Zhonghua yi xue za zhi",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "[Efficacy and safety of buccal acupuncture for postoperative ocular pain in patients undergoing general anesthesia ophthalmic surgery in the post-anesthesia care unit].",
+   "summary_he": "To evaluate the efficacy and safety of buccal acupuncture therapy for eye pain in patients undergoing ophthalmic surgery under general anesthesia in the post-anesthesia care unit (PACU). Methods: In this randomized controlled trial, 66 patients who underwent elective ophthalmic surgery under general anesthesia at Beijing Tongren Hospital, Capital Medical University, between June and October 2025 and who had an eye pain Numerical Rating Scale (NRS) score of>3 after admission to the PACU… Using a random number table, patients were randomly assigned in a 1∶1 ratio to a buccal acupuncture group and a control group, with 33 patients in each group.",
+   "bottom_line_he": "The analgesic effect lasts from 20 minutes post-intervention until PACU discharge, reduces the need for rescue analgesia, has no significant impact on the circulatory system, and does not increase the incidence of adverse reactions. 目的： 评估颊针疗法对全身麻醉眼科手术患者在麻醉后恢复室（PACU）内眼痛的疗效与安全性。 方法： 研究为随机对照试验。前瞻性纳入2025年6至10月于首都医科大学附属北京同仁医院择期行全身麻醉眼科手术，且入PACU后眼痛数字评定量表（NRS）评分>3分的患者66例。采用随机数字表法，按1∶1随机分为颊针组和对照组，每组33例。颊针组于颈穴、上颈穴及眼全息穴位置入含针体的揿针，20 min后揭除；对照组采用外观相同的无针体敷贴，流程相同。主要观察指标为干预后20 min（T20）NRS评分。次要观察指标包括PACU内干预前（T0）、干预后10…",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43255066/",
+   "video": [
+    "Randomized trial · Zhonghua yi xue za zhi",
+    "To evaluate the efficacy and safety of buccal acupuncture therapy for eye pain in patients undergoing ophthalmic surgery…",
+    "Methods: In this randomized controlled trial, 66 patients who underwent elective ophthalmic surgery under general anesthesia at Beijing…",
+    "Using a random number table, patients were randomly assigned in a 1∶1 ratio to a buccal acupuncture group and a control group,…",
+    "The analgesic effect lasts from 20 minutes post-intervention until PACU discharge, reduces the need for rescue analgesia, has no significant impact on…"
+   ],
+   "slides": [
+    {
+     "label": "Randomized trial",
+     "text": "[Efficacy and safety of buccal acupuncture for postoperative ocular pain in patients undergoing general anesthesia ophthalmic surgery in the post-anesthesia care unit]."
+    },
+    {
+     "label": "Aim",
+     "text": "To evaluate the efficacy and safety of buccal acupuncture therapy for eye pain in patients undergoing ophthalmic surgery under general anesthesia in the post-anesthesia care unit (PACU)."
+    },
+    {
+     "label": "Methods",
+     "text": "Methods: In this randomized controlled trial, 66 patients who underwent elective ophthalmic surgery under general anesthesia at Beijing Tongren Hospital, Capital Medical University, between June and October 2025 and who had an eye pain Numerical Rating Scale (NRS) score of>3 after admission to the PACU…"
+    },
+    {
+     "label": "Results",
+     "text": "Using a random number table, patients were randomly assigned in a 1∶1 ratio to a buccal acupuncture group and a control group, with 33 patients in each group. The buccal acupuncture group received press needles inserted at the cervical, upper cervical, and eye holographic acupoints, which were removed after 20…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "The analgesic effect lasts from 20 minutes post-intervention until PACU discharge, reduces the need for rescue analgesia, has no significant impact on the circulatory system, and does not increase the incidence of adverse reactions. 目的： 评估颊针疗法对全身麻醉眼科手术患者在麻醉后恢复室（PACU）内眼痛的疗效与安全性。 方法： 研究为随机对照试验。前瞻性纳入2025年6至10月于首都医科大学附属北京同仁医院择期行全身麻醉眼科手术，且入PACU后眼痛数字评定量表（NRS）评分>3分的患者66例。采用随机数字表法，按1∶1随机分为颊针组和对照组，每组33例。颊针组于颈穴、上颈穴及眼全息穴位置入含针体的揿针，20 min后揭除；对照组采用外观相同的无针体敷贴，流程相同。主要观察指标为干预后20 min（T20）NRS评分。次要观察指标包括PACU内干预前（T0）、干预后10 min（T10）、干预后30 min（T30）、出PACU时、术后24 h的NRS评分，平均动脉压（MAP）和心率、PACU停留时长及术后24 h内补救镇痛情况和不良反应。 结果：…"
+    },
+    {
+     "label": "Source",
+     "text": "Zhonghua yi xue za zhi · Dec 2026\npubmed.ncbi.nlm.nih.gov/43255066"
+    }
+   ],
+   "viz": {
+    "level": 2,
+    "methods": {
+     "studies": null,
+     "n": 66,
+     "rct": true
+    },
+    "res": {},
+    "verdict": "positive"
    }
   },
   {
    "type": "Original study",
-   "journal": "Annals of medicine",
-   "date": "Dec 2027",
+   "journal": "Drug design, development and therapy",
+   "date": "12 2026",
    "title_en": "",
-   "title_he": "Role ambiguity and perceived professional benefits profiles among anaesthesia nurses: a latent profile analysis.",
-   "summary_he": "Anaesthesia nurses face persistent occupational stressors including role ambiguity, blurred interprofessional boundaries, and high‑stakes decision‑making demands. A multicentre cross‑sectional survey was conducted among 372 anaesthesia nurses from 41 tertiary hospitals across 10 provinces in China between September and December 2025. Three distinct profiles were identified: the low role ambiguity-high perceived professional benefits profile (45.2%), the moderate profile (40.3%), and the high role ambiguity-low perceived professional benefits profile (14.5%).",
-   "bottom_line_he": "This study revealed significant heterogeneity in the co-occurrence of role ambiguity and perceived professional benefits among anaesthesia nurses, extending prior variable-centred research by delineating distinct profiles based on these two indicators.The findings highlight night-shift frequency as a potentially modifiable organizational…",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43253541/",
+   "title_he": "Clinical Efficacy of Ciprofol versus Propofol for General Anesthesia in Endoscopic Transsphenoidal Pituitary Surgery: A Randomized Non-Inferiority Trial.",
+   "summary_he": "Ciprofol is a newer intravenous anesthetic, but evidence for its use in neurosurgical general anesthesia remains limited. In this single-center, randomized, parallel-group, non-inferiority trial, 160 adults were assigned 1:1 to receive ciprofol or propofol for induction and maintenance of general anesthesia. In the ITT population, mean (SD) extubation time was 16.5 (10.3) min with ciprofol and 19.3 (10.5) min with propofol, with a mean difference of -2.8 min (95% CI, -6.1 to 0.4).",
+   "bottom_line_he": "Ciprofol was non-inferior to propofol for both extubation time and time to emergence, with consistent findings in the ITT and PP populations.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43261335/",
    "video": [
-    "Original study · Annals of medicine",
-    "This study aimed to identify distinct profiles of anaesthesia nurses based on role ambiguity and perceived professional benefits,…",
-    "A multicentre cross‑sectional survey was conducted among 372 anaesthesia nurses from 41 tertiary hospitals across 10 provinces in…",
-    "Three distinct profiles were identified: the low role ambiguity-high perceived professional benefits profile (45.2%), the moderate profile (40.3%), and the high role…",
-    "This study revealed significant heterogeneity in the co-occurrence of role ambiguity and perceived professional benefits among anaesthesia nurses, extending prior variable-centred research…"
+    "Original study · Drug design, development and therapy",
+    "We compared ciprofol with propofol for general anesthesia, including induction and maintenance, in patients undergoing endoscopic transsphenoidal pituitary…",
+    "In this single-center, randomized, parallel-group, non-inferiority trial, 160 adults were assigned 1:1 to receive ciprofol or propofol for…",
+    "In the ITT population, mean (SD) extubation time was 16.5 (10.3) min with ciprofol and 19.3 (10.5) min with propofol, with a…",
+    "Ciprofol was non-inferior to propofol for both extubation time and time to emergence, with consistent findings in the ITT and PP populations."
    ],
    "slides": [
     {
      "label": "Original study",
-     "text": "Role ambiguity and perceived professional benefits profiles among anaesthesia nurses: a latent profile analysis."
+     "text": "Clinical Efficacy of Ciprofol versus Propofol for General Anesthesia in Endoscopic Transsphenoidal Pituitary Surgery: A Randomized Non-Inferiority Trial."
     },
     {
      "label": "Aim",
-     "text": "This study aimed to identify distinct profiles of anaesthesia nurses based on role ambiguity and perceived professional benefits, to examine their sociodemographic and occupational correlates, and to validate the profiles against moral sensitivity as an external criterion."
+     "text": "We compared ciprofol with propofol for general anesthesia, including induction and maintenance, in patients undergoing endoscopic transsphenoidal pituitary surgery, focusing on recovery and intraoperative anesthetic performance."
     },
     {
      "label": "Methods",
-     "text": "A multicentre cross‑sectional survey was conducted among 372 anaesthesia nurses from 41 tertiary hospitals across 10 provinces in China between September and December 2025. Latent profile analysis (LPA) was performed using the total scores of role ambiguity and perceived professional benefits as profile indicators."
+     "text": "In this single-center, randomized, parallel-group, non-inferiority trial, 160 adults were assigned 1:1 to receive ciprofol or propofol for induction and maintenance of general anesthesia. The co-primary outcomes were extubation time and time to emergence."
     },
     {
      "label": "Results",
-     "text": "Three distinct profiles were identified: the low role ambiguity-high perceived professional benefits profile (45.2%), the moderate profile (40.3%), and the high role ambiguity-low perceived professional benefits profile (14.5%). The three profiles exhibited significant differences in moral sensitivity (F = 10.766, p 4 shifts per month: nurses without night shifts were…"
+     "text": "In the ITT population, mean (SD) extubation time was 16.5 (10.3) min with ciprofol and 19.3 (10.5) min with propofol, with a mean difference of -2.8 min (95% CI, -6.1 to 0.4). Mean time to emergence was 16.2 (10.4) and 18.9 (10.4) min, respectively, with a mean difference of -2.7…"
     },
     {
      "label": "Conclusion",
-     "text": "This study revealed significant heterogeneity in the co-occurrence of role ambiguity and perceived professional benefits among anaesthesia nurses, extending prior variable-centred research by delineating distinct profiles based on these two indicators.The findings highlight night-shift frequency as a potentially modifiable organizational factor and provide empirical evidence…"
+     "text": "Ciprofol was non-inferior to propofol for both extubation time and time to emergence, with consistent findings in the ITT and PP populations. The trial was not designed to establish superiority or comparative safety."
     },
     {
      "label": "Source",
-     "text": "Annals of medicine · Dec 2027\npubmed.ncbi.nlm.nih.gov/43253541"
+     "text": "Drug design, development and therapy · 12 2026\npubmed.ncbi.nlm.nih.gov/43261335"
     }
    ],
    "viz": {
-    "level": 4,
+    "level": 3,
     "methods": {
      "studies": null,
-     "n": null,
-     "rct": false
+     "n": 160,
+     "rct": false,
+     "arms": [
+      "Ciprofol",
+      "Propofol"
+     ]
     },
     "res": {
-     "big": "45.2%"
+     "bars": [
+      41.2,
+      25
+     ]
     },
     "verdict": "positive"
-   }
-  },
-  {
-   "type": "Review",
-   "journal": "Journal of cardiothoracic and vascular anesthesia",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Intraoperative Anesthetic Management and Hemodynamic Monitoring for the Personalized External Aortic Root Support (PEARS) Procedure: A Scoping Review.",
-   "summary_he": "The Personalized External Aortic Root Support (PEARS) procedure is a typically off-pump, valve-preserving surgical technique to stabilize the aortic root in selected patients with aortopathy that requires sustained severe hypotension. A MEDLINE, Embase, Web of Science, and Scopus search was performed from database inception to April 2026. Five publications reported systolic (50-70 mmHg) and 2 mean arterial pressure targets (40-60 mmHg).",
-   "bottom_line_he": "This profound lack of evidence restricts comments on best strategies and patient safety that need to be addressed in future prospective trials.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43251359/",
-   "video": [
-    "Review · Journal of cardiothoracic and vascular anesthesia",
-    "This scoping review aimed to map reported anesthetic management strategies, hemodynamic targets, monitoring modalities, and perioperative outcomes in…",
-    "A MEDLINE, Embase, Web of Science, and Scopus search was performed from database inception to April 2026.",
-    "Five publications reported systolic (50-70 mmHg) and 2 mean arterial pressure targets (40-60 mmHg).",
-    "This profound lack of evidence restricts comments on best strategies and patient safety that need to be addressed in future prospective trials."
-   ],
-   "slides": [
-    {
-     "label": "Review",
-     "text": "Intraoperative Anesthetic Management and Hemodynamic Monitoring for the Personalized External Aortic Root Support (PEARS) Procedure: A Scoping Review."
-    },
-    {
-     "label": "Aim",
-     "text": "This scoping review aimed to map reported anesthetic management strategies, hemodynamic targets, monitoring modalities, and perioperative outcomes in patients undergoing isolated PEARS implantation."
-    },
-    {
-     "label": "Methods",
-     "text": "A MEDLINE, Embase, Web of Science, and Scopus search was performed from database inception to April 2026. Ten of 359 identified records met the inclusion criteria."
-    },
-    {
-     "label": "Results",
-     "text": "Five publications reported systolic (50-70 mmHg) and 2 mean arterial pressure targets (40-60 mmHg). Transesophageal echocardiography, 12-lead electroencephalography, transcranial Doppler, and cerebral oximetry were variably used or recommended."
-    },
-    {
-     "label": "Conclusion",
-     "text": "This profound lack of evidence restricts comments on best strategies and patient safety that need to be addressed in future prospective trials."
-    },
-    {
-     "label": "Source",
-     "text": "Journal of cardiothoracic and vascular anesthesia · Dec 2026\npubmed.ncbi.nlm.nih.gov/43251359"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Review",
-   "journal": "Frontiers in molecular neuroscience",
-   "date": "12 2026",
-   "title_en": "",
-   "title_he": "Microtubules under general anesthesia: beyond classical receptor mechanisms.",
-   "summary_he": "For more than 150 years, general anesthesia has been administered with remarkable precision and an excellent safety record, despite the mechanisms underlying its effects remaining incompletely understood. Receptor- and ion channel-mediated mechanisms are well-established contributors to anesthetic action; however, growing evidence suggests that neuronal microtubules may represent additional molecular targets.",
-   "bottom_line_he": "Receptor- and ion channel-mediated mechanisms are well-established contributors to anesthetic action; however, growing evidence suggests that neuronal microtubules may represent additional molecular targets.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43245839/",
-   "video": [
-    "Review · Frontiers in molecular neuroscience",
-    "For more than 150 years, general anesthesia has been administered with remarkable precision and an excellent safety record,…",
-    "Receptor- and ion channel-mediated mechanisms are well-established contributors to anesthetic action; however, growing evidence suggests that neuronal microtubules may represent additional molecular…",
-    "Receptor- and ion channel-mediated mechanisms are well-established contributors to anesthetic action; however, growing evidence suggests that neuronal microtubules may represent additional molecular…"
-   ],
-   "slides": [
-    {
-     "label": "Review",
-     "text": "Microtubules under general anesthesia: beyond classical receptor mechanisms."
-    },
-    {
-     "label": "Aim",
-     "text": "For more than 150 years, general anesthesia has been administered with remarkable precision and an excellent safety record, despite the mechanisms underlying its effects remaining incompletely understood."
-    },
-    {
-     "label": "Results",
-     "text": "Receptor- and ion channel-mediated mechanisms are well-established contributors to anesthetic action; however, growing evidence suggests that neuronal microtubules may represent additional molecular targets. Beyond their established roles in cytoskeletal organization, intracellular transport, and neuronal signaling, microtubules have been implicated in anesthetic action through experimental studies demonstrating anesthetic binding to tubulin,…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "Receptor- and ion channel-mediated mechanisms are well-established contributors to anesthetic action; however, growing evidence suggests that neuronal microtubules may represent additional molecular targets. Beyond their established roles in cytoskeletal organization, intracellular transport, and neuronal signaling, microtubules have been implicated in anesthetic action through experimental studies…"
-    },
-    {
-     "label": "Source",
-     "text": "Frontiers in molecular neuroscience · 12 2026\npubmed.ncbi.nlm.nih.gov/43245839"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "caution"
    }
   },
   {
@@ -323,39 +282,92 @@
   },
   {
    "type": "Original study",
-   "journal": "Case reports in anesthesiology",
-   "date": "12 2026",
+   "journal": "Turkish journal of anaesthesiology and reanimation",
+   "date": "Dec 2026",
    "title_en": "",
-   "title_he": "Anesthetic Management of a Child With Co-Existing MDC1A and Beta-Thalassemia Major Undergoing Closed Reduction of a Femur Fracture: A Case Report.",
-   "summary_he": "Merosin-deficient congenital muscular dystrophy type 1A (MDC1A) is a severe progressive neuromuscular disorder caused by mutations in the LAMA2 gene, resulting in a total deficiency of the laminin-alpha2 chain of laminin-211. A 4-year-old boy weighing 13 kg, with a dual genetic diagnosis of MDC1A (homozygous c.1263delC mutation in exon 9 of the LAMA2 gene) and beta-thalassemia major, presented with an acute femur fracture following low-energy trauma.",
-   "bottom_line_he": "Because individual responses vary-especially in children with severe neuromuscular weakness-this report highlights a customized clinical approach rather than a universally applicable regimen.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43255938/",
+   "title_he": "Spinal Anaesthesia-induced Hypotension During Caesarean Delivery: A State-of-the-art Review.",
+   "summary_he": "Spinal anaesthesia is the preferred anaesthetic technique for caesarean delivery because it provides rapid, reliable surgical anaesthesia while avoiding airway manipulation and minimizing fetal exposure to general anesthetic agents. Important uncertainties remain in pre-eclampsia, obesity, multiple gestation, urgent caesarean delivery, fetal compromise and maternal cardiovascular disease because most randomized trials have enrolled healthy women undergoing elective procedures. Its main limitation is spinal anaesthesia-induced hypotension, a frequent and clinically relevant complication associated with maternal nausea, vomiting, dizziness, bradycardia and, when prolonged or severe, impaired uteroplacental perfusion.",
+   "bottom_line_he": "Future work should prioritize standardized definitions, duration-based hypotension metrics, high-risk parturients and implementation strategies adaptable to resource-variable settings.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43256803/",
    "video": [
-    "Original study · Case reports in anesthesiology",
-    "Merosin-deficient congenital muscular dystrophy type 1A (MDC1A) is a severe progressive neuromuscular disorder caused by mutations in the…",
-    "A 4-year-old boy weighing 13 kg, with a dual genetic diagnosis of MDC1A (homozygous c.1263delC mutation in exon 9 of the LAMA2…",
-    "Because individual responses vary-especially in children with severe neuromuscular weakness-this report highlights a customized clinical approach rather than a universally applicable regimen."
+    "Original study · Turkish journal of anaesthesiology and reanimation",
+    "Fluid co-loading, left uterine displacement and mechanical venous return measures are useful adjuncts but should not replace vasopressor…",
+    "Important uncertainties remain in pre-eclampsia, obesity, multiple gestation, urgent caesarean delivery, fetal compromise and maternal cardiovascular disease because…",
+    "Its main limitation is spinal anaesthesia-induced hypotension, a frequent and clinically relevant complication associated with maternal nausea, vomiting, dizziness, bradycardia and, when…",
+    "Future work should prioritize standardized definitions, duration-based hypotension metrics, high-risk parturients and implementation strategies adaptable to resource-variable settings."
    ],
    "slides": [
     {
      "label": "Original study",
-     "text": "Anesthetic Management of a Child With Co-Existing MDC1A and Beta-Thalassemia Major Undergoing Closed Reduction of a Femur Fracture: A Case Report."
+     "text": "Spinal Anaesthesia-induced Hypotension During Caesarean Delivery: A State-of-the-art Review."
     },
     {
      "label": "Aim",
-     "text": "Merosin-deficient congenital muscular dystrophy type 1A (MDC1A) is a severe progressive neuromuscular disorder caused by mutations in the LAMA2 gene, resulting in a total deficiency of the laminin-alpha2 chain of laminin-211."
+     "text": "Fluid co-loading, left uterine displacement and mechanical venous return measures are useful adjuncts but should not replace vasopressor prophylaxis."
+    },
+    {
+     "label": "Methods",
+     "text": "Important uncertainties remain in pre-eclampsia, obesity, multiple gestation, urgent caesarean delivery, fetal compromise and maternal cardiovascular disease because most randomized trials have enrolled healthy women undergoing elective procedures."
     },
     {
      "label": "Results",
-     "text": "A 4-year-old boy weighing 13 kg, with a dual genetic diagnosis of MDC1A (homozygous c.1263delC mutation in exon 9 of the LAMA2 gene) and beta-thalassemia major, presented with an acute femur fracture following low-energy trauma. To circumvent the high risks of volatile anesthetic-induced rhabdomyolysis, acute hyperkalemia, and the potential trauma…"
+     "text": "Its main limitation is spinal anaesthesia-induced hypotension, a frequent and clinically relevant complication associated with maternal nausea, vomiting, dizziness, bradycardia and, when prolonged or severe, impaired uteroplacental perfusion. This state-of-the-art review synthesizes contemporary evidence on definition, pathophysiology, prevention, treatment and implementation of spinal anaesthesia-induced hypotension during caesarean delivery."
     },
     {
      "label": "Conclusion",
-     "text": "Because individual responses vary-especially in children with severe neuromuscular weakness-this report highlights a customized clinical approach rather than a universally applicable regimen."
+     "text": "Future work should prioritize standardized definitions, duration-based hypotension metrics, high-risk parturients and implementation strategies adaptable to resource-variable settings."
     },
     {
      "label": "Source",
-     "text": "Case reports in anesthesiology · 12 2026\npubmed.ncbi.nlm.nih.gov/43255938"
+     "text": "Turkish journal of anaesthesiology and reanimation · Dec 2026\npubmed.ncbi.nlm.nih.gov/43256803"
+    }
+   ],
+   "viz": {
+    "level": 4,
+    "methods": {
+     "studies": null,
+     "n": null,
+     "rct": false
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "Turkish journal of anaesthesiology and reanimation",
+   "date": "Dec 2026",
+   "title_en": "",
+   "title_he": "Anaesthesia Management for Parturients with Suspected Intracranial Pathology: The Challenge of Fragmented Care.",
+   "summary_he": "This report aims to demonstrate the usefulness of the modified Leffert and Schwamm decision tree in guiding anaesthesia choices for parturients with suspected intracranial pathology in low-resource settings. This serial case report describes three parturients with a history of seizures managed in a low-resource setting in Indonesia.",
+   "bottom_line_he": "Strengthening the CoC may help improve maternal and neonatal safety.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43256914/",
+   "video": [
+    "Original study · Turkish journal of anaesthesiology and reanimation",
+    "This report aims to demonstrate the usefulness of the modified Leffert and Schwamm decision tree in guiding anaesthesia…",
+    "This serial case report describes three parturients with a history of seizures managed in a low-resource setting in Indonesia.",
+    "Strengthening the CoC may help improve maternal and neonatal safety."
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Anaesthesia Management for Parturients with Suspected Intracranial Pathology: The Challenge of Fragmented Care."
+    },
+    {
+     "label": "Aim",
+     "text": "This report aims to demonstrate the usefulness of the modified Leffert and Schwamm decision tree in guiding anaesthesia choices for parturients with suspected intracranial pathology in low-resource settings."
+    },
+    {
+     "label": "Results",
+     "text": "This serial case report describes three parturients with a history of seizures managed in a low-resource setting in Indonesia. The objective was to discuss anaesthesia management decisions, based on the modified decision tree of Leffert and Schwamm, and to recommend strengthening clinical assessment and consultation with experts and to ensure…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "Strengthening the CoC may help improve maternal and neonatal safety."
+    },
+    {
+     "label": "Source",
+     "text": "Turkish journal of anaesthesiology and reanimation · Dec 2026\npubmed.ncbi.nlm.nih.gov/43256914"
     }
    ],
    "viz": {
@@ -371,44 +383,44 @@
   },
   {
    "type": "Review",
-   "journal": "Frontiers in medicine",
-   "date": "12 2026",
+   "journal": "Dermatology practical & conceptual",
+   "date": "Dec 2026",
    "title_en": "",
-   "title_he": "The integration of artificial intelligence into anesthetic decision-making: a narrative review.",
-   "summary_he": "Artificial intelligence (AI) is progressively influencing anesthetic decision-making across the perioperative continuum. Evidence was identified through targeted PubMed searches (final search 15 October 2026), prioritizing randomized trials, validation studies, and systematic reviews; 100 references were selected for detailed discussion. Evidence was identified through targeted PubMed searches (final search 15 October 2026), prioritizing randomized trials, validation studies, and systematic reviews; 100 references were selected for detailed discussion.",
-   "bottom_line_he": "AI is best understood not as a replacement for anesthesiologists but as an augmenting layer of cognitive and technical support.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43247865/",
+   "title_he": "Peri-Operative Diagnostic Tools in Skin Cancers.",
+   "summary_he": "Accurate preoperative and perioperative assessment of skin tumors is essential to achieve complete tumor clearance while preserving healthy tissue, particularly in cosmetically and functionally sensitive areas. A narrative review of the literature was performed, using PubMed, Scopus, and Web of Science up to May 2026, focusing on the role of dermoscopy, reflectance confocal microscopy (RCM), line-field confocal optical coherence tomography (LC-OCT), ex vivo confocal microscopy (EVCM), and high-frequency ultrasound/ultra-high-frequency ultrasound (HFUS/UHFUS)… Dermoscopy is widely used for presurgical margin delineation and may reduce incomplete excision rates in selected tumors.",
+   "bottom_line_he": "Perioperative imaging techniques are increasingly transforming perioperative management in dermatologic oncology.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43250264/",
    "video": [
-    "Review · Frontiers in medicine",
-    "This narrative review synthesizes current evidence on the integration of AI-operationally defined as machine learning, deep learning, computer…",
-    "Evidence was identified through targeted PubMed searches (final search 15 October 2026), prioritizing randomized trials, validation studies, and…",
-    "Evidence was identified through targeted PubMed searches (final search 15 October 2026), prioritizing randomized trials, validation studies, and systematic reviews; 100 references…",
-    "AI is best understood not as a replacement for anesthesiologists but as an augmenting layer of cognitive and technical support."
+    "Review · Dermatology practical & conceptual",
+    "In recent years, several perioperative imaging techniques have emerged as valuable tools for surgical planning and margin assessment…",
+    "A narrative review of the literature was performed, using PubMed, Scopus, and Web of Science up to May…",
+    "Dermoscopy is widely used for presurgical margin delineation and may reduce incomplete excision rates in selected tumors.",
+    "Perioperative imaging techniques are increasingly transforming perioperative management in dermatologic oncology."
    ],
    "slides": [
     {
      "label": "Review",
-     "text": "The integration of artificial intelligence into anesthetic decision-making: a narrative review."
+     "text": "Peri-Operative Diagnostic Tools in Skin Cancers."
     },
     {
      "label": "Aim",
-     "text": "This narrative review synthesizes current evidence on the integration of AI-operationally defined as machine learning, deep learning, computer vision, and natural-language systems that learn from data-into anesthesia practice, alongside related enabling technologies such as classical closed-loop control and proprietary monitoring…"
+     "text": "In recent years, several perioperative imaging techniques have emerged as valuable tools for surgical planning and margin assessment in dermatologic oncology."
     },
     {
      "label": "Methods",
-     "text": "Evidence was identified through targeted PubMed searches (final search 15 October 2026), prioritizing randomized trials, validation studies, and systematic reviews; 100 references were selected for detailed discussion. Preoperatively, machine-learning models show higher discrimination than traditional risk scores in development and retrospective validation cohorts, computer-vision systems…"
+     "text": "A narrative review of the literature was performed, using PubMed, Scopus, and Web of Science up to May 2026, focusing on the role of dermoscopy, reflectance confocal microscopy (RCM), line-field confocal optical coherence tomography (LC-OCT), ex vivo confocal microscopy (EVCM), and high-frequency ultrasound/ultra-high-frequency ultrasound (HFUS/UHFUS)…"
     },
     {
      "label": "Results",
-     "text": "This narrative review synthesizes current evidence on the integration of AI-operationally defined as machine learning, deep learning, computer vision, and natural-language systems that learn from data-into anesthesia practice, alongside related enabling technologies such as classical closed-loop control and proprietary monitoring indices. Evidence was identified through targeted PubMed searches (final search…"
+     "text": "Dermoscopy is widely used for presurgical margin delineation and may reduce incomplete excision rates in selected tumors. Reflectance confocal microscopy (RCM) may improve detection of subclinical extension and support tissue-sparing surgery in challenging cases."
     },
     {
      "label": "Conclusion",
-     "text": "AI is best understood not as a replacement for anesthesiologists but as an augmenting layer of cognitive and technical support."
+     "text": "Perioperative imaging techniques are increasingly transforming perioperative management in dermatologic oncology. Although histopathology remains the diagnostic gold standard, these complementary modalities address distinct clinical questions and may improve tumor mapping and surgical planning."
     },
     {
      "label": "Source",
-     "text": "Frontiers in medicine · 12 2026\npubmed.ncbi.nlm.nih.gov/43247865"
+     "text": "Dermatology practical & conceptual · Dec 2026\npubmed.ncbi.nlm.nih.gov/43250264"
     }
    ],
    "viz": {
