@@ -1,7 +1,67 @@
 {
- "at": "2027-01-01T08:46:06.447Z",
+ "at": "2027-01-02T08:37:36.773Z",
  "field": "הרדמה",
  "items": [
+  {
+   "type": "Systematic review",
+   "journal": "Frontiers in oncology",
+   "date": "12 2026",
+   "title_en": "",
+   "title_he": "Perioperative transcutaneous electrical acupoint stimulation enhances gastrointestinal motility, immune function, and attenuates inflammation in laparoscopic colorectal cancer surgery: a meta-analysis.",
+   "summary_he": "Laparoscopic surgery for colorectal cancer (CRC) induces physiological stress impacting recovery. We searched PubMed, EMBASE, Cochrane CENTRAL, Web of Science, CNKI, and Wanfang databases (inception-November 2024) for randomized controlled trials (RCTs) comparing perioperative TEAS to sham/blank control in laparoscopic CRC resection patients. TEAS significantly elevated postoperative MTL (WMD = 25.39, 95% CI: 14.28 to 36.50, P<0.001) and GAS (WMD = 7.67, 95% CI: 5.04 to 10.31, P<0.001), but not CCK (WMD = 0.52, 95% CI: -3.64 to 4.69, P = 0.807).",
+   "bottom_line_he": "This meta-analysis followed PRISMA guidelines and was registered in PROSPERO (CRD420261474218). identifier CRD420261474218.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43255510/",
+   "video": [
+    "Systematic review · Frontiers in oncology",
+    "This meta-analysis followed PRISMA/Cochrane guidelines.",
+    "We searched PubMed, EMBASE, Cochrane CENTRAL, Web of Science, CNKI, and Wanfang databases (inception-November 2024) for randomized controlled…",
+    "TEAS significantly elevated postoperative MTL (WMD = 25.39, 95% CI: 14.28 to 36.50, P<0.001) and GAS (WMD = 7.67, 95% CI: 5.04…",
+    "This meta-analysis followed PRISMA guidelines and was registered in PROSPERO (CRD420261474218). identifier CRD420261474218."
+   ],
+   "slides": [
+    {
+     "label": "Systematic review",
+     "text": "Perioperative transcutaneous electrical acupoint stimulation enhances gastrointestinal motility, immune function, and attenuates inflammation in laparoscopic colorectal cancer surgery: a meta-analysis."
+    },
+    {
+     "label": "Aim",
+     "text": "This meta-analysis followed PRISMA/Cochrane guidelines."
+    },
+    {
+     "label": "Methods",
+     "text": "We searched PubMed, EMBASE, Cochrane CENTRAL, Web of Science, CNKI, and Wanfang databases (inception-November 2024) for randomized controlled trials (RCTs) comparing perioperative TEAS to sham/blank control in laparoscopic CRC resection patients. Outcomes included gastrointestinal hormones (motilin (MTL), gastrin (GAS), cholecystokinin (CCK)), immune markers (CD3+, CD4+,…"
+    },
+    {
+     "label": "Results",
+     "text": "TEAS significantly elevated postoperative MTL (WMD = 25.39, 95% CI: 14.28 to 36.50, P<0.001) and GAS (WMD = 7.67, 95% CI: 5.04 to 10.31, P<0.001), but not CCK (WMD = 0.52, 95% CI: -3.64 to 4.69, P = 0.807). TEAS increased CD3+ (WMD = 5.52, 95% CI: 4.32 to 6.73,…"
+    },
+    {
+     "label": "Conclusion",
+     "text": "This meta-analysis followed PRISMA guidelines and was registered in PROSPERO (CRD420261474218). identifier CRD420261474218."
+    },
+    {
+     "label": "Source",
+     "text": "Frontiers in oncology · 12 2026\npubmed.ncbi.nlm.nih.gov/43255510"
+    }
+   ],
+   "viz": {
+    "level": 1,
+    "methods": {
+     "studies": null,
+     "n": 938,
+     "rct": false
+    },
+    "res": {
+     "effect": {
+      "kind": "WMD",
+      "est": 25.39,
+      "lo": 14.28,
+      "hi": 36.5
+     }
+    },
+    "verdict": "positive"
+   }
+  },
   {
    "type": "Randomized trial",
    "journal": "PloS one",
@@ -57,68 +117,6 @@
   },
   {
    "type": "Randomized trial",
-   "journal": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Effect of Ultrasound-Guided Hematoma Block Versus Intravenous Opioids for Pain Reduction in Patients With Clavicle Fracture: A Randomized Controlled Trial.",
-   "summary_he": "Ultrasound-guided hematoma block (UGHB) has shown promising results for pain management in clavicle fractures in the emergency department (ED), but comparative evidence with intravenous opioid (IVO) therapy remains limited. This pragmatic, open-label randomized controlled trial was conducted at a Level I trauma center in North India. At 30 min, 96% of patients in the UGHB group achieved a ≥ 50% reduction in both static and dynamic pain scores, compared to 23% and 3%, respectively, in the IVO group (p < 0.001).",
-   "bottom_line_he": "UGHB may be considered an effective opioid-sparing modality to provide optimal and rapid pain relief with minimal side effects in patients with isolated clavicle fracture.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252786/",
-   "video": [
-    "Randomized trial · Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
-    "This study aimed to compare the analgesic efficacy of UGHB with IVO in patients with acute clavicle fractures.",
-    "This pragmatic, open-label randomized controlled trial was conducted at a Level I trauma center in North India.",
-    "At 30 min, 96% of patients in the UGHB group achieved a ≥ 50% reduction in both static and dynamic pain scores,…",
-    "UGHB may be considered an effective opioid-sparing modality to provide optimal and rapid pain relief with minimal side effects in patients with…"
-   ],
-   "slides": [
-    {
-     "label": "Randomized trial",
-     "text": "Effect of Ultrasound-Guided Hematoma Block Versus Intravenous Opioids for Pain Reduction in Patients With Clavicle Fracture: A Randomized Controlled Trial."
-    },
-    {
-     "label": "Aim",
-     "text": "This study aimed to compare the analgesic efficacy of UGHB with IVO in patients with acute clavicle fractures."
-    },
-    {
-     "label": "Methods",
-     "text": "This pragmatic, open-label randomized controlled trial was conducted at a Level I trauma center in North India. Sixty adult patients presenting with isolated clavicle fractures and a Defense and Veterans Pain Rating Scale (DVPRS) score ≥ 7 were randomized to receive either UGHB (5 mL…"
-    },
-    {
-     "label": "Results",
-     "text": "At 30 min, 96% of patients in the UGHB group achieved a ≥ 50% reduction in both static and dynamic pain scores, compared to 23% and 3%, respectively, in the IVO group (p < 0.001). Rescue analgesia was required in 43.3% of patients in the IVO group versus 3.3% in…"
-    },
-    {
-     "label": "Conclusion",
-     "text": "UGHB may be considered an effective opioid-sparing modality to provide optimal and rapid pain relief with minimal side effects in patients with isolated clavicle fracture. However, large-scale multicentric trials are needed to establish its safety profile and incorporation into routine multimodal analgesic strategies in the…"
-    },
-    {
-     "label": "Source",
-     "text": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine · Dec 2026\npubmed.ncbi.nlm.nih.gov/43252786"
-    }
-   ],
-   "viz": {
-    "level": 2,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": true,
-     "arms": [
-      "Ultrasound-Guided Hematoma Block",
-      "Intravenous Opioids"
-     ]
-    },
-    "res": {
-     "bars": [
-      23,
-      3
-     ]
-    },
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Randomized trial",
    "journal": "Zhonghua yi xue za zhi",
    "date": "Dec 2026",
    "title_en": "",
@@ -165,6 +163,59 @@
      "studies": null,
      "n": 66,
      "rct": true
+    },
+    "res": {},
+    "verdict": "positive"
+   }
+  },
+  {
+   "type": "Original study",
+   "journal": "Frontiers in medicine",
+   "date": "12 2026",
+   "title_en": "",
+   "title_he": "Effects of low-dose esketamine combined with etomidate on hypotension after induction of general anesthesia in elderly patients undergoing percutaneous vertebroplasty: a randomized controlled trial.",
+   "summary_he": "Elderly patients undergoing percutaneous vertebroplasty (PVP) under general anesthesia are particularly vulnerable to hypotension after anesthetic induction, which can compromise cerebral and myocardial perfusion and increase postoperative complications. This study included 122 elderly patients scheduled for elective PVP under general anesthesia. The AUC of the change in MAP from baseline was significantly smaller in the esketamine group than in the control group (P 0.05).",
+   "bottom_line_he": "In elderly patients undergoing PVP, the combination of low-dose esketamine with etomidate during general anesthesia induction provides superior hemodynamic stability without prolonging extubation time or postoperative recovery, and without increasing the risk of postoperative adverse events.Clinical trial registration: We registered…",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264285/",
+   "video": [
+    "Original study · Frontiers in medicine",
+    "This study aimed to evaluate the effects of combining low-dose esketamine with etomidate on hemodynamic stability after induction…",
+    "This study included 122 elderly patients scheduled for elective PVP under general anesthesia.",
+    "The AUC of the change in MAP from baseline was significantly smaller in the esketamine group than in the control group (P…",
+    "In elderly patients undergoing PVP, the combination of low-dose esketamine with etomidate during general anesthesia induction provides superior hemodynamic stability without prolonging…"
+   ],
+   "slides": [
+    {
+     "label": "Original study",
+     "text": "Effects of low-dose esketamine combined with etomidate on hypotension after induction of general anesthesia in elderly patients undergoing percutaneous vertebroplasty: a randomized controlled trial."
+    },
+    {
+     "label": "Aim",
+     "text": "This study aimed to evaluate the effects of combining low-dose esketamine with etomidate on hemodynamic stability after induction of general anesthesia in elderly patients."
+    },
+    {
+     "label": "Methods",
+     "text": "This study included 122 elderly patients scheduled for elective PVP under general anesthesia. Participants were randomly assigned 1:1 to receive either etomidate (0.2 mg/kg) with esketamine (0.2 mg/kg) (esketamine group) or etomidate (0.2 mg/kg) with an equivalent volume of normal saline (control group)."
+    },
+    {
+     "label": "Results",
+     "text": "The AUC of the change in MAP from baseline was significantly smaller in the esketamine group than in the control group (P 0.05)."
+    },
+    {
+     "label": "Conclusion",
+     "text": "In elderly patients undergoing PVP, the combination of low-dose esketamine with etomidate during general anesthesia induction provides superior hemodynamic stability without prolonging extubation time or postoperative recovery, and without increasing the risk of postoperative adverse events.Clinical trial registration: We registered this trial with the Chinese…"
+    },
+    {
+     "label": "Source",
+     "text": "Frontiers in medicine · 12 2026\npubmed.ncbi.nlm.nih.gov/43264285"
+    }
+   ],
+   "viz": {
+    "level": 3,
+    "methods": {
+     "studies": null,
+     "n": 122,
+     "rct": false
     },
     "res": {},
     "verdict": "positive"
@@ -234,43 +285,48 @@
   },
   {
    "type": "Original study",
-   "journal": "BMJ case reports",
-   "date": "Dec 2026",
+   "journal": "Frontiers in robotics and AI",
+   "date": "12 2026",
    "title_en": "",
-   "title_he": "Dreaming under anaesthesia: from induction to recall.",
-   "summary_he": "Intraoperative dreaming occurs. Patients may recall vivid, pleasant dreams on emergence from general anaesthesia (GA), although the phenomenon remains incompletely understood.We report the case of a middle-aged farmer who underwent surgical debridement for severe necrotising fasciitis under multimodal GA.",
-   "bottom_line_he": "We discuss how anaesthetic drugs and suggestions may shape dream content and hypothesise that pleasant dreaming may contribute to postoperative analgesia and anxiolysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43254399/",
+   "title_he": "Robotic guidance device for endoscopic third ventriculostomy: preliminary feasibility and perioperative safety findings.",
+   "summary_he": "Endoscopic procedures such as ventriculostomy are among the most frequently performed neurosurgical interventions worldwide. A prospective trial was conducted, enrolling up to date five patients with an indication for ETV due to occlusive hydrocephalus. The median (interquartile range, IQR) planned path length was 82 mm (79.5-87 mm).",
+   "bottom_line_he": "EndoGuide-assisted ETV was technically feasible in the initial five-patient cohort, with no observed perioperative complications.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43259862/",
    "video": [
-    "Original study · BMJ case reports",
-    "Intraoperative dreaming occurs.",
-    "Patients may recall vivid, pleasant dreams on emergence from general anaesthesia (GA), although the phenomenon remains incompletely understood.We report the case of…",
-    "We discuss how anaesthetic drugs and suggestions may shape dream content and hypothesise that pleasant dreaming may contribute to postoperative analgesia and…"
+    "Original study · Frontiers in robotics and AI",
+    "The aim of the present study was to assess the feasibility and preliminary perioperative safety of the \"EndoGuide\"…",
+    "A prospective trial was conducted, enrolling up to date five patients with an indication for ETV due to…",
+    "The median (interquartile range, IQR) planned path length was 82 mm (79.5-87 mm).",
+    "EndoGuide-assisted ETV was technically feasible in the initial five-patient cohort, with no observed perioperative complications."
    ],
    "slides": [
     {
      "label": "Original study",
-     "text": "Dreaming under anaesthesia: from induction to recall."
+     "text": "Robotic guidance device for endoscopic third ventriculostomy: preliminary feasibility and perioperative safety findings."
     },
     {
      "label": "Aim",
-     "text": "Intraoperative dreaming occurs."
+     "text": "The aim of the present study was to assess the feasibility and preliminary perioperative safety of the \"EndoGuide\" robotic guidance device for intraoperative trajectory alignment during endoscopic third ventriculostomy (ETV)."
+    },
+    {
+     "label": "Methods",
+     "text": "A prospective trial was conducted, enrolling up to date five patients with an indication for ETV due to occlusive hydrocephalus. These patients underwent surgery using an endoscopic approach between 2024 and 2025."
     },
     {
      "label": "Results",
-     "text": "Patients may recall vivid, pleasant dreams on emergence from general anaesthesia (GA), although the phenomenon remains incompletely understood.We report the case of a middle-aged farmer who underwent surgical debridement for severe necrotising fasciitis under multimodal GA. Before induction, he was invited to choose what he would like to dream about…"
+     "text": "The median (interquartile range, IQR) planned path length was 82 mm (79.5-87 mm). The root mean square error (RMSE) of intraoperative referencing was 0.9 mm (IQR: 0.85-1.2 mm)."
     },
     {
      "label": "Conclusion",
-     "text": "We discuss how anaesthetic drugs and suggestions may shape dream content and hypothesise that pleasant dreaming may contribute to postoperative analgesia and anxiolysis."
+     "text": "EndoGuide-assisted ETV was technically feasible in the initial five-patient cohort, with no observed perioperative complications. Larger comparative studies are required to evaluate clinical outcomes and potential advantages over conventional freehand techniques."
     },
     {
      "label": "Source",
-     "text": "BMJ case reports · Dec 2026\npubmed.ncbi.nlm.nih.gov/43254399"
+     "text": "Frontiers in robotics and AI · 12 2026\npubmed.ncbi.nlm.nih.gov/43259862"
     }
    ],
    "viz": {
-    "level": 4,
+    "level": 3,
     "methods": {
      "studies": null,
      "n": null,
@@ -368,59 +424,6 @@
     {
      "label": "Source",
      "text": "Turkish journal of anaesthesiology and reanimation · Dec 2026\npubmed.ncbi.nlm.nih.gov/43256914"
-    }
-   ],
-   "viz": {
-    "level": 4,
-    "methods": {
-     "studies": null,
-     "n": null,
-     "rct": false
-    },
-    "res": {},
-    "verdict": "positive"
-   }
-  },
-  {
-   "type": "Review",
-   "journal": "Dermatology practical & conceptual",
-   "date": "Dec 2026",
-   "title_en": "",
-   "title_he": "Peri-Operative Diagnostic Tools in Skin Cancers.",
-   "summary_he": "Accurate preoperative and perioperative assessment of skin tumors is essential to achieve complete tumor clearance while preserving healthy tissue, particularly in cosmetically and functionally sensitive areas. A narrative review of the literature was performed, using PubMed, Scopus, and Web of Science up to May 2026, focusing on the role of dermoscopy, reflectance confocal microscopy (RCM), line-field confocal optical coherence tomography (LC-OCT), ex vivo confocal microscopy (EVCM), and high-frequency ultrasound/ultra-high-frequency ultrasound (HFUS/UHFUS)… Dermoscopy is widely used for presurgical margin delineation and may reduce incomplete excision rates in selected tumors.",
-   "bottom_line_he": "Perioperative imaging techniques are increasingly transforming perioperative management in dermatologic oncology.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43250264/",
-   "video": [
-    "Review · Dermatology practical & conceptual",
-    "In recent years, several perioperative imaging techniques have emerged as valuable tools for surgical planning and margin assessment…",
-    "A narrative review of the literature was performed, using PubMed, Scopus, and Web of Science up to May…",
-    "Dermoscopy is widely used for presurgical margin delineation and may reduce incomplete excision rates in selected tumors.",
-    "Perioperative imaging techniques are increasingly transforming perioperative management in dermatologic oncology."
-   ],
-   "slides": [
-    {
-     "label": "Review",
-     "text": "Peri-Operative Diagnostic Tools in Skin Cancers."
-    },
-    {
-     "label": "Aim",
-     "text": "In recent years, several perioperative imaging techniques have emerged as valuable tools for surgical planning and margin assessment in dermatologic oncology."
-    },
-    {
-     "label": "Methods",
-     "text": "A narrative review of the literature was performed, using PubMed, Scopus, and Web of Science up to May 2026, focusing on the role of dermoscopy, reflectance confocal microscopy (RCM), line-field confocal optical coherence tomography (LC-OCT), ex vivo confocal microscopy (EVCM), and high-frequency ultrasound/ultra-high-frequency ultrasound (HFUS/UHFUS)…"
-    },
-    {
-     "label": "Results",
-     "text": "Dermoscopy is widely used for presurgical margin delineation and may reduce incomplete excision rates in selected tumors. Reflectance confocal microscopy (RCM) may improve detection of subclinical extension and support tissue-sparing surgery in challenging cases."
-    },
-    {
-     "label": "Conclusion",
-     "text": "Perioperative imaging techniques are increasingly transforming perioperative management in dermatologic oncology. Although histopathology remains the diagnostic gold standard, these complementary modalities address distinct clinical questions and may improve tumor mapping and surgical planning."
-    },
-    {
-     "label": "Source",
-     "text": "Dermatology practical & conceptual · Dec 2026\npubmed.ncbi.nlm.nih.gov/43250264"
     }
    ],
    "viz": {
